@@ -1,0 +1,4 @@
+XONG: out/HSK1 Bai 01 - Chao hoi.mp4  (61.2s, 27 câu đọc)
+XONG: out/HSK1 Bai 02 - Gioi thieu ten.mp4  (56.5s, 27 câu đọc)
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+XONG: out/HSK1 Bai 03 - So dem 1 den 5.mp4  (54.0s, 27 câu đọc)
