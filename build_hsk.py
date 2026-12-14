@@ -13,7 +13,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 # ---------------- fonts ----------------
 def _cjk(weight):
-    for p in [f'/usr/share/fonts/opentype/noto/NotoSansCJK-{weight}.ttc', '/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc']:
+    order = {'Black': ['Black', 'Bold', 'Regular'], 'Bold': ['Bold', 'Medium', 'Regular']}[weight]
+    for p in [f'/usr/share/fonts/opentype/noto/NotoSansCJK-{w}.ttc' for w in order]:
         if os.path.exists(p):
             for i in range(10):
                 try:
@@ -171,11 +172,17 @@ def tts(text, kind, out):
     if os.environ.get('HSK_FAKE_TTS'):  # chỉ để thử máy, không dùng thật
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'lavfi', '-i', f'sine=f=300:d={max(.5, len(text) * .08):.2f}', out], check=True); return 'fake'
     v = ZH_VOICE if kind == 'zh' else ZH_VOICE_SENT if kind == 'zhs' else VI_VOICE
-    try:
-        import edge_tts
-        asyncio.run(edge_tts.Communicate(text, v['voice'], rate=v['rate']).save(out)); return 'edge'
-    except Exception as e:
-        print('edge-tts lỗi:', e, flush=True)
+    import time
+    for attempt in range(5):
+        try:
+            import edge_tts
+            asyncio.run(edge_tts.Communicate(text, v['voice'], rate=v['rate']).save(out))
+            if os.path.getsize(out) > 1000: return 'edge'
+        except Exception as e:
+            print(f'edge-tts lỗi (lần {attempt + 1}):', str(e)[:120], flush=True)
+        time.sleep(2 + attempt * 3)
+    if True:
+        print('CHUYỂN SANG gTTS cho:', text, flush=True)
         from gtts import gTTS
         gTTS(text, lang='zh-CN' if kind in ('zh', 'zhs') else 'vi', slow=(kind == 'zh')).save(out); return 'gtts'
 
