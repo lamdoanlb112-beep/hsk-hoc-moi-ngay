@@ -1,0 +1,3 @@
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+XONG: out/Podcast Tap 01 - Cuoi tuan di uong tra sua.mp4  (178.4s, 56 câu đọc)
