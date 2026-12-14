@@ -9,7 +9,13 @@ if [ -z "$CHANGED" ]; then
 fi
 echo "Dựng các bài:"; echo "$CHANGED"
 rm -rf out build
-for f in $CHANGED; do [ -f "$f" ] && python build_hsk.py "$f" 2>&1 | tee -a out_log.txt; done
+for f in $CHANGED; do
+  [ -f "$f" ] || continue
+  case "$(basename "$f")" in
+    podcast*) python build_podcast.py "$f" 2>&1 | tee -a out_log.txt ;;
+    *) python build_hsk.py "$f" 2>&1 | tee -a out_log.txt ;;
+  esac
+done
 mkdir -p /tmp/vids && cp out/*.mp4 /tmp/vids/
 # caption cho từng video
 for f in $CHANGED; do

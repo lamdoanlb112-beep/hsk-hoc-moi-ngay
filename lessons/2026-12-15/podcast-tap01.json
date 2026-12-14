@@ -1,0 +1,41 @@
+{
+  "type": "podcast", "episode": 1, "level": "HSK 2–3",
+  "file": "Podcast Tap 01 - Cuoi tuan di uong tra sua",
+  "title_zh": "周末去喝奶茶吧！", "title_pinyin": "Zhōumò qù hē nǎichá ba!", "title_vi": "Cuối tuần đi uống trà sữa nhé!",
+  "intro_vi": "Chào mừng bạn đến với Podcast tiếng Trung mỗi ngày! Tập một: cuối tuần đi uống trà sữa. Mỗi câu tiếng Trung sẽ có lời dịch tiếng Việt ngay sau đó. Nghe đến cuối để biết vì sao cốc trà sữa này không hề miễn phí nhé!",
+  "lines": [
+    {"who": "A", "zh": "阿明，你周末有空吗？", "pinyin": "Āmíng, nǐ zhōumò yǒu kòng ma?", "vi": "A Minh, cuối tuần cậu rảnh không?"},
+    {"who": "B", "zh": "有空啊。怎么了？", "pinyin": "Yǒu kòng a. Zěnme le?", "vi": "Rảnh chứ. Sao thế?"},
+    {"who": "A", "zh": "我想去一家新开的奶茶店，听说很好喝。", "pinyin": "Wǒ xiǎng qù yì jiā xīn kāi de nǎichá diàn, tīngshuō hěn hǎohē.", "vi": "Mình muốn đến một tiệm trà sữa mới mở, nghe nói ngon lắm."},
+    {"who": "B", "zh": "又是奶茶？你这个星期已经喝了三杯了！", "pinyin": "Yòu shì nǎichá? Nǐ zhège xīngqī yǐjīng hē le sān bēi le!", "vi": "Lại trà sữa à? Tuần này cậu uống ba cốc rồi đấy!"},
+    {"who": "A", "zh": "哈哈，奶茶是我的快乐水嘛。", "pinyin": "Hāha, nǎichá shì wǒ de kuàilè shuǐ ma.", "vi": "Haha, trà sữa là nước hạnh phúc của mình mà."},
+    {"who": "B", "zh": "好吧好吧。那家店在哪儿？", "pinyin": "Hǎo ba hǎo ba. Nà jiā diàn zài nǎr?", "vi": "Thôi được rồi. Tiệm đó ở đâu?"},
+    {"who": "A", "zh": "在学校旁边，走路十分钟就到。", "pinyin": "Zài xuéxiào pángbiān, zǒulù shí fēnzhōng jiù dào.", "vi": "Ở cạnh trường, đi bộ mười phút là tới."},
+    {"who": "B", "zh": "那还挺近的。几点去？", "pinyin": "Nà hái tǐng jìn de. Jǐ diǎn qù?", "vi": "Vậy cũng khá gần. Mấy giờ đi?"},
+    {"who": "A", "zh": "下午三点怎么样？那时候人不太多。", "pinyin": "Xiàwǔ sān diǎn zěnmeyàng? Nà shíhou rén bú tài duō.", "vi": "Ba giờ chiều được không? Lúc đó không đông lắm."},
+    {"who": "B", "zh": "没问题。他们家什么最好喝？", "pinyin": "Méi wèntí. Tāmen jiā shénme zuì hǎohē?", "vi": "Không vấn đề. Quán đó món gì ngon nhất?"},
+    {"who": "A", "zh": "珍珠奶茶！芒果绿茶也不错。", "pinyin": "Zhēnzhū nǎichá! Mángguǒ lǜchá yě búcuò.", "vi": "Trà sữa trân châu! Trà xanh xoài cũng không tệ."},
+    {"who": "B", "zh": "我不太喜欢太甜的。", "pinyin": "Wǒ bú tài xǐhuan tài tián de.", "vi": "Mình không thích đồ quá ngọt lắm."},
+    {"who": "A", "zh": "没关系，可以点少糖或者无糖。", "pinyin": "Méi guānxi, kěyǐ diǎn shǎo táng huòzhě wú táng.", "vi": "Không sao, có thể gọi ít đường hoặc không đường."},
+    {"who": "B", "zh": "那我要一杯少糖少冰的。", "pinyin": "Nà wǒ yào yì bēi shǎo táng shǎo bīng de.", "vi": "Vậy mình lấy một cốc ít đường ít đá."},
+    {"who": "A", "zh": "好！我请你喝。", "pinyin": "Hǎo! Wǒ qǐng nǐ hē.", "vi": "Được! Mình mời cậu."},
+    {"who": "B", "zh": "真的吗？你太好了！", "pinyin": "Zhēn de ma? Nǐ tài hǎo le!", "vi": "Thật á? Cậu tốt quá!"},
+    {"who": "A", "zh": "不过……你要帮我拍照。", "pinyin": "Búguò… nǐ yào bāng wǒ pāizhào.", "vi": "Nhưng mà… cậu phải chụp ảnh giúp mình."},
+    {"who": "B", "zh": "拍照？拍多少张？", "pinyin": "Pāizhào? Pāi duōshao zhāng?", "vi": "Chụp ảnh? Chụp bao nhiêu tấm?"},
+    {"who": "A", "zh": "不多，一百张就够了。", "pinyin": "Bù duō, yìbǎi zhāng jiù gòu le.", "vi": "Không nhiều đâu, một trăm tấm là đủ."},
+    {"who": "B", "zh": "一百张？那这杯奶茶不是免费的啊！", "pinyin": "Yìbǎi zhāng? Nà zhè bēi nǎichá bú shì miǎnfèi de a!", "vi": "Một trăm tấm? Vậy cốc trà sữa này đâu có miễn phí!"},
+    {"who": "A", "zh": "哈哈，世界上没有免费的奶茶！", "pinyin": "Hāha, shìjiè shang méiyǒu miǎnfèi de nǎichá!", "vi": "Haha, trên đời không có trà sữa miễn phí!"},
+    {"who": "B", "zh": "好吧，周六下午三点见！", "pinyin": "Hǎo ba, zhōuliù xiàwǔ sān diǎn jiàn!", "vi": "Thôi được, ba giờ chiều thứ Bảy gặp nhé!"}
+  ],
+  "vocab": [
+    {"hanzi": "周末", "pinyin": "zhōumò", "vi": "Cuối tuần"},
+    {"hanzi": "有空", "pinyin": "yǒu kòng", "vi": "Rảnh"},
+    {"hanzi": "听说", "pinyin": "tīngshuō", "vi": "Nghe nói"},
+    {"hanzi": "少糖", "pinyin": "shǎo táng", "vi": "Ít đường"},
+    {"hanzi": "免费", "pinyin": "miǎnfèi", "vi": "Miễn phí"}
+  ],
+  "question_zh": "你喜欢喝什么奶茶？",
+  "outro_question_vi": "Bạn thích uống trà sữa gì?",
+  "outro_vi": "Còn bạn thì sao? Bạn thích uống trà sữa gì? Comment bằng tiếng Trung nhé! Hẹn gặp lại ở tập sau.",
+  "caption": "Rủ crush đi trà sữa bằng tiếng Trung 🧋 Nghe đến cuối mới thấy cái giá của cốc trà sữa miễn phí 😂 Podcast tiếng Trung – Việt Tập 1 #hoctiengtrung #tiengtrung #podcast #luyennghe #learnchinese #trasua"
+}
