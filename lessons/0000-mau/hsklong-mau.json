@@ -1,0 +1,124 @@
+{
+ "level": 1,
+ "lesson": 4,
+ "file": "MAU HSK dai - Gia dinh",
+ "topic_zh": "我的家",
+ "topic_vi": "Gia đình của mình",
+ "hook": "Gọi bố mẹ, anh chị em bằng tiếng Trung thế nào? Học xong bài này bạn giới thiệu được cả nhà!",
+ "words": [
+  {
+   "hanzi": "爸爸",
+   "pinyin": "bàba",
+   "vi": "Bố",
+   "hanviet": "bá",
+   "tip": "Đọc gần giống 'ba ba' – dễ nhớ!",
+   "ex_hanzi": "我爸爸是老师。",
+   "ex_pinyin": "Wǒ bàba shì lǎoshī.",
+   "ex_vi": "Bố mình là giáo viên."
+  },
+  {
+   "hanzi": "妈妈",
+   "pinyin": "māma",
+   "vi": "Mẹ",
+   "tip": "Giống 'má má' trong tiếng Việt",
+   "ex_hanzi": "妈妈，我爱你！",
+   "ex_pinyin": "Māma, wǒ ài nǐ!",
+   "ex_vi": "Mẹ ơi, con yêu mẹ!"
+  },
+  {
+   "hanzi": "哥哥",
+   "pinyin": "gēge",
+   "vi": "Anh trai",
+   "tip": "Hán Việt: ca",
+   "ex_hanzi": "我有一个哥哥。",
+   "ex_pinyin": "Wǒ yǒu yí ge gēge.",
+   "ex_vi": "Mình có một anh trai."
+  },
+  {
+   "hanzi": "姐姐",
+   "pinyin": "jiějie",
+   "vi": "Chị gái",
+   "tip": "Hán Việt: thư",
+   "ex_hanzi": "我姐姐很漂亮。",
+   "ex_pinyin": "Wǒ jiějie hěn piàoliang.",
+   "ex_vi": "Chị gái mình rất xinh."
+  },
+  {
+   "hanzi": "家",
+   "pinyin": "jiā",
+   "vi": "Nhà, gia đình",
+   "tip": "Hán Việt: gia – như 'gia đình'",
+   "ex_hanzi": "你家有几口人？",
+   "ex_pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+   "ex_vi": "Nhà bạn có mấy người?"
+  },
+  {
+   "hanzi": "有",
+   "pinyin": "yǒu",
+   "vi": "Có",
+   "tip": "Hán Việt: hữu",
+   "ex_hanzi": "我有两个妹妹。",
+   "ex_pinyin": "Wǒ yǒu liǎng ge mèimei.",
+   "ex_vi": "Mình có hai em gái."
+  }
+ ],
+ "dialogue_title_zh": "你家有几口人？",
+ "dialogue_title_vi": "Nhà bạn có mấy người?",
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "阿明，你家有几口人？",
+   "pinyin": "Ā Míng, nǐ jiā yǒu jǐ kǒu rén?",
+   "vi": "A Minh, nhà cậu có mấy người?"
+  },
+  {
+   "who": "B",
+   "zh": "我家有四口人：爸爸、妈妈、姐姐和我。",
+   "pinyin": "Wǒ jiā yǒu sì kǒu rén: bàba, māma, jiějie hé wǒ.",
+   "vi": "Nhà mình có bốn người: bố, mẹ, chị gái và mình."
+  },
+  {
+   "who": "A",
+   "zh": "你姐姐漂亮吗？",
+   "pinyin": "Nǐ jiějie piàoliang ma?",
+   "vi": "Chị cậu có xinh không?"
+  },
+  {
+   "who": "B",
+   "zh": "很漂亮！",
+   "pinyin": "Hěn piàoliang!",
+   "vi": "Xinh lắm!"
+  }
+ ],
+ "quiz": [
+  {
+   "hanzi": "哥哥",
+   "options": [
+    "Anh trai",
+    "Chị gái",
+    "Bố"
+   ],
+   "answer": 0
+  },
+  {
+   "hanzi": "家",
+   "options": [
+    "Có",
+    "Nhà",
+    "Mẹ"
+   ],
+   "answer": 1
+  },
+  {
+   "hanzi": "我有一个姐姐",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Mình có một anh trai",
+    "Mình có một chị gái",
+    "Chị mình rất xinh"
+   ],
+   "answer": 1
+  }
+ ],
+ "caption": "Mẫu video bài học HSK dài #tiengtrung #hsk #hoctiengtrung"
+}

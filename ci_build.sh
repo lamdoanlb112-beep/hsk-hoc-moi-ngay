@@ -12,6 +12,7 @@ rm -rf out build
 for f in $CHANGED; do
   [ -f "$f" ] || continue
   case "$(basename "$f")" in
+    hsklong*) python build_hsk_long.py "$f" 2>&1 | tee -a out_log.txt ;;
     podcast*) python build_podcast.py "$f" 2>&1 | tee -a out_log.txt ;;
     *) python build_hsk.py "$f" 2>&1 | tee -a out_log.txt ;;
   esac
