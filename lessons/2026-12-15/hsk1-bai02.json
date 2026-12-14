@@ -1,0 +1,20 @@
+{
+  "level": 1, "lesson": 2, "file": "HSK1 Bai 02 - Gioi thieu ten",
+  "topic_zh": "你叫什么？", "topic_vi": "Hỏi tên, giới thiệu tên", "badge": "5 từ · 1 phút",
+  "hook": "Học xong là tự giới thiệu tên bằng tiếng Trung được ngay!",
+  "words": [
+    {"hanzi": "我", "pinyin": "wǒ", "vi": "Tôi, mình", "tip": "Có bộ 戈 (cây giáo) bên phải",
+     "ex_hanzi": "我是学生。", "ex_pinyin": "Wǒ shì xuésheng.", "ex_vi": "Mình là học sinh."},
+    {"hanzi": "你", "pinyin": "nǐ", "vi": "Bạn", "tip": "Bộ 亻 (người) bên trái: chỉ người đối diện",
+     "ex_hanzi": "你是老师吗？", "ex_pinyin": "Nǐ shì lǎoshī ma?", "ex_vi": "Bạn là giáo viên à?"},
+    {"hanzi": "叫", "pinyin": "jiào", "vi": "Gọi là, tên là", "tip": "Bộ 口 (miệng): dùng miệng để gọi",
+     "ex_hanzi": "我叫小明。", "ex_pinyin": "Wǒ jiào Xiǎo Míng.", "ex_vi": "Mình tên là Tiểu Minh."},
+    {"hanzi": "名字", "pinyin": "míngzi", "vi": "Tên", "tip": "Hán Việt: danh tự",
+     "ex_hanzi": "这是我的名字。", "ex_pinyin": "Zhè shì wǒ de míngzi.", "ex_vi": "Đây là tên của mình."},
+    {"hanzi": "什么", "pinyin": "shénme", "vi": "Gì, cái gì", "tip": "Đặt ở chỗ cần hỏi, không đảo câu",
+     "ex_hanzi": "你叫什么名字？", "ex_pinyin": "Nǐ jiào shénme míngzi?", "ex_vi": "Bạn tên là gì?"}
+  ],
+  "quiz": {"hanzi": "叫", "question_vi": "nghĩa là gì?", "options": ["Ăn", "Gọi là, tên là", "Uống"],
+           "say_vi": "Câu hỏi nhanh! Chữ này nghĩa là gì? Comment đáp án nhé!"},
+  "caption": "Hỏi tên và giới thiệu bản thân bằng tiếng Trung 🙋 HSK1 Bài 2 #hoctiengtrung #tiengtrung #hsk1 #tuvungtiengtrung #learnchinese #xuhuong"
+}

@@ -1,0 +1,20 @@
+{
+  "level": 1, "lesson": 1, "file": "HSK1 Bai 01 - Chao hoi",
+  "topic_zh": "你好！", "topic_vi": "Chào hỏi", "badge": "5 từ · 1 phút",
+  "hook": "5 câu lịch sự ai học tiếng Trung cũng phải biết!",
+  "words": [
+    {"hanzi": "你好", "pinyin": "nǐ hǎo", "vi": "Xin chào", "tip": "你 (bạn) + 好 (tốt) = chúc bạn tốt lành",
+     "ex_hanzi": "你好！我是小明。", "ex_pinyin": "Nǐ hǎo! Wǒ shì Xiǎo Míng.", "ex_vi": "Xin chào! Mình là Tiểu Minh."},
+    {"hanzi": "谢谢", "pinyin": "xièxie", "vi": "Cảm ơn", "tip": "Hai chữ giống nhau, chữ sau đọc nhẹ",
+     "ex_hanzi": "谢谢你！", "ex_pinyin": "Xièxie nǐ!", "ex_vi": "Cảm ơn bạn!"},
+    {"hanzi": "不客气", "pinyin": "bú kèqi", "vi": "Không có gì", "tip": "Nghĩa đen: đừng khách sáo",
+     "ex_hanzi": "谢谢！——不客气！", "ex_pinyin": "Xièxie! — Bú kèqi!", "ex_vi": "Cảm ơn! — Không có gì!"},
+    {"hanzi": "对不起", "pinyin": "duìbuqǐ", "vi": "Xin lỗi", "tip": "Hán Việt: đối bất khởi",
+     "ex_hanzi": "对不起，我不知道。", "ex_pinyin": "Duìbuqǐ, wǒ bù zhīdào.", "ex_vi": "Xin lỗi, mình không biết."},
+    {"hanzi": "再见", "pinyin": "zàijiàn", "vi": "Tạm biệt", "tip": "Hán Việt: tái kiến = gặp lại",
+     "ex_hanzi": "老师，再见！", "ex_pinyin": "Lǎoshī, zàijiàn!", "ex_vi": "Tạm biệt thầy cô!"}
+  ],
+  "quiz": {"hanzi": "再见", "question_vi": "nghĩa là gì?", "options": ["Xin chào", "Tạm biệt", "Cảm ơn"],
+           "say_vi": "Câu hỏi nhanh! Tái kiến nghĩa là gì? Comment đáp án nhé!"},
+  "caption": "5 câu chào hỏi tiếng Trung đầu tiên 👋 HSK1 Bài 1 #hoctiengtrung #tiengtrung #hsk1 #tuvungtiengtrung #learnchinese #xuhuong"
+}

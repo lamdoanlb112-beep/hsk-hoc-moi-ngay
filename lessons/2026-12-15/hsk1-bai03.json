@@ -1,0 +1,20 @@
+{
+  "level": 1, "lesson": 3, "file": "HSK1 Bai 03 - So dem 1 den 5",
+  "topic_zh": "一二三四五", "topic_vi": "Số đếm 1 đến 5", "badge": "5 số · 1 phút",
+  "hook": "Đếm từ 1 đến 5 và dùng ngay khi mua đồ!",
+  "words": [
+    {"hanzi": "一", "pinyin": "yī", "vi": "Một (1)", "tip": "Một nét ngang. Trước thanh 4 đọc thành yí",
+     "ex_hanzi": "一个人", "ex_pinyin": "yí ge rén", "ex_vi": "Một người"},
+    {"hanzi": "二", "pinyin": "èr", "vi": "Hai (2)", "tip": "Hai nét ngang, nét dưới dài hơn",
+     "ex_hanzi": "二月", "ex_pinyin": "èryuè", "ex_vi": "Tháng Hai"},
+    {"hanzi": "三", "pinyin": "sān", "vi": "Ba (3)", "tip": "Ba nét ngang",
+     "ex_hanzi": "三本书", "ex_pinyin": "sān běn shū", "ex_vi": "Ba quyển sách"},
+    {"hanzi": "四", "pinyin": "sì", "vi": "Bốn (4)", "tip": "Trông như ô cửa sổ có 4 góc",
+     "ex_hanzi": "四个苹果", "ex_pinyin": "sì ge píngguǒ", "ex_vi": "Bốn quả táo"},
+    {"hanzi": "五", "pinyin": "wǔ", "vi": "Năm (5)", "tip": "Viết 4 nét: ngang, sổ, ngang gập, ngang",
+     "ex_hanzi": "五块钱", "ex_pinyin": "wǔ kuài qián", "ex_vi": "Năm đồng (tệ)"}
+  ],
+  "quiz": {"hanzi": "四", "question_vi": "là số mấy?", "options": ["3", "4", "5"],
+           "say_vi": "Câu hỏi nhanh! Chữ này là số mấy? Comment đáp án nhé!"},
+  "caption": "Đếm số 1–5 tiếng Trung trong 1 phút 🔢 HSK1 Bài 3 #hoctiengtrung #tiengtrung #hsk1 #sodem #learnchinese #xuhuong"
+}
