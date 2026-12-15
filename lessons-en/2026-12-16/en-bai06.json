@@ -1,0 +1,14 @@
+{
+  "lesson": 6, "file": "EN Bai 06 - 5 phrasal verb buoi sang",
+  "topic_en": "Morning routine", "topic_vi": "5 cụm động từ buổi sáng", "badge": "5 cụm · 1 phút",
+  "hook": "Người bản xứ không nói 'awake from bed' đâu! Học 5 cụm từ buổi sáng chuẩn bản xứ.",
+  "words": [
+    {"en": "wake up", "ipa": "/weɪk ʌp/", "vi": "Thức dậy (mở mắt)", "tip": "Wake up = tỉnh giấc, chưa chắc đã ra khỏi giường", "ex_en": "I wake up at six every day.", "ex_vi": "Ngày nào mình cũng thức dậy lúc sáu giờ."},
+    {"en": "get up", "ipa": "/ɡet ʌp/", "vi": "Ra khỏi giường", "tip": "Get up = rời giường. Wake up trước, get up sau!", "ex_en": "I wake up at six, but I get up at seven.", "ex_vi": "Mình thức lúc sáu giờ nhưng bảy giờ mới dậy."},
+    {"en": "turn off", "ipa": "/tɜːrn ɔːf/", "vi": "Tắt (đồ điện)", "tip": "Bật là 'turn on'", "ex_en": "Turn off the alarm, please!", "ex_vi": "Tắt báo thức đi mà!"},
+    {"en": "get dressed", "ipa": "/ɡet drest/", "vi": "Mặc quần áo", "tip": "Không nói 'wear clothes' cho hành động mặc vào", "ex_en": "Hurry up and get dressed!", "ex_vi": "Nhanh lên rồi mặc quần áo vào!"},
+    {"en": "head out", "ipa": "/hed aʊt/", "vi": "Ra khỏi nhà, lên đường", "tip": "Cách nói rất tự nhiên của người Mỹ", "ex_en": "I'm heading out now. See you!", "ex_vi": "Mình ra ngoài đây. Gặp sau nhé!"}
+  ],
+  "quiz": {"en": "get up", "question_vi": "khác 'wake up' thế nào?", "options": ["Ra khỏi giường", "Mở mắt", "Đi ngủ"], "say_vi": "Câu hỏi nhanh! Get up nghĩa là gì? Comment đáp án nhé!"},
+  "caption": "Wake up hay Get up? 5 cụm từ buổi sáng ☀️ #hoctienganh #phrasalverbs #english #shorts"
+}

@@ -1,0 +1,14 @@
+{
+  "lesson": 5, "file": "EN Bai 05 - Hoi duong bang tieng Anh",
+  "topic_en": "Excuse me, where is...?", "topic_vi": "Hỏi đường bằng tiếng Anh", "badge": "5 câu · 1 phút",
+  "hook": "Lạc đường ở nước ngoài? Chỉ cần nhớ 5 câu này là về được!",
+  "words": [
+    {"en": "How do I get to...?", "ipa": "/haʊ duː aɪ ɡet tuː/", "vi": "Làm sao để đến…?", "tip": "Câu hỏi đường phổ biến nhất – thêm tên địa điểm vào cuối", "ex_en": "How do I get to the train station?", "ex_vi": "Làm sao để đến ga tàu ạ?"},
+    {"en": "Is it far from here?", "ipa": "/ɪz ɪt fɑːr frəm hɪr/", "vi": "Có xa đây không?", "tip": "Hỏi xem nên đi bộ hay bắt xe", "ex_en": "The museum? Is it far from here?", "ex_vi": "Bảo tàng á? Có xa đây không?"},
+    {"en": "Go straight", "ipa": "/ɡoʊ streɪt/", "vi": "Đi thẳng", "tip": "Hay đi kèm 'for two blocks' – đi qua hai dãy nhà", "ex_en": "Go straight for two blocks.", "ex_vi": "Đi thẳng qua hai dãy nhà."},
+    {"en": "Turn left", "ipa": "/tɜːrn left/", "vi": "Rẽ trái", "tip": "Rẽ phải là 'turn right'", "ex_en": "Turn left at the traffic lights.", "ex_vi": "Rẽ trái ở chỗ đèn giao thông."},
+    {"en": "It's on your right", "ipa": "/ɪts ɑːn jʊr raɪt/", "vi": "Nó ở bên tay phải bạn", "tip": "Người chỉ đường hay kết thúc bằng câu này", "ex_en": "The bank is next to the café. It's on your right.", "ex_vi": "Ngân hàng cạnh quán cà phê. Nó ở bên tay phải bạn."}
+  ],
+  "quiz": {"en": "Turn left", "question_vi": "nghĩa là gì?", "options": ["Rẽ trái", "Rẽ phải", "Đi thẳng"], "say_vi": "Câu hỏi nhanh! Turn left nghĩa là gì? Comment đáp án nhé!"},
+  "caption": "Lạc đường ở nước ngoài? Nhớ 5 câu này 🗺️ #hoctienganh #tienganhgiaotiep #english #shorts"
+}

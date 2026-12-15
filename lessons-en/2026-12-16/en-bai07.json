@@ -1,0 +1,14 @@
+{
+  "lesson": 7, "file": "EN Bai 07 - Tra loi How are you",
+  "topic_en": "How are you?", "topic_vi": "5 cách trả lời thay 'I'm fine'", "badge": "5 câu · 1 phút",
+  "hook": "Ai hỏi 'How are you?' cũng đáp 'I'm fine, thank you, and you?' – thử 5 câu này cho tự nhiên!",
+  "words": [
+    {"en": "Pretty good!", "ipa": "/ˈprɪti ɡʊd/", "vi": "Khá ổn!", "tip": "Câu đáp phổ biến nhất của người Mỹ", "ex_en": "How are you? – Pretty good, thanks!", "ex_vi": "Bạn khỏe không? – Khá ổn, cảm ơn!"},
+    {"en": "Not bad", "ipa": "/nɑːt bæd/", "vi": "Cũng không tệ", "tip": "Nghĩa là ổn, không có gì đặc biệt", "ex_en": "Not bad. How about you?", "ex_vi": "Cũng không tệ. Còn bạn thì sao?"},
+    {"en": "Couldn't be better!", "ipa": "/ˈkʊdənt bi ˈbetər/", "vi": "Không thể tuyệt hơn!", "tip": "Dùng khi bạn đang cực kỳ vui", "ex_en": "I just got a new job. Couldn't be better!", "ex_vi": "Mình vừa có việc mới. Không thể tuyệt hơn!"},
+    {"en": "Hanging in there", "ipa": "/ˈhæŋɪŋ ɪn ðer/", "vi": "Vẫn đang cố gắng", "tip": "Khi mọi thứ hơi vất vả nhưng vẫn ổn", "ex_en": "Busy week, but I'm hanging in there.", "ex_vi": "Tuần này bận lắm, nhưng mình vẫn đang cố."},
+    {"en": "Same old, same old", "ipa": "/seɪm oʊld seɪm oʊld/", "vi": "Vẫn như mọi khi thôi", "tip": "Cuộc sống không có gì mới", "ex_en": "What's new? – Same old, same old.", "ex_vi": "Có gì mới không? – Vẫn như mọi khi thôi."}
+  ],
+  "quiz": {"en": "Hanging in there", "question_vi": "nghĩa là gì?", "options": ["Vẫn đang cố gắng", "Đang treo đồ", "Đang ở đó"], "say_vi": "Câu hỏi nhanh! Hanging in there nghĩa là gì? Comment đáp án nhé!"},
+  "caption": "Đừng trả lời 'I'm fine, thank you' nữa! 😄 #hoctienganh #tienganhgiaotiep #english #shorts"
+}

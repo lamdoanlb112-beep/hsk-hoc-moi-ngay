@@ -1,0 +1,14 @@
+{
+  "lesson": 8, "file": "EN Bai 08 - 5 cap tu hay nham",
+  "topic_en": "Don't mix them up!", "topic_vi": "5 cặp từ người Việt hay nhầm", "badge": "5 cặp · 1 phút",
+  "hook": "Borrow hay lend? Say hay tell? 90% người học tiếng Anh từng nhầm – bạn thì sao?",
+  "words": [
+    {"en": "borrow / lend", "ipa": "/ˈbɑːroʊ/ – /lend/", "vi": "Mượn / Cho mượn", "tip": "Borrow = lấy về mình. Lend = đưa cho người khác", "ex_en": "Can I borrow your pen? – Sure, I'll lend it to you.", "ex_vi": "Mình mượn bút được không? – Được, mình cho bạn mượn."},
+    {"en": "say / tell", "ipa": "/seɪ/ – /tel/", "vi": "Nói / Kể, bảo ai", "tip": "Tell + người: tell me. Say không cần người", "ex_en": "She said hello. She told me a story.", "ex_vi": "Cô ấy nói xin chào. Cô ấy kể mình nghe một câu chuyện."},
+    {"en": "bored / boring", "ipa": "/bɔːrd/ – /ˈbɔːrɪŋ/", "vi": "Thấy chán / Gây chán", "tip": "I'm bored = mình chán. I'm boring = mình nhạt nhẽo!", "ex_en": "This movie is boring, so I'm bored.", "ex_vi": "Phim này chán nên mình thấy chán."},
+    {"en": "lose / loose", "ipa": "/luːz/ – /luːs/", "vi": "Làm mất / Lỏng", "tip": "Loose có hai chữ o – rộng thùng thình", "ex_en": "Don't lose your keys. These jeans are loose.", "ex_vi": "Đừng làm mất chìa khóa. Quần jeans này rộng quá."},
+    {"en": "fun / funny", "ipa": "/fʌn/ – /ˈfʌni/", "vi": "Vui / Buồn cười", "tip": "Party is fun (vui). Joke is funny (buồn cười)", "ex_en": "The trip was fun, and his jokes were funny.", "ex_vi": "Chuyến đi rất vui, còn mấy câu đùa của anh ấy rất buồn cười."}
+  ],
+  "quiz": {"en": "I'm bored", "question_vi": "nghĩa là gì?", "options": ["Mình thấy chán", "Mình nhạt nhẽo", "Mình bận"], "say_vi": "Câu hỏi nhanh! I'm bored nghĩa là gì? Comment đáp án nhé!"},
+  "caption": "5 cặp từ tiếng Anh ai cũng từng nhầm 🤯 #hoctienganh #tuvung #english #shorts"
+}
