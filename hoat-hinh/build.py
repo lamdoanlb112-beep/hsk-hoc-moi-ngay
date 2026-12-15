@@ -1,0 +1,88 @@
+# Dựng phim hoạt hình thiếu nhi có lồng tiếng Việt.
+# Cách dùng: python build.py episodes/ep1.json [episodes/ep2.json ...]   (không ghi gì = dựng tất cả)
+# Kết quả: out/<title>.mp4
+import json, os, sys, glob, subprocess, wave, asyncio
+import numpy as np
+
+SR = 44100
+VOICES = {  # giọng edge-tts cho từng nhân vật
+    'narr':  dict(voice='vi-VN-HoaiMyNeural',  rate='-6%',  pitch='+0Hz'),    # người dẫn chuyện: nữ, ấm
+    'bear':  dict(voice='vi-VN-NamMinhNeural', rate='-8%',  pitch='-12Hz'),   # Gấu Mập: nam, trầm
+    'bunny': dict(voice='vi-VN-HoaiMyNeural',  rate='+6%',  pitch='+28Hz'),   # Thỏ Bông: cao, nhí nhảnh
+}
+GTTS_FALLBACK = True  # nếu edge-tts lỗi thì dùng Google TTS (một giọng cho cả hai)
+
+def sh(*a, **k):
+    print('+', ' '.join(map(str, a)), flush=True)
+    subprocess.run(list(map(str, a)), check=True, **k)
+
+def read_audio(path, ch=1):
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', path, '-f', 'f32le', '-ac', str(ch), '-ar', str(SR), '-'],
+                         capture_output=True, check=True).stdout
+    a = np.frombuffer(raw, np.float32).astype(float)
+    return a.reshape(-1, ch) if ch > 1 else a
+
+def tts(text, who, out):
+    text = text.replace('...', ',').replace('…', ',').strip(', ')
+    if os.environ.get('FAKE_TTS'):
+        sh('ffmpeg', '-v', 'error', '-y', '-f', 'lavfi', '-i', f'sine=f=300:d={max(.4, len(text) * .065):.2f}', out); return 'fake'
+    try:
+        import edge_tts
+        v = VOICES[who]
+        asyncio.run(edge_tts.Communicate(text, v['voice'], rate=v['rate'], pitch=v['pitch']).save(out))
+        return 'edge-tts ' + v['voice']
+    except Exception as e:
+        print('edge-tts lỗi:', e, flush=True)
+        if not GTTS_FALLBACK: raise
+        from gtts import gTTS
+        gTTS(text, lang='vi').save(out)
+        return 'gTTS'
+
+def trim_silence(sig, thr=0.01):
+    idx = np.where(np.abs(sig) > thr)[0]
+    return sig[idx[0]:idx[-1] + 1] if len(idx) else sig
+
+def build(ep_json):
+    ep = json.load(open(ep_json, encoding='utf-8'))
+    d = os.path.dirname(ep_json)
+    work = os.path.join('build', os.path.splitext(os.path.basename(ep_json))[0])
+    os.makedirs(work, exist_ok=True); os.makedirs('out', exist_ok=True)
+    # 1) hình
+    silent = os.path.join(work, 'video.mp4')
+    sh(sys.executable, 'render.py', os.path.join(d, ep['html']), 'video', silent)
+    dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', silent],
+                               capture_output=True, text=True).stdout)
+    # 2) nhạc nền + hiệu ứng
+    bed_path = os.path.join(work, 'bed.wav')
+    sh(sys.executable, os.path.join(d, ep['audio']), env={**os.environ, 'BED_OUT': bed_path})
+    bed = read_audio(bed_path, 2)
+    N = int(dur * SR)
+    bed = np.pad(bed, ((0, max(0, N - len(bed))), (0, 0)))[:N]
+    # 3) giọng đọc
+    vox = np.zeros(N); env = np.ones(N)
+    for i, ln in enumerate(ep['lines']):
+        f = os.path.join(work, f'line{i}.mp3')
+        engine = tts(ln['text'], ln['who'], f)
+        sig = trim_silence(read_audio(f))
+        sig = sig / max(1e-6, np.max(np.abs(sig))) * 0.9
+        a = int(ln['start'] * SR); b = min(N, a + len(sig))
+        vox[a:b] += sig[:b - a]
+        env[max(0, a - int(.15 * SR)):min(N, b + int(.15 * SR))] = 0.28
+        L = len(sig) / SR
+        warn = '  <-- DÀI HƠN PHỤ ĐỀ' if ln['start'] + L > ln['end'] else ''
+        print(f"[{engine}] {ln['who']:5s} {ln['start']:5.1f}s  {L:4.2f}s  {ln['text']}{warn}", flush=True)
+    k = int(.12 * SR); env = np.convolve(env, np.ones(k) / k, 'same')
+    mix = bed * env[:, None] + vox[:, None] * 0.95
+    mix = mix / max(1e-6, np.max(np.abs(mix))) * 0.9
+    wav = os.path.join(work, 'mix.wav')
+    w = wave.open(wav, 'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR)
+    w.writeframes((mix * 32767).astype(np.int16).tobytes()); w.close()
+    # 4) ghép
+    out = os.path.join('out', ep['title'] + '.mp4')
+    sh('ffmpeg', '-v', 'error', '-y', '-i', silent, '-i', wav, '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
+       '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out)
+    print('XONG:', out, flush=True)
+
+if __name__ == '__main__':
+    eps = sys.argv[1:] or sorted(glob.glob('episodes/*.json'))
+    for e in eps: build(e)
