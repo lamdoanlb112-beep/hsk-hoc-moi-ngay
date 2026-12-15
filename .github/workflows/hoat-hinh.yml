@@ -1,0 +1,64 @@
+name: Dung phim hoat hinh thieu nhi
+
+on:
+  push:
+    branches: [main]
+    paths: ['hoat-hinh/**', '.github/workflows/hoat-hinh.yml']
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: 'File tap can dung, vd episodes/tap02.json (de trong = dung tat ca)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    defaults:
+      run:
+        working-directory: hoat-hinh
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Cai ffmpeg va font
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          mkdir -p ~/.local/share/fonts && cp ../fonts/*.ttf ~/.local/share/fonts/ && fc-cache -f
+
+      - name: Cai thu vien Python
+        run: |
+          pip install numpy playwright edge-tts gTTS
+          python -m playwright install --with-deps chromium
+
+      - name: Dung video
+        run: python build.py ${{ github.event.inputs.episode }} 2>&1 | tee out_log.txt
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-hoat-hinh
+          path: hoat-hinh/out/*.mp4
+          retention-days: 30
+
+      - name: Luu video vao nhanh videos-hoat-hinh
+        run: |
+          mkdir -p /tmp/vids && cp out/*.mp4 /tmp/vids/ && cp out_log.txt /tmp/vids/nhat-ky-dung.txt
+          cd ..
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git fetch origin videos-hoat-hinh || true
+          if git rev-parse --verify -q origin/videos-hoat-hinh; then
+            git worktree add -B videos-hoat-hinh /tmp/vb origin/videos-hoat-hinh
+          else
+            git worktree add --detach /tmp/vb && (cd /tmp/vb && git checkout --orphan videos-hoat-hinh && git rm -rf -q . || true)
+          fi
+          mkdir -p /tmp/vb/video && cp /tmp/vids/* /tmp/vb/video/
+          cd /tmp/vb && git add -A && (git commit -m "Phim hoat hinh $(date -u +%F)" || echo "khong co thay doi") && git push origin videos-hoat-hinh
