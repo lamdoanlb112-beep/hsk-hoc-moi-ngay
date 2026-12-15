@@ -1,0 +1,67 @@
+{
+ "level": 1,
+ "lesson": 7,
+ "file": "HSK1 Bai 07 - Anh ay co ay chung ta",
+ "topic_zh": "他、她、我们",
+ "topic_vi": "Anh ấy, cô ấy, chúng ta",
+ "badge": "5 từ · 1 phút",
+ "hook": "他 và 她 đọc y hệt nhau – vậy làm sao phân biệt? Xem ngay!",
+ "words": [
+  {
+   "hanzi": "他",
+   "pinyin": "tā",
+   "vi": "Anh ấy, ông ấy",
+   "tip": "Bộ 亻(người) bên trái → dùng cho nam",
+   "ex_hanzi": "他是我哥哥。",
+   "ex_pinyin": "Tā shì wǒ gēge.",
+   "ex_vi": "Anh ấy là anh trai mình."
+  },
+  {
+   "hanzi": "她",
+   "pinyin": "tā",
+   "vi": "Cô ấy, bà ấy",
+   "tip": "Bộ 女 (nữ) bên trái → dùng cho nữ. Đọc y hệt 他!",
+   "ex_hanzi": "她是我妈妈。",
+   "ex_pinyin": "Tā shì wǒ māma.",
+   "ex_vi": "Bà ấy là mẹ mình."
+  },
+  {
+   "hanzi": "我们",
+   "pinyin": "wǒmen",
+   "vi": "Chúng tôi, chúng mình",
+   "tip": "们 = 'các' – thêm sau đại từ là thành số nhiều",
+   "ex_hanzi": "我们是朋友。",
+   "ex_pinyin": "Wǒmen shì péngyou.",
+   "ex_vi": "Chúng mình là bạn bè."
+  },
+  {
+   "hanzi": "你们",
+   "pinyin": "nǐmen",
+   "vi": "Các bạn",
+   "tip": "你 + 们 = các bạn. Dễ ợt!",
+   "ex_hanzi": "你们好！",
+   "ex_pinyin": "Nǐmen hǎo!",
+   "ex_vi": "Chào các bạn!"
+  },
+  {
+   "hanzi": "他们",
+   "pinyin": "tāmen",
+   "vi": "Họ, bọn họ",
+   "tip": "Nhóm có cả nam lẫn nữ vẫn dùng 他们",
+   "ex_hanzi": "他们在家。",
+   "ex_pinyin": "Tāmen zài jiā.",
+   "ex_vi": "Họ đang ở nhà."
+  }
+ ],
+ "quiz": {
+  "hanzi": "她",
+  "question_vi": "là ai?",
+  "options": [
+   "Anh ấy",
+   "Cô ấy",
+   "Chúng tôi"
+  ],
+  "say_vi": "Câu hỏi nhanh! Chữ có bộ nữ bên trái nghĩa là gì? Comment đáp án nhé!"
+ },
+ "caption": "他 hay 她? Phân biệt trong 1 phút 👫 HSK1 Bài 7 #hoctiengtrung #tiengtrung #hsk1"
+}

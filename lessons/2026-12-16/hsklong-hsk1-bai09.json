@@ -1,0 +1,251 @@
+{
+ "level": 1,
+ "lesson": 9,
+ "file": "HSK1 Bai 09 day du - Di an nha hang",
+ "topic_zh": "我饿了！",
+ "topic_vi": "Đi ăn nhà hàng",
+ "badge": "11 từ mới · hội thoại · quiz",
+ "hook": "Đói bụng ở Trung Quốc mà không biết gọi món? Học xong bài này bạn tự gọi cơm, gọi mì như người bản xứ!",
+ "words": [
+  {
+   "hanzi": "吃",
+   "pinyin": "chī",
+   "vi": "Ăn",
+   "hanviet": "ngật",
+   "tip": "Bộ 口 (miệng) – ăn thì phải dùng miệng",
+   "ex_hanzi": "你吃什么？",
+   "ex_pinyin": "Nǐ chī shénme?",
+   "ex_vi": "Bạn ăn gì?"
+  },
+  {
+   "hanzi": "饭",
+   "pinyin": "fàn",
+   "vi": "Cơm, bữa ăn",
+   "hanviet": "phạn",
+   "tip": "吃饭 = ăn cơm, cũng có nghĩa chung là 'đi ăn'",
+   "ex_hanzi": "我们去吃饭吧！",
+   "ex_pinyin": "Wǒmen qù chī fàn ba!",
+   "ex_vi": "Chúng mình đi ăn thôi!"
+  },
+  {
+   "hanzi": "米饭",
+   "pinyin": "mǐfàn",
+   "vi": "Cơm (gạo)",
+   "hanviet": "mễ phạn",
+   "tip": "米 = gạo. Gọi một bát cơm trắng: 一碗米饭",
+   "ex_hanzi": "我要一碗米饭。",
+   "ex_pinyin": "Wǒ yào yì wǎn mǐfàn.",
+   "ex_vi": "Cho mình một bát cơm."
+  },
+  {
+   "hanzi": "面条",
+   "pinyin": "miàntiáo",
+   "vi": "Mì sợi",
+   "hanviet": "diện điều",
+   "tip": "条 = sợi dài. Sinh nhật người Trung hay ăn mì để sống lâu",
+   "ex_hanzi": "我想吃面条。",
+   "ex_pinyin": "Wǒ xiǎng chī miàntiáo.",
+   "ex_vi": "Mình muốn ăn mì."
+  },
+  {
+   "hanzi": "菜",
+   "pinyin": "cài",
+   "vi": "Món ăn, rau",
+   "hanviet": "thái",
+   "tip": "点菜 = gọi món. 菜 vừa là rau vừa là món ăn",
+   "ex_hanzi": "这个菜很好吃。",
+   "ex_pinyin": "Zhège cài hěn hǎochī.",
+   "ex_vi": "Món này ngon lắm."
+  },
+  {
+   "hanzi": "饿",
+   "pinyin": "è",
+   "vi": "Đói",
+   "hanviet": "ngạ",
+   "tip": "Đọc 'ơ' kéo dài như đang đói lả: 'ơơơ…'",
+   "ex_hanzi": "我饿了！",
+   "ex_pinyin": "Wǒ è le!",
+   "ex_vi": "Mình đói rồi!"
+  },
+  {
+   "hanzi": "想",
+   "pinyin": "xiǎng",
+   "vi": "Muốn, nghĩ",
+   "hanviet": "tưởng",
+   "tip": "想 nhẹ nhàng hơn 要: 我想… = mình muốn…",
+   "ex_hanzi": "我想喝茶。",
+   "ex_pinyin": "Wǒ xiǎng hē chá.",
+   "ex_vi": "Mình muốn uống trà."
+  },
+  {
+   "hanzi": "好吃",
+   "pinyin": "hǎochī",
+   "vi": "Ngon",
+   "hanviet": "hảo ngật",
+   "tip": "好 (tốt) + 吃 (ăn) = ăn thấy tốt → ngon!",
+   "ex_hanzi": "太好吃了！",
+   "ex_pinyin": "Tài hǎochī le!",
+   "ex_vi": "Ngon quá!"
+  },
+  {
+   "hanzi": "服务员",
+   "pinyin": "fúwùyuán",
+   "vi": "Phục vụ, bồi bàn",
+   "hanviet": "phục vụ viên",
+   "tip": "Hán Việt y hệt 'phục vụ viên'",
+   "ex_hanzi": "服务员，点菜！",
+   "ex_pinyin": "Fúwùyuán, diǎn cài!",
+   "ex_vi": "Phục vụ ơi, gọi món!"
+  },
+  {
+   "hanzi": "碗",
+   "pinyin": "wǎn",
+   "vi": "Bát, chén",
+   "hanviet": "uyển",
+   "tip": "Lượng từ cho cơm, mì: 一碗面条",
+   "ex_hanzi": "两碗米饭。",
+   "ex_pinyin": "Liǎng wǎn mǐfàn.",
+   "ex_vi": "Hai bát cơm."
+  },
+  {
+   "hanzi": "请",
+   "pinyin": "qǐng",
+   "vi": "Mời, xin mời",
+   "hanviet": "thỉnh",
+   "tip": "请坐 = mời ngồi. 我请你 = mình mời (bao) bạn",
+   "ex_hanzi": "请坐！",
+   "ex_pinyin": "Qǐng zuò!",
+   "ex_vi": "Mời ngồi!"
+  }
+ ],
+ "dialogue_title_zh": "服务员，点菜！",
+ "dialogue_title_vi": "Phục vụ ơi, gọi món! – Tiểu Mỹ đi ăn mì",
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "服务员，我饿了！有什么好吃的？",
+   "pinyin": "Fúwùyuán, wǒ è le! Yǒu shénme hǎochī de?",
+   "vi": "Phục vụ ơi, tôi đói rồi! Có món gì ngon không?"
+  },
+  {
+   "who": "B",
+   "zh": "请坐！我们的面条很好吃。",
+   "pinyin": "Qǐng zuò! Wǒmen de miàntiáo hěn hǎochī.",
+   "vi": "Mời ngồi! Mì của chúng tôi ngon lắm."
+  },
+  {
+   "who": "A",
+   "zh": "面条多少钱一碗？",
+   "pinyin": "Miàntiáo duōshao qián yì wǎn?",
+   "vi": "Mì bao nhiêu tiền một bát?"
+  },
+  {
+   "who": "B",
+   "zh": "十五块一碗。",
+   "pinyin": "Shíwǔ kuài yì wǎn.",
+   "vi": "Mười lăm tệ một bát."
+  },
+  {
+   "who": "A",
+   "zh": "好，我要一碗面条。",
+   "pinyin": "Hǎo, wǒ yào yì wǎn miàntiáo.",
+   "vi": "Được, cho tôi một bát mì."
+  },
+  {
+   "who": "B",
+   "zh": "你想喝什么？茶还是咖啡？",
+   "pinyin": "Nǐ xiǎng hē shénme? Chá háishi kāfēi?",
+   "vi": "Bạn muốn uống gì? Trà hay cà phê?"
+  },
+  {
+   "who": "A",
+   "zh": "我喝茶。还要一碗米饭。",
+   "pinyin": "Wǒ hē chá. Hái yào yì wǎn mǐfàn.",
+   "vi": "Tôi uống trà. Thêm một bát cơm nữa."
+  },
+  {
+   "who": "B",
+   "zh": "面条和米饭？你很饿吧！",
+   "pinyin": "Miàntiáo hé mǐfàn? Nǐ hěn è ba!",
+   "vi": "Mì với cơm á? Chắc bạn đói lắm nhỉ!"
+  },
+  {
+   "who": "A",
+   "zh": "对，我太饿了！",
+   "pinyin": "Duì, wǒ tài è le!",
+   "vi": "Đúng vậy, tôi đói quá!"
+  },
+  {
+   "who": "B",
+   "zh": "请慢用！",
+   "pinyin": "Qǐng màn yòng!",
+   "vi": "Chúc ngon miệng!"
+  },
+  {
+   "who": "A",
+   "zh": "哇，这个面条太好吃了！",
+   "pinyin": "Wā, zhège miàntiáo tài hǎochī le!",
+   "vi": "Oa, mì này ngon quá đi!"
+  },
+  {
+   "who": "B",
+   "zh": "谢谢！欢迎再来！",
+   "pinyin": "Xièxie! Huānyíng zài lái!",
+   "vi": "Cảm ơn! Hẹn gặp lại quý khách!"
+  }
+ ],
+ "quiz": [
+  {
+   "hanzi": "饿",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Đói",
+    "No",
+    "Khát"
+   ],
+   "answer": 0
+  },
+  {
+   "hanzi": "好吃",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Đẹp",
+    "Ngon",
+    "Rẻ"
+   ],
+   "answer": 1
+  },
+  {
+   "hanzi": "一碗米饭",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Một bát mì",
+    "Một cốc trà",
+    "Một bát cơm"
+   ],
+   "answer": 2
+  },
+  {
+   "hanzi": "服务员",
+   "question_vi": "là ai?",
+   "options": [
+    "Phục vụ",
+    "Giáo viên",
+    "Ông chủ"
+   ],
+   "answer": 0
+  },
+  {
+   "hanzi": "我想吃面条",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Tôi muốn ăn mì",
+    "Tôi muốn ăn cơm",
+    "Tôi không ăn mì"
+   ],
+   "answer": 0
+  }
+ ],
+ "outro_question_vi": "Món Trung Quốc bạn muốn thử nhất là gì? Comment bằng tiếng Trung nhé!",
+ "caption": "Vào nhà hàng Trung Quốc gọi món 🍜 HSK1 Bài 9 đầy đủ #hoctiengtrung #tiengtrung #hsk1"
+}

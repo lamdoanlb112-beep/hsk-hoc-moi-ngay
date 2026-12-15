@@ -1,0 +1,169 @@
+{
+ "type": "podcast",
+ "episode": 3,
+ "level": "HSK 2–3",
+ "file": "Podcast Tap 03 - Lan dau di tau dien ngam",
+ "title_zh": "我坐反地铁了！",
+ "title_pinyin": "Wǒ zuò fǎn dìtiě le!",
+ "title_vi": "Mình đi ngược tàu điện ngầm rồi!",
+ "intro_vi": "Chào mừng bạn quay lại Podcast tiếng Trung mỗi ngày! Tập ba: lần đầu đi tàu điện ngầm. A Minh hẹn Tiểu Mỹ ở trung tâm thương mại, nhưng anh chàng lại đi lạc. Nghe đến cuối xem A Minh đã đi đâu nhé!",
+ "lines": [
+  {
+   "who": "A",
+   "zh": "阿明，你到了吗？我在商场门口。",
+   "pinyin": "Āmíng, nǐ dào le ma? Wǒ zài shāngchǎng ménkǒu.",
+   "vi": "A Minh, cậu tới chưa? Mình đang ở cổng trung tâm thương mại."
+  },
+  {
+   "who": "B",
+   "zh": "快了快了，我在地铁上。",
+   "pinyin": "Kuài le kuài le, wǒ zài dìtiě shang.",
+   "vi": "Sắp rồi sắp rồi, mình đang trên tàu điện ngầm."
+  },
+  {
+   "who": "A",
+   "zh": "你坐几号线？",
+   "pinyin": "Nǐ zuò jǐ hào xiàn?",
+   "vi": "Cậu đi tuyến số mấy?"
+  },
+  {
+   "who": "B",
+   "zh": "二号线。下一站是……动物园。",
+   "pinyin": "Èr hào xiàn. Xià yí zhàn shì… dòngwùyuán.",
+   "vi": "Tuyến số hai. Ga tiếp theo là… Sở thú."
+  },
+  {
+   "who": "A",
+   "zh": "动物园？！你坐反了！",
+   "pinyin": "Dòngwùyuán?! Nǐ zuò fǎn le!",
+   "vi": "Sở thú á?! Cậu đi ngược chiều rồi!"
+  },
+  {
+   "who": "B",
+   "zh": "不会吧？我是跟着人多的方向走的。",
+   "pinyin": "Bú huì ba? Wǒ shì gēnzhe rén duō de fāngxiàng zǒu de.",
+   "vi": "Không thể nào? Mình đi theo hướng đông người mà."
+  },
+  {
+   "who": "A",
+   "zh": "哈哈，人多不一定是对的方向。",
+   "pinyin": "Hāha, rén duō bù yídìng shì duì de fāngxiàng.",
+   "vi": "Haha, đông người chưa chắc đã đúng hướng đâu."
+  },
+  {
+   "who": "B",
+   "zh": "那我现在怎么办？",
+   "pinyin": "Nà wǒ xiànzài zěnme bàn?",
+   "vi": "Vậy giờ mình phải làm sao?"
+  },
+  {
+   "who": "A",
+   "zh": "下一站下车，然后坐对面的车。",
+   "pinyin": "Xià yí zhàn xià chē, ránhòu zuò duìmiàn de chē.",
+   "vi": "Xuống ở ga tiếp theo, rồi đi tàu phía đối diện."
+  },
+  {
+   "who": "B",
+   "zh": "好的。要换线吗？",
+   "pinyin": "Hǎo de. Yào huàn xiàn ma?",
+   "vi": "Ok. Có phải đổi tuyến không?"
+  },
+  {
+   "who": "A",
+   "zh": "不用换线，坐五站就到了。",
+   "pinyin": "Bú yòng huàn xiàn, zuò wǔ zhàn jiù dào le.",
+   "vi": "Không cần đổi tuyến, đi năm ga là tới."
+  },
+  {
+   "who": "B",
+   "zh": "五站？那要多长时间？",
+   "pinyin": "Wǔ zhàn? Nà yào duō cháng shíjiān?",
+   "vi": "Năm ga? Vậy mất bao lâu?"
+  },
+  {
+   "who": "A",
+   "zh": "大概十五分钟吧。",
+   "pinyin": "Dàgài shíwǔ fēnzhōng ba.",
+   "vi": "Khoảng mười lăm phút thôi."
+  },
+  {
+   "who": "B",
+   "zh": "对不起，让你等我。",
+   "pinyin": "Duìbuqǐ, ràng nǐ děng wǒ.",
+   "vi": "Xin lỗi, để cậu phải đợi mình."
+  },
+  {
+   "who": "A",
+   "zh": "没事，我先去买奶茶。",
+   "pinyin": "Méi shì, wǒ xiān qù mǎi nǎichá.",
+   "vi": "Không sao, mình đi mua trà sữa trước."
+  },
+  {
+   "who": "B",
+   "zh": "太好了，也帮我买一杯！",
+   "pinyin": "Tài hǎo le, yě bāng wǒ mǎi yì bēi!",
+   "vi": "Tuyệt quá, mua giúp mình một cốc luôn nhé!"
+  },
+  {
+   "who": "A",
+   "zh": "又是我请客？",
+   "pinyin": "Yòu shì wǒ qǐngkè?",
+   "vi": "Lại là mình bao à?"
+  },
+  {
+   "who": "B",
+   "zh": "不不不，这次我请！",
+   "pinyin": "Bù bù bù, zhè cì wǒ qǐng!",
+   "vi": "Không không, lần này mình bao!"
+  },
+  {
+   "who": "A",
+   "zh": "好，说好了！别再坐反了！",
+   "pinyin": "Hǎo, shuō hǎo le! Bié zài zuò fǎn le!",
+   "vi": "Được, nói rồi đấy nhé! Đừng đi ngược nữa!"
+  },
+  {
+   "who": "B",
+   "zh": "放心吧！……啊，这是哪儿？",
+   "pinyin": "Fàngxīn ba! … À, zhè shì nǎr?",
+   "vi": "Yên tâm đi! … Ơ, đây là đâu thế này?"
+  },
+  {
+   "who": "A",
+   "zh": "阿明！！！",
+   "pinyin": "Āmíng!!!",
+   "vi": "A Minh!!!"
+  }
+ ],
+ "vocab": [
+  {
+   "hanzi": "地铁",
+   "pinyin": "dìtiě",
+   "vi": "Tàu điện ngầm"
+  },
+  {
+   "hanzi": "坐反",
+   "pinyin": "zuò fǎn",
+   "vi": "Đi ngược chiều"
+  },
+  {
+   "hanzi": "下车",
+   "pinyin": "xià chē",
+   "vi": "Xuống xe"
+  },
+  {
+   "hanzi": "换线",
+   "pinyin": "huàn xiàn",
+   "vi": "Đổi tuyến"
+  },
+  {
+   "hanzi": "放心",
+   "pinyin": "fàngxīn",
+   "vi": "Yên tâm"
+  }
+ ],
+ "question_zh": "你坐过地铁吗？",
+ "outro_question_vi": "Bạn đã bao giờ đi nhầm xe, nhầm tàu chưa?",
+ "outro_vi": "Tập ba đến đây là hết rồi! Bạn đã bao giờ đi nhầm xe, nhầm tàu chưa? Comment bằng tiếng Trung nhé. Đăng ký kênh để nghe tập tiếp theo!",
+ "caption": "Lần đầu đi tàu điện ngầm và cái kết 🚇 Podcast Trung – Việt Tập 3 #hoctiengtrung #tiengtrung #podcast"
+}

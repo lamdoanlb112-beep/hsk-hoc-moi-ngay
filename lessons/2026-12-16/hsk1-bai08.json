@@ -1,0 +1,67 @@
+{
+ "level": 1,
+ "lesson": 8,
+ "file": "HSK1 Bai 08 - Do uong",
+ "topic_zh": "喝什么？",
+ "topic_vi": "Đồ uống",
+ "badge": "5 từ · 1 phút",
+ "hook": "Gọi cà phê bằng tiếng Trung nghe gần giống tiếng Việt – bạn đoán được không?",
+ "words": [
+  {
+   "hanzi": "喝",
+   "pinyin": "hē",
+   "vi": "Uống",
+   "tip": "Bộ 口 (miệng) → hành động bằng miệng",
+   "ex_hanzi": "你喝什么？",
+   "ex_pinyin": "Nǐ hē shénme?",
+   "ex_vi": "Bạn uống gì?"
+  },
+  {
+   "hanzi": "水",
+   "pinyin": "shuǐ",
+   "vi": "Nước",
+   "tip": "Hán Việt: thủy – như trong 'thủy triều'",
+   "ex_hanzi": "我要一杯水。",
+   "ex_pinyin": "Wǒ yào yì bēi shuǐ.",
+   "ex_vi": "Cho mình một cốc nước."
+  },
+  {
+   "hanzi": "茶",
+   "pinyin": "chá",
+   "vi": "Trà",
+   "tip": "Đọc 'chá' – nghe gần giống 'trà' tiếng Việt!",
+   "ex_hanzi": "我喜欢喝茶。",
+   "ex_pinyin": "Wǒ xǐhuan hē chá.",
+   "ex_vi": "Mình thích uống trà."
+  },
+  {
+   "hanzi": "咖啡",
+   "pinyin": "kāfēi",
+   "vi": "Cà phê",
+   "tip": "Phiên âm từ 'coffee' – nghe là hiểu",
+   "ex_hanzi": "一杯咖啡，谢谢！",
+   "ex_pinyin": "Yì bēi kāfēi, xièxie!",
+   "ex_vi": "Một ly cà phê, cảm ơn!"
+  },
+  {
+   "hanzi": "牛奶",
+   "pinyin": "niúnǎi",
+   "vi": "Sữa bò",
+   "tip": "牛 (bò) + 奶 (sữa) = sữa bò",
+   "ex_hanzi": "我每天喝牛奶。",
+   "ex_pinyin": "Wǒ měitiān hē niúnǎi.",
+   "ex_vi": "Ngày nào mình cũng uống sữa."
+  }
+ ],
+ "quiz": {
+  "hanzi": "咖啡",
+  "question_vi": "là đồ uống gì?",
+  "options": [
+   "Trà",
+   "Sữa",
+   "Cà phê"
+  ],
+  "say_vi": "Câu hỏi nhanh! Sáng nay bạn uống gì? Trả lời bằng tiếng Trung trong comment nhé!"
+ },
+ "caption": "Gọi đồ uống bằng tiếng Trung ☕ HSK1 Bài 8 #hoctiengtrung #tiengtrung #hsk1"
+}
