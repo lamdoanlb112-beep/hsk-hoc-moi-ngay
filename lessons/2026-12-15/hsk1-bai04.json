@@ -1,0 +1,20 @@
+{
+  "level": 1, "lesson": 4, "file": "HSK1 Bai 04 - So dem 6 den 10",
+  "topic_zh": "六七八九十", "topic_vi": "Số đếm 6 đến 10", "badge": "5 số · 1 phút",
+  "hook": "Vì sao người Trung Quốc mê số 8 đến vậy? Xem hết là biết!",
+  "words": [
+    {"hanzi": "六", "pinyin": "liù", "vi": "Sáu (6)", "tip": "Số 6 = 'lục', mang ý thuận lợi, suôn sẻ (六六大顺)",
+     "ex_hanzi": "六点见！", "ex_pinyin": "Liù diǎn jiàn!", "ex_vi": "Sáu giờ gặp nhé!"},
+    {"hanzi": "七", "pinyin": "qī", "vi": "Bảy (7)", "tip": "Hán Việt: thất. Giống số 7 bị lộn ngược",
+     "ex_hanzi": "七天", "ex_pinyin": "qī tiān", "ex_vi": "Bảy ngày"},
+    {"hanzi": "八", "pinyin": "bā", "vi": "Tám (8)", "tip": "Đọc gần giống 发 (phát) = phát tài, nên ai cũng thích số 8",
+     "ex_hanzi": "我八岁。", "ex_pinyin": "Wǒ bā suì.", "ex_vi": "Mình tám tuổi."},
+    {"hanzi": "九", "pinyin": "jiǔ", "vi": "Chín (9)", "tip": "Đọc giống 久 (lâu dài) – hay dùng khi tỏ tình",
+     "ex_hanzi": "九块钱", "ex_pinyin": "jiǔ kuài qián", "ex_vi": "Chín đồng (tệ)"},
+    {"hanzi": "十", "pinyin": "shí", "vi": "Mười (10)", "tip": "Một ngang một sổ – giống dấu cộng",
+     "ex_hanzi": "十个人", "ex_pinyin": "shí ge rén", "ex_vi": "Mười người"}
+  ],
+  "quiz": {"hanzi": "八", "question_vi": "là số mấy?", "options": ["6", "8", "10"],
+           "say_vi": "Câu hỏi nhanh! Con số may mắn nhất của người Trung Quốc là số mấy? Comment đáp án nhé!"},
+  "caption": "Số 6–10 tiếng Trung và bí mật của số 8 🍀 HSK1 Bài 4 #hoctiengtrung #tiengtrung #hsk1 #sodem #learnchinese"
+}

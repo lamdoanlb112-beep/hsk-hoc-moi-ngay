@@ -1,0 +1,40 @@
+{
+  "type": "podcast", "episode": 2, "level": "HSK 2–3",
+  "file": "Podcast Tap 02 - Ngu quen lo hen xem phim",
+  "title_zh": "我又睡过头了！", "title_pinyin": "Wǒ yòu shuì guò tóu le!", "title_vi": "Mình lại ngủ quên rồi!",
+  "intro_vi": "Chào mừng bạn quay lại Podcast tiếng Trung mỗi ngày! Tập hai: ngủ quên lỡ hẹn xem phim. A Minh hẹn Tiểu Mỹ đi xem phim lúc ba giờ, nhưng chuyện gì đã xảy ra? Nghe đến cuối để biết cái kết nhé!",
+  "lines": [
+    {"who": "A", "zh": "阿明，你在哪儿？电影三点开始！", "pinyin": "Āmíng, nǐ zài nǎr? Diànyǐng sān diǎn kāishǐ!", "vi": "A Minh, cậu đang ở đâu? Phim bắt đầu lúc ba giờ đấy!"},
+    {"who": "B", "zh": "啊？现在几点了？", "pinyin": "Á? Xiànzài jǐ diǎn le?", "vi": "Hả? Bây giờ mấy giờ rồi?"},
+    {"who": "A", "zh": "已经两点五十了！你不会还在床上吧？", "pinyin": "Yǐjīng liǎng diǎn wǔshí le! Nǐ bú huì hái zài chuáng shang ba?", "vi": "Đã hai giờ năm mươi rồi! Cậu không phải vẫn còn trên giường đấy chứ?"},
+    {"who": "B", "zh": "对不起，我又睡过头了。", "pinyin": "Duìbuqǐ, wǒ yòu shuì guò tóu le.", "vi": "Xin lỗi, mình lại ngủ quên rồi."},
+    {"who": "A", "zh": "又？这是这个月第三次了！", "pinyin": "Yòu? Zhè shì zhège yuè dì sān cì le!", "vi": "Lại nữa? Đây là lần thứ ba trong tháng rồi đấy!"},
+    {"who": "B", "zh": "昨天晚上我玩游戏玩到四点……", "pinyin": "Zuótiān wǎnshang wǒ wán yóuxì wán dào sì diǎn…", "vi": "Tối qua mình chơi game đến bốn giờ sáng…"},
+    {"who": "A", "zh": "我就知道！那你现在快来！", "pinyin": "Wǒ jiù zhīdào! Nà nǐ xiànzài kuài lái!", "vi": "Biết ngay mà! Vậy giờ cậu mau đến đi!"},
+    {"who": "B", "zh": "我打车去，二十分钟就到。", "pinyin": "Wǒ dǎchē qù, èrshí fēnzhōng jiù dào.", "vi": "Mình bắt taxi đi, hai mươi phút là tới."},
+    {"who": "A", "zh": "二十分钟？电影都开始了。", "pinyin": "Èrshí fēnzhōng? Diànyǐng dōu kāishǐ le.", "vi": "Hai mươi phút? Phim bắt đầu mất rồi."},
+    {"who": "B", "zh": "没关系，前面都是广告嘛。", "pinyin": "Méi guānxi, qiánmiàn dōu shì guǎnggào ma.", "vi": "Không sao, đoạn đầu toàn là quảng cáo mà."},
+    {"who": "A", "zh": "你说得对……那我先进去了。", "pinyin": "Nǐ shuō de duì… Nà wǒ xiān jìnqù le.", "vi": "Cậu nói cũng đúng… Vậy mình vào trước nhé."},
+    {"who": "B", "zh": "好！帮我买一杯可乐，大杯的！", "pinyin": "Hǎo! Bāng wǒ mǎi yì bēi kělè, dà bēi de!", "vi": "Ok! Mua giúp mình một cốc cola, cốc lớn nhé!"},
+    {"who": "A", "zh": "你迟到了，还要我请客？", "pinyin": "Nǐ chídào le, hái yào wǒ qǐngkè?", "vi": "Cậu đến muộn mà còn bắt mình bao à?"},
+    {"who": "B", "zh": "下次我请你吃火锅，好不好？", "pinyin": "Xià cì wǒ qǐng nǐ chī huǒguō, hǎo bu hǎo?", "vi": "Lần sau mình mời cậu ăn lẩu, được không?"},
+    {"who": "A", "zh": "好吧，一言为定！", "pinyin": "Hǎo ba, yì yán wéi dìng!", "vi": "Được thôi, một lời đã định nhé!"},
+    {"who": "B", "zh": "我到了！电影怎么样？", "pinyin": "Wǒ dào le! Diànyǐng zěnmeyàng?", "vi": "Mình tới rồi! Phim thế nào?"},
+    {"who": "A", "zh": "嘘……小声点儿，太好看了。", "pinyin": "Xū… Xiǎo shēng diǎnr, tài hǎokàn le.", "vi": "Suỵt… Nhỏ tiếng thôi, phim hay lắm."},
+    {"who": "B", "zh": "哎，你旁边的座位是我的吗？", "pinyin": "Āi, nǐ pángbiān de zuòwèi shì wǒ de ma?", "vi": "Ơ, ghế bên cạnh cậu là của mình à?"},
+    {"who": "A", "zh": "是啊，可是……你的可乐我喝完了。", "pinyin": "Shì a, kěshì… nǐ de kělè wǒ hē wán le.", "vi": "Ừ, nhưng mà… cốc cola của cậu mình uống hết rồi."},
+    {"who": "B", "zh": "什么？！", "pinyin": "Shénme?!", "vi": "Cái gì cơ?!"},
+    {"who": "A", "zh": "谁让你迟到的！哈哈哈。", "pinyin": "Shéi ràng nǐ chídào de! Hāhāhā.", "vi": "Ai bảo cậu đến muộn! Hahaha."}
+  ],
+  "vocab": [
+    {"hanzi": "睡过头", "pinyin": "shuì guò tóu", "vi": "Ngủ quên"},
+    {"hanzi": "迟到", "pinyin": "chídào", "vi": "Đến muộn"},
+    {"hanzi": "打车", "pinyin": "dǎchē", "vi": "Bắt taxi"},
+    {"hanzi": "请客", "pinyin": "qǐngkè", "vi": "Mời, bao"},
+    {"hanzi": "一言为定", "pinyin": "yì yán wéi dìng", "vi": "Một lời đã định"}
+  ],
+  "question_zh": "你迟到过吗？",
+  "outro_question_vi": "Bạn đã bao giờ ngủ quên lỡ hẹn chưa?",
+  "outro_vi": "Tập hai đến đây là hết rồi! Bạn đã bao giờ ngủ quên lỡ hẹn chưa? Comment bằng tiếng Trung nhé. Đăng ký kênh để nghe tập tiếp theo!",
+  "caption": "Ngủ quên lỡ hẹn xem phim 😴🎬 Podcast Trung – Việt Tập 2 #hoctiengtrung #tiengtrung #podcast"
+}

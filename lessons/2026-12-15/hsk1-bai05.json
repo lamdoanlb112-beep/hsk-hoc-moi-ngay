@@ -1,0 +1,20 @@
+{
+  "level": 1, "lesson": 5, "file": "HSK1 Bai 05 - Gia dinh",
+  "topic_zh": "我的家", "topic_vi": "Gia đình", "badge": "5 từ · 1 phút",
+  "hook": "Gọi 'ba mẹ' tiếng Trung gần y hệt tiếng Việt – thử nghe xem!",
+  "words": [
+    {"hanzi": "爸爸", "pinyin": "bàba", "vi": "Bố, ba", "tip": "Đọc gần giống 'ba ba' – siêu dễ nhớ",
+     "ex_hanzi": "我爸爸是医生。", "ex_pinyin": "Wǒ bàba shì yīshēng.", "ex_vi": "Bố mình là bác sĩ."},
+    {"hanzi": "妈妈", "pinyin": "māma", "vi": "Mẹ, má", "tip": "Giống 'má má' trong tiếng Việt",
+     "ex_hanzi": "妈妈，我爱你！", "ex_pinyin": "Māma, wǒ ài nǐ!", "ex_vi": "Mẹ ơi, con yêu mẹ!"},
+    {"hanzi": "哥哥", "pinyin": "gēge", "vi": "Anh trai", "tip": "Hán Việt: ca. Chữ sau đọc nhẹ",
+     "ex_hanzi": "我有一个哥哥。", "ex_pinyin": "Wǒ yǒu yí ge gēge.", "ex_vi": "Mình có một anh trai."},
+    {"hanzi": "姐姐", "pinyin": "jiějie", "vi": "Chị gái", "tip": "Hán Việt: thư (tiểu thư)",
+     "ex_hanzi": "我姐姐很漂亮。", "ex_pinyin": "Wǒ jiějie hěn piàoliang.", "ex_vi": "Chị gái mình rất xinh."},
+    {"hanzi": "家", "pinyin": "jiā", "vi": "Nhà, gia đình", "tip": "Hán Việt: gia – như 'gia đình'",
+     "ex_hanzi": "你家有几口人？", "ex_pinyin": "Nǐ jiā yǒu jǐ kǒu rén?", "ex_vi": "Nhà bạn có mấy người?"}
+  ],
+  "quiz": {"hanzi": "姐姐", "question_vi": "nghĩa là gì?", "options": ["Anh trai", "Chị gái", "Mẹ"],
+           "say_vi": "Câu hỏi nhanh! Chữ này nghĩa là gì? Comment đáp án nhé!"},
+  "caption": "Gọi bố mẹ anh chị bằng tiếng Trung 👨‍👩‍👧 HSK1 Bài 5 #hoctiengtrung #tiengtrung #hsk1 #giadinh #learnchinese"
+}

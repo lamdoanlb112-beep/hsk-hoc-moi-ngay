@@ -1,10 +1,108 @@
 {
-  "ghi_chu": "Tiến độ chương trình HSK 3.0 (cấp 1 → 9). Mỗi ngày 3 bài, mỗi bài 5 từ. Cập nhật sau mỗi lần làm.",
+  "ghi_chu": "Tiến độ chương trình HSK 3.0 (cấp 1 → 9). Mỗi ngày 2 bài ngắn (5 từ) + 1 bài dài (10–12 từ) + 1 tập podcast. Cập nhật sau mỗi lần làm.",
   "cap_hien_tai": 1,
-  "bai_tiep_theo": 4,
+  "bai_tiep_theo": 7,
   "bai_da_lam": [
-    {"ngay": "2026-12-15", "cap": 1, "bai": 1, "chu_de": "Chào hỏi", "tu": ["你好", "谢谢", "不客气", "对不起", "再见"]},
-    {"ngay": "2026-12-15", "cap": 1, "bai": 2, "chu_de": "Hỏi tên, giới thiệu tên", "tu": ["我", "你", "叫", "名字", "什么"]},
-    {"ngay": "2026-12-15", "cap": 1, "bai": 3, "chu_de": "Số đếm 1 đến 5", "tu": ["一", "二", "三", "四", "五"]}
-  ]
+    {
+      "ngay": "2026-12-15",
+      "cap": 1,
+      "bai": 1,
+      "chu_de": "Chào hỏi",
+      "tu": [
+        "你好",
+        "谢谢",
+        "不客气",
+        "对不起",
+        "再见"
+      ]
+    },
+    {
+      "ngay": "2026-12-15",
+      "cap": 1,
+      "bai": 2,
+      "chu_de": "Hỏi tên, giới thiệu tên",
+      "tu": [
+        "我",
+        "你",
+        "叫",
+        "名字",
+        "什么"
+      ]
+    },
+    {
+      "ngay": "2026-12-15",
+      "cap": 1,
+      "bai": 3,
+      "chu_de": "Số đếm 1 đến 5",
+      "tu": [
+        "一",
+        "二",
+        "三",
+        "四",
+        "五"
+      ]
+    },
+    {
+      "ngay": "2026-12-15",
+      "cap": 1,
+      "bai": 4,
+      "chu_de": "Số đếm 6 đến 10",
+      "tu": [
+        "六",
+        "七",
+        "八",
+        "九",
+        "十"
+      ]
+    },
+    {
+      "ngay": "2026-12-15",
+      "cap": 1,
+      "bai": 5,
+      "chu_de": "Gia đình",
+      "tu": [
+        "爸爸",
+        "妈妈",
+        "哥哥",
+        "姐姐",
+        "家"
+      ]
+    },
+    {
+      "ngay": "2026-12-15",
+      "cap": 1,
+      "bai": 6,
+      "dang": "dai",
+      "chu_de": "Đi mua sắm, hỏi giá",
+      "tu": [
+        "买",
+        "钱",
+        "多少",
+        "块",
+        "这个",
+        "那个",
+        "太",
+        "贵",
+        "便宜",
+        "要",
+        "一点儿",
+        "吧"
+      ]
+    }
+  ],
+  "podcast": {
+    "tap_tiep_theo": 3,
+    "da_lam": [
+      {
+        "tap": 1,
+        "ngay": "2026-12-15",
+        "chu_de": "Cuối tuần đi uống trà sữa"
+      },
+      {
+        "tap": 2,
+        "ngay": "2026-12-15",
+        "chu_de": "Ngủ quên lỡ hẹn xem phim"
+      }
+    ]
+  }
 }
