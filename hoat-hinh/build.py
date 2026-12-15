@@ -26,14 +26,20 @@ def tts(text, who, out):
     text = text.replace('...', ',').replace('…', ',').strip(', ')
     if os.environ.get('FAKE_TTS'):
         sh('ffmpeg', '-v', 'error', '-y', '-f', 'lavfi', '-i', f'sine=f=300:d={max(.4, len(text) * .065):.2f}', out); return 'fake'
-    try:
-        import edge_tts
-        v = VOICES[who]
-        asyncio.run(edge_tts.Communicate(text, v['voice'], rate=v['rate'], pitch=v['pitch']).save(out))
-        return 'edge-tts ' + v['voice']
-    except Exception as e:
-        print('edge-tts lỗi:', e, flush=True)
-        if not GTTS_FALLBACK: raise
+    import time
+    v = VOICES[who]
+    for attempt in range(8):  # thử lại nhiều lần để giữ đúng giọng nhân vật
+        try:
+            import edge_tts
+            asyncio.run(edge_tts.Communicate(text, v['voice'], rate=v['rate'], pitch=v['pitch']).save(out))
+            if os.path.getsize(out) > 1000:
+                time.sleep(1.5)
+                return 'edge-tts ' + v['voice']
+        except Exception as e:
+            print(f'edge-tts lỗi (lần {attempt + 1}):', str(e)[:100], flush=True)
+        time.sleep(4 + attempt * 4)
+    if True:
+        if not GTTS_FALLBACK: raise RuntimeError('edge-tts không chạy được')
         from gtts import gTTS
         gTTS(text, lang='vi').save(out)
         return 'gTTS'
