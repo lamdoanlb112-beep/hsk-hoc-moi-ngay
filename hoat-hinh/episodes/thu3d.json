@@ -1,0 +1,12 @@
+{
+ "title": "Tho Bong 3D - Doan thu 30 giay",
+ "html": "thu3d.html",
+ "audio": "thu3d_audio.py",
+ "lines": [
+  {"who": "bunny", "start": 5.1, "end": 8.3, "text": "Xin chào các bạn nhỏ! Tớ là Thỏ Bông!"},
+  {"who": "bear", "start": 11.3, "end": 14.6, "text": "Còn tớ là Gấu Mập! Rất vui được gặp các bạn!"},
+  {"who": "bunny", "start": 22.6, "end": 24.9, "text": "Cùng xem phim với tụi tớ nhé!"},
+  {"who": "bear", "start": 25.2, "end": 26.6, "text": "Hẹn gặp lại!"},
+  {"who": "bunny", "start": 26.9, "end": 28.2, "text": "Tạm biệt!"}
+ ]
+}
