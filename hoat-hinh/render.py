@@ -2,7 +2,7 @@ import sys,base64,subprocess,os
 from playwright.sync_api import sync_playwright
 html,mode=sys.argv[1],sys.argv[2]
 with sync_playwright() as p:
-    b=p.chromium.launch(**({'executable_path':os.environ['CHROME_PATH'],'args':['--no-sandbox']} if os.environ.get('CHROME_PATH') else {}));pg=b.new_page(viewport={'width':1280,'height':720})
+    GL=['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--enable-webgl'];b=p.chromium.launch(**({'executable_path':os.environ['CHROME_PATH'],'args':['--no-sandbox']+GL} if os.environ.get('CHROME_PATH') else {'args':GL}));pg=b.new_page(viewport={'width':1280,'height':720})
     errs=[];pg.on('console',lambda m:errs.append(m.text));pg.on('pageerror',lambda e:errs.append(str(e)))
     pg.goto('file://'+os.path.abspath(html));pg.evaluate('window.ready')
     if mode=='stills':
@@ -15,5 +15,6 @@ with sync_playwright() as p:
         for i in range(N):
             d=pg.evaluate(f"draw({i/fps});c.toDataURL('image/jpeg',0.92)")
             ff.stdin.write(base64.b64decode(d.split(',')[1]))
+            if i%300==0: print('frame',i,'/',N,flush=True)
         ff.stdin.close();ff.wait();print('rc',ff.returncode)
     print('errors:',errs[:5]);b.close()

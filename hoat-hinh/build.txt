@@ -1,0 +1,2 @@
+# Danh sách tập cần dựng khi đẩy lên GitHub (mỗi dòng một file)
+episodes/thu3d.json

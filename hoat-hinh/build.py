@@ -90,5 +90,10 @@ def build(ep_json):
     print('XONG:', out, flush=True)
 
 if __name__ == '__main__':
-    eps = sys.argv[1:] or sorted(glob.glob('episodes/*.json'))
-    for e in eps: build(e)
+    eps = sys.argv[1:]
+    if not eps and os.path.exists('build.txt'):  # danh sách tập cần dựng (mỗi dòng một file .json)
+        eps = [l.strip() for l in open('build.txt', encoding='utf-8') if l.strip() and not l.startswith('#')]
+    if not eps: eps = sorted(glob.glob('episodes/*.json'))
+    for e in eps:
+        if os.path.exists(e): build(e)
+        else: print('BỎ QUA (không có file):', e, flush=True)
