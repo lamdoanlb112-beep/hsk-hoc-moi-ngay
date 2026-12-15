@@ -95,5 +95,8 @@ if __name__ == '__main__':
         eps = [l.strip() for l in open('build.txt', encoding='utf-8') if l.strip() and not l.startswith('#')]
     if not eps: eps = sorted(glob.glob('episodes/*.json'))
     for e in eps:
-        if os.path.exists(e): build(e)
+        if os.path.exists(e):
+            if json.load(open(e, encoding='utf-8')).get('type') == '3d':
+                import build3d; build3d.build(e)   # phim 3D: xem build3d.py
+            else: build(e)
         else: print('BỎ QUA (không có file):', e, flush=True)

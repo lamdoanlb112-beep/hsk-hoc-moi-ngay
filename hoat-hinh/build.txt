@@ -1,2 +1,2 @@
-# Danh sách tập cần dựng khi đẩy lên GitHub (mỗi dòng một file)
-episodes/thu3d.json
+# Danh sach tap can dung (moi dong mot file). Phim 3D co "type": "3d" trong file json.
+episodes/tap01_3d.json
