@@ -1,0 +1,14 @@
+{
+  "lesson": 3, "file": "EN Bai 03 - Cam on va xin loi tu nhien",
+  "topic_en": "Thanks & Sorry", "topic_vi": "Cảm ơn, xin lỗi như người bản xứ", "badge": "5 câu · 1 phút",
+  "hook": "Ngoài 'Thank you' và 'Sorry', người bản xứ còn nói gì? 5 câu này dùng hằng ngày!",
+  "words": [
+    {"en": "I appreciate it", "ipa": "/aɪ əˈpriːʃieɪt ɪt/", "vi": "Mình rất cảm kích", "tip": "Lịch sự hơn 'Thanks' – dùng được cả với sếp", "ex_en": "Thanks for your help. I really appreciate it.", "ex_vi": "Cảm ơn bạn đã giúp. Mình thật sự cảm kích."},
+    {"en": "No worries", "ipa": "/noʊ ˈwʌriz/", "vi": "Không sao đâu", "tip": "Đáp lại lời cảm ơn hoặc xin lỗi, rất thân thiện", "ex_en": "Sorry I'm late! – No worries!", "ex_vi": "Xin lỗi mình đến muộn! – Không sao đâu!"},
+    {"en": "My bad", "ipa": "/maɪ bæd/", "vi": "Lỗi của mình", "tip": "Xin lỗi kiểu thân mật cho lỗi nhỏ", "ex_en": "Oops, wrong number. My bad!", "ex_vi": "Ối, nhầm số rồi. Lỗi của mình!"},
+    {"en": "Sorry to bother you", "ipa": "/ˈsɑːri tə ˈbɑːðər juː/", "vi": "Xin lỗi đã làm phiền", "tip": "Mở đầu khi muốn hỏi hoặc nhờ người lạ", "ex_en": "Sorry to bother you, where is the bus stop?", "ex_vi": "Xin lỗi làm phiền, trạm xe buýt ở đâu ạ?"},
+    {"en": "You're a lifesaver", "ipa": "/jʊr ə ˈlaɪfseɪvər/", "vi": "Bạn đúng là cứu tinh", "tip": "Cảm ơn cực nhiệt tình khi được giúp đúng lúc", "ex_en": "You brought my charger? You're a lifesaver!", "ex_vi": "Bạn mang sạc cho mình à? Đúng là cứu tinh!"}
+  ],
+  "quiz": {"en": "My bad", "question_vi": "nghĩa là gì?", "options": ["Lỗi của mình", "Túi của mình", "Mình tệ quá"], "say_vi": "Câu hỏi nhanh! My bad nghĩa là gì? Comment đáp án nhé!"},
+  "caption": "Đừng chỉ nói Thank you và Sorry nữa! 🙏 #hoctienganh #tienganhgiaotiep #english #shorts"
+}

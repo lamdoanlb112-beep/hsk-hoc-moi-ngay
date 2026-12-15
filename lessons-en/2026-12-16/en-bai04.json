@@ -1,0 +1,14 @@
+{
+  "lesson": 4, "file": "EN Bai 04 - Goi do uong o quan cafe",
+  "topic_en": "At the café", "topic_vi": "Gọi đồ uống ở quán cà phê", "badge": "5 câu · 1 phút",
+  "hook": "Vào quán cà phê nước ngoài mà cứng họng? Học ngay 5 câu này!",
+  "words": [
+    {"en": "Can I get a latte?", "ipa": "/kən aɪ ɡet ə ˈlɑːteɪ/", "vi": "Cho mình một ly latte nhé?", "tip": "Người bản xứ hay dùng 'Can I get…' khi gọi món", "ex_en": "Hi! Can I get a latte, please?", "ex_vi": "Chào bạn! Cho mình một ly latte nhé?"},
+    {"en": "For here or to go?", "ipa": "/fɔːr hɪr ɔːr tə ɡoʊ/", "vi": "Uống tại chỗ hay mang đi?", "tip": "Nhân viên sẽ hỏi câu này – đáp 'For here' hoặc 'To go'", "ex_en": "For here or to go? – To go, please.", "ex_vi": "Uống tại chỗ hay mang đi? – Mang đi ạ."},
+    {"en": "What size?", "ipa": "/wʌt saɪz/", "vi": "Cỡ nào ạ?", "tip": "Trả lời: small, medium hoặc large", "ex_en": "What size? – Medium, please.", "ex_vi": "Cỡ nào ạ? – Cỡ vừa nhé."},
+    {"en": "Less sugar, please", "ipa": "/les ˈʃʊɡər pliːz/", "vi": "Ít đường thôi nhé", "tip": "Thêm 'less ice' nếu muốn ít đá", "ex_en": "An iced tea. Less sugar, please.", "ex_vi": "Một trà đá. Ít đường thôi nhé."},
+    {"en": "Keep the change", "ipa": "/kiːp ðə tʃeɪndʒ/", "vi": "Khỏi thối lại", "tip": "Cách cho tiền tip nhanh gọn", "ex_en": "Here's ten dollars. Keep the change!", "ex_vi": "Đây mười đô. Khỏi thối lại nhé!"}
+  ],
+  "quiz": {"en": "To go", "question_vi": "nghĩa là gì?", "options": ["Mang đi", "Đi thôi", "Uống tại chỗ"], "say_vi": "Câu hỏi nhanh! To go ở quán cà phê nghĩa là gì? Comment đáp án nhé!"},
+  "caption": "5 câu gọi đồ ở quán cà phê bằng tiếng Anh ☕ #hoctienganh #tienganhgiaotiep #english #shorts"
+}
