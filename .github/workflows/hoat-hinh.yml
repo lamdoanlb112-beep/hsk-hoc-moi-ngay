@@ -14,10 +14,14 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: hoat-hinh
+  cancel-in-progress: true
+
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 340
     defaults:
       run:
         working-directory: hoat-hinh
@@ -48,9 +52,23 @@ jobs:
           path: hoat-hinh/out/*.mp4
           retention-days: 30
 
+      - name: Video lon (tren 95MB) thi dua len Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for f in out/*.mp4; do
+            s=$(stat -c%s "$f")
+            if [ "$s" -gt 95000000 ]; then
+              gh release view hoat-hinh-video >/dev/null 2>&1 || gh release create hoat-hinh-video --title "Phim hoat hinh" --notes "Video phim hoat hinh thieu nhi (file lon)"
+              gh release upload hoat-hinh-video "$f" --clobber
+              mv "$f" "/tmp/lon_$(basename "$f")"
+              echo "Da dua len Release: $f" | tee -a out_log.txt
+            fi
+          done
+
       - name: Luu video vao nhanh videos-hoat-hinh
         run: |
-          mkdir -p /tmp/vids && cp out/*.mp4 /tmp/vids/ && cp out_log.txt /tmp/vids/nhat-ky-dung.txt
+          mkdir -p /tmp/vids && (cp out/*.mp4 /tmp/vids/ 2>/dev/null || true) && cp out_log.txt /tmp/vids/nhat-ky-dung.txt
           cd ..
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
