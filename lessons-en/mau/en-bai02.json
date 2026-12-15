@@ -1,0 +1,14 @@
+{
+  "lesson": 2, "file": "EN Bai 02 - 5 tu hay doc sai",
+  "topic_en": "Say it right!", "topic_vi": "5 từ 90% người Việt đọc sai", "badge": "5 từ · 1 phút",
+  "hook": "Bạn có đọc 'vegetable' là ve-giê-tê-bồ không? Nếu có thì xem ngay!",
+  "words": [
+    {"en": "vegetable", "ipa": "/ˈvedʒtəbəl/", "vi": "Rau củ", "tip": "Chỉ 3 âm: VEJ-tơ-bồ, bỏ chữ 'e' ở giữa", "ex_en": "Eat more vegetables!", "ex_vi": "Ăn nhiều rau hơn nhé!"},
+    {"en": "comfortable", "ipa": "/ˈkʌmftəbəl/", "vi": "Thoải mái", "tip": "Đọc KUMF-tơ-bồ, không đọc 'com-for-ta-bồ'", "ex_en": "This chair is so comfortable.", "ex_vi": "Cái ghế này thoải mái quá."},
+    {"en": "Wednesday", "ipa": "/ˈwenzdeɪ/", "vi": "Thứ Tư", "tip": "Chữ 'd' đầu tiên câm: WENZ-đây", "ex_en": "See you on Wednesday.", "ex_vi": "Hẹn gặp bạn vào thứ Tư."},
+    {"en": "chocolate", "ipa": "/ˈtʃɒklət/", "vi": "Sô-cô-la", "tip": "Chỉ 2 âm: CHÓC-lợt", "ex_en": "I love dark chocolate.", "ex_vi": "Mình thích sô-cô-la đen."},
+    {"en": "recipe", "ipa": "/ˈresəpi/", "vi": "Công thức nấu ăn", "tip": "Đọc RÉ-xơ-pi, không phải 'ri-xai-pơ'", "ex_en": "Can you share the recipe?", "ex_vi": "Bạn chia sẻ công thức được không?"}
+  ],
+  "quiz": {"en": "Wednesday", "question_vi": "chữ nào KHÔNG đọc?", "options": ["Chữ W", "Chữ d đầu", "Chữ y"], "say_vi": "Câu hỏi nhanh! Trong từ Wednesday, chữ nào không đọc? Comment đáp án nhé!"},
+  "caption": "5 từ tiếng Anh người Việt hay đọc sai 😱 #hoctienganh #phatam #english #shorts"
+}

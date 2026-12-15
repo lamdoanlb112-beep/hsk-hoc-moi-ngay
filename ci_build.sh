@@ -9,30 +9,33 @@ git config user.email "github-actions@users.noreply.github.com"
 git fetch origin videos || true
 HAVE=""
 if git rev-parse --verify -q origin/videos >/dev/null; then
-  HAVE=$(git ls-tree -r --name-only origin/videos -- video | grep '\.mp4$' || true)
+  HAVE=$(git ls-tree -r --name-only origin/videos -- video video-en | grep '\.mp4$' || true)
 fi
 TODO=""
-for f in $(ls lessons/*/*.json 2>/dev/null | sort); do
+# lessons/<ngày>/ -> video/<ngày>/ (kênh Mê Tiếng Trung); lessons-en/<ngày>/ -> video-en/<ngày>/ (kênh tiếng Anh)
+vroot() { case "$1" in lessons-en/*) echo video-en ;; *) echo video ;; esac; }
+for f in $(ls lessons/*/*.json lessons-en/*/*.json 2>/dev/null | sort); do
   d=$(basename "$(dirname "$f")"); [ "$d" = "0000-mau" ] && continue
   name=$(python -c "import json,sys;print(json.load(open(sys.argv[1],encoding='utf-8'))['file'])" "$f")
-  if ! printf '%s\n' "$HAVE" | grep -qxF "video/$d/$name.mp4"; then TODO="$TODO $f"; fi
+  if ! printf '%s\n' "$HAVE" | grep -qxF "$(vroot "$f")/$d/$name.mp4"; then TODO="$TODO $f"; fi
 done
 if [ -n "${INPUT_LESSONS:-}" ]; then TODO=$(ls $INPUT_LESSONS); fi
 echo "Cần dựng:"; for f in $TODO; do echo "  $f"; done
 [ -z "$TODO" ] && { echo "Không có bài mới."; exit 0; }
-rm -rf out build; mkdir -p /tmp/pub/video; : > out_log.txt
+rm -rf out build; mkdir -p /tmp/pub/video /tmp/pub/video-en; : > out_log.txt
 LEFT=""
 for f in $TODO; do
   if [ $(( $(date +%s) - START )) -gt 1320 ]; then LEFT="$LEFT $f"; continue; fi
   case "$(basename "$f")" in
+    en*) python build_en.py "$f" 2>&1 | tee -a out_log.txt ;;
     hsklong*) python build_hsk_long.py "$f" 2>&1 | tee -a out_log.txt ;;
     podcast*) python build_podcast.py "$f" 2>&1 | tee -a out_log.txt ;;
     *) python build_hsk.py "$f" 2>&1 | tee -a out_log.txt ;;
   esac
-  d=$(basename "$(dirname "$f")"); mkdir -p "/tmp/pub/video/$d"
+  d=$(basename "$(dirname "$f")"); R=$(vroot "$f"); mkdir -p "/tmp/pub/$R/$d"
   name=$(python -c "import json,sys;print(json.load(open(sys.argv[1],encoding='utf-8'))['file'])" "$f")
-  cp "out/$name.mp4" "/tmp/pub/video/$d/"
-  python -c "import json,sys;L=json.load(open(sys.argv[1],encoding='utf-8'));print(L.get('caption',''))" "$f" > "/tmp/pub/video/$d/$name - caption.txt"
+  cp "out/$name.mp4" "/tmp/pub/$R/$d/"
+  python -c "import json,sys;L=json.load(open(sys.argv[1],encoding='utf-8'));print(L.get('caption',''))" "$f" > "/tmp/pub/$R/$d/$name - caption.txt"
 done
 echo "CÒN LẠI (lượt sau):$LEFT" | tee -a out_log.txt
 cp out_log.txt "/tmp/pub/video/nhat-ky-$(date -u +%Y%m%d-%H%M).txt"

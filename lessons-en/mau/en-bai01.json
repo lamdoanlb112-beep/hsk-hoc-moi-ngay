@@ -1,0 +1,14 @@
+{
+  "lesson": 1, "file": "EN Bai 01 - Chao hoi nhu nguoi ban xu",
+  "topic_en": "Hello!", "topic_vi": "Chào hỏi như người bản xứ", "badge": "5 câu · 1 phút",
+  "hook": "Đừng chỉ nói 'How are you? – I'm fine, thank you' nữa! Người bản xứ nói thế này cơ.",
+  "words": [
+    {"en": "What's up?", "ipa": "/wʌts ʌp/", "vi": "Có gì mới không?", "tip": "Câu chào thân mật với bạn bè. Đáp: 'Not much!'", "ex_en": "Hey Tom, what's up?", "ex_vi": "Này Tom, dạo này sao rồi?"},
+    {"en": "How's it going?", "ipa": "/haʊz ɪt ˈɡoʊɪŋ/", "vi": "Mọi chuyện thế nào?", "tip": "Thay cho 'How are you?' – nghe tự nhiên hơn nhiều", "ex_en": "Hi Anna! How's it going?", "ex_vi": "Chào Anna! Mọi chuyện ổn chứ?"},
+    {"en": "Long time no see", "ipa": "/lɔŋ taɪm noʊ siː/", "vi": "Lâu rồi không gặp", "tip": "Câu này gốc từ tiếng Trung 好久不见 đấy!", "ex_en": "Wow, long time no see!", "ex_vi": "Ồ, lâu lắm rồi không gặp!"},
+    {"en": "Take care", "ipa": "/teɪk keər/", "vi": "Giữ gìn sức khỏe nhé", "tip": "Dùng khi tạm biệt, nghe ấm áp hơn 'Goodbye'", "ex_en": "See you soon. Take care!", "ex_vi": "Hẹn sớm gặp lại. Giữ gìn sức khỏe nhé!"},
+    {"en": "Catch you later", "ipa": "/kætʃ juː ˈleɪtər/", "vi": "Gặp lại sau nhé", "tip": "Cách tạm biệt rất 'chill' của giới trẻ", "ex_en": "I have to go. Catch you later!", "ex_vi": "Mình phải đi rồi. Gặp lại sau nhé!"}
+  ],
+  "quiz": {"en": "Long time no see", "question_vi": "nghĩa là gì?", "options": ["Lâu rồi không gặp", "Hẹn gặp lại", "Nhìn lâu quá"], "say_vi": "Câu hỏi nhanh! Long time no see nghĩa là gì? Comment đáp án nhé!"},
+  "caption": "5 câu chào hỏi như người bản xứ 👋 #hoctienganh #tienganhgiaotiep #english #shorts"
+}
