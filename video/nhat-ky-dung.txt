@@ -5,38 +5,31 @@ errors: []
 ok
 [edge-tts vi-VN-HoaiMyNeural] narr    1.0s  3.83s  Thỏ Bông tinh nghịch. Tập một: Ai lấy mất quả táo?
 [edge-tts vi-VN-HoaiMyNeural] narr    6.8s  3.69s  Một buổi sáng đẹp trời, Gấu Mập đi hái táo để đi dã ngoại.
-edge-tts lỗi: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
-[gTTS] bear   12.1s  0.32s  Một!
+[edge-tts vi-VN-NamMinhNeural] bear   12.1s  0.24s  Một!
 [edge-tts vi-VN-NamMinhNeural] bear   13.5s  0.25s  Hai!
 [edge-tts vi-VN-NamMinhNeural] bear   14.9s  0.26s  Ba!
 [edge-tts vi-VN-NamMinhNeural] bear   16.3s  0.30s  Bốn!
 [edge-tts vi-VN-NamMinhNeural] bear   17.7s  0.36s  Năm!
 [edge-tts vi-VN-NamMinhNeural] bear   19.0s  1.57s  Năm quả táo thật là ngon!
 [edge-tts vi-VN-NamMinhNeural] bear   22.0s  3.33s  Mình đi lấy khăn trải bàn đây. Đợi mình nhé!
-[edge-tts vi-VN-HoaiMyNeural] bunny  30.0s  3.71s  Hi hi! Táo ngon quá! Chỉ một quả thôi...  <-- DÀI HƠN PHỤ ĐỀ
-edge-tts lỗi: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
-[gTTS] narr   37.8s  4.40s  Thỏ Bông lấy một quả. Năm quả bớt một, còn bốn quả.  <-- DÀI HƠN PHỤ ĐỀ
-edge-tts lỗi: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
-[gTTS] bunny  42.4s  1.38s  Thêm một quả nữa thôi!
-edge-tts lỗi: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
-[gTTS] narr   48.8s  2.44s  Bốn quả bớt một, còn ba quả.
-edge-tts lỗi: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
-[gTTS] bear   55.6s  3.29s  Mình về rồi đây! Một, hai, ba...  <-- DÀI HƠN PHỤ ĐỀ
+[edge-tts vi-VN-HoaiMyNeural] bunny  30.0s  3.71s  Hi hi! Táo ngon quá! Chỉ một quả thôi...
+[edge-tts vi-VN-HoaiMyNeural] narr   37.8s  4.54s  Thỏ Bông lấy một quả. Năm quả bớt một, còn bốn quả.  <-- DÀI HƠN PHỤ ĐỀ
+[edge-tts vi-VN-HoaiMyNeural] bunny  42.4s  1.12s  Thêm một quả nữa thôi!
+[edge-tts vi-VN-HoaiMyNeural] narr   48.8s  2.19s  Bốn quả bớt một, còn ba quả.
+[edge-tts vi-VN-NamMinhNeural] bear   55.6s  3.77s  Mình về rồi đây! Một, hai, ba...  <-- DÀI HƠN PHỤ ĐỀ
 [edge-tts vi-VN-NamMinhNeural] bear   59.0s  2.92s  Ơ! Sao chỉ còn ba quả thế này?  <-- DÀI HƠN PHỤ ĐỀ
 [edge-tts vi-VN-HoaiMyNeural] narr   62.4s  3.24s  Các bạn nhỏ ơi, Gấu Mập bị mất mấy quả táo nhỉ?
-[edge-tts vi-VN-HoaiMyNeural] narr   69.8s  5.69s  Đúng rồi! Năm bớt ba còn hai. Gấu Mập bị mất hai quả táo!  <-- DÀI HƠN PHỤ ĐỀ
-[edge-tts vi-VN-NamMinhNeural] bear   75.0s  1.85s  Ủa, có vết táo cắn ở đây!
+[edge-tts vi-VN-HoaiMyNeural] narr   69.8s  5.69s  Đúng rồi! Năm bớt ba còn hai. Gấu Mập bị mất hai quả táo!
+[edge-tts vi-VN-NamMinhNeural] bear   76.0s  1.85s  Ủa, có vết táo cắn ở đây!
 [edge-tts vi-VN-HoaiMyNeural] bunny  81.0s  1.38s  Hì hì... là tớ đấy!
 [edge-tts vi-VN-NamMinhNeural] bear   83.6s  3.80s  Thỏ Bông! Muốn lấy đồ của bạn thì phải hỏi trước chứ!
 [edge-tts vi-VN-HoaiMyNeural] bunny  88.6s  3.34s  Tớ xin lỗi Gấu Mập. Lần sau tớ sẽ hỏi trước.
-edge-tts lỗi: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
-[gTTS] bear   93.0s  2.44s  Không sao đâu! Mình cùng ăn chung nhé!
+[edge-tts vi-VN-NamMinhNeural] bear   93.0s  3.12s  Không sao đâu! Mình cùng ăn chung nhé!
 [edge-tts vi-VN-HoaiMyNeural] bunny  99.4s  2.14s  A ha! Ăn chung vui quá!
-edge-tts lỗi: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
-[gTTS] narr  104.8s  6.56s  Bài học hôm nay: muốn lấy đồ của bạn, hãy hỏi trước. Làm sai thì nói lời xin lỗi nhé!
-edge-tts lỗi: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
-[gTTS] narr  112.2s  2.03s  Hẹn gặp lại các bạn ở tập sau!
-edge-tts lỗi: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
-[gTTS] bunny 115.6s  0.52s  Tạm biệt!
+[edge-tts vi-VN-HoaiMyNeural] narr  104.8s  6.43s  Bài học hôm nay: muốn lấy đồ của bạn, hãy hỏi trước. Làm sai thì nói lời xin lỗi nhé!
+[edge-tts vi-VN-HoaiMyNeural] narr  112.2s  1.91s  Hẹn gặp lại các bạn ở tập sau!
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+[edge-tts vi-VN-HoaiMyNeural] bunny 115.6s  0.39s  Tạm biệt!
 + ffmpeg -v error -y -i build/tap01/video.mp4 -i build/tap01/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Tho Bong Tinh Nghich - Tap 1 - Ai lay mat qua tao.mp4
 XONG: out/Tho Bong Tinh Nghich - Tap 1 - Ai lay mat qua tao.mp4
