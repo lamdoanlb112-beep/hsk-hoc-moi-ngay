@@ -1,36 +1,41 @@
 #!/usr/bin/env bash
-# Chạy trên GitHub Actions: dựng các bài mới, lưu video vào nhánh "videos" (thư mục video/<ngày>/).
+# Chạy trên GitHub Actions: dựng mọi bài trong lessons/<ngày>/ CHƯA có video trên nhánh "videos" (video/<ngày>/<file>.mp4).
+# Mỗi lượt chỉ bắt đầu bài mới trong ~22 phút đầu (giới hạn 30 phút của workflow); bài còn lại để lượt sau
+# (đẩy thêm 1 commit nhỏ, ví dụ sửa lessons/lan-chay.txt, để chạy tiếp).
 set -euo pipefail
-CHANGED=$(git diff --name-only HEAD~1 HEAD -- 'lessons/*.json' 2>/dev/null | grep -E '^lessons/.+\.json$' || true)
-if [ -n "${INPUT_LESSONS:-}" ]; then CHANGED=$(ls $INPUT_LESSONS); fi
-if [ -z "$CHANGED" ]; then
-  LATEST=$(ls -d lessons/*/ | sort | tail -1)
-  CHANGED=$(ls ${LATEST}*.json)
+START=$(date +%s)
+git config user.name "github-actions"
+git config user.email "github-actions@users.noreply.github.com"
+git fetch origin videos || true
+HAVE=""
+if git rev-parse --verify -q origin/videos >/dev/null; then
+  HAVE=$(git ls-tree -r --name-only origin/videos -- video | grep '\.mp4$' || true)
 fi
-echo "Dựng các bài:"; echo "$CHANGED"
-rm -rf out build
-for f in $CHANGED; do
-  [ -f "$f" ] || continue
+TODO=""
+for f in $(ls lessons/*/*.json 2>/dev/null | sort); do
+  d=$(basename "$(dirname "$f")"); [ "$d" = "0000-mau" ] && continue
+  name=$(python -c "import json,sys;print(json.load(open(sys.argv[1],encoding='utf-8'))['file'])" "$f")
+  if ! printf '%s\n' "$HAVE" | grep -qxF "video/$d/$name.mp4"; then TODO="$TODO $f"; fi
+done
+if [ -n "${INPUT_LESSONS:-}" ]; then TODO=$(ls $INPUT_LESSONS); fi
+echo "Cần dựng:"; for f in $TODO; do echo "  $f"; done
+[ -z "$TODO" ] && { echo "Không có bài mới."; exit 0; }
+rm -rf out build; mkdir -p /tmp/pub/video; : > out_log.txt
+LEFT=""
+for f in $TODO; do
+  if [ $(( $(date +%s) - START )) -gt 1320 ]; then LEFT="$LEFT $f"; continue; fi
   case "$(basename "$f")" in
     hsklong*) python build_hsk_long.py "$f" 2>&1 | tee -a out_log.txt ;;
     podcast*) python build_podcast.py "$f" 2>&1 | tee -a out_log.txt ;;
     *) python build_hsk.py "$f" 2>&1 | tee -a out_log.txt ;;
   esac
-done
-mkdir -p /tmp/vids && cp out/*.mp4 /tmp/vids/
-# caption cho từng video
-for f in $CHANGED; do
-  [ -f "$f" ] || continue
-  d=$(basename "$(dirname "$f")")
-  mkdir -p "/tmp/pub/video/$d"
+  d=$(basename "$(dirname "$f")"); mkdir -p "/tmp/pub/video/$d"
   name=$(python -c "import json,sys;print(json.load(open(sys.argv[1],encoding='utf-8'))['file'])" "$f")
   cp "out/$name.mp4" "/tmp/pub/video/$d/"
   python -c "import json,sys;L=json.load(open(sys.argv[1],encoding='utf-8'));print(L.get('caption',''))" "$f" > "/tmp/pub/video/$d/$name - caption.txt"
 done
+echo "CÒN LẠI (lượt sau):$LEFT" | tee -a out_log.txt
 cp out_log.txt "/tmp/pub/video/nhat-ky-$(date -u +%Y%m%d-%H%M).txt"
-git config user.name "github-actions"
-git config user.email "github-actions@users.noreply.github.com"
-git fetch origin videos || true
 if git rev-parse --verify -q origin/videos >/dev/null; then
   git worktree add -B videos /tmp/vb origin/videos
 else
