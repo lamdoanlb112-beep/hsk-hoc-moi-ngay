@@ -1,0 +1,169 @@
+{
+ "type": "podcast",
+ "episode": 4,
+ "level": "HSK 2–3",
+ "file": "Podcast Tap 04 - Lan dau tu nau an",
+ "title_zh": "我做的饭能吃吗？",
+ "title_pinyin": "Wǒ zuò de fàn néng chī ma?",
+ "title_vi": "Cơm mình nấu ăn được không?",
+ "intro_vi": "Chào mừng bạn quay lại Podcast tiếng Trung mỗi ngày! Tập bốn: lần đầu tự nấu ăn. A Minh quyết định trổ tài làm cơm chiên trứng mời Tiểu Mỹ. Kết quả sẽ ra sao? Nghe đến cuối nhé!",
+ "lines": [
+  {
+   "who": "B",
+   "zh": "小美，今天我请你吃饭，在我家！",
+   "pinyin": "Xiǎoměi, jīntiān wǒ qǐng nǐ chī fàn, zài wǒ jiā!",
+   "vi": "Tiểu Mỹ, hôm nay mình mời cậu ăn cơm, ở nhà mình!"
+  },
+  {
+   "who": "A",
+   "zh": "你会做饭？我不信。",
+   "pinyin": "Nǐ huì zuò fàn? Wǒ bú xìn.",
+   "vi": "Cậu biết nấu ăn á? Mình không tin."
+  },
+  {
+   "who": "B",
+   "zh": "我看了很多视频，今天做蛋炒饭。",
+   "pinyin": "Wǒ kàn le hěn duō shìpín, jīntiān zuò dàn chǎofàn.",
+   "vi": "Mình xem nhiều video lắm rồi, hôm nay làm cơm chiên trứng."
+  },
+  {
+   "who": "A",
+   "zh": "好吧，我六点到。",
+   "pinyin": "Hǎo ba, wǒ liù diǎn dào.",
+   "vi": "Được thôi, sáu giờ mình tới."
+  },
+  {
+   "who": "A",
+   "zh": "哇，厨房里怎么这么多烟？",
+   "pinyin": "Wā, chúfáng li zěnme zhème duō yān?",
+   "vi": "Oa, sao trong bếp nhiều khói thế này?"
+  },
+  {
+   "who": "B",
+   "zh": "没事没事，这叫锅气！",
+   "pinyin": "Méi shì méi shì, zhè jiào guōqì!",
+   "vi": "Không sao không sao, cái này gọi là 'hơi chảo' đấy!"
+  },
+  {
+   "who": "A",
+   "zh": "你的鸡蛋……是黑色的？",
+   "pinyin": "Nǐ de jīdàn… shì hēisè de?",
+   "vi": "Trứng của cậu… màu đen à?"
+  },
+  {
+   "who": "B",
+   "zh": "火有点儿大，不过一定很香。",
+   "pinyin": "Huǒ yǒudiǎnr dà, búguò yídìng hěn xiāng.",
+   "vi": "Lửa hơi to một chút, nhưng chắc chắn thơm lắm."
+  },
+  {
+   "who": "A",
+   "zh": "米饭呢？为什么这么硬？",
+   "pinyin": "Mǐfàn ne? Wèishénme zhème yìng?",
+   "vi": "Còn cơm? Sao cứng thế?"
+  },
+  {
+   "who": "B",
+   "zh": "视频里说要用剩饭……我用的是生米。",
+   "pinyin": "Shìpín li shuō yào yòng shèngfàn… wǒ yòng de shì shēng mǐ.",
+   "vi": "Trong video bảo phải dùng cơm nguội… mình lại dùng gạo sống."
+  },
+  {
+   "who": "A",
+   "zh": "生米？！阿明，你是天才！",
+   "pinyin": "Shēng mǐ?! Āmíng, nǐ shì tiāncái!",
+   "vi": "Gạo sống á?! A Minh, cậu đúng là thiên tài!"
+  },
+  {
+   "who": "B",
+   "zh": "你尝一口吧，就一口！",
+   "pinyin": "Nǐ cháng yì kǒu ba, jiù yì kǒu!",
+   "vi": "Cậu nếm thử một miếng đi, chỉ một miếng thôi!"
+  },
+  {
+   "who": "A",
+   "zh": "有点儿咸，还有点儿苦。",
+   "pinyin": "Yǒudiǎnr xián, hái yǒudiǎnr kǔ.",
+   "vi": "Hơi mặn, lại còn hơi đắng."
+  },
+  {
+   "who": "B",
+   "zh": "那……放点儿糖会好吃吗？",
+   "pinyin": "Nà… fàng diǎnr táng huì hǎochī ma?",
+   "vi": "Vậy… cho thêm ít đường có ngon hơn không?"
+  },
+  {
+   "who": "A",
+   "zh": "千万别！我们点外卖吧。",
+   "pinyin": "Qiānwàn bié! Wǒmen diǎn wàimài ba.",
+   "vi": "Tuyệt đối đừng! Mình gọi đồ ăn ngoài đi."
+  },
+  {
+   "who": "B",
+   "zh": "好吧……你想吃什么？",
+   "pinyin": "Hǎo ba… nǐ xiǎng chī shénme?",
+   "vi": "Thôi được… cậu muốn ăn gì?"
+  },
+  {
+   "who": "A",
+   "zh": "蛋炒饭！",
+   "pinyin": "Dàn chǎofàn!",
+   "vi": "Cơm chiên trứng!"
+  },
+  {
+   "who": "B",
+   "zh": "你是故意的吧？",
+   "pinyin": "Nǐ shì gùyì de ba?",
+   "vi": "Cậu cố tình đấy à?"
+  },
+  {
+   "who": "A",
+   "zh": "哈哈，下次我教你做。",
+   "pinyin": "Hāha, xià cì wǒ jiāo nǐ zuò.",
+   "vi": "Haha, lần sau mình dạy cậu nấu."
+  },
+  {
+   "who": "B",
+   "zh": "好！那今天的碗你洗！",
+   "pinyin": "Hǎo! Nà jīntiān de wǎn nǐ xǐ!",
+   "vi": "Được! Vậy bát hôm nay cậu rửa nhé!"
+  },
+  {
+   "who": "A",
+   "zh": "想得美！",
+   "pinyin": "Xiǎng de měi!",
+   "vi": "Mơ đi nhé!"
+  }
+ ],
+ "vocab": [
+  {
+   "hanzi": "做饭",
+   "pinyin": "zuò fàn",
+   "vi": "Nấu cơm, nấu ăn"
+  },
+  {
+   "hanzi": "蛋炒饭",
+   "pinyin": "dàn chǎofàn",
+   "vi": "Cơm chiên trứng"
+  },
+  {
+   "hanzi": "尝",
+   "pinyin": "cháng",
+   "vi": "Nếm thử"
+  },
+  {
+   "hanzi": "外卖",
+   "pinyin": "wàimài",
+   "vi": "Đồ ăn giao tận nơi"
+  },
+  {
+   "hanzi": "想得美",
+   "pinyin": "xiǎng de měi",
+   "vi": "Mơ đi (đừng hòng)"
+  }
+ ],
+ "question_zh": "你会做饭吗？",
+ "outro_question_vi": "Bạn có biết nấu ăn không?",
+ "outro_vi": "Tập bốn đến đây là hết rồi! Bạn có biết nấu ăn không? Comment bằng tiếng Trung nhé. Đăng ký kênh để nghe tập tiếp theo!",
+ "caption": "Lần đầu vào bếp: cơm chiên trứng… màu đen 🍳 Podcast Trung – Việt Tập 4 #hoctiengtrung #tiengtrung #podcast"
+}

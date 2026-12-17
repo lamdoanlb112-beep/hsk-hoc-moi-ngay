@@ -1,0 +1,251 @@
+{
+ "level": 1,
+ "lesson": 12,
+ "file": "HSK1 Bai 12 day du - Hoi gio va hen gap",
+ "topic_zh": "现在几点？",
+ "topic_vi": "Hỏi giờ và hẹn gặp",
+ "badge": "11 từ mới · hội thoại · quiz",
+ "hook": "Hẹn bạn Trung Quốc mà nói sai giờ là đứng chờ cả tiếng đó! Bài này giúp bạn hỏi giờ, hẹn gặp chuẩn từng phút.",
+ "words": [
+  {
+   "hanzi": "现在",
+   "pinyin": "xiànzài",
+   "vi": "Bây giờ",
+   "hanviet": "hiện tại",
+   "tip": "Hán Việt 'hiện tại' – nghĩa y chang",
+   "ex_hanzi": "现在几点？",
+   "ex_pinyin": "Xiànzài jǐ diǎn?",
+   "ex_vi": "Bây giờ mấy giờ?"
+  },
+  {
+   "hanzi": "点",
+   "pinyin": "diǎn",
+   "vi": "Giờ",
+   "hanviet": "điểm",
+   "tip": "Số + 点 = mấy giờ: 八点 = 8 giờ",
+   "ex_hanzi": "现在八点。",
+   "ex_pinyin": "Xiànzài bā diǎn.",
+   "ex_vi": "Bây giờ là 8 giờ."
+  },
+  {
+   "hanzi": "分",
+   "pinyin": "fēn",
+   "vi": "Phút",
+   "hanviet": "phân",
+   "tip": "八点十分 = 8 giờ 10 phút",
+   "ex_hanzi": "九点二十分",
+   "ex_pinyin": "jiǔ diǎn èrshí fēn",
+   "ex_vi": "9 giờ 20 phút"
+  },
+  {
+   "hanzi": "半",
+   "pinyin": "bàn",
+   "vi": "Rưỡi, một nửa",
+   "hanviet": "bán",
+   "tip": "Như 'bán' trong 'bán cầu' = một nửa. 六点半 = 6 rưỡi",
+   "ex_hanzi": "我六点半起床。",
+   "ex_pinyin": "Wǒ liù diǎn bàn qǐchuáng.",
+   "ex_vi": "Mình dậy lúc 6 rưỡi."
+  },
+  {
+   "hanzi": "时候",
+   "pinyin": "shíhou",
+   "vi": "Lúc, khi",
+   "hanviet": "thời hậu",
+   "tip": "什么时候 = khi nào",
+   "ex_hanzi": "你什么时候来？",
+   "ex_pinyin": "Nǐ shénme shíhou lái?",
+   "ex_vi": "Khi nào bạn đến?"
+  },
+  {
+   "hanzi": "时间",
+   "pinyin": "shíjiān",
+   "vi": "Thời gian",
+   "hanviet": "thời gian",
+   "tip": "Hán Việt y hệt: thời gian!",
+   "ex_hanzi": "你有时间吗？",
+   "ex_pinyin": "Nǐ yǒu shíjiān ma?",
+   "ex_vi": "Bạn có thời gian không?"
+  },
+  {
+   "hanzi": "见",
+   "pinyin": "jiàn",
+   "vi": "Gặp",
+   "hanviet": "kiến",
+   "tip": "Giờ + 见 = hẹn gặp lúc đó: 三点见！",
+   "ex_hanzi": "明天三点见！",
+   "ex_pinyin": "Míngtiān sān diǎn jiàn!",
+   "ex_vi": "Mai 3 giờ gặp nhé!"
+  },
+  {
+   "hanzi": "等",
+   "pinyin": "děng",
+   "vi": "Đợi, chờ",
+   "hanviet": "đẳng",
+   "tip": "等一下 = đợi một chút – câu cửa miệng của người Trung",
+   "ex_hanzi": "等一下！",
+   "ex_pinyin": "Děng yíxià!",
+   "ex_vi": "Đợi một chút!"
+  },
+  {
+   "hanzi": "一起",
+   "pinyin": "yìqǐ",
+   "vi": "Cùng nhau",
+   "hanviet": "nhất khởi",
+   "tip": "Đặt trước động từ: 一起吃饭 = cùng đi ăn",
+   "ex_hanzi": "我们一起去吧！",
+   "ex_pinyin": "Wǒmen yìqǐ qù ba!",
+   "ex_vi": "Chúng mình cùng đi nhé!"
+  },
+  {
+   "hanzi": "早",
+   "pinyin": "zǎo",
+   "vi": "Sớm",
+   "hanviet": "tảo",
+   "tip": "Gặp nhau buổi sáng chỉ cần nói 早！",
+   "ex_hanzi": "你来得很早！",
+   "ex_pinyin": "Nǐ lái de hěn zǎo!",
+   "ex_vi": "Bạn đến sớm thế!"
+  },
+  {
+   "hanzi": "快",
+   "pinyin": "kuài",
+   "vi": "Nhanh, sắp",
+   "hanviet": "khoái",
+   "tip": "快点儿！= Nhanh lên! 快…了 = sắp… rồi",
+   "ex_hanzi": "快点儿！",
+   "ex_pinyin": "Kuài diǎnr!",
+   "ex_vi": "Nhanh lên!"
+  }
+ ],
+ "dialogue_title_zh": "我们几点见？",
+ "dialogue_title_vi": "Mấy giờ gặp nhau? – Hẹn đi xem phim",
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "明天你有时间吗？",
+   "pinyin": "Míngtiān nǐ yǒu shíjiān ma?",
+   "vi": "Mai cậu có rảnh không?"
+  },
+  {
+   "who": "B",
+   "zh": "有啊，什么事？",
+   "pinyin": "Yǒu a, shénme shì?",
+   "vi": "Có chứ, chuyện gì thế?"
+  },
+  {
+   "who": "A",
+   "zh": "我们一起去看电影吧！",
+   "pinyin": "Wǒmen yìqǐ qù kàn diànyǐng ba!",
+   "vi": "Chúng mình cùng đi xem phim nhé!"
+  },
+  {
+   "who": "B",
+   "zh": "好啊！什么时候？",
+   "pinyin": "Hǎo a! Shénme shíhou?",
+   "vi": "Hay đấy! Lúc nào?"
+  },
+  {
+   "who": "A",
+   "zh": "晚上七点半，怎么样？",
+   "pinyin": "Wǎnshang qī diǎn bàn, zěnmeyàng?",
+   "vi": "Bảy rưỡi tối, được không?"
+  },
+  {
+   "who": "B",
+   "zh": "七点半太晚了，六点吧。",
+   "pinyin": "Qī diǎn bàn tài wǎn le, liù diǎn ba.",
+   "vi": "Bảy rưỡi muộn quá, sáu giờ đi."
+  },
+  {
+   "who": "A",
+   "zh": "好，明天六点见！",
+   "pinyin": "Hǎo, míngtiān liù diǎn jiàn!",
+   "vi": "Ok, mai 6 giờ gặp nhé!"
+  },
+  {
+   "who": "B",
+   "zh": "喂，你在哪儿？现在六点十分了！",
+   "pinyin": "Wèi, nǐ zài nǎr? Xiànzài liù diǎn shí fēn le!",
+   "vi": "Alo, cậu đâu rồi? Bây giờ 6 giờ 10 rồi!"
+  },
+  {
+   "who": "A",
+   "zh": "对不起，我快到了，等我五分钟！",
+   "pinyin": "Duìbuqǐ, wǒ kuài dào le, děng wǒ wǔ fēnzhōng!",
+   "vi": "Xin lỗi, mình sắp tới rồi, đợi mình 5 phút!"
+  },
+  {
+   "who": "B",
+   "zh": "好，我等你。快点儿！",
+   "pinyin": "Hǎo, wǒ děng nǐ. Kuài diǎnr!",
+   "vi": "Ừ, mình đợi. Nhanh lên nhé!"
+  },
+  {
+   "who": "A",
+   "zh": "我到了！你来得真早！",
+   "pinyin": "Wǒ dào le! Nǐ lái de zhēn zǎo!",
+   "vi": "Mình tới rồi! Cậu đến sớm thật!"
+  },
+  {
+   "who": "B",
+   "zh": "不是我早，是你晚了！",
+   "pinyin": "Bú shì wǒ zǎo, shì nǐ wǎn le!",
+   "vi": "Không phải mình sớm, là cậu muộn đấy!"
+  }
+ ],
+ "quiz": [
+  {
+   "hanzi": "现在几点？",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Bây giờ mấy giờ?",
+    "Hôm nay thứ mấy?",
+    "Bạn ở đâu?"
+   ],
+   "answer": 0
+  },
+  {
+   "hanzi": "六点半",
+   "question_vi": "là mấy giờ?",
+   "options": [
+    "6 giờ",
+    "6 giờ rưỡi",
+    "7 giờ rưỡi"
+   ],
+   "answer": 1
+  },
+  {
+   "hanzi": "等一下",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Nhanh lên",
+    "Cùng nhau",
+    "Đợi một chút"
+   ],
+   "answer": 2
+  },
+  {
+   "hanzi": "一起",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Cùng nhau",
+    "Một lần",
+    "Một chút"
+   ],
+   "answer": 0
+  },
+  {
+   "hanzi": "什么时候",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Cái gì",
+    "Khi nào",
+    "Ở đâu"
+   ],
+   "answer": 1
+  }
+ ],
+ "outro_question_vi": "Bạn thường thức dậy lúc mấy giờ? Comment bằng tiếng Trung nhé, ví dụ: 我六点半起床！",
+ "caption": "Hỏi giờ & hẹn gặp bằng tiếng Trung ⏰ HSK1 Bài 12 đầy đủ #hoctiengtrung #tiengtrung #hsk1"
+}

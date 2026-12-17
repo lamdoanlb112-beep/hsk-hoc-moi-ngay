@@ -1,0 +1,67 @@
+{
+ "level": 1,
+ "lesson": 10,
+ "file": "HSK1 Bai 10 - Hom nay ngay mai hom qua",
+ "topic_zh": "今天、明天、昨天",
+ "topic_vi": "Hôm nay, ngày mai, hôm qua",
+ "badge": "5 từ · 1 phút",
+ "hook": "Chỉ cần đổi 1 chữ là từ hôm qua thành ngày mai – mẹo nhớ siêu nhanh!",
+ "words": [
+  {
+   "hanzi": "今天",
+   "pinyin": "jīntiān",
+   "vi": "Hôm nay",
+   "tip": "今 = kim (bây giờ), 天 = ngày → ngày bây giờ",
+   "ex_hanzi": "今天我在家。",
+   "ex_pinyin": "Jīntiān wǒ zài jiā.",
+   "ex_vi": "Hôm nay mình ở nhà."
+  },
+  {
+   "hanzi": "明天",
+   "pinyin": "míngtiān",
+   "vi": "Ngày mai",
+   "tip": "明 = minh (sáng) – trời sáng lên là sang ngày mai",
+   "ex_hanzi": "明天见！",
+   "ex_pinyin": "Míngtiān jiàn!",
+   "ex_vi": "Mai gặp nhé!"
+  },
+  {
+   "hanzi": "昨天",
+   "pinyin": "zuótiān",
+   "vi": "Hôm qua",
+   "tip": "昨 = tạc, như trong 'tạc nhật' (hôm qua)",
+   "ex_hanzi": "昨天我很累。",
+   "ex_pinyin": "Zuótiān wǒ hěn lèi.",
+   "ex_vi": "Hôm qua mình mệt lắm."
+  },
+  {
+   "hanzi": "早上",
+   "pinyin": "zǎoshang",
+   "vi": "Buổi sáng",
+   "tip": "早上好！= Chào buổi sáng!",
+   "ex_hanzi": "早上好！",
+   "ex_pinyin": "Zǎoshang hǎo!",
+   "ex_vi": "Chào buổi sáng!"
+  },
+  {
+   "hanzi": "晚上",
+   "pinyin": "wǎnshang",
+   "vi": "Buổi tối",
+   "tip": "晚上好 = chào buổi tối. Đi ngủ thì nói 晚安",
+   "ex_hanzi": "晚上我看书。",
+   "ex_pinyin": "Wǎnshang wǒ kàn shū.",
+   "ex_vi": "Buổi tối mình đọc sách."
+  }
+ ],
+ "quiz": {
+  "hanzi": "明天",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Hôm qua",
+   "Hôm nay",
+   "Ngày mai"
+  ],
+  "say_vi": "Câu hỏi nhanh! 'Mai gặp nhé' tiếng Trung nói thế nào? Comment đáp án nhé!"
+ },
+ "caption": "Hôm qua – hôm nay – ngày mai tiếng Trung 📅 HSK1 Bài 10 #hoctiengtrung #tiengtrung #hsk1"
+}

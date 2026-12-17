@@ -1,0 +1,67 @@
+{
+ "level": 1,
+ "lesson": 11,
+ "file": "HSK1 Bai 11 - Thu trong tuan",
+ "topic_zh": "今天星期几？",
+ "topic_vi": "Thứ trong tuần",
+ "badge": "5 từ · 1 phút",
+ "hook": "Người Trung gọi thứ bằng số – học 1 lần nhớ cả tuần!",
+ "words": [
+  {
+   "hanzi": "星期",
+   "pinyin": "xīngqī",
+   "vi": "Tuần, thứ",
+   "tip": "Thứ = 星期 + số: 星期一 là thứ Hai",
+   "ex_hanzi": "一个星期",
+   "ex_pinyin": "yí ge xīngqī",
+   "ex_vi": "Một tuần"
+  },
+  {
+   "hanzi": "几",
+   "pinyin": "jǐ",
+   "vi": "Mấy",
+   "tip": "Hỏi số nhỏ (dưới 10) thì dùng 几",
+   "ex_hanzi": "今天星期几？",
+   "ex_pinyin": "Jīntiān xīngqī jǐ?",
+   "ex_vi": "Hôm nay thứ mấy?"
+  },
+  {
+   "hanzi": "星期一",
+   "pinyin": "xīngqīyī",
+   "vi": "Thứ Hai",
+   "tip": "Lệch 1 so với tiếng Việt: 星期一 (số 1) = thứ Hai!",
+   "ex_hanzi": "星期一我上课。",
+   "ex_pinyin": "Xīngqīyī wǒ shàngkè.",
+   "ex_vi": "Thứ Hai mình đi học."
+  },
+  {
+   "hanzi": "星期六",
+   "pinyin": "xīngqīliù",
+   "vi": "Thứ Bảy",
+   "tip": "Số 6 nhưng là thứ Bảy – nhớ cộng thêm 1!",
+   "ex_hanzi": "星期六我们去玩吧！",
+   "ex_pinyin": "Xīngqīliù wǒmen qù wán ba!",
+   "ex_vi": "Thứ Bảy mình đi chơi nhé!"
+  },
+  {
+   "hanzi": "星期天",
+   "pinyin": "xīngqītiān",
+   "vi": "Chủ nhật",
+   "tip": "Không có 星期七! Chủ nhật là 星期天 hoặc 星期日",
+   "ex_hanzi": "星期天我在家休息。",
+   "ex_pinyin": "Xīngqītiān wǒ zài jiā xiūxi.",
+   "ex_vi": "Chủ nhật mình ở nhà nghỉ ngơi."
+  }
+ ],
+ "quiz": {
+  "hanzi": "星期六",
+  "question_vi": "là thứ mấy?",
+  "options": [
+   "Thứ Sáu",
+   "Thứ Bảy",
+   "Chủ nhật"
+  ],
+  "say_vi": "Câu hỏi nhanh! Hôm nay là thứ mấy? Trả lời bằng tiếng Trung trong comment nhé!"
+ },
+ "caption": "Thứ Hai đến Chủ nhật tiếng Trung 🗓️ HSK1 Bài 11 #hoctiengtrung #tiengtrung #hsk1"
+}
