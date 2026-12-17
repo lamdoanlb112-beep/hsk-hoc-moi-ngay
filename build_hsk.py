@@ -198,7 +198,7 @@ def silence(s): return np.zeros(int(s * SR))
 
 def music(dur):
     t_beat = 60 / 100; mel = [72, 74, 76, 79, 81, 79, 76, 74, 72, 76, 79, 76, 74, 72, 69, 72]
-    out = np.zeros(int(dur * SR)); k = 0; t = 0.0
+    out = np.zeros(int(round(dur * SR)) + 1); k = 0; t = 0.0
     while t < dur:
         f = 440 * 2 ** ((mel[k % len(mel)] - 69) / 12)
         x = np.arange(int(0.5 * SR)) / SR
