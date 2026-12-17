@@ -1,0 +1,61 @@
+{
+  "lesson": 10,
+  "file": "EN Bai 10 - Goi mon o nha hang",
+  "topic_en": "At the restaurant",
+  "topic_vi": "5 câu gọi món ở nhà hàng",
+  "badge": "5 câu · 1 phút",
+  "hook": "Vào nhà hàng nước ngoài, mở menu ra rồi… nói gì? Học ngay 5 câu này!",
+  "words": [
+    {
+      "en": "Can I see the menu?",
+      "ipa": "/kæn aɪ siː ðə ˈmenjuː/",
+      "vi": "Cho mình xem thực đơn",
+      "tip": "Lịch sự hơn: Could I see the menu, please?",
+      "ex_en": "Excuse me, can I see the menu?",
+      "ex_vi": "Xin lỗi, cho mình xem thực đơn được không?"
+    },
+    {
+      "en": "I'd like the chicken",
+      "ipa": "/aɪd laɪk ðə ˈtʃɪkɪn/",
+      "vi": "Mình gọi món gà",
+      "tip": "I'd like = mình muốn (lịch sự hơn I want)",
+      "ex_en": "I'd like the chicken and a salad.",
+      "ex_vi": "Mình gọi món gà và một phần salad."
+    },
+    {
+      "en": "For here or to go?",
+      "ipa": "/fɔːr hɪr ɔːr tə ɡoʊ/",
+      "vi": "Ăn tại chỗ hay mang đi?",
+      "tip": "Trả lời: For here / To go, please",
+      "ex_en": "For here or to go? – To go, please.",
+      "ex_vi": "Ăn ở đây hay mang đi? – Mang đi ạ."
+    },
+    {
+      "en": "It's delicious!",
+      "ipa": "/ɪts dɪˈlɪʃəs/",
+      "vi": "Ngon quá!",
+      "tip": "Khen món ăn, nhân viên sẽ rất vui",
+      "ex_en": "Wow, this soup is delicious!",
+      "ex_vi": "Ồ, món súp này ngon quá!"
+    },
+    {
+      "en": "Could I get the bill?",
+      "ipa": "/kʊd aɪ ɡet ðə bɪl/",
+      "vi": "Cho mình tính tiền",
+      "tip": "Ở Mỹ hay nói: the check",
+      "ex_en": "Could I get the bill, please?",
+      "ex_vi": "Cho mình tính tiền nhé."
+    }
+  ],
+  "quiz": {
+    "en": "For here or to go?",
+    "question_vi": "nghĩa là gì?",
+    "options": [
+      "Ăn tại chỗ hay mang đi?",
+      "Bạn đi đâu?",
+      "Đây là món gì?"
+    ],
+    "say_vi": "Câu hỏi nhanh! For here or to go nghĩa là gì? Comment đáp án nhé!"
+  },
+  "caption": "Vào nhà hàng nước ngoài tự tin gọi món 🍽️ #hoctienganh #tienganhgiaotiep #english #shorts"
+}

@@ -1,0 +1,61 @@
+{
+  "lesson": 9,
+  "file": "EN Bai 09 - Di mua sam hoi gia",
+  "topic_en": "Shopping English",
+  "topic_vi": "5 câu đi mua sắm",
+  "badge": "5 câu · 1 phút",
+  "hook": "Đi shopping ở nước ngoài mà không biết hỏi giá? 5 câu này cứu bạn!",
+  "words": [
+    {
+      "en": "How much is this?",
+      "ipa": "/haʊ mʌtʃ ɪz ðɪs/",
+      "vi": "Cái này bao nhiêu tiền?",
+      "tip": "Số nhiều thì đổi thành: How much are these?",
+      "ex_en": "How much is this T-shirt?",
+      "ex_vi": "Áo phông này bao nhiêu tiền?"
+    },
+    {
+      "en": "Do you have this in M?",
+      "ipa": "/duː juː hæv ðɪs ɪn em/",
+      "vi": "Có size M không?",
+      "tip": "Thay M bằng màu: in black, in blue…",
+      "ex_en": "Do you have this in black?",
+      "ex_vi": "Có màu đen không ạ?"
+    },
+    {
+      "en": "Can I try it on?",
+      "ipa": "/kæn aɪ traɪ ɪt ɑːn/",
+      "vi": "Mình mặc thử được không?",
+      "tip": "Try on = mặc thử, đi thử",
+      "ex_en": "Can I try these shoes on?",
+      "ex_vi": "Mình đi thử đôi giày này được không?"
+    },
+    {
+      "en": "I'm just looking",
+      "ipa": "/aɪm dʒʌst ˈlʊkɪŋ/",
+      "vi": "Mình chỉ xem thôi",
+      "tip": "Câu lịch sự khi nhân viên hỏi May I help you?",
+      "ex_en": "No thanks, I'm just looking.",
+      "ex_vi": "Không cần đâu, mình chỉ xem thôi."
+    },
+    {
+      "en": "I'll take it",
+      "ipa": "/aɪl teɪk ɪt/",
+      "vi": "Mình lấy cái này",
+      "tip": "Dùng khi đã chốt mua",
+      "ex_en": "It's perfect. I'll take it!",
+      "ex_vi": "Vừa đẹp luôn. Mình lấy cái này!"
+    }
+  ],
+  "quiz": {
+    "en": "I'm just looking",
+    "question_vi": "nghĩa là gì?",
+    "options": [
+      "Mình chỉ xem thôi",
+      "Mình đang tìm đồ",
+      "Mình mua luôn"
+    ],
+    "say_vi": "Câu hỏi nhanh! I'm just looking nghĩa là gì? Comment đáp án nhé!"
+  },
+  "caption": "5 câu tiếng Anh đi mua sắm không lo bị bí 🛍️ #hoctienganh #tienganhgiaotiep #english #shorts"
+}

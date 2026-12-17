@@ -1,0 +1,61 @@
+{
+  "lesson": 11,
+  "file": "EN Bai 11 - 5 cau khen tu nhien",
+  "topic_en": "Give a compliment",
+  "topic_vi": "5 câu khen như người bản xứ",
+  "badge": "5 câu · 1 phút",
+  "hook": "Chỉ biết nói Good thôi à? 5 câu khen này làm ai nghe cũng vui!",
+  "words": [
+    {
+      "en": "You look great!",
+      "ipa": "/juː lʊk ɡreɪt/",
+      "vi": "Trông bạn tuyệt lắm!",
+      "tip": "Khen ngoại hình, dùng được với cả nam và nữ",
+      "ex_en": "Nice haircut! You look great!",
+      "ex_vi": "Tóc mới đẹp đó! Trông bạn tuyệt lắm!"
+    },
+    {
+      "en": "Nice job!",
+      "ipa": "/naɪs dʒɑːb/",
+      "vi": "Làm tốt lắm!",
+      "tip": "Khen công việc, bài làm",
+      "ex_en": "Nice job on the presentation!",
+      "ex_vi": "Bài thuyết trình làm tốt lắm!"
+    },
+    {
+      "en": "That's awesome!",
+      "ipa": "/ðæts ˈɔːsəm/",
+      "vi": "Tuyệt vời quá!",
+      "tip": "Phản ứng khi nghe tin vui",
+      "ex_en": "You got the job? That's awesome!",
+      "ex_vi": "Bạn được nhận việc à? Tuyệt vời quá!"
+    },
+    {
+      "en": "I love your shoes",
+      "ipa": "/aɪ lʌv jʊr ʃuːz/",
+      "vi": "Mình thích đôi giày của bạn",
+      "tip": "I love your + đồ vật: cách khen rất tự nhiên",
+      "ex_en": "I love your bag. Where did you get it?",
+      "ex_vi": "Mình thích cái túi của bạn. Bạn mua ở đâu vậy?"
+    },
+    {
+      "en": "You nailed it!",
+      "ipa": "/juː neɪld ɪt/",
+      "vi": "Bạn làm quá đỉnh!",
+      "tip": "Nail it = làm hoàn hảo",
+      "ex_en": "Great song! You nailed it!",
+      "ex_vi": "Bài hát hay quá! Bạn hát đỉnh thật!"
+    }
+  ],
+  "quiz": {
+    "en": "You nailed it!",
+    "question_vi": "nghĩa là gì?",
+    "options": [
+      "Bạn làm quá đỉnh!",
+      "Bạn đóng đinh",
+      "Bạn làm hỏng rồi"
+    ],
+    "say_vi": "Câu hỏi nhanh! You nailed it nghĩa là gì? Comment đáp án nhé!"
+  },
+  "caption": "Đừng chỉ nói Good! 5 câu khen như người bản xứ 👏 #hoctienganh #tienganhgiaotiep #english #shorts"
+}
