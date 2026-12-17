@@ -1,174 +1,48 @@
-[edge-tts vi-VN-HoaiMyNeural] narr: Thỏ Bông tinh nghịch! Tập một: Bữa tiệc bất ngờ cho Gấu Mập.
-[edge-tts vi-VN-HoaiMyNeural] narr: Một buổi sáng đẹp trời trên đồng cỏ xanh, Thỏ Bông thức dậy thật sớm.
-[edge-tts vi-VN-HoaiMyNeural] bunny: Oa, hôm nay trời đẹp quá!
-[edge-tts vi-VN-HoaiMyNeural] bunny: Chào các bạn nhỏ! Tớ là Thỏ Bông đây!
-edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-HoaiMyNeural] bunny: Các bạn có biết hôm nay là ngày gì không?
-[edge-tts vi-VN-HoaiMyNeural] bunny: Hôm nay là sinh nhật của bạn thân của tớ, Gấu Mập đấy!
-edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-HoaiMyNeural] bunny: Tớ muốn làm một bữa tiệc bất ngờ thật vui cho Gấu Mập.
-[edge-tts vi-VN-HoaiMyNeural] bunny: Nhưng mà, suỵt! Đây là bí mật nhé!
-edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-HoaiMyNeural] bunny: Các bạn giúp tớ chuẩn bị được không?
-[edge-tts vi-VN-HoaiMyNeural] narr: Các bạn nhỏ cùng giúp Thỏ Bông nhé!
-[edge-tts vi-VN-HoaiMyNeural] bunny: Để tớ nghĩ xem, bữa tiệc sinh nhật cần những gì nhỉ?
-[edge-tts vi-VN-HoaiMyNeural] bunny: À, tớ nhớ rồi! Cần có bóng bay, có bánh sinh nhật, và có một món quà thật đặc biệt!
-[edge-tts vi-VN-HoaiMyNeural] narr: Bóng bay, bánh sinh nhật và quà. Ba thứ cần chuẩn bị. Các bạn nhỏ nhớ giúp Thỏ Bông nhé!
-[edge-tts vi-VN-HoaiMyNeural] bunny: Bữa tiệc thì phải có thật nhiều bóng bay!
-[edge-tts vi-VN-HoaiMyNeural] bunny: Một, hai, ba... A lê hấp!
-edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-edge-tts lỗi (lần 3): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-HoaiMyNeural] narr: Ồ, nhiều bóng bay quá! Các bạn nhỏ ơi, cùng Thỏ Bông đếm xem có bao nhiêu quả bóng nhé!
-[edge-tts vi-VN-HoaiMyNeural] bunny: Một!
-[edge-tts vi-VN-HoaiMyNeural] bunny: Hai!
-[edge-tts vi-VN-HoaiMyNeural] bunny: Ba!
-[edge-tts vi-VN-HoaiMyNeural] bunny: Bốn!
-edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-HoaiMyNeural] bunny: Năm!
-[edge-tts vi-VN-HoaiMyNeural] bunny: Có tất cả năm quả bóng bay!
-[edge-tts vi-VN-HoaiMyNeural] narr: Đúng rồi! Năm quả bóng bay. Các bạn giỏi quá!
-[edge-tts vi-VN-HoaiMyNeural] narr: Bây giờ, mình cùng học màu sắc nhé! Mỗi quả bóng có một màu khác nhau.
-[edge-tts vi-VN-HoaiMyNeural] narr: Quả bóng này màu gì nhỉ?
-[edge-tts vi-VN-HoaiMyNeural] bunny: Màu đỏ!
-[edge-tts vi-VN-HoaiMyNeural] narr: Đúng rồi! Quả bóng màu đỏ.
-[edge-tts vi-VN-HoaiMyNeural] narr: Còn quả bóng này màu gì?
-[edge-tts vi-VN-HoaiMyNeural] bunny: Màu vàng!
-[edge-tts vi-VN-HoaiMyNeural] narr: Đúng rồi! Quả bóng màu vàng.
-[edge-tts vi-VN-HoaiMyNeural] narr: Quả bóng thứ ba màu gì nào?
-[edge-tts vi-VN-HoaiMyNeural] bunny: Màu xanh dương!
-edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-HoaiMyNeural] narr: Đúng rồi! Quả bóng màu xanh dương.
-edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-HoaiMyNeural] narr: Quả bóng này màu gì các bạn?
-[edge-tts vi-VN-HoaiMyNeural] bunny: Màu xanh lá!
-edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-HoaiMyNeural] narr: Đúng rồi! Quả bóng màu xanh lá.
-[edge-tts vi-VN-HoaiMyNeural] narr: Và quả bóng cuối cùng màu gì?
-[edge-tts vi-VN-HoaiMyNeural] bunny: Màu hồng!
-[edge-tts vi-VN-HoaiMyNeural] narr: Đúng rồi! Quả bóng màu hồng.
-[edge-tts vi-VN-HoaiMyNeural] narr: Đỏ, vàng, xanh dương, xanh lá và hồng. Năm quả bóng, năm màu thật đẹp!
-[edge-tts vi-VN-HoaiMyNeural] bunny: Hì hì, tớ có ý này hay lắm! Tớ sẽ cầm hết năm quả bóng!
-[edge-tts vi-VN-HoaiMyNeural] narr: Thỏ Bông cầm từng quả bóng một. Một quả, hai quả, ba quả, bốn quả, năm quả.
-[edge-tts vi-VN-HoaiMyNeural] bunny: Ơ... ơ... chân tớ đang nhấc lên này!
-[edge-tts vi-VN-HoaiMyNeural] bunny: Cứu tớ với! Tớ bay mất rồi!
-[edge-tts vi-VN-HoaiMyNeural] narr: Ôi không! Nhiều bóng quá nên Thỏ Bông bị kéo bay lên trời! Thỏ Bông phải thả bớt một quả bóng ra thôi!
-[edge-tts vi-VN-HoaiMyNeural] bunny: Tạm biệt bóng đỏ nhé!
-[edge-tts vi-VN-HoaiMyNeural] bunny: Phù! May quá, tớ xuống đất rồi!
-[edge-tts vi-VN-HoaiMyNeural] narr: Các bạn nhỏ ơi, Thỏ Bông có năm quả bóng, thả bay mất một quả. Vậy còn lại mấy quả bóng?
-[edge-tts vi-VN-HoaiMyNeural] narr: Đúng rồi! Năm bớt một còn bốn. Thỏ Bông còn bốn quả bóng!
-edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-HoaiMyNeural] bunny: Bóng bay xong rồi! Giờ đến món quà. Gấu Mập thích gì nhất nhỉ?
-[edge-tts vi-VN-HoaiMyNeural] narr: Các bạn nhỏ thử đoán xem, Gấu Mập thích ăn gì nhất?
-[edge-tts vi-VN-HoaiMyNeural] bunny: Đúng rồi! Gấu Mập thích đồ ngọt nhất! Tớ sẽ tặng bạn ấy kẹo!
-[edge-tts vi-VN-HoaiMyNeural] bunny: Một viên kẹo hồng, hai viên kẹo hồng, ba viên kẹo hồng!
-[edge-tts vi-VN-HoaiMyNeural] narr: Thỏ Bông bỏ ba viên kẹo vào hộp quà màu xanh, buộc thêm chiếc nơ hồng thật xinh.
-[edge-tts vi-VN-HoaiMyNeural] bunny: Xong rồi! Món quà đẹp quá đi!
-edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-HoaiMyNeural] narr: Các bạn ơi, Thỏ Bông đã chuẩn bị xong bóng bay và quà rồi. Còn thiếu gì nữa nhỉ?
-[edge-tts vi-VN-HoaiMyNeural] bunny: À, còn bánh sinh nhật! Nhưng đợi chút đã...
-[edge-tts vi-VN-HoaiMyNeural] narr: Ơ kìa! Hình như có tiếng bước chân ai đang tới!
-[edge-tts vi-VN-HoaiMyNeural] bunny: Chết rồi, Gấu Mập đến! Phải giấu hộp quà đi thôi!
-edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-HoaiMyNeural] narr: Thỏ Bông vội vàng chạy ra sau bụi cây để trốn.
-[edge-tts vi-VN-NamMinhNeural] bear: Ơ, Thỏ Bông đâu rồi nhỉ? Thỏ Bông ơi!
-[edge-tts vi-VN-HoaiMyNeural] narr: Bụi cây rung rinh, rung rinh...
-[edge-tts vi-VN-HoaiMyNeural] bunny: Tớ... tớ ở đây! Tớ không làm gì đâu! Hì hì!
-[edge-tts vi-VN-NamMinhNeural] bear: Sao trên tay cậu có bóng bay thế?
-[edge-tts vi-VN-HoaiMyNeural] bunny: À... à... bóng này để... để chơi thôi mà!
-[edge-tts vi-VN-NamMinhNeural] bear: Thế à? Vậy mình đi lấy mật ong đây. Lát nữa mình quay lại nhé!
-[edge-tts vi-VN-HoaiMyNeural] bunny: Ừ ừ! Cậu cứ đi thong thả nhé!
-[edge-tts vi-VN-HoaiMyNeural] bunny: Phù! Suýt nữa thì lộ bí mật rồi!
-[edge-tts vi-VN-HoaiMyNeural] bunny: Ôi, giấu đồ mệt quá! Các bạn nhỏ ơi, mình cùng tập thể dục cho khỏe nhé! Các bạn đứng dậy nào!
-[edge-tts vi-VN-HoaiMyNeural] bunny: Nhảy lên nào! Một, hai, ba!
-[edge-tts vi-VN-HoaiMyNeural] bunny: Vỗ tay nào! Bốp, bốp, bốp!
-[edge-tts vi-VN-HoaiMyNeural] bunny: Vẫy tay chào ông mặt trời nào!
-[edge-tts vi-VN-HoaiMyNeural] bunny: Lắc lư, lắc lư, nhảy múa thật vui nào!
-[edge-tts vi-VN-HoaiMyNeural] narr: Các bạn tập giỏi quá! Tập thể dục mỗi ngày giúp cơ thể khỏe mạnh đấy.
-[edge-tts vi-VN-HoaiMyNeural] bunny: Hì hì, giờ mình đi làm bánh thôi!
-[edge-tts vi-VN-HoaiMyNeural] narr: Nhanh lên nào Thỏ Bông! Phải chuẩn bị xong trước khi Gấu Mập quay lại.
-[edge-tts vi-VN-HoaiMyNeural] bunny: Đầu tiên là cái bàn thật xinh. Tiếp theo là cờ trang trí. Và quan trọng nhất là chiếc bánh sinh nhật!
-[edge-tts vi-VN-HoaiMyNeural] narr: Oa! Chiếc bánh sinh nhật màu hồng thật là đẹp!
-[edge-tts vi-VN-HoaiMyNeural] bunny: Gấu Mập năm nay năm tuổi. Vậy mình cần mấy cây nến nhỉ?
-[edge-tts vi-VN-HoaiMyNeural] narr: Năm tuổi thì cần năm cây nến! Mình cùng đếm nến nhé!
-[edge-tts vi-VN-HoaiMyNeural] narr: Năm cây nến đã sẵn sàng! Thỏ Bông thắp nến lên nào!
-[edge-tts vi-VN-HoaiMyNeural] bunny: Ưm... bánh thơm quá đi mất! Hay là... tớ nếm thử một miếng nho nhỏ thôi?
-[edge-tts vi-VN-HoaiMyNeural] narr: Ơ kìa Thỏ Bông! Bánh sinh nhật là của Gấu Mập mà!
-[edge-tts vi-VN-HoaiMyNeural] narr: Các bạn nhỏ ơi, Thỏ Bông có nên ăn vụng không nhỉ?
-[edge-tts vi-VN-HoaiMyNeural] bunny: Không được! Tớ phải đợi Gấu Mập về rồi cùng ăn mới đúng.
-[edge-tts vi-VN-HoaiMyNeural] bunny: Chờ đợi một chút cũng được mà!
-[edge-tts vi-VN-HoaiMyNeural] narr: Thỏ Bông giỏi quá! Biết chờ đợi là một đức tính rất tốt.
-[edge-tts vi-VN-HoaiMyNeural] narr: Kìa! Gấu Mập đang quay về, trên tay là hũ mật ong thơm phức.
-[edge-tts vi-VN-NamMinhNeural] bear: Thỏ Bông ơi, mình về rồi! Ơ... cái gì thế này?
-[edge-tts vi-VN-HoaiMyNeural] bunny: Bất ngờ chưa! Chúc mừng sinh nhật Gấu Mập!
-[edge-tts vi-VN-NamMinhNeural] bear: Oa! Bóng bay, cờ hoa, còn có cả bánh sinh nhật nữa!
-edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-NamMinhNeural] bear: Cậu chuẩn bị tất cả cho mình à? Mình vui quá!
-[edge-tts vi-VN-HoaiMyNeural] bunny: Các bạn nhỏ cũng giúp tớ đấy! Mình cùng hát mừng sinh nhật nhé!
-[edge-tts vi-VN-HoaiMyNeural] narr: Mừng sinh nhật Gấu Mập! Mừng sinh nhật Gấu Mập!
-[edge-tts vi-VN-HoaiMyNeural] bunny: Chúc Gấu Mập thật khỏe, thật vui, luôn luôn cười tươi!
-edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-HoaiMyNeural] narr: Mừng sinh nhật Gấu Mập, mừng sinh nhật bạn thân!
-[edge-tts vi-VN-HoaiMyNeural] bunny: Gấu Mập ơi, cậu ước một điều rồi thổi nến đi!
-[edge-tts vi-VN-NamMinhNeural] bear: Mình ước mình và Thỏ Bông mãi là bạn thân!
-[edge-tts vi-VN-HoaiMyNeural] narr: Nào, các bạn cùng đếm: Một, hai, ba, thổi!
-[edge-tts vi-VN-NamMinhNeural] bear: Cảm ơn Thỏ Bông nhiều lắm! Đây là sinh nhật vui nhất của mình!
-[edge-tts vi-VN-HoaiMyNeural] bunny: Không có gì đâu! Vì cậu là bạn thân của tớ mà!
-[edge-tts vi-VN-NamMinhNeural] bear: Miếng bánh đầu tiên mình tặng cậu nhé!
-[edge-tts vi-VN-HoaiMyNeural] bunny: Oa, cảm ơn Gấu Mập! Mình cùng ăn nào!
-[edge-tts vi-VN-HoaiMyNeural] narr: Hai bạn ngồi cùng nhau, ăn bánh, ăn mật ong, cười thật vui vẻ.
-[edge-tts vi-VN-HoaiMyNeural] bunny: Khoan đã! Tớ còn một món quà nữa cho cậu đấy!
-[edge-tts vi-VN-NamMinhNeural] bear: Thật à? Quà ở đâu thế?
-[edge-tts vi-VN-HoaiMyNeural] bunny: Ở sau bụi cây! Đợi tớ một chút nhé!
-[edge-tts vi-VN-HoaiMyNeural] bunny: Tèn ten! Tặng cậu này!
-[edge-tts vi-VN-NamMinhNeural] bear: Oa, hộp quà màu xanh, có nơ hồng nữa! Mình mở nhé!
-[edge-tts vi-VN-HoaiMyNeural] narr: Trong hộp quà có gì nhỉ? Các bạn nhỏ còn nhớ không?
-[edge-tts vi-VN-NamMinhNeural] bear: Kẹo! Ba viên kẹo hồng! Một, hai, ba!
-[edge-tts vi-VN-NamMinhNeural] bear: Mình thích kẹo nhất trên đời! Cảm ơn Thỏ Bông!
-edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-NamMinhNeural] bear: Ba viên kẹo, mình chia nhé. Mình một viên, Thỏ Bông một viên.
-[edge-tts vi-VN-HoaiMyNeural] bunny: Còn một viên thì sao?
-[edge-tts vi-VN-NamMinhNeural] bear: Viên còn lại dành cho các bạn nhỏ đang xem phim nè!
-[edge-tts vi-VN-HoaiMyNeural] narr: Gấu Mập thật hào phóng! Biết chia sẻ với bạn bè là một việc làm rất đẹp.
-[edge-tts vi-VN-HoaiMyNeural] narr: Các bạn nhỏ ơi, hôm nay chúng mình đã học được gì nào?
-[edge-tts vi-VN-HoaiMyNeural] narr: Bạn bè thì phải yêu thương, quan tâm nhau. Khi nhận quà, nhớ nói lời cảm ơn. Biết kiên nhẫn chờ đợi, và biết chia sẻ với mọi người nhé!
-[edge-tts vi-VN-HoaiMyNeural] narr: Cùng ôn lại nhé! Thỏ Bông có tất cả mấy quả bóng bay lúc đầu?
-[edge-tts vi-VN-HoaiMyNeural] narr: Năm quả! Một, hai, ba, bốn, năm. Giỏi lắm!
-edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-HoaiMyNeural] narr: Còn quả bóng bay mất lên trời là màu gì?
-[edge-tts vi-VN-HoaiMyNeural] narr: Màu đỏ! Các bạn nhớ giỏi quá!
-[edge-tts vi-VN-HoaiMyNeural] narr: Câu hỏi cuối cùng: trên bánh sinh nhật có mấy cây nến?
-[edge-tts vi-VN-HoaiMyNeural] narr: Năm cây nến, vì Gấu Mập năm tuổi! Các bạn trả lời đúng hết rồi. Tuyệt vời!
-[edge-tts vi-VN-HoaiMyNeural] bunny: Cảm ơn các bạn đã giúp tớ làm bữa tiệc nhé!
-[edge-tts vi-VN-NamMinhNeural] bear: Hẹn gặp lại các bạn ở tập sau!
-[edge-tts vi-VN-HoaiMyNeural] bunny: Tạm biệt! Tạm biệt!
-Tổng thời lượng: 606.8 giây (10.1 phút), 132 câu thoại
-+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python render3d.py episodes/_gen_tap01_3d.html video build/tap01_3d/video.mp4
-khung 0/18202  (1s)
-khung 900/18202  (294s)
-khung 1800/18202  (591s)
-khung 2700/18202  (925s)
-khung 3600/18202  (1220s)
-khung 4500/18202  (1508s)
-khung 5400/18202  (1774s)
-khung 6300/18202  (2053s)
-khung 7200/18202  (2354s)
-khung 8100/18202  (2682s)
-khung 9000/18202  (3049s)
-khung 9900/18202  (3379s)
-khung 10800/18202  (3684s)
-khung 11700/18202  (4002s)
-khung 12600/18202  (4340s)
-khung 13500/18202  (4702s)
-khung 14400/18202  (5042s)
-khung 15300/18202  (5394s)
-khung 16200/18202  (5752s)
-khung 17100/18202  (6110s)
-khung 18000/18202  (6473s)
++ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python render.py episodes/tap02.html video build/tap02/video.mp4
+frame 0 / 3600
+frame 300 / 3600
+frame 600 / 3600
+frame 900 / 3600
+frame 1200 / 3600
+frame 1500 / 3600
+frame 1800 / 3600
+frame 2100 / 3600
+frame 2400 / 3600
+frame 2700 / 3600
+frame 3000 / 3600
+frame 3300 / 3600
 rc 0
 errors: []
-+ ffmpeg -v error -y -i build/tap01_3d/video.mp4 -i build/tap01_3d/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 160k -shortest -movflags +faststart out/Tho-Bong-Tap-01-Bua-tiec-bat-ngo-cho-Gau-Map.mp4
-XONG: out/Tho-Bong-Tap-01-Bua-tiec-bat-ngo-cho-Gau-Map.mp4 78 MB
++ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python episodes/tap02_audio.py
+ok
+[edge-tts vi-VN-HoaiMyNeural] narr    1.0s  3.79s  Thỏ Bông tinh nghịch. Tập hai: Cầu vồng sau mưa.
+[edge-tts vi-VN-HoaiMyNeural] narr    6.8s  3.76s  Hôm nay trời nắng đẹp. Thỏ Bông ra đồng cỏ chơi.
+[edge-tts vi-VN-HoaiMyNeural] bunny  12.0s  2.48s  La la la! Trời đẹp quá đi!
+[edge-tts vi-VN-NamMinhNeural] bear   19.6s  4.09s  Thỏ Bông ơi, trời sắp mưa đấy. Cậu mang ô chưa?  <-- DÀI HƠN PHỤ ĐỀ
+[edge-tts vi-VN-HoaiMyNeural] bunny  24.2s  3.03s  Hi hi! Trời nắng thế này, mưa sao được!
+[edge-tts vi-VN-HoaiMyNeural] narr   29.0s  1.94s  Bỗng nhiên, mây đen kéo đến...
+[edge-tts vi-VN-HoaiMyNeural] bunny  35.6s  3.05s  Ối! Mưa rồi! Ướt hết rồi!  <-- DÀI HƠN PHỤ ĐỀ
+[edge-tts vi-VN-NamMinhNeural] bear   39.0s  2.62s  Thỏ Bông ơi, vào đây che chung ô với tớ!
+[edge-tts vi-VN-HoaiMyNeural] bunny  45.0s  1.11s  Cảm ơn Gấu Mập nhé!
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+[edge-tts vi-VN-HoaiMyNeural] narr   47.8s  3.02s  Hai bạn đứng chung dưới chiếc ô, nghe mưa rơi tí tách.
+[edge-tts vi-VN-NamMinhNeural] bear   52.2s  2.26s  Có bạn ở bên, trời mưa cũng vui!
+[edge-tts vi-VN-HoaiMyNeural] narr   57.2s  4.11s  Một lúc sau, mưa tạnh. Ông mặt trời lại hiện ra.  <-- DÀI HƠN PHỤ ĐỀ
+[edge-tts vi-VN-HoaiMyNeural] bunny  62.6s  1.87s  Oa! Cầu vồng kìa!
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+[edge-tts vi-VN-HoaiMyNeural] narr   65.4s  2.74s  Các bạn nhỏ ơi, cùng đếm màu cầu vồng nhé!
+[edge-tts vi-VN-HoaiMyNeural] bunny  70.0s  0.52s  Màu đỏ!
+[edge-tts vi-VN-NamMinhNeural] bear   72.2s  0.54s  Màu cam!
+[edge-tts vi-VN-HoaiMyNeural] bunny  74.4s  0.56s  Màu vàng!
+[edge-tts vi-VN-NamMinhNeural] bear   76.6s  0.46s  Màu lục!
+[edge-tts vi-VN-HoaiMyNeural] bunny  78.8s  0.50s  Màu lam!
+[edge-tts vi-VN-NamMinhNeural] bear   81.0s  0.60s  Màu chàm!
+[edge-tts vi-VN-HoaiMyNeural] bunny  83.2s  0.50s  Màu tím!
+[edge-tts vi-VN-HoaiMyNeural] narr   85.6s  5.59s  Cầu vồng có bảy màu: đỏ, cam, vàng, lục, lam, chàm, tím!  <-- DÀI HƠN PHỤ ĐỀ
+[edge-tts vi-VN-HoaiMyNeural] bunny  91.6s  2.52s  Lần sau tớ sẽ nghe lời bạn, mang ô theo!
+[edge-tts vi-VN-NamMinhNeural] bear   96.0s  1.86s  Bạn bè thì luôn giúp đỡ nhau mà!
+[edge-tts vi-VN-HoaiMyNeural] narr  104.6s  4.71s  Bài học hôm nay: hãy lắng nghe lời khuyên của bạn, và luôn giúp đỡ bạn bè nhé!
+[edge-tts vi-VN-HoaiMyNeural] narr  112.4s  1.91s  Hẹn gặp lại các bạn ở tập sau!
+[edge-tts vi-VN-HoaiMyNeural] bunny 115.6s  0.39s  Tạm biệt!
++ ffmpeg -v error -y -i build/tap02/video.mp4 -i build/tap02/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Tho Bong Tinh Nghich - Tap 2 - Cau vong sau mua.mp4
+XONG: out/Tho Bong Tinh Nghich - Tap 2 - Cau vong sau mua.mp4
