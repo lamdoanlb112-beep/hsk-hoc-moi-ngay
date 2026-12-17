@@ -1,0 +1,16 @@
+XONG (hoạt hình): out/EN Bai 09 - Di mua sam hoi gia.mp4  (73.7s, 27 câu đọc)
+XONG (hoạt hình): out/EN Bai 10 - Goi mon o nha hang.mp4  (78.0s, 27 câu đọc)
+XONG (hoạt hình): out/EN Bai 11 - 5 cau khen tu nhien.mp4  (81.3s, 27 câu đọc)
+XONG (hoạt hình): out/EN Bai 12 - 5 cap tu hay nham phan 2.mp4  (92.5s, 27 câu đọc)
+XONG (hoạt hình): out/HSK1 Bai 10 - Hom nay ngay mai hom qua.mp4  (59.3s, 27 câu đọc)
+XONG (hoạt hình): out/HSK1 Bai 11 - Thu trong tuan.mp4  (61.0s, 27 câu đọc)
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+XONG: out/HSK1 Bai 12 day du - Hoi gio va hen gap.mp4  (301.0s, 116 câu đọc)
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+XONG: out/Podcast Tap 04 - Lan dau tu nau an.mp4  (161.4s, 54 câu đọc)
+CÒN LẠI (lượt sau):
