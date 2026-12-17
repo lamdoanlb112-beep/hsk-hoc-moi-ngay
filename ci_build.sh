@@ -25,7 +25,7 @@ echo "Cần dựng:"; for f in $TODO; do echo "  $f"; done
 rm -rf out build; mkdir -p /tmp/pub/video /tmp/pub/video-en; : > out_log.txt
 LEFT=""
 for f in $TODO; do
-  if [ $(( $(date +%s) - START )) -gt 1320 ]; then LEFT="$LEFT $f"; continue; fi
+  if [ $(( $(date +%s) - START )) -gt 5400 ]; then LEFT="$LEFT $f"; continue; fi
   case "$(basename "$f")" in
     en*) python build_anim.py "$f" 2>&1 | tee -a out_log.txt ;;
     hsklong*) python build_hsk_long.py "$f" 2>&1 | tee -a out_log.txt ;;
