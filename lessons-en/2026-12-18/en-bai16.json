@@ -1,0 +1,61 @@
+{
+  "lesson": 16,
+  "file": "EN Bai 16 - 5 cau dong vien ban be",
+  "topic_en": "Cheer up!",
+  "topic_vi": "5 câu động viên bạn bè",
+  "badge": "5 câu · 1 phút",
+  "hook": "Bạn mình đang buồn? Đừng chỉ nói 'Don't be sad' – thử 5 câu này!",
+  "words": [
+    {
+      "en": "You can do it!",
+      "ipa": "/juː kæn duː ɪt/",
+      "vi": "Bạn làm được mà!",
+      "tip": "Câu động viên kinh điển",
+      "ex_en": "Don't give up. You can do it!",
+      "ex_vi": "Đừng bỏ cuộc. Bạn làm được mà!"
+    },
+    {
+      "en": "Hang in there",
+      "ipa": "/hæŋ ɪn ðer/",
+      "vi": "Cố lên, gắng chút nữa",
+      "tip": "Dùng khi ai đó đang vất vả",
+      "ex_en": "Exams are hard. Hang in there!",
+      "ex_vi": "Thi cử vất vả lắm. Cố lên nhé!"
+    },
+    {
+      "en": "I'm here for you",
+      "ipa": "/aɪm hɪr fɔːr juː/",
+      "vi": "Mình luôn ở đây với bạn",
+      "tip": "Câu an ủi rất ấm áp",
+      "ex_en": "Don't worry. I'm here for you.",
+      "ex_vi": "Đừng lo. Mình luôn ở đây với bạn."
+    },
+    {
+      "en": "It's not your fault",
+      "ipa": "/ɪts nɑːt jʊr fɔːlt/",
+      "vi": "Không phải lỗi của bạn",
+      "tip": "Fault = lỗi",
+      "ex_en": "Don't blame yourself. It's not your fault.",
+      "ex_vi": "Đừng tự trách. Không phải lỗi của bạn."
+    },
+    {
+      "en": "Things will get better",
+      "ipa": "/θɪŋz wɪl ɡet ˈbetər/",
+      "vi": "Mọi chuyện sẽ ổn thôi",
+      "tip": "Get better = tốt lên",
+      "ex_en": "Cheer up! Things will get better.",
+      "ex_vi": "Vui lên! Mọi chuyện sẽ ổn thôi."
+    }
+  ],
+  "quiz": {
+    "en": "Hang in there",
+    "question_vi": "nghĩa là gì?",
+    "options": [
+      "Cố lên nhé",
+      "Treo lên đó",
+      "Ở yên đó"
+    ],
+    "say_vi": "Câu hỏi nhanh! Hang in there nghĩa là gì? Comment đáp án nhé!"
+  },
+  "caption": "Đừng chỉ nói Don't be sad! 5 câu động viên bạn bè 💪 #hoctienganh #tienganhgiaotiep #english #shorts"
+}

@@ -1,0 +1,61 @@
+{
+  "lesson": 15,
+  "file": "EN Bai 15 - Noi ve thoi tiet",
+  "topic_en": "Talking about the weather",
+  "topic_vi": "5 câu nói về thời tiết",
+  "badge": "5 câu · 1 phút",
+  "hook": "Người nước ngoài rất hay mở lời bằng chuyện thời tiết – bạn đã biết nói chưa?",
+  "words": [
+    {
+      "en": "It's sunny",
+      "ipa": "/ɪts ˈsʌni/",
+      "vi": "Trời nắng",
+      "tip": "Sun → sunny",
+      "ex_en": "It's sunny today. Let's go out!",
+      "ex_vi": "Hôm nay trời nắng. Đi chơi thôi!"
+    },
+    {
+      "en": "It's pouring",
+      "ipa": "/ɪts ˈpɔːrɪŋ/",
+      "vi": "Trời mưa như trút",
+      "tip": "Pouring = mưa rất to",
+      "ex_en": "Take an umbrella, it's pouring!",
+      "ex_vi": "Mang ô đi, mưa to lắm!"
+    },
+    {
+      "en": "It's freezing",
+      "ipa": "/ɪts ˈfriːzɪŋ/",
+      "vi": "Lạnh cóng",
+      "tip": "Mạnh hơn 'cold' nhiều",
+      "ex_en": "It's freezing outside!",
+      "ex_vi": "Ngoài trời lạnh cóng!"
+    },
+    {
+      "en": "What a lovely day!",
+      "ipa": "/wɑːt ə ˈlʌvli deɪ/",
+      "vi": "Hôm nay đẹp trời quá!",
+      "tip": "Câu mở lời rất tự nhiên",
+      "ex_en": "What a lovely day! – Yes, it is!",
+      "ex_vi": "Hôm nay đẹp trời quá! – Đúng vậy!"
+    },
+    {
+      "en": "Look, a rainbow!",
+      "ipa": "/lʊk ə ˈreɪnboʊ/",
+      "vi": "Nhìn kìa, cầu vồng!",
+      "tip": "Rain + bow = cầu vồng",
+      "ex_en": "The rain stopped. Look, a rainbow!",
+      "ex_vi": "Mưa tạnh rồi. Nhìn kìa, cầu vồng!"
+    }
+  ],
+  "quiz": {
+    "en": "It's pouring",
+    "question_vi": "nghĩa là gì?",
+    "options": [
+      "Trời mưa như trút",
+      "Trời nắng to",
+      "Trời lạnh cóng"
+    ],
+    "say_vi": "Câu hỏi nhanh! It's pouring nghĩa là gì? Comment đáp án nhé!"
+  },
+  "caption": "Nói về thời tiết như người bản xứ – 5 câu siêu dễ 🌦️ #hoctienganh #tienganhgiaotiep #english #shorts"
+}

@@ -1,0 +1,61 @@
+{
+  "lesson": 14,
+  "file": "EN Bai 14 - Goi dien thoai",
+  "topic_en": "On the phone",
+  "topic_vi": "5 câu nghe điện thoại",
+  "badge": "5 câu · 1 phút",
+  "hook": "Điện thoại reo mà phải nói tiếng Anh? Đừng hoảng, học 5 câu này!",
+  "words": [
+    {
+      "en": "Who's calling, please?",
+      "ipa": "/huːz ˈkɔːlɪŋ pliːz/",
+      "vi": "Ai đang gọi vậy ạ?",
+      "tip": "Lịch sự hơn 'Who are you?'",
+      "ex_en": "Hello, who's calling, please?",
+      "ex_vi": "Alo, ai đang gọi vậy ạ?"
+    },
+    {
+      "en": "Hold on a second",
+      "ipa": "/hoʊld ɑːn ə ˈsekənd/",
+      "vi": "Chờ mình một chút",
+      "tip": "Hold on = giữ máy, chờ",
+      "ex_en": "Hold on a second, I'll get him.",
+      "ex_vi": "Chờ một chút, mình gọi anh ấy."
+    },
+    {
+      "en": "Can you speak up?",
+      "ipa": "/kæn juː spiːk ʌp/",
+      "vi": "Bạn nói to hơn được không?",
+      "tip": "Speak up = nói to lên",
+      "ex_en": "Sorry, can you speak up?",
+      "ex_vi": "Xin lỗi, bạn nói to hơn được không?"
+    },
+    {
+      "en": "I'll call you back",
+      "ipa": "/aɪl kɔːl juː bæk/",
+      "vi": "Mình sẽ gọi lại cho bạn",
+      "tip": "Call back = gọi lại",
+      "ex_en": "I'm busy now. I'll call you back.",
+      "ex_vi": "Giờ mình bận. Mình sẽ gọi lại nhé."
+    },
+    {
+      "en": "Wrong number",
+      "ipa": "/rɔːŋ ˈnʌmbər/",
+      "vi": "Nhầm số rồi",
+      "tip": "Dùng khi ai đó gọi nhầm",
+      "ex_en": "Sorry, you have the wrong number.",
+      "ex_vi": "Xin lỗi, bạn gọi nhầm số rồi."
+    }
+  ],
+  "quiz": {
+    "en": "Hold on",
+    "question_vi": "nghĩa là gì?",
+    "options": [
+      "Chờ một chút",
+      "Gác máy",
+      "Gọi lại"
+    ],
+    "say_vi": "Câu hỏi nhanh! Hold on nghĩa là gì? Comment đáp án nhé!"
+  },
+  "caption": "Nghe điện thoại bằng tiếng Anh không run – 5 câu là đủ 📞 #hoctienganh #tienganhgiaotiep #english #shorts"
+}

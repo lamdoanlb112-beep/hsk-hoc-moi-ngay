@@ -1,0 +1,61 @@
+{
+  "lesson": 13,
+  "file": "EN Bai 13 - O san bay",
+  "topic_en": "At the airport",
+  "topic_vi": "5 câu ở sân bay",
+  "badge": "5 câu · 1 phút",
+  "hook": "Lần đầu ra sân bay nước ngoài? Thuộc 5 câu này là yên tâm!",
+  "words": [
+    {
+      "en": "Where is the check-in counter?",
+      "ipa": "/wer ɪz ðə ˈtʃek ɪn ˈkaʊntər/",
+      "vi": "Quầy làm thủ tục ở đâu?",
+      "tip": "Check-in = làm thủ tục lên máy bay",
+      "ex_en": "Excuse me, where is the check-in counter?",
+      "ex_vi": "Xin lỗi, quầy làm thủ tục ở đâu ạ?"
+    },
+    {
+      "en": "Window or aisle?",
+      "ipa": "/ˈwɪndoʊ ɔːr aɪl/",
+      "vi": "Ghế cạnh cửa sổ hay lối đi?",
+      "tip": "Aisle đọc là /aɪl/, chữ s câm",
+      "ex_en": "Window or aisle? – Window, please.",
+      "ex_vi": "Cửa sổ hay lối đi? – Cửa sổ ạ."
+    },
+    {
+      "en": "How many bags?",
+      "ipa": "/haʊ ˈmeni bæɡz/",
+      "vi": "Bạn gửi mấy kiện hành lý?",
+      "tip": "Bags = túi, vali hành lý",
+      "ex_en": "How many bags are you checking in?",
+      "ex_vi": "Bạn gửi mấy kiện hành lý?"
+    },
+    {
+      "en": "Which gate?",
+      "ipa": "/wɪtʃ ɡeɪt/",
+      "vi": "Cửa ra máy bay số mấy?",
+      "tip": "Gate = cửa lên máy bay",
+      "ex_en": "Which gate is flight VN123?",
+      "ex_vi": "Chuyến VN123 ở cửa số mấy?"
+    },
+    {
+      "en": "My flight is delayed",
+      "ipa": "/maɪ flaɪt ɪz dɪˈleɪd/",
+      "vi": "Chuyến bay của mình bị hoãn",
+      "tip": "Delayed = bị trễ, hoãn",
+      "ex_en": "Oh no, my flight is delayed!",
+      "ex_vi": "Ôi không, chuyến bay của mình bị hoãn!"
+    }
+  ],
+  "quiz": {
+    "en": "Window or aisle?",
+    "question_vi": "nghĩa là gì?",
+    "options": [
+      "Cửa sổ hay lối đi?",
+      "Cửa sổ hay cửa ra?",
+      "Đi hay ở?"
+    ],
+    "say_vi": "Câu hỏi nhanh! Window or aisle nghĩa là gì? Comment đáp án nhé!"
+  },
+  "caption": "Ra sân bay nước ngoài không lo bị bí – 5 câu cứu cánh ✈️ #hoctienganh #tienganhgiaotiep #english #shorts"
+}
