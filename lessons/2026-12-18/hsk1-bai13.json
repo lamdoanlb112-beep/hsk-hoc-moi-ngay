@@ -1,0 +1,67 @@
+{
+ "level": 1,
+ "lesson": 13,
+ "file": "HSK1 Bai 13 - Nghe noi doc viet",
+ "topic_zh": "听说读写",
+ "topic_vi": "Nghe, nói, đọc, viết, xem",
+ "badge": "5 từ · 1 phút",
+ "hook": "4 kỹ năng học tiếng Trung gói gọn trong 4 chữ – tặng thêm 1 chữ bonus!",
+ "words": [
+  {
+   "hanzi": "看",
+   "pinyin": "kàn",
+   "vi": "Xem, nhìn",
+   "tip": "Bàn tay 手 đặt trên mắt 目 – che nắng nhìn xa",
+   "ex_hanzi": "我看电视。",
+   "ex_pinyin": "Wǒ kàn diànshì.",
+   "ex_vi": "Mình xem tivi."
+  },
+  {
+   "hanzi": "听",
+   "pinyin": "tīng",
+   "vi": "Nghe",
+   "tip": "Có bộ 口 (miệng) – nghe người khác nói",
+   "ex_hanzi": "听我说！",
+   "ex_pinyin": "Tīng wǒ shuō!",
+   "ex_vi": "Nghe mình nói này!"
+  },
+  {
+   "hanzi": "说",
+   "pinyin": "shuō",
+   "vi": "Nói",
+   "tip": "Bộ 讠(lời nói) – chữ nào có bộ này đều liên quan đến nói",
+   "ex_hanzi": "你会说汉语吗？",
+   "ex_pinyin": "Nǐ huì shuō Hànyǔ ma?",
+   "ex_vi": "Bạn biết nói tiếng Trung không?"
+  },
+  {
+   "hanzi": "读",
+   "pinyin": "dú",
+   "vi": "Đọc",
+   "tip": "Hán Việt: độc – như 'độc giả'",
+   "ex_hanzi": "请读一下。",
+   "ex_pinyin": "Qǐng dú yíxià.",
+   "ex_vi": "Mời bạn đọc một chút."
+  },
+  {
+   "hanzi": "写",
+   "pinyin": "xiě",
+   "vi": "Viết",
+   "tip": "Hán Việt: tả – như 'miêu tả'",
+   "ex_hanzi": "我写汉字。",
+   "ex_pinyin": "Wǒ xiě Hànzì.",
+   "ex_vi": "Mình viết chữ Hán."
+  }
+ ],
+ "quiz": {
+  "hanzi": "听",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Nói",
+   "Nghe",
+   "Viết"
+  ],
+  "say_vi": "Câu hỏi nhanh! Kỹ năng nào khó nhất với bạn: nghe, nói, đọc hay viết? Comment nhé!"
+ },
+ "caption": "Nghe – nói – đọc – viết tiếng Trung ✍️ HSK1 Bài 13 #hoctiengtrung #tiengtrung #hsk1"
+}

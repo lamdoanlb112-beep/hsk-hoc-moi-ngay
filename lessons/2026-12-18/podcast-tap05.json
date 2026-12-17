@@ -1,0 +1,163 @@
+{
+ "type": "podcast",
+ "episode": 5,
+ "level": "HSK 2–3",
+ "file": "Podcast Tap 05 - Di kham rang",
+ "title_zh": "我牙疼死了！",
+ "title_pinyin": "Wǒ yá téng sǐ le!",
+ "title_vi": "Mình đau răng muốn xỉu!",
+ "intro_vi": "Chào mừng bạn quay lại Podcast tiếng Trung mỗi ngày! Tập năm: đi khám răng. A Minh ăn quá nhiều đồ ngọt và giờ đau răng không chịu nổi, nhưng lại sợ nha sĩ. Tiểu Mỹ sẽ làm gì? Nghe đến cuối nhé!",
+ "lines": [
+  {
+   "who": "B",
+   "zh": "哎哟……哎哟……",
+   "pinyin": "Āiyō… āiyō…",
+   "vi": "Ui da… ui da…"
+  },
+  {
+   "who": "A",
+   "zh": "阿明，你怎么了？",
+   "pinyin": "Āmíng, nǐ zěnme le?",
+   "vi": "A Minh, cậu sao thế?"
+  },
+  {
+   "who": "B",
+   "zh": "我牙疼，疼了两天了。",
+   "pinyin": "Wǒ yá téng, téng le liǎng tiān le.",
+   "vi": "Mình đau răng, đau hai ngày rồi."
+  },
+  {
+   "who": "A",
+   "zh": "你是不是又吃了很多糖？",
+   "pinyin": "Nǐ shì bu shì yòu chī le hěn duō táng?",
+   "vi": "Có phải cậu lại ăn nhiều kẹo không?"
+  },
+  {
+   "who": "B",
+   "zh": "就……一点点。一天三块巧克力。",
+   "pinyin": "Jiù… yìdiǎndiǎn. Yì tiān sān kuài qiǎokèlì.",
+   "vi": "Chỉ… một chút xíu thôi. Mỗi ngày ba thanh sô-cô-la."
+  },
+  {
+   "who": "A",
+   "zh": "三块？！快去看牙医吧。",
+   "pinyin": "Sān kuài?! Kuài qù kàn yáyī ba.",
+   "vi": "Ba thanh á?! Mau đi khám nha sĩ đi."
+  },
+  {
+   "who": "B",
+   "zh": "我不去，我怕牙医。",
+   "pinyin": "Wǒ bú qù, wǒ pà yáyī.",
+   "vi": "Mình không đi đâu, mình sợ nha sĩ."
+  },
+  {
+   "who": "A",
+   "zh": "你都二十五岁了，还怕牙医？",
+   "pinyin": "Nǐ dōu èrshíwǔ suì le, hái pà yáyī?",
+   "vi": "Cậu hai mươi lăm tuổi rồi mà còn sợ nha sĩ?"
+  },
+  {
+   "who": "B",
+   "zh": "那个声音太可怕了！",
+   "pinyin": "Nàge shēngyīn tài kěpà le!",
+   "vi": "Cái tiếng máy khoan đó đáng sợ lắm!"
+  },
+  {
+   "who": "A",
+   "zh": "我陪你去，好不好？",
+   "pinyin": "Wǒ péi nǐ qù, hǎo bu hǎo?",
+   "vi": "Mình đi cùng cậu, được không?"
+  },
+  {
+   "who": "B",
+   "zh": "好吧……你要一直在我旁边。",
+   "pinyin": "Hǎo ba… nǐ yào yìzhí zài wǒ pángbiān.",
+   "vi": "Thôi được… cậu phải ở bên cạnh mình suốt đấy."
+  },
+  {
+   "who": "A",
+   "zh": "医生说什么？",
+   "pinyin": "Yīshēng shuō shénme?",
+   "vi": "Bác sĩ nói gì?"
+  },
+  {
+   "who": "B",
+   "zh": "有一颗蛀牙，要补一下。",
+   "pinyin": "Yǒu yì kē zhùyá, yào bǔ yíxià.",
+   "vi": "Có một cái răng sâu, phải trám lại."
+  },
+  {
+   "who": "A",
+   "zh": "疼不疼？",
+   "pinyin": "Téng bu téng?",
+   "vi": "Có đau không?"
+  },
+  {
+   "who": "B",
+   "zh": "一点儿也不疼！十分钟就好了。",
+   "pinyin": "Yìdiǎnr yě bù téng! Shí fēnzhōng jiù hǎo le.",
+   "vi": "Không đau chút nào! Mười phút là xong."
+  },
+  {
+   "who": "A",
+   "zh": "你看，我说没事吧！",
+   "pinyin": "Nǐ kàn, wǒ shuō méi shì ba!",
+   "vi": "Thấy chưa, mình đã bảo không sao mà!"
+  },
+  {
+   "who": "B",
+   "zh": "医生还说，以后少吃糖。",
+   "pinyin": "Yīshēng hái shuō, yǐhòu shǎo chī táng.",
+   "vi": "Bác sĩ còn bảo sau này phải ăn ít đồ ngọt."
+  },
+  {
+   "who": "A",
+   "zh": "对！我帮你看着你的巧克力。",
+   "pinyin": "Duì! Wǒ bāng nǐ kānzhe nǐ de qiǎokèlì.",
+   "vi": "Đúng! Mình sẽ giữ hộ sô-cô-la của cậu."
+  },
+  {
+   "who": "B",
+   "zh": "等等……你是想吃我的巧克力吧？",
+   "pinyin": "Děngděng… nǐ shì xiǎng chī wǒ de qiǎokèlì ba?",
+   "vi": "Khoan đã… cậu muốn ăn sô-cô-la của mình đúng không?"
+  },
+  {
+   "who": "A",
+   "zh": "被你发现了！哈哈。",
+   "pinyin": "Bèi nǐ fāxiàn le! Hāha.",
+   "vi": "Bị cậu phát hiện rồi! Haha."
+  }
+ ],
+ "vocab": [
+  {
+   "hanzi": "牙疼",
+   "pinyin": "yá téng",
+   "vi": "Đau răng"
+  },
+  {
+   "hanzi": "牙医",
+   "pinyin": "yáyī",
+   "vi": "Nha sĩ"
+  },
+  {
+   "hanzi": "怕",
+   "pinyin": "pà",
+   "vi": "Sợ"
+  },
+  {
+   "hanzi": "陪",
+   "pinyin": "péi",
+   "vi": "Đi cùng, ở bên"
+  },
+  {
+   "hanzi": "蛀牙",
+   "pinyin": "zhùyá",
+   "vi": "Răng sâu"
+  }
+ ],
+ "question_zh": "你怕看牙医吗？",
+ "outro_question_vi": "Bạn có sợ đi nha sĩ không?",
+ "outro_vi": "Tập năm đến đây là hết rồi! Bạn có sợ đi nha sĩ không? Comment bằng tiếng Trung nhé. Đăng ký kênh để nghe tập tiếp theo!",
+ "caption": "Sợ nha sĩ nhưng mê sô-cô-la 🦷 Podcast Trung – Việt Tập 5 #hoctiengtrung #tiengtrung #podcast"
+}

@@ -1,0 +1,251 @@
+{
+ "level": 1,
+ "lesson": 15,
+ "file": "HSK1 Bai 15 day du - Truong hoc va lop hoc",
+ "topic_zh": "我是学生",
+ "topic_vi": "Trường học và lớp học",
+ "badge": "11 từ mới · hội thoại · quiz",
+ "hook": "Ngày đầu đi học ở Trung Quốc: gặp thầy cô, làm quen bạn mới thế nào cho khỏi lúng túng? Học ngay 11 từ cực hay dùng!",
+ "words": [
+  {
+   "hanzi": "学生",
+   "pinyin": "xuésheng",
+   "vi": "Học sinh, sinh viên",
+   "hanviet": "học sinh",
+   "tip": "Hán Việt y hệt 'học sinh'",
+   "ex_hanzi": "我是学生。",
+   "ex_pinyin": "Wǒ shì xuésheng.",
+   "ex_vi": "Mình là học sinh."
+  },
+  {
+   "hanzi": "老师",
+   "pinyin": "lǎoshī",
+   "vi": "Thầy, cô giáo",
+   "hanviet": "lão sư",
+   "tip": "老 ở đây không có nghĩa là già – đây là cách gọi kính trọng",
+   "ex_hanzi": "老师好！",
+   "ex_pinyin": "Lǎoshī hǎo!",
+   "ex_vi": "Chào thầy cô ạ!"
+  },
+  {
+   "hanzi": "学校",
+   "pinyin": "xuéxiào",
+   "vi": "Trường học",
+   "hanviet": "học hiệu",
+   "tip": "Hiệu trưởng = 校长 – cùng chữ 校",
+   "ex_hanzi": "我的学校很大。",
+   "ex_pinyin": "Wǒ de xuéxiào hěn dà.",
+   "ex_vi": "Trường mình rất to."
+  },
+  {
+   "hanzi": "学习",
+   "pinyin": "xuéxí",
+   "vi": "Học tập",
+   "hanviet": "học tập",
+   "tip": "Hán Việt y hệt 'học tập'",
+   "ex_hanzi": "我学习汉语。",
+   "ex_pinyin": "Wǒ xuéxí Hànyǔ.",
+   "ex_vi": "Mình học tiếng Trung."
+  },
+  {
+   "hanzi": "汉语",
+   "pinyin": "Hànyǔ",
+   "vi": "Tiếng Trung",
+   "hanviet": "Hán ngữ",
+   "tip": "汉 = Hán, 语 = ngữ → Hán ngữ. Cũng có thể nói 中文",
+   "ex_hanzi": "汉语很有意思。",
+   "ex_pinyin": "Hànyǔ hěn yǒu yìsi.",
+   "ex_vi": "Tiếng Trung thú vị lắm."
+  },
+  {
+   "hanzi": "同学",
+   "pinyin": "tóngxué",
+   "vi": "Bạn học",
+   "hanviet": "đồng học",
+   "tip": "同 = cùng, 学 = học → người học cùng",
+   "ex_hanzi": "他是我同学。",
+   "ex_pinyin": "Tā shì wǒ tóngxué.",
+   "ex_vi": "Cậu ấy là bạn học của mình."
+  },
+  {
+   "hanzi": "上课",
+   "pinyin": "shàngkè",
+   "vi": "Vào học, lên lớp",
+   "hanviet": "thượng khóa",
+   "tip": "上 = bắt đầu, 课 = tiết học",
+   "ex_hanzi": "八点上课。",
+   "ex_pinyin": "Bā diǎn shàngkè.",
+   "ex_vi": "8 giờ vào học."
+  },
+  {
+   "hanzi": "下课",
+   "pinyin": "xiàkè",
+   "vi": "Tan học",
+   "hanviet": "hạ khóa",
+   "tip": "Ngược với 上课 – câu hạnh phúc nhất của học sinh!",
+   "ex_hanzi": "下课了！",
+   "ex_pinyin": "Xiàkè le!",
+   "ex_vi": "Tan học rồi!"
+  },
+  {
+   "hanzi": "书",
+   "pinyin": "shū",
+   "vi": "Sách",
+   "hanviet": "thư",
+   "tip": "看书 = đọc sách. 书包 = cặp sách",
+   "ex_hanzi": "这是我的书。",
+   "ex_pinyin": "Zhè shì wǒ de shū.",
+   "ex_vi": "Đây là sách của mình."
+  },
+  {
+   "hanzi": "问",
+   "pinyin": "wèn",
+   "vi": "Hỏi",
+   "hanviet": "vấn",
+   "tip": "Cái miệng 口 trong cánh cửa 门 → đứng ở cửa hỏi han",
+   "ex_hanzi": "我可以问你吗？",
+   "ex_pinyin": "Wǒ kěyǐ wèn nǐ ma?",
+   "ex_vi": "Mình hỏi bạn được không?"
+  },
+  {
+   "hanzi": "字",
+   "pinyin": "zì",
+   "vi": "Chữ",
+   "hanviet": "tự",
+   "tip": "汉字 = chữ Hán. Hán Việt 'tự' như 'văn tự'",
+   "ex_hanzi": "这个字怎么读？",
+   "ex_pinyin": "Zhège zì zěnme dú?",
+   "ex_vi": "Chữ này đọc thế nào?"
+  }
+ ],
+ "dialogue_title_zh": "你是新同学吗？",
+ "dialogue_title_vi": "Bạn là bạn học mới à? – Ngày đầu đến lớp",
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "你好！你是新同学吗？",
+   "pinyin": "Nǐ hǎo! Nǐ shì xīn tóngxué ma?",
+   "vi": "Chào bạn! Bạn là bạn học mới à?"
+  },
+  {
+   "who": "B",
+   "zh": "对，我叫阿明，是越南学生。",
+   "pinyin": "Duì, wǒ jiào Āmíng, shì Yuènán xuésheng.",
+   "vi": "Đúng rồi, mình tên A Minh, là học sinh Việt Nam."
+  },
+  {
+   "who": "A",
+   "zh": "欢迎你！我叫小美。",
+   "pinyin": "Huānyíng nǐ! Wǒ jiào Xiǎoměi.",
+   "vi": "Chào mừng bạn! Mình tên Tiểu Mỹ."
+  },
+  {
+   "who": "B",
+   "zh": "小美，我们几点上课？",
+   "pinyin": "Xiǎoměi, wǒmen jǐ diǎn shàngkè?",
+   "vi": "Tiểu Mỹ, mấy giờ chúng mình vào học?"
+  },
+  {
+   "who": "A",
+   "zh": "八点上课，十一点半下课。",
+   "pinyin": "Bā diǎn shàngkè, shíyī diǎn bàn xiàkè.",
+   "vi": "8 giờ vào học, 11 rưỡi tan học."
+  },
+  {
+   "who": "B",
+   "zh": "我们的汉语老师是谁？",
+   "pinyin": "Wǒmen de Hànyǔ lǎoshī shì shéi?",
+   "vi": "Giáo viên tiếng Trung của chúng mình là ai?"
+  },
+  {
+   "who": "A",
+   "zh": "王老师。她很好，也很高！",
+   "pinyin": "Wáng lǎoshī. Tā hěn hǎo, yě hěn gāo!",
+   "vi": "Cô Vương. Cô ấy rất tốt, lại còn rất cao!"
+  },
+  {
+   "who": "B",
+   "zh": "我可以问你一个问题吗？",
+   "pinyin": "Wǒ kěyǐ wèn nǐ yí ge wèntí ma?",
+   "vi": "Mình hỏi bạn một câu được không?"
+  },
+  {
+   "who": "A",
+   "zh": "当然，你问吧。",
+   "pinyin": "Dāngrán, nǐ wèn ba.",
+   "vi": "Tất nhiên, bạn hỏi đi."
+  },
+  {
+   "who": "B",
+   "zh": "这个字怎么读？",
+   "pinyin": "Zhège zì zěnme dú?",
+   "vi": "Chữ này đọc thế nào?"
+  },
+  {
+   "who": "A",
+   "zh": "这个字读书，就是书本的书。",
+   "pinyin": "Zhège zì dú shū, jiù shì shūběn de shū.",
+   "vi": "Chữ này đọc là 'shū', nghĩa là sách."
+  },
+  {
+   "who": "B",
+   "zh": "谢谢！在学校学习汉语真有意思！",
+   "pinyin": "Xièxie! Zài xuéxiào xuéxí Hànyǔ zhēn yǒu yìsi!",
+   "vi": "Cảm ơn! Học tiếng Trung ở trường thú vị thật!"
+  }
+ ],
+ "quiz": [
+  {
+   "hanzi": "老师",
+   "question_vi": "là ai?",
+   "options": [
+    "Học sinh",
+    "Thầy cô giáo",
+    "Bạn học"
+   ],
+   "answer": 1
+  },
+  {
+   "hanzi": "下课",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Tan học",
+    "Vào học",
+    "Đi học"
+   ],
+   "answer": 0
+  },
+  {
+   "hanzi": "同学",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Đồng nghiệp",
+    "Bạn học",
+    "Hàng xóm"
+   ],
+   "answer": 1
+  },
+  {
+   "hanzi": "这个字怎么读？",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Chữ này viết thế nào?",
+    "Chữ này nghĩa là gì?",
+    "Chữ này đọc thế nào?"
+   ],
+   "answer": 2
+  },
+  {
+   "hanzi": "学习",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Học tập",
+    "Trường học",
+    "Sách vở"
+   ],
+   "answer": 0
+  }
+ ],
+ "outro_question_vi": "Bạn học tiếng Trung được bao lâu rồi? Comment bằng tiếng Trung nhé!",
+ "caption": "Ngày đầu đi học ở Trung Quốc 🏫 HSK1 Bài 15 đầy đủ #hoctiengtrung #tiengtrung #hsk1"
+}

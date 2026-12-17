@@ -1,0 +1,67 @@
+{
+ "level": 1,
+ "lesson": 14,
+ "file": "HSK1 Bai 14 - To nho cao dai moi",
+ "topic_zh": "大和小",
+ "topic_vi": "To, nhỏ, cao, dài, mới",
+ "badge": "5 từ · 1 phút",
+ "hook": "Chữ 大 trông như một người dang tay – nhìn hình đoán nghĩa siêu dễ!",
+ "words": [
+  {
+   "hanzi": "大",
+   "pinyin": "dà",
+   "vi": "To, lớn",
+   "tip": "Hình người 人 dang rộng hai tay → to",
+   "ex_hanzi": "这个很大。",
+   "ex_pinyin": "Zhège hěn dà.",
+   "ex_vi": "Cái này to quá."
+  },
+  {
+   "hanzi": "小",
+   "pinyin": "xiǎo",
+   "vi": "Nhỏ, bé",
+   "tip": "Hán Việt: tiểu – như 'tiểu học'",
+   "ex_hanzi": "我的家很小。",
+   "ex_pinyin": "Wǒ de jiā hěn xiǎo.",
+   "ex_vi": "Nhà mình nhỏ lắm."
+  },
+  {
+   "hanzi": "高",
+   "pinyin": "gāo",
+   "vi": "Cao",
+   "tip": "Trông như một tòa tháp nhiều tầng → cao",
+   "ex_hanzi": "你哥哥很高！",
+   "ex_pinyin": "Nǐ gēge hěn gāo!",
+   "ex_vi": "Anh trai bạn cao thật!"
+  },
+  {
+   "hanzi": "长",
+   "pinyin": "cháng",
+   "vi": "Dài",
+   "tip": "Đọc cháng = dài; đọc zhǎng = lớn lên. Cùng chữ khác nghĩa!",
+   "ex_hanzi": "这条路很长。",
+   "ex_pinyin": "Zhè tiáo lù hěn cháng.",
+   "ex_vi": "Con đường này dài lắm."
+  },
+  {
+   "hanzi": "新",
+   "pinyin": "xīn",
+   "vi": "Mới",
+   "tip": "Hán Việt: tân – như 'tân binh', 'tân niên'",
+   "ex_hanzi": "新年快乐！",
+   "ex_pinyin": "Xīnnián kuàilè!",
+   "ex_vi": "Chúc mừng năm mới!"
+  }
+ ],
+ "quiz": {
+  "hanzi": "大",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Nhỏ",
+   "To",
+   "Cao"
+  ],
+  "say_vi": "Câu hỏi nhanh! Chữ hình người dang tay là chữ gì? Comment đáp án nhé!"
+ },
+ "caption": "Nhìn hình đoán chữ: to, nhỏ, cao, dài 📏 HSK1 Bài 14 #hoctiengtrung #tiengtrung #hsk1"
+}
