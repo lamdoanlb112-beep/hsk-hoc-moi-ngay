@@ -17,3 +17,5 @@ và lưu vào nhánh **`videos`** (thư mục `video/<ngày>/`, kèm caption đ�
 ## Kênh Thỏ Bông Tinh Nghịch
 - Phim hoạt hình thiếu nhi, nội dung thay đổi linh hoạt (không cố định một dạng).
 - Luôn đặt **"Nội dung dành cho trẻ em"** khi đăng.
+- Đăng **3 video mỗi ngày** (khung giờ VN: khoảng 8:00, 12:00, 18:00).
+- Lời thoại cách nhau đủ rộng để giọng đọc không chồng lên nhau (ước lượng ~0,28 giây/âm tiết).
