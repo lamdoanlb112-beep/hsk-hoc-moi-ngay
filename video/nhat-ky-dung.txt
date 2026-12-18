@@ -1,4 +1,4 @@
-+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python render.py episodes/tap02.html video build/tap02/video.mp4
++ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python render.py episodes/tap03.html video build/tap03/video.mp4
 frame 0 / 3600
 frame 300 / 3600
 frame 600 / 3600
@@ -13,36 +13,39 @@ frame 3000 / 3600
 frame 3300 / 3600
 rc 0
 errors: []
-+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python episodes/tap02_audio.py
++ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python episodes/tap03_audio.py
 ok
-[edge-tts vi-VN-HoaiMyNeural] narr    1.0s  3.79s  Thỏ Bông tinh nghịch. Tập hai: Cầu vồng sau mưa.
-[edge-tts vi-VN-HoaiMyNeural] narr    6.8s  3.76s  Hôm nay trời nắng đẹp. Thỏ Bông ra đồng cỏ chơi.
-[edge-tts vi-VN-HoaiMyNeural] bunny  12.0s  2.48s  La la la! Trời đẹp quá đi!
-[edge-tts vi-VN-NamMinhNeural] bear   19.6s  4.09s  Thỏ Bông ơi, trời sắp mưa đấy. Cậu mang ô chưa?  <-- DÀI HƠN PHỤ ĐỀ
-[edge-tts vi-VN-HoaiMyNeural] bunny  24.2s  3.03s  Hi hi! Trời nắng thế này, mưa sao được!
-[edge-tts vi-VN-HoaiMyNeural] narr   29.0s  1.94s  Bỗng nhiên, mây đen kéo đến...
-[edge-tts vi-VN-HoaiMyNeural] bunny  35.6s  3.05s  Ối! Mưa rồi! Ướt hết rồi!  <-- DÀI HƠN PHỤ ĐỀ
-[edge-tts vi-VN-NamMinhNeural] bear   39.0s  2.62s  Thỏ Bông ơi, vào đây che chung ô với tớ!
-[edge-tts vi-VN-HoaiMyNeural] bunny  45.0s  1.11s  Cảm ơn Gấu Mập nhé!
 edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-HoaiMyNeural] narr   47.8s  3.02s  Hai bạn đứng chung dưới chiếc ô, nghe mưa rơi tí tách.
-[edge-tts vi-VN-NamMinhNeural] bear   52.2s  2.26s  Có bạn ở bên, trời mưa cũng vui!
-[edge-tts vi-VN-HoaiMyNeural] narr   57.2s  4.11s  Một lúc sau, mưa tạnh. Ông mặt trời lại hiện ra.  <-- DÀI HƠN PHỤ ĐỀ
-[edge-tts vi-VN-HoaiMyNeural] bunny  62.6s  1.87s  Oa! Cầu vồng kìa!
+[edge-tts vi-VN-HoaiMyNeural] narr    1.0s  3.88s  Thỏ Bông tinh nghịch. Tập ba: Chiếc diều mắc trên cây.
+[edge-tts vi-VN-HoaiMyNeural] narr    6.8s  4.62s  Hôm nay gió thổi mát rượi. Gấu Mập mang đến một chiếc diều thật đẹp.  <-- DÀI HƠN PHỤ ĐỀ
 edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-HoaiMyNeural] narr   65.4s  2.74s  Các bạn nhỏ ơi, cùng đếm màu cầu vồng nhé!
-[edge-tts vi-VN-HoaiMyNeural] bunny  70.0s  0.52s  Màu đỏ!
-[edge-tts vi-VN-NamMinhNeural] bear   72.2s  0.54s  Màu cam!
-[edge-tts vi-VN-HoaiMyNeural] bunny  74.4s  0.56s  Màu vàng!
-[edge-tts vi-VN-NamMinhNeural] bear   76.6s  0.46s  Màu lục!
-[edge-tts vi-VN-HoaiMyNeural] bunny  78.8s  0.50s  Màu lam!
-[edge-tts vi-VN-NamMinhNeural] bear   81.0s  0.60s  Màu chàm!
-[edge-tts vi-VN-HoaiMyNeural] bunny  83.2s  0.50s  Màu tím!
-[edge-tts vi-VN-HoaiMyNeural] narr   85.6s  5.59s  Cầu vồng có bảy màu: đỏ, cam, vàng, lục, lam, chàm, tím!  <-- DÀI HƠN PHỤ ĐỀ
-[edge-tts vi-VN-HoaiMyNeural] bunny  91.6s  2.52s  Lần sau tớ sẽ nghe lời bạn, mang ô theo!
-[edge-tts vi-VN-NamMinhNeural] bear   96.0s  1.86s  Bạn bè thì luôn giúp đỡ nhau mà!
-[edge-tts vi-VN-HoaiMyNeural] narr  104.6s  4.71s  Bài học hôm nay: hãy lắng nghe lời khuyên của bạn, và luôn giúp đỡ bạn bè nhé!
-[edge-tts vi-VN-HoaiMyNeural] narr  112.4s  1.91s  Hẹn gặp lại các bạn ở tập sau!
-[edge-tts vi-VN-HoaiMyNeural] bunny 115.6s  0.39s  Tạm biệt!
-+ ffmpeg -v error -y -i build/tap02/video.mp4 -i build/tap02/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Tho Bong Tinh Nghich - Tap 2 - Cau vong sau mua.mp4
-XONG: out/Tho Bong Tinh Nghich - Tap 2 - Cau vong sau mua.mp4
+[edge-tts vi-VN-HoaiMyNeural] bunny  12.0s  3.59s  Oa! Diều đẹp quá! Diều hình gì thế?  <-- DÀI HƠN PHỤ ĐỀ
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+[edge-tts vi-VN-NamMinhNeural] bear   15.2s  3.65s  Diều của tớ hình tam giác đấy! Có ba cạnh nè.
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+[edge-tts vi-VN-HoaiMyNeural] narr   19.6s  3.30s  Các bạn nhỏ ơi, quanh chúng ta còn nhiều hình khác nữa đấy.
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+[edge-tts vi-VN-HoaiMyNeural] bunny  24.6s  1.29s  Ông mặt trời hình tròn nè!
+[edge-tts vi-VN-NamMinhNeural] bear   28.2s  1.93s  Còn cửa sổ ngôi nhà kia hình vuông!
+[edge-tts vi-VN-HoaiMyNeural] narr   32.2s  4.04s  Hình tròn, hình vuông, hình tam giác. Giỏi lắm!  <-- DÀI HƠN PHỤ ĐỀ
+[edge-tts vi-VN-HoaiMyNeural] narr   36.0s  1.73s  Nào, cùng thả diều thôi!
+[edge-tts vi-VN-HoaiMyNeural] bunny  42.0s  0.94s  Bay cao lên nào!
+[edge-tts vi-VN-HoaiMyNeural] bunny  49.6s  2.23s  Ối! Diều mắc trên cây rồi!
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+[edge-tts vi-VN-NamMinhNeural] bear   52.6s  2.06s  Cây cao quá, tớ với không tới...
+[edge-tts vi-VN-HoaiMyNeural] narr   56.2s  4.02s  Hai bạn nhìn quanh. Có cách nào lấy diều xuống không nhỉ?
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+[edge-tts vi-VN-HoaiMyNeural] bunny  61.0s  2.91s  Tớ có ý này! Cậu cõng tớ lên nhé!
+[edge-tts vi-VN-NamMinhNeural] bear   66.0s  2.23s  Một, hai, ba... lên!  <-- DÀI HƠN PHỤ ĐỀ
+[edge-tts vi-VN-HoaiMyNeural] bunny  71.0s  0.70s  Lấy được rồi!
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+[edge-tts vi-VN-HoaiMyNeural] narr   74.2s  2.38s  Hai bạn cùng nhau đã lấy lại được chiếc diều.
+[edge-tts vi-VN-NamMinhNeural] bear   79.2s  3.66s  Cảm ơn Thỏ Bông! Chúng mình là một đội tuyệt vời!  <-- DÀI HƠN PHỤ ĐỀ
+[edge-tts vi-VN-HoaiMyNeural] bunny  85.0s  0.99s  Cùng thả diều nào!
+[edge-tts vi-VN-HoaiMyNeural] narr   96.4s  5.83s  Bài học hôm nay: khi gặp khó khăn, hãy cùng nhau nghĩ cách. Đoàn kết là sức mạnh!
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+[edge-tts vi-VN-HoaiMyNeural] narr  104.4s  3.68s  Các bạn nhớ nhé: hình tròn, hình vuông, hình tam giác!
+[edge-tts vi-VN-HoaiMyNeural] narr  109.4s  1.91s  Hẹn gặp lại các bạn ở tập sau!
+[edge-tts vi-VN-HoaiMyNeural] bunny 112.8s  0.39s  Tạm biệt!
++ ffmpeg -v error -y -i build/tap03/video.mp4 -i build/tap03/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Tho Bong Tinh Nghich - Tap 3 - Chiec dieu mac tren cay.mp4
+XONG: out/Tho Bong Tinh Nghich - Tap 3 - Chiec dieu mac tren cay.mp4
