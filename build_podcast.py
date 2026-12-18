@@ -1,4 +1,4 @@
-# Dựng podcast tiếng Trung – Việt khổ ngang 1920x1080: mỗi câu tiếng Trung đọc xong có giọng dịch tiếng Việt.
+# Dựng podcast tiếng Trung – Việt khổ ngang 1920x1080: chỉ có giọng đọc tiếng Trung, lời dịch tiếng Việt hiện trên màn hình (không đọc).
 # Dùng: python build_podcast.py lessons/<ngày>/podcast-tapNN.json  -> out/<file>.mp4
 import json, os, sys, subprocess, wave, asyncio, time, math
 import numpy as np
@@ -143,16 +143,20 @@ def build(path):
     sil = B.silence
     base = background(P)
     scenes = []
-    scenes.append((scene_title(P, base, f"Tập {P['episode']}"), np.concatenate([sil(.4), say(P['intro_vi'], NARR_VI)]), 4.0))
+    # Chỉ dùng giọng tiếng Trung (theo yêu cầu: bỏ giọng đọc dịch tiếng Việt). Lời dịch tiếng Việt vẫn hiện trên màn hình.
+    title_a = say(P['title_zh'], HOSTS['A']['zh'], '-10%') if P.get('title_zh') else sil(.1)
+    scenes.append((scene_title(P, base, f"Tập {P['episode']}"), np.concatenate([sil(.6), title_a]), 4.5))
     for i, ln in enumerate(P['lines']):
         h = HOSTS[ln['who']]
-        a = np.concatenate([sil(.25), say(ln['zh'], h['zh'], h['zh_rate']), sil(.55), say(ln['vi'], h['vi'])])
-        scenes.append((scene_line(P, base, i, ln), a, 2.5))
+        z = say(ln['zh'], h['zh'], h['zh_rate'])
+        # thời gian để người xem đọc lời dịch: tối thiểu 3,2 giây, thêm theo độ dài câu tiếng Việt
+        read = max(3.2, len(ln.get('vi', '')) * 0.055)
+        scenes.append((scene_line(P, base, i, ln), np.concatenate([sil(.3), z, sil(.9)]), read))
     for k, v in enumerate(P['vocab']):
         z = say(v['hanzi'], HOSTS['A']['zh'], '-20%')
-        a = np.concatenate([sil(.3), z, sil(.5), z, sil(.4), say(v['vi'], NARR_VI)])
-        scenes.append((scene_vocab(P, base, k), a, 2.5))
-    scenes.append((scene_outro(P, base), np.concatenate([sil(.3), say(P['outro_vi'], NARR_VI)]), 4.0))
+        scenes.append((scene_vocab(P, base, k), np.concatenate([sil(.3), z, sil(.8), z, sil(.6)]), 3.0))
+    q = say(P['question_zh'], HOSTS['B']['zh'], HOSTS['B']['zh_rate']) if P.get('question_zh') else sil(.1)
+    scenes.append((scene_outro(P, base), np.concatenate([sil(.4), q]), 5.0))
 
     durs = [max(m, len(a) / SR + 0.45) for _, a, m in scenes]
     total = sum(durs)
