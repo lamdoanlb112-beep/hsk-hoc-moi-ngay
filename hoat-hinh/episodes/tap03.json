@@ -1,0 +1,30 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 3 - Chiec dieu mac tren cay",
+ "html": "tap03.html",
+ "audio": "tap03_audio.py",
+ "lines": [
+  {"who": "narr", "start": 1.0, "end": 5.6, "text": "Thỏ Bông tinh nghịch. Tập ba: Chiếc diều mắc trên cây."},
+  {"who": "narr", "start": 6.8, "end": 11.4, "text": "Hôm nay gió thổi mát rượi. Gấu Mập mang đến một chiếc diều thật đẹp."},
+  {"who": "bunny", "start": 12.0, "end": 14.6, "text": "Oa! Diều đẹp quá! Diều hình gì thế?"},
+  {"who": "bear", "start": 15.2, "end": 19.0, "text": "Diều của tớ hình tam giác đấy! Có ba cạnh nè."},
+  {"who": "narr", "start": 19.6, "end": 24.0, "text": "Các bạn nhỏ ơi, quanh chúng ta còn nhiều hình khác nữa đấy."},
+  {"who": "bunny", "start": 24.6, "end": 27.6, "text": "Ông mặt trời hình tròn nè!"},
+  {"who": "bear", "start": 28.2, "end": 31.6, "text": "Còn cửa sổ ngôi nhà kia hình vuông!"},
+  {"who": "narr", "start": 32.2, "end": 35.6, "text": "Hình tròn, hình vuông, hình tam giác. Giỏi lắm!"},
+  {"who": "narr", "start": 36.0, "end": 39.4, "text": "Nào, cùng thả diều thôi!"},
+  {"who": "bunny", "start": 42.0, "end": 44.4, "text": "Bay cao lên nào!"},
+  {"who": "bunny", "start": 49.6, "end": 52.0, "text": "Ối! Diều mắc trên cây rồi!"},
+  {"who": "bear", "start": 52.6, "end": 55.6, "text": "Cây cao quá, tớ với không tới..."},
+  {"who": "narr", "start": 56.2, "end": 60.4, "text": "Hai bạn nhìn quanh. Có cách nào lấy diều xuống không nhỉ?"},
+  {"who": "bunny", "start": 61.0, "end": 64.4, "text": "Tớ có ý này! Cậu cõng tớ lên nhé!"},
+  {"who": "bear", "start": 66.0, "end": 68.0, "text": "Một, hai, ba... lên!"},
+  {"who": "bunny", "start": 71.0, "end": 73.4, "text": "Lấy được rồi!"},
+  {"who": "narr", "start": 74.2, "end": 78.6, "text": "Hai bạn cùng nhau đã lấy lại được chiếc diều."},
+  {"who": "bear", "start": 79.2, "end": 82.6, "text": "Cảm ơn Thỏ Bông! Chúng mình là một đội tuyệt vời!"},
+  {"who": "bunny", "start": 85.0, "end": 87.4, "text": "Cùng thả diều nào!"},
+  {"who": "narr", "start": 96.4, "end": 103.6, "text": "Bài học hôm nay: khi gặp khó khăn, hãy cùng nhau nghĩ cách. Đoàn kết là sức mạnh!"},
+  {"who": "narr", "start": 104.4, "end": 108.8, "text": "Các bạn nhớ nhé: hình tròn, hình vuông, hình tam giác!"},
+  {"who": "narr", "start": 109.4, "end": 112.2, "text": "Hẹn gặp lại các bạn ở tập sau!"},
+  {"who": "bunny", "start": 112.8, "end": 114.4, "text": "Tạm biệt!"}
+ ]
+}
