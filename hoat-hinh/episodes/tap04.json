@@ -1,0 +1,157 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 4 - Tho Bong khong chiu danh rang",
+ "html": "tap04.html",
+ "audio": "tap04_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 5.6,
+   "text": "Thỏ Bông tinh nghịch. Tập bốn: Thỏ Bông không chịu đánh răng."
+  },
+  {
+   "who": "narr",
+   "start": 6.8,
+   "end": 10.8,
+   "text": "Sáng nay Thỏ Bông được mẹ cho một túi kẹo thật to."
+  },
+  {
+   "who": "bunny",
+   "start": 11.4,
+   "end": 14.2,
+   "text": "Kẹo ngon quá! Tớ ăn hết luôn!"
+  },
+  {
+   "who": "bear",
+   "start": 18.6,
+   "end": 22.4,
+   "text": "Thỏ Bông ơi, ăn kẹo xong phải đánh răng đấy!"
+  },
+  {
+   "who": "bunny",
+   "start": 23.2,
+   "end": 26.2,
+   "text": "Không thích đâu! Đánh răng chán lắm!"
+  },
+  {
+   "who": "narr",
+   "start": 27.0,
+   "end": 31.0,
+   "text": "Thế là Thỏ Bông đi ngủ trưa mà không đánh răng."
+  },
+  {
+   "who": "bunny",
+   "start": 33.0,
+   "end": 35.2,
+   "text": "Ối! Răng tớ đau quá!"
+  },
+  {
+   "who": "bear",
+   "start": 36.0,
+   "end": 39.6,
+   "text": "Để tớ xem nào... Ồ, có con sâu răng!"
+  },
+  {
+   "who": "narr",
+   "start": 40.4,
+   "end": 45.4,
+   "text": "Những chú sâu răng rất thích kẹo ngọt và những chiếc răng không được đánh sạch."
+  },
+  {
+   "who": "bunny",
+   "start": 46.2,
+   "end": 48.8,
+   "text": "Hu hu, giờ tớ phải làm sao?"
+  },
+  {
+   "who": "bear",
+   "start": 49.6,
+   "end": 52.6,
+   "text": "Đừng lo! Tớ dạy cậu đánh răng nhé!"
+  },
+  {
+   "who": "bear",
+   "start": 53.6,
+   "end": 56.4,
+   "text": "Một: lấy một chút kem đánh răng."
+  },
+  {
+   "who": "bear",
+   "start": 57.2,
+   "end": 60.4,
+   "text": "Hai: chải nhẹ nhàng mặt trước của răng."
+  },
+  {
+   "who": "bear",
+   "start": 61.2,
+   "end": 64.0,
+   "text": "Ba: chải mặt trong và mặt nhai."
+  },
+  {
+   "who": "bear",
+   "start": 64.8,
+   "end": 67.0,
+   "text": "Bốn: súc miệng thật sạch!"
+  },
+  {
+   "who": "narr",
+   "start": 67.8,
+   "end": 72.0,
+   "text": "Thỏ Bông chải răng thật kỹ. Sâu răng sợ quá bỏ chạy mất!"
+  },
+  {
+   "who": "bunny",
+   "start": 72.8,
+   "end": 75.8,
+   "text": "Răng tớ sạch bong rồi! Hết đau rồi!"
+  },
+  {
+   "who": "bear",
+   "start": 76.6,
+   "end": 80.6,
+   "text": "Giỏi lắm! Nhớ đánh răng mỗi sáng và mỗi tối nhé!"
+  },
+  {
+   "who": "bunny",
+   "start": 81.4,
+   "end": 84.0,
+   "text": "Tớ hứa! Kẹo thì ăn ít thôi!"
+  },
+  {
+   "who": "bunny",
+   "start": 85.0,
+   "end": 87.6,
+   "text": "Tặng cậu một chiếc kẹo nè!"
+  },
+  {
+   "who": "bear",
+   "start": 88.4,
+   "end": 92.0,
+   "text": "Cảm ơn cậu! Ăn xong mình cùng đánh răng!"
+  },
+  {
+   "who": "narr",
+   "start": 96.4,
+   "end": 103.6,
+   "text": "Bài học hôm nay: ăn ít kẹo, và đánh răng mỗi sáng, mỗi tối để có hàm răng thật khỏe!"
+  },
+  {
+   "who": "narr",
+   "start": 104.6,
+   "end": 107.8,
+   "text": "Các bạn nhỏ hôm nay đã đánh răng chưa?"
+  },
+  {
+   "who": "narr",
+   "start": 109.0,
+   "end": 112.0,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 112.8,
+   "end": 114.4,
+   "text": "Tạm biệt!"
+  }
+ ]
+}

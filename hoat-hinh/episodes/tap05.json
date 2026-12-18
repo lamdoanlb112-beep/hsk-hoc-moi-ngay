@@ -1,0 +1,193 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 5 - Cung dem sao tren troi",
+ "html": "tap05.html",
+ "audio": "tap05_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 5.4,
+   "text": "Thỏ Bông tinh nghịch. Tập năm: Cùng đếm sao trên trời."
+  },
+  {
+   "who": "narr",
+   "start": 6.8,
+   "end": 10.2,
+   "text": "Trời tối rồi. Ông mặt trăng đã lên cao."
+  },
+  {
+   "who": "bunny",
+   "start": 10.8,
+   "end": 13.8,
+   "text": "Gấu Mập ơi, ra đây ngắm sao với tớ!"
+  },
+  {
+   "who": "bear",
+   "start": 19.0,
+   "end": 21.4,
+   "text": "Oa, đêm nay trời đầy sao!"
+  },
+  {
+   "who": "narr",
+   "start": 22.0,
+   "end": 25.0,
+   "text": "Các bạn nhỏ ơi, mình cùng đếm sao nhé!"
+  },
+  {
+   "who": "bunny",
+   "start": 25.4,
+   "end": 26.599999999999998,
+   "text": "Một!"
+  },
+  {
+   "who": "bear",
+   "start": 27.4,
+   "end": 28.599999999999998,
+   "text": "Hai!"
+  },
+  {
+   "who": "bunny",
+   "start": 29.4,
+   "end": 30.599999999999998,
+   "text": "Ba!"
+  },
+  {
+   "who": "bear",
+   "start": 31.4,
+   "end": 32.6,
+   "text": "Bốn!"
+  },
+  {
+   "who": "bunny",
+   "start": 33.4,
+   "end": 34.6,
+   "text": "Năm!"
+  },
+  {
+   "who": "bear",
+   "start": 35.4,
+   "end": 36.6,
+   "text": "Sáu!"
+  },
+  {
+   "who": "bunny",
+   "start": 37.4,
+   "end": 38.6,
+   "text": "Bảy!"
+  },
+  {
+   "who": "bear",
+   "start": 39.4,
+   "end": 40.6,
+   "text": "Tám!"
+  },
+  {
+   "who": "bunny",
+   "start": 41.4,
+   "end": 42.6,
+   "text": "Chín!"
+  },
+  {
+   "who": "bear",
+   "start": 43.4,
+   "end": 44.6,
+   "text": "Mười!"
+  },
+  {
+   "who": "narr",
+   "start": 45.4,
+   "end": 48.4,
+   "text": "Mười ngôi sao! Các bạn đếm giỏi quá!"
+  },
+  {
+   "who": "bunny",
+   "start": 50.0,
+   "end": 51.8,
+   "text": "Ơ kìa! Sao băng!"
+  },
+  {
+   "who": "bear",
+   "start": 52.6,
+   "end": 55.2,
+   "text": "Mau ước một điều đi Thỏ Bông!"
+  },
+  {
+   "who": "bunny",
+   "start": 56.0,
+   "end": 59.6,
+   "text": "Tớ ước được làm bạn với Gấu Mập mãi mãi!"
+  },
+  {
+   "who": "bear",
+   "start": 60.4,
+   "end": 62.2,
+   "text": "Tớ cũng ước như vậy!"
+  },
+  {
+   "who": "narr",
+   "start": 63.0,
+   "end": 67.6,
+   "text": "Những chú đom đóm bay đến, lấp lánh như những ngôi sao nhỏ."
+  },
+  {
+   "who": "bunny",
+   "start": 68.4,
+   "end": 70.0,
+   "text": "Đom đóm đẹp quá!"
+  },
+  {
+   "who": "narr",
+   "start": 71.0,
+   "end": 73.6,
+   "text": "Thỏ Bông ngáp một cái thật dài."
+  },
+  {
+   "who": "bunny",
+   "start": 74.4,
+   "end": 76.4,
+   "text": "Oáp... tớ buồn ngủ rồi."
+  },
+  {
+   "who": "bear",
+   "start": 77.2,
+   "end": 80.8,
+   "text": "Đến giờ đi ngủ rồi. Chúc cậu ngủ ngon nhé!"
+  },
+  {
+   "who": "bunny",
+   "start": 81.6,
+   "end": 83.4,
+   "text": "Chúc Gấu Mập ngủ ngon!"
+  },
+  {
+   "who": "narr",
+   "start": 85.0,
+   "end": 89.4,
+   "text": "Các ngôi sao nhỏ lấp lánh, ru hai bạn vào giấc ngủ say."
+  },
+  {
+   "who": "narr",
+   "start": 96.4,
+   "end": 101.8,
+   "text": "Bài học hôm nay: đi ngủ sớm giúp các bạn nhỏ khỏe mạnh và mau lớn!"
+  },
+  {
+   "who": "narr",
+   "start": 102.4,
+   "end": 109.8,
+   "text": "Cùng đếm lại nhé: một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười!"
+  },
+  {
+   "who": "narr",
+   "start": 110.8,
+   "end": 114.2,
+   "text": "Chúc các bạn ngủ ngon. Hẹn gặp lại ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 115.0,
+   "end": 116.6,
+   "text": "Ngủ ngon nhé!"
+  }
+ ]
+}
