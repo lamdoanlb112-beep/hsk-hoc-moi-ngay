@@ -2,7 +2,7 @@ name: Dung video HSK
 on:
   push:
     branches: [main]
-    paths: ['lessons/**', 'build_hsk.py', 'ci_build.sh', '.github/workflows/build.yml']
+    paths: ['lessons/**', 'lessons-en/**', 'build_hsk.py', 'build_phim.py', 'phimhoc/**', 'ci_build.sh', '.github/workflows/build.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -20,7 +20,8 @@ jobs:
       - name: Cai dat
         run: |
           sudo apt-get update
-          sudo apt-get install -y ffmpeg fonts-noto-cjk
-          pip install numpy pillow edge-tts gTTS
+          sudo apt-get install -y ffmpeg fonts-noto-cjk fonts-noto-color-emoji
+          pip install numpy pillow edge-tts gTTS playwright
+          python -m playwright install --with-deps chromium
       - name: Dung video
         run: bash ci_build.sh
