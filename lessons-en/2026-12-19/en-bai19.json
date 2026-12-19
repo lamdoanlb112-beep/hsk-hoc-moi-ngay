@@ -1,0 +1,62 @@
+{
+  "lesson": 19,
+  "file": "EN Bai 19 - Tu choi lich su",
+  "topic_en": "Saying no politely",
+  "topic_vi": "5 câu từ chối lịch sự",
+  "badge": "5 câu · 1 phút",
+  "hook": "Nói thẳng 'No!' nghe rất phũ. Đây là 5 cách từ chối lịch sự mà không mất lòng ai!",
+  "words": [
+    {
+      "en": "I'm afraid I can't",
+      "ipa": "/aɪm əˈfreɪd aɪ kænt/",
+      "vi": "Tiếc là mình không được rồi",
+      "tip": "I'm afraid… ở đây là 'tiếc là', không phải 'sợ'",
+      "ex_en": "I'm afraid I can't come tonight.",
+      "ex_vi": "Tiếc là tối nay mình không đến được."
+    },
+    {
+      "en": "Maybe next time",
+      "ipa": "/ˈmeɪbi nekst taɪm/",
+      "vi": "Để lần sau nhé",
+      "tip": "Từ chối mà vẫn giữ cửa cho lần sau",
+      "ex_en": "I'm busy today. Maybe next time!",
+      "ex_vi": "Hôm nay mình bận. Để lần sau nhé!"
+    },
+    {
+      "en": "Thanks, but I'll pass",
+      "ipa": "/θæŋks bʌt aɪl pæs/",
+      "vi": "Cảm ơn, nhưng mình xin thôi",
+      "tip": "Pass = bỏ qua, không tham gia",
+      "ex_en": "More cake? Thanks, but I'll pass.",
+      "ex_vi": "Thêm bánh nữa không? Cảm ơn, mình thôi."
+    },
+    {
+      "en": "I wish I could",
+      "ipa": "/aɪ wɪʃ aɪ kʊd/",
+      "vi": "Ước gì mình đi được",
+      "tip": "Nghe rất tiếc nuối, rất lịch sự",
+      "ex_en": "A party? I wish I could, but I have work.",
+      "ex_vi": "Tiệc à? Ước gì mình đi được, mà mình có việc."
+    },
+    {
+      "en": "It's not for me",
+      "ipa": "/ɪts nɑːt fɔːr miː/",
+      "vi": "Cái này không hợp với mình",
+      "tip": "Nhẹ nhàng hơn 'I don't like it'",
+      "ex_en": "Thanks, but this style is not for me.",
+      "ex_vi": "Cảm ơn, nhưng kiểu này không hợp với mình."
+    }
+  ],
+  "quiz": {
+    "en": "I'm afraid I can't",
+    "question_vi": "nghĩa là gì?",
+    "options": [
+      "Mình sợ quá",
+      "Tiếc là mình không được",
+      "Mình không sợ"
+    ],
+    "say_vi": "Câu hỏi nhanh! I'm afraid I can't nghĩa là gì? Comment đáp án nhé!",
+    "answer": 1
+  },
+  "caption": "Đừng nói thẳng 'No!' – 5 cách từ chối lịch sự bằng tiếng Anh 🙅 #hoctienganh #tienganhgiaotiep #english #shorts"
+}

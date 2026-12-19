@@ -1,0 +1,62 @@
+{
+  "lesson": 20,
+  "file": "EN Bai 20 - 5 cap tu hay nham phan 3",
+  "topic_en": "Confusing words 3",
+  "topic_vi": "5 cặp từ hay nhầm (phần 3)",
+  "badge": "5 cặp · 1 phút",
+  "hook": "Bring hay Take? Hear hay Listen? Phần 3 – 5 cặp từ mà ai học tiếng Anh cũng từng nhầm!",
+  "words": [
+    {
+      "en": "Bring / Take",
+      "ipa": "/brɪŋ/ · /teɪk/",
+      "vi": "Mang đến / Mang đi",
+      "tip": "Bring: về phía người nói · Take: ra xa người nói",
+      "ex_en": "Bring me water. Take this to your mom.",
+      "ex_vi": "Mang nước đến cho mình. Mang cái này đi cho mẹ bạn."
+    },
+    {
+      "en": "Hear / Listen",
+      "ipa": "/hɪr/ · /ˈlɪsn/",
+      "vi": "Nghe thấy / Lắng nghe",
+      "tip": "Hear: tự nhiên nghe thấy · Listen: chủ động nghe",
+      "ex_en": "I hear a noise. I listen to music.",
+      "ex_vi": "Mình nghe thấy tiếng động. Mình nghe nhạc."
+    },
+    {
+      "en": "Look / See / Watch",
+      "ipa": "/lʊk/ · /siː/ · /wɑːtʃ/",
+      "vi": "Nhìn / Thấy / Xem",
+      "tip": "Watch: xem thứ đang chuyển động như phim, bóng đá",
+      "ex_en": "Look! I see a cat. I watch TV.",
+      "ex_vi": "Nhìn kìa! Mình thấy con mèo. Mình xem TV."
+    },
+    {
+      "en": "Fun / Funny",
+      "ipa": "/fʌn/ · /ˈfʌni/",
+      "vi": "Vui / Buồn cười",
+      "tip": "Fun: vui vẻ · Funny: hài hước, gây cười",
+      "ex_en": "The trip was fun. The joke was funny.",
+      "ex_vi": "Chuyến đi rất vui. Câu đùa rất buồn cười."
+    },
+    {
+      "en": "Lose / Miss",
+      "ipa": "/luːz/ · /mɪs/",
+      "vi": "Làm mất / Lỡ, nhớ",
+      "tip": "Lose đồ vật · Miss xe buýt hoặc nhớ ai đó",
+      "ex_en": "I lost my key and missed the bus.",
+      "ex_vi": "Mình làm mất chìa khóa và lỡ xe buýt."
+    }
+  ],
+  "quiz": {
+    "en": "I missed the bus",
+    "question_vi": "nghĩa là gì?",
+    "options": [
+      "Tôi làm mất xe buýt",
+      "Tôi nhớ xe buýt",
+      "Tôi bị lỡ xe buýt"
+    ],
+    "answer": 2,
+    "say_vi": "Câu hỏi nhanh! Bạn hay nhầm cặp từ nào nhất? Comment cho mình nhé!"
+  },
+  "caption": "Bring hay Take? Hear hay Listen? 5 cặp từ ai cũng nhầm – phần 3 🤯 #hoctienganh #tienganhgiaotiep #english #shorts"
+}

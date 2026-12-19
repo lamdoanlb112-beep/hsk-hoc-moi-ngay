@@ -1,0 +1,62 @@
+{
+  "lesson": 17,
+  "file": "EN Bai 17 - Nhan phong khach san",
+  "topic_en": "Hotel check-in",
+  "topic_vi": "5 câu nhận phòng khách sạn",
+  "badge": "5 câu · 1 phút",
+  "hook": "Đến khách sạn nước ngoài mà đứng im ở quầy lễ tân? 5 câu này giúp bạn nhận phòng trong 1 phút!",
+  "words": [
+    {
+      "en": "I have a reservation",
+      "ipa": "/aɪ hæv ə ˌrezərˈveɪʃn/",
+      "vi": "Tôi đã đặt phòng trước",
+      "tip": "Reservation = sự đặt chỗ",
+      "ex_en": "Hi, I have a reservation under Linh.",
+      "ex_vi": "Chào bạn, tôi đã đặt phòng tên Linh."
+    },
+    {
+      "en": "What time is check-out?",
+      "ipa": "/wʌt taɪm ɪz ˈtʃek aʊt/",
+      "vi": "Mấy giờ phải trả phòng?",
+      "tip": "Check-in = nhận phòng, check-out = trả phòng",
+      "ex_en": "Excuse me, what time is check-out?",
+      "ex_vi": "Xin lỗi, mấy giờ phải trả phòng ạ?"
+    },
+    {
+      "en": "Is breakfast included?",
+      "ipa": "/ɪz ˈbrekfəst ɪnˈkluːdɪd/",
+      "vi": "Có bao gồm bữa sáng không?",
+      "tip": "Included = đã bao gồm",
+      "ex_en": "Is breakfast included in the price?",
+      "ex_vi": "Giá phòng có bao gồm bữa sáng không?"
+    },
+    {
+      "en": "What's the Wi-Fi password?",
+      "ipa": "/wʌts ðə ˈwaɪ faɪ ˈpæswɜːrd/",
+      "vi": "Mật khẩu Wi-Fi là gì?",
+      "tip": "Người bản xứ đọc là 'why-fye'",
+      "ex_en": "Sorry, what's the Wi-Fi password?",
+      "ex_vi": "Cho mình hỏi mật khẩu Wi-Fi là gì?"
+    },
+    {
+      "en": "Could I get a late check-out?",
+      "ipa": "/kʊd aɪ ɡet ə leɪt ˈtʃek aʊt/",
+      "vi": "Tôi trả phòng muộn được không?",
+      "tip": "Could I…? lịch sự hơn Can I…?",
+      "ex_en": "Our flight is at night. Could I get a late check-out?",
+      "ex_vi": "Chuyến bay của tôi buổi tối. Tôi trả phòng muộn được không?"
+    }
+  ],
+  "quiz": {
+    "en": "Is breakfast included?",
+    "question_vi": "nghĩa là gì?",
+    "options": [
+      "Bữa sáng ở đâu?",
+      "Có bao gồm bữa sáng không?",
+      "Mấy giờ ăn sáng?"
+    ],
+    "say_vi": "Câu hỏi nhanh! Is breakfast included nghĩa là gì? Comment đáp án nhé!",
+    "answer": 1
+  },
+  "caption": "Đến khách sạn nước ngoài không bị đứng hình 🏨 5 câu nhận phòng #hoctienganh #tienganhgiaotiep #english #shorts"
+}

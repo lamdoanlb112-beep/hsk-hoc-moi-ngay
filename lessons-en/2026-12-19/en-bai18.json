@@ -1,0 +1,62 @@
+{
+  "lesson": 18,
+  "file": "EN Bai 18 - Ru ban di choi",
+  "topic_en": "Making plans",
+  "topic_vi": "5 câu rủ bạn đi chơi",
+  "badge": "5 câu · 1 phút",
+  "hook": "Muốn rủ bạn nước ngoài đi chơi mà chỉ biết 'Go out?' – nghe cụt lủn lắm! Thử 5 câu này nhé.",
+  "words": [
+    {
+      "en": "Are you free tonight?",
+      "ipa": "/ɑːr juː friː təˈnaɪt/",
+      "vi": "Tối nay bạn rảnh không?",
+      "tip": "Free = rảnh, không phải 'miễn phí' ở đây",
+      "ex_en": "Hey, are you free tonight?",
+      "ex_vi": "Ê, tối nay bạn rảnh không?"
+    },
+    {
+      "en": "Do you want to hang out?",
+      "ipa": "/duː juː wɑːnt tə hæŋ aʊt/",
+      "vi": "Bạn muốn đi chơi không?",
+      "tip": "Hang out = đi chơi, tụ tập",
+      "ex_en": "Do you want to hang out this weekend?",
+      "ex_vi": "Cuối tuần này đi chơi không?"
+    },
+    {
+      "en": "How about Saturday?",
+      "ipa": "/haʊ əˈbaʊt ˈsætərdeɪ/",
+      "vi": "Thứ Bảy thì sao?",
+      "tip": "How about…? = … thì thế nào?",
+      "ex_en": "I'm busy on Friday. How about Saturday?",
+      "ex_vi": "Thứ Sáu mình bận. Thứ Bảy thì sao?"
+    },
+    {
+      "en": "Sounds good!",
+      "ipa": "/saʊndz ɡʊd/",
+      "vi": "Nghe được đấy!",
+      "tip": "Câu đồng ý cực tự nhiên",
+      "ex_en": "Pizza at seven? Sounds good!",
+      "ex_vi": "Pizza lúc bảy giờ hả? Được đấy!"
+    },
+    {
+      "en": "See you then!",
+      "ipa": "/siː juː ðen/",
+      "vi": "Hẹn gặp lúc đó nhé!",
+      "tip": "Then = lúc đó (thời gian đã hẹn)",
+      "ex_en": "OK, Saturday at seven. See you then!",
+      "ex_vi": "Ok, bảy giờ thứ Bảy. Hẹn gặp nhé!"
+    }
+  ],
+  "quiz": {
+    "en": "Do you want to hang out?",
+    "question_vi": "nghĩa là gì?",
+    "options": [
+      "Bạn muốn treo đồ không?",
+      "Bạn muốn ra ngoài một mình không?",
+      "Bạn muốn đi chơi không?"
+    ],
+    "say_vi": "Câu hỏi nhanh! Hang out nghĩa là gì? Comment đáp án nhé!",
+    "answer": 2
+  },
+  "caption": "Rủ bạn đi chơi bằng tiếng Anh như người bản xứ 🎉 5 câu siêu dễ #hoctienganh #tienganhgiaotiep #english #shorts"
+}
