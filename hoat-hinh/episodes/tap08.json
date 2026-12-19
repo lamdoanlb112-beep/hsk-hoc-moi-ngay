@@ -1,0 +1,127 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 8 - Choi cung nhau vui hon",
+ "html": "tap08.html",
+ "audio": "tap08_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 6.7,
+   "text": "Thỏ Bông tinh nghịch. Tập tám: Chơi cùng nhau vui hơn."
+  },
+  {
+   "who": "narr",
+   "start": 8.1,
+   "end": 14.6,
+   "text": "Thỏ Bông vừa được mẹ tặng một quả bóng mới tinh, nhiều màu sắc."
+  },
+  {
+   "who": "bunny",
+   "start": 15.2,
+   "end": 19.9,
+   "text": "Bóng của tớ đẹp nhất! Tớ chơi một mình thôi!"
+  },
+  {
+   "who": "bear",
+   "start": 21.1,
+   "end": 24.9,
+   "text": "Thỏ Bông ơi, cho tớ chơi cùng với!"
+  },
+  {
+   "who": "bunny",
+   "start": 25.5,
+   "end": 29.0,
+   "text": "Không cho đâu! Bóng này của tớ!"
+  },
+  {
+   "who": "narr",
+   "start": 29.6,
+   "end": 34.0,
+   "text": "Gấu Mập buồn bã đi ra ngồi dưới gốc cây."
+  },
+  {
+   "who": "narr",
+   "start": 35.2,
+   "end": 42.0,
+   "text": "Thỏ Bông tung bóng một mình. Tung lên, bắt lấy. Tung lên, bắt lấy."
+  },
+  {
+   "who": "bunny",
+   "start": 43.2,
+   "end": 47.5,
+   "text": "Ơ... sao chơi một mình chẳng vui gì cả?"
+  },
+  {
+   "who": "narr",
+   "start": 48.5,
+   "end": 53.8,
+   "text": "Bất ngờ, quả bóng lăn xa, lăn mãi tới chỗ Gấu Mập."
+  },
+  {
+   "who": "bear",
+   "start": 54.4,
+   "end": 58.0,
+   "text": "Bóng của cậu đây. Tớ trả cậu nè!"
+  },
+  {
+   "who": "bunny",
+   "start": 58.6,
+   "end": 63.2,
+   "text": "Gấu Mập ơi, tớ xin lỗi. Mình cùng chơi nhé!"
+  },
+  {
+   "who": "bear",
+   "start": 63.8,
+   "end": 66.0,
+   "text": "Thật hả? Hay quá!"
+  },
+  {
+   "who": "narr",
+   "start": 66.6,
+   "end": 72.2,
+   "text": "Hai bạn chuyền bóng cho nhau. Một, hai, ba, bốn, năm!"
+  },
+  {
+   "who": "bunny",
+   "start": 73.8,
+   "end": 77.1,
+   "text": "Chơi cùng nhau vui hơn nhiều!"
+  },
+  {
+   "who": "bear",
+   "start": 77.7,
+   "end": 82.2,
+   "text": "Lần sau mình rủ thêm các bạn khác nữa nhé!"
+  },
+  {
+   "who": "bunny",
+   "start": 82.8,
+   "end": 86.4,
+   "text": "Đồng ý! Chia sẻ thì ai cũng vui!"
+  },
+  {
+   "who": "narr",
+   "start": 89.0,
+   "end": 97.2,
+   "text": "Bài học hôm nay: biết chia sẻ đồ chơi, chúng ta sẽ có thêm nhiều bạn và vui hơn!"
+  },
+  {
+   "who": "narr",
+   "start": 97.8,
+   "end": 102.8,
+   "text": "Các bạn nhỏ đã chia sẻ đồ chơi với bạn bè chưa?"
+  },
+  {
+   "who": "narr",
+   "start": 103.4,
+   "end": 106.8,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 107.4,
+   "end": 108.8,
+   "text": "Tạm biệt!"
+  }
+ ]
+}

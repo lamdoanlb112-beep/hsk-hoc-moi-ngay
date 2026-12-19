@@ -1,0 +1,145 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 7 - Cung hoc mau sac",
+ "html": "tap07.html",
+ "audio": "tap07_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 6.1,
+   "text": "Thỏ Bông tinh nghịch. Tập bảy: Cùng học màu sắc."
+  },
+  {
+   "who": "narr",
+   "start": 7.5,
+   "end": 12.2,
+   "text": "Gấu Mập đang ngồi vẽ một bức tranh thật đẹp."
+  },
+  {
+   "who": "bunny",
+   "start": 12.8,
+   "end": 16.3,
+   "text": "Gấu Mập ơi, cho tớ vẽ cùng với!"
+  },
+  {
+   "who": "narr",
+   "start": 16.9,
+   "end": 21.2,
+   "text": "Thỏ Bông chạy vội tới, vấp phải hòn đá."
+  },
+  {
+   "who": "narr",
+   "start": 21.8,
+   "end": 25.5,
+   "text": "Ối! Cả hộp màu đổ tung tóe ra cỏ!"
+  },
+  {
+   "who": "bunny",
+   "start": 26.5,
+   "end": 29.8,
+   "text": "Ôi không! Tớ xin lỗi Gấu Mập!"
+  },
+  {
+   "who": "bear",
+   "start": 30.4,
+   "end": 36.4,
+   "text": "Không sao đâu! Mình cùng nhặt lại và học tên các màu nhé!"
+  },
+  {
+   "who": "bear",
+   "start": 37.6,
+   "end": 40.2,
+   "text": "Màu đỏ, giống quả táo!"
+  },
+  {
+   "who": "bunny",
+   "start": 41.3,
+   "end": 44.6,
+   "text": "Màu vàng, giống ông mặt trời!"
+  },
+  {
+   "who": "bear",
+   "start": 45.7,
+   "end": 48.9,
+   "text": "Màu xanh lá, giống chiếc lá!"
+  },
+  {
+   "who": "bunny",
+   "start": 50.0,
+   "end": 53.5,
+   "text": "Màu xanh dương, giống bầu trời!"
+  },
+  {
+   "who": "bear",
+   "start": 54.6,
+   "end": 57.5,
+   "text": "Màu cam, giống củ cà rốt!"
+  },
+  {
+   "who": "bunny",
+   "start": 58.6,
+   "end": 61.4,
+   "text": "Màu tím, giống chùm nho!"
+  },
+  {
+   "who": "narr",
+   "start": 62.5,
+   "end": 70.2,
+   "text": "Các bạn nhỏ ơi, cùng nhắc lại nhé: đỏ, vàng, xanh lá, xanh dương, cam, tím!"
+  },
+  {
+   "who": "bear",
+   "start": 71.2,
+   "end": 75.6,
+   "text": "Giờ mình cùng vẽ một chiếc cầu vồng nào!"
+  },
+  {
+   "who": "narr",
+   "start": 76.2,
+   "end": 80.0,
+   "text": "Hai bạn tô từng màu, từng màu một."
+  },
+  {
+   "who": "bunny",
+   "start": 81.8,
+   "end": 84.3,
+   "text": "Oa! Cầu vồng đẹp quá!"
+  },
+  {
+   "who": "bear",
+   "start": 84.9,
+   "end": 89.2,
+   "text": "Vẽ cùng nhau vui hơn vẽ một mình nhiều!"
+  },
+  {
+   "who": "bunny",
+   "start": 89.8,
+   "end": 93.2,
+   "text": "Lần sau tớ sẽ đi cẩn thận hơn!"
+  },
+  {
+   "who": "narr",
+   "start": 95.8,
+   "end": 103.1,
+   "text": "Bài học hôm nay: làm sai thì nói lời xin lỗi, và cùng nhau sửa lại nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 103.7,
+   "end": 107.6,
+   "text": "Hôm nay các bạn thích màu nào nhất?"
+  },
+  {
+   "who": "narr",
+   "start": 108.2,
+   "end": 111.6,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 112.2,
+   "end": 113.6,
+   "text": "Tạm biệt!"
+  }
+ ]
+}
