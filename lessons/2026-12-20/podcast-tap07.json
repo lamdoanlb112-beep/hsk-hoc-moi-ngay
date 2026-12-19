@@ -1,0 +1,163 @@
+{
+ "type": "podcast",
+ "episode": 7,
+ "level": "HSK 2–3",
+ "file": "Podcast Tap 07 - Chon qua Giang sinh",
+ "title_zh": "圣诞礼物送什么？",
+ "title_pinyin": "Shèngdàn lǐwù sòng shénme?",
+ "title_vi": "Tặng quà Giáng sinh gì đây?",
+ "intro_vi": "Chào mừng bạn quay lại Podcast tiếng Trung mỗi ngày! Tập bảy: chọn quà Giáng sinh. Sắp đến Giáng sinh rồi, A Minh muốn tặng quà cho một cô gái nhưng không biết chọn gì. Cô gái đó là ai? Nghe đến cuối nhé!",
+ "lines": [
+  {
+   "who": "B",
+   "zh": "小美，你有时间吗？帮我一个忙。",
+   "pinyin": "Xiǎoměi, nǐ yǒu shíjiān ma? Bāng wǒ yí ge máng.",
+   "vi": "Tiểu Mỹ, cậu rảnh không? Giúp mình một việc."
+  },
+  {
+   "who": "A",
+   "zh": "什么忙？你又迟到了？",
+   "pinyin": "Shénme máng? Nǐ yòu chídào le?",
+   "vi": "Việc gì? Cậu lại đến muộn à?"
+  },
+  {
+   "who": "B",
+   "zh": "不是！圣诞节快到了，我想送一个女生礼物。",
+   "pinyin": "Bú shì! Shèngdànjié kuài dào le, wǒ xiǎng sòng yí ge nǚshēng lǐwù.",
+   "vi": "Không phải! Sắp Giáng sinh rồi, mình muốn tặng quà cho một bạn nữ."
+  },
+  {
+   "who": "A",
+   "zh": "哇！是谁？我认识吗？",
+   "pinyin": "Wā! Shì shéi? Wǒ rènshi ma?",
+   "vi": "Oa! Ai thế? Mình có quen không?"
+  },
+  {
+   "who": "B",
+   "zh": "先别问。你说，女生喜欢什么礼物？",
+   "pinyin": "Xiān bié wèn. Nǐ shuō, nǚshēng xǐhuan shénme lǐwù?",
+   "vi": "Đừng hỏi vội. Cậu nói xem, con gái thích quà gì?"
+  },
+  {
+   "who": "A",
+   "zh": "那要看她喜欢什么。",
+   "pinyin": "Nà yào kàn tā xǐhuan shénme.",
+   "vi": "Cái đó phải xem cô ấy thích gì."
+  },
+  {
+   "who": "B",
+   "zh": "她喜欢喝奶茶，喜欢看电影，还很爱吃。",
+   "pinyin": "Tā xǐhuan hē nǎichá, xǐhuan kàn diànyǐng, hái hěn ài chī.",
+   "vi": "Cô ấy thích uống trà sữa, thích xem phim, lại rất mê ăn."
+  },
+  {
+   "who": "A",
+   "zh": "听起来跟我一样嘛。",
+   "pinyin": "Tīng qǐlái gēn wǒ yíyàng ma.",
+   "vi": "Nghe y như mình vậy."
+  },
+  {
+   "who": "B",
+   "zh": "送围巾怎么样？最近很冷。",
+   "pinyin": "Sòng wéijīn zěnmeyàng? Zuìjìn hěn lěng.",
+   "vi": "Tặng khăn quàng thì sao? Dạo này lạnh lắm."
+  },
+  {
+   "who": "A",
+   "zh": "好主意！什么颜色的？",
+   "pinyin": "Hǎo zhǔyi! Shénme yánsè de?",
+   "vi": "Ý hay đấy! Màu gì?"
+  },
+  {
+   "who": "B",
+   "zh": "她最喜欢红色。",
+   "pinyin": "Tā zuì xǐhuan hóngsè.",
+   "vi": "Cô ấy thích màu đỏ nhất."
+  },
+  {
+   "who": "A",
+   "zh": "我也最喜欢红色！",
+   "pinyin": "Wǒ yě zuì xǐhuan hóngsè!",
+   "vi": "Mình cũng thích màu đỏ nhất!"
+  },
+  {
+   "who": "B",
+   "zh": "还要写一张卡片。你帮我写，好吗？",
+   "pinyin": "Hái yào xiě yì zhāng kǎpiàn. Nǐ bāng wǒ xiě, hǎo ma?",
+   "vi": "Còn phải viết một tấm thiệp nữa. Cậu viết giúp mình nhé?"
+  },
+  {
+   "who": "A",
+   "zh": "好。写什么？",
+   "pinyin": "Hǎo. Xiě shénme?",
+   "vi": "Được. Viết gì?"
+  },
+  {
+   "who": "B",
+   "zh": "就写：圣诞快乐！谢谢你一直陪着我。",
+   "pinyin": "Jiù xiě: Shèngdàn kuàilè! Xièxie nǐ yìzhí péizhe wǒ.",
+   "vi": "Cứ viết: Giáng sinh vui vẻ! Cảm ơn cậu đã luôn ở bên mình."
+  },
+  {
+   "who": "A",
+   "zh": "好浪漫啊……这个女生真幸福。",
+   "pinyin": "Hǎo làngmàn a… zhège nǚshēng zhēn xìngfú.",
+   "vi": "Lãng mạn quá… cô gái này thật hạnh phúc."
+  },
+  {
+   "who": "B",
+   "zh": "那……你喜欢这个礼物吗？",
+   "pinyin": "Nà… nǐ xǐhuan zhège lǐwù ma?",
+   "vi": "Vậy… cậu có thích món quà này không?"
+  },
+  {
+   "who": "A",
+   "zh": "我？等等……这个女生是我？！",
+   "pinyin": "Wǒ? Děngděng… zhège nǚshēng shì wǒ?!",
+   "vi": "Mình á? Khoan đã… cô gái đó là mình à?!"
+  },
+  {
+   "who": "B",
+   "zh": "圣诞快乐，小美！",
+   "pinyin": "Shèngdàn kuàilè, Xiǎoměi!",
+   "vi": "Giáng sinh vui vẻ, Tiểu Mỹ!"
+  },
+  {
+   "who": "A",
+   "zh": "阿明……谢谢你！",
+   "pinyin": "Āmíng… xièxie nǐ!",
+   "vi": "A Minh… cảm ơn cậu!"
+  }
+ ],
+ "vocab": [
+  {
+   "hanzi": "圣诞节",
+   "pinyin": "Shèngdànjié",
+   "vi": "Lễ Giáng sinh"
+  },
+  {
+   "hanzi": "礼物",
+   "pinyin": "lǐwù",
+   "vi": "Quà tặng"
+  },
+  {
+   "hanzi": "送",
+   "pinyin": "sòng",
+   "vi": "Tặng"
+  },
+  {
+   "hanzi": "围巾",
+   "pinyin": "wéijīn",
+   "vi": "Khăn quàng cổ"
+  },
+  {
+   "hanzi": "圣诞快乐",
+   "pinyin": "Shèngdàn kuàilè",
+   "vi": "Giáng sinh vui vẻ"
+  }
+ ],
+ "question_zh": "你想要什么圣诞礼物？",
+ "outro_question_vi": "Giáng sinh này bạn muốn nhận quà gì?",
+ "outro_vi": "Tập bảy đến đây là hết rồi! Giáng sinh này bạn muốn nhận quà gì? Comment bằng tiếng Trung nhé. Đăng ký kênh để nghe tập tiếp theo!",
+ "caption": "Món quà Giáng sinh bất ngờ 🎄🎁 Podcast Trung – Việt Tập 7 #hoctiengtrung #tiengtrung #podcast"
+}

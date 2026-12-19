@@ -1,0 +1,67 @@
+{
+ "level": 1,
+ "lesson": 19,
+ "file": "HSK1 Bai 19 - Thoi tiet",
+ "topic_zh": "今天冷不冷？",
+ "topic_vi": "Thời tiết",
+ "badge": "5 từ · 1 phút",
+ "hook": "Mùa đông Trung Quốc lạnh cỡ nào? Học 5 từ để than lạnh chuẩn giọng bản xứ!",
+ "words": [
+  {
+   "hanzi": "天气",
+   "pinyin": "tiānqì",
+   "vi": "Thời tiết",
+   "tip": "Hán Việt: thiên khí – khí trời",
+   "ex_hanzi": "今天天气很好。",
+   "ex_pinyin": "Jīntiān tiānqì hěn hǎo.",
+   "ex_vi": "Hôm nay thời tiết đẹp quá."
+  },
+  {
+   "hanzi": "冷",
+   "pinyin": "lěng",
+   "vi": "Lạnh",
+   "tip": "Bộ 冫 (hai chấm = băng) → lạnh",
+   "ex_hanzi": "今天太冷了！",
+   "ex_pinyin": "Jīntiān tài lěng le!",
+   "ex_vi": "Hôm nay lạnh quá!"
+  },
+  {
+   "hanzi": "热",
+   "pinyin": "rè",
+   "vi": "Nóng",
+   "tip": "Bốn chấm 灬 ở dưới là lửa → nóng",
+   "ex_hanzi": "夏天很热。",
+   "ex_pinyin": "Xiàtiān hěn rè.",
+   "ex_vi": "Mùa hè rất nóng."
+  },
+  {
+   "hanzi": "下雨",
+   "pinyin": "xiàyǔ",
+   "vi": "Mưa",
+   "tip": "下 (rơi xuống) + 雨 (mưa) – chữ 雨 như giọt mưa sau ô cửa",
+   "ex_hanzi": "明天会下雨吗？",
+   "ex_pinyin": "Míngtiān huì xiàyǔ ma?",
+   "ex_vi": "Mai có mưa không?"
+  },
+  {
+   "hanzi": "衣服",
+   "pinyin": "yīfu",
+   "vi": "Quần áo",
+   "tip": "Trời lạnh nhớ 多穿衣服 = mặc thêm áo!",
+   "ex_hanzi": "多穿点儿衣服！",
+   "ex_pinyin": "Duō chuān diǎnr yīfu!",
+   "ex_vi": "Mặc thêm áo vào!"
+  }
+ ],
+ "quiz": {
+  "hanzi": "冷",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Nóng",
+   "Lạnh",
+   "Mưa"
+  ],
+  "say_vi": "Câu hỏi nhanh! Hôm nay chỗ bạn trời 冷 hay 热? Comment nhé!"
+ },
+ "caption": "Than lạnh bằng tiếng Trung ❄️ HSK1 Bài 19 #hoctiengtrung #tiengtrung #hsk1"
+}

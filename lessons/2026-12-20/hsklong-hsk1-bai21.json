@@ -1,0 +1,261 @@
+{
+ "level": 1,
+ "lesson": 21,
+ "file": "HSK1 Bai 21 day du - So thich va cuoi tuan",
+ "topic_zh": "你喜欢做什么？",
+ "topic_vi": "Sở thích và cuối tuần",
+ "badge": "12 từ mới · hội thoại · quiz",
+ "hook": "Muốn kết bạn với người Trung Quốc? Hỏi về sở thích là cách mở lời dễ nhất! Học ngay 12 từ để nói về những gì bạn thích.",
+ "words": [
+  {
+   "hanzi": "喜欢",
+   "pinyin": "xǐhuan",
+   "vi": "Thích",
+   "hanviet": "hỉ hoan",
+   "tip": "喜 = vui. Thích là thấy vui!",
+   "ex_hanzi": "我喜欢你！",
+   "ex_pinyin": "Wǒ xǐhuan nǐ!",
+   "ex_vi": "Mình thích bạn!"
+  },
+  {
+   "hanzi": "爱",
+   "pinyin": "ài",
+   "vi": "Yêu, rất thích",
+   "hanviet": "ái",
+   "tip": "我爱你 = Anh yêu em. Mạnh hơn 喜欢 nhiều đó!",
+   "ex_hanzi": "我爱我的家。",
+   "ex_pinyin": "Wǒ ài wǒ de jiā.",
+   "ex_vi": "Mình yêu gia đình mình."
+  },
+  {
+   "hanzi": "玩",
+   "pinyin": "wán",
+   "vi": "Chơi",
+   "hanviet": "ngoạn",
+   "tip": "Hán Việt 'ngoạn' như 'du ngoạn'. 好玩 = vui",
+   "ex_hanzi": "我们去玩吧！",
+   "ex_pinyin": "Wǒmen qù wán ba!",
+   "ex_vi": "Mình đi chơi đi!"
+  },
+  {
+   "hanzi": "电影",
+   "pinyin": "diànyǐng",
+   "vi": "Phim",
+   "hanviet": "điện ảnh",
+   "tip": "Hán Việt 'điện ảnh'. 看电影 = xem phim",
+   "ex_hanzi": "你想看电影吗？",
+   "ex_pinyin": "Nǐ xiǎng kàn diànyǐng ma?",
+   "ex_vi": "Bạn muốn xem phim không?"
+  },
+  {
+   "hanzi": "电视",
+   "pinyin": "diànshì",
+   "vi": "Tivi",
+   "hanviet": "điện thị",
+   "tip": "电 (điện) + 视 (nhìn) = máy để nhìn bằng điện",
+   "ex_hanzi": "爸爸在看电视。",
+   "ex_pinyin": "Bàba zài kàn diànshì.",
+   "ex_vi": "Bố đang xem tivi."
+  },
+  {
+   "hanzi": "唱歌",
+   "pinyin": "chànggē",
+   "vi": "Hát",
+   "hanviet": "xướng ca",
+   "tip": "Hán Việt 'xướng ca'. Đi karaoke = 去KTV唱歌",
+   "ex_hanzi": "她唱歌很好听。",
+   "ex_pinyin": "Tā chànggē hěn hǎotīng.",
+   "ex_vi": "Cô ấy hát hay lắm."
+  },
+  {
+   "hanzi": "跑步",
+   "pinyin": "pǎobù",
+   "vi": "Chạy bộ",
+   "hanviet": "bào bộ",
+   "tip": "跑 có bộ 足 (chân) – chạy bằng chân",
+   "ex_hanzi": "我每天早上跑步。",
+   "ex_pinyin": "Wǒ měitiān zǎoshang pǎobù.",
+   "ex_vi": "Sáng nào mình cũng chạy bộ."
+  },
+  {
+   "hanzi": "运动",
+   "pinyin": "yùndòng",
+   "vi": "Thể thao, vận động",
+   "hanviet": "vận động",
+   "tip": "Hán Việt y hệt 'vận động'",
+   "ex_hanzi": "你喜欢什么运动？",
+   "ex_pinyin": "Nǐ xǐhuan shénme yùndòng?",
+   "ex_vi": "Bạn thích môn thể thao nào?"
+  },
+  {
+   "hanzi": "打球",
+   "pinyin": "dǎqiú",
+   "vi": "Chơi bóng",
+   "hanviet": "đả cầu",
+   "tip": "打 = đánh. Bóng rổ, bóng bàn… đều dùng 打",
+   "ex_hanzi": "下午我们去打球。",
+   "ex_pinyin": "Xiàwǔ wǒmen qù dǎqiú.",
+   "ex_vi": "Chiều nay mình đi chơi bóng."
+  },
+  {
+   "hanzi": "朋友",
+   "pinyin": "péngyou",
+   "vi": "Bạn bè",
+   "hanviet": "bằng hữu",
+   "tip": "Hán Việt 'bằng hữu' – nghe là hiểu!",
+   "ex_hanzi": "他是我的好朋友。",
+   "ex_pinyin": "Tā shì wǒ de hǎo péngyou.",
+   "ex_vi": "Cậu ấy là bạn thân của mình."
+  },
+  {
+   "hanzi": "休息",
+   "pinyin": "xiūxi",
+   "vi": "Nghỉ ngơi",
+   "hanviet": "hưu tức",
+   "tip": "Chữ 休 = người 亻 dựa vào cây 木 → nghỉ ngơi",
+   "ex_hanzi": "你休息一下吧。",
+   "ex_pinyin": "Nǐ xiūxi yíxià ba.",
+   "ex_vi": "Bạn nghỉ một chút đi."
+  },
+  {
+   "hanzi": "周末",
+   "pinyin": "zhōumò",
+   "vi": "Cuối tuần",
+   "hanviet": "chu mạt",
+   "tip": "周 = tuần, 末 = cuối → cuối tuần",
+   "ex_hanzi": "周末你做什么？",
+   "ex_pinyin": "Zhōumò nǐ zuò shénme?",
+   "ex_vi": "Cuối tuần bạn làm gì?"
+  }
+ ],
+ "dialogue_title_zh": "周末你做什么？",
+ "dialogue_title_vi": "Cuối tuần bạn làm gì? – Rủ bạn đi chơi",
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "周末你做什么？",
+   "pinyin": "Zhōumò nǐ zuò shénme?",
+   "vi": "Cuối tuần cậu làm gì?"
+  },
+  {
+   "who": "B",
+   "zh": "我想在家休息，看电视。",
+   "pinyin": "Wǒ xiǎng zài jiā xiūxi, kàn diànshì.",
+   "vi": "Mình muốn ở nhà nghỉ ngơi, xem tivi."
+  },
+  {
+   "who": "A",
+   "zh": "每个周末都看电视？太没意思了！",
+   "pinyin": "Měi ge zhōumò dōu kàn diànshì? Tài méi yìsi le!",
+   "vi": "Cuối tuần nào cũng xem tivi? Chán quá đi!"
+  },
+  {
+   "who": "B",
+   "zh": "那你喜欢做什么？",
+   "pinyin": "Nà nǐ xǐhuan zuò shénme?",
+   "vi": "Thế cậu thích làm gì?"
+  },
+  {
+   "who": "A",
+   "zh": "我喜欢运动，早上跑步，下午打球。",
+   "pinyin": "Wǒ xǐhuan yùndòng, zǎoshang pǎobù, xiàwǔ dǎqiú.",
+   "vi": "Mình thích thể thao, sáng chạy bộ, chiều chơi bóng."
+  },
+  {
+   "who": "B",
+   "zh": "我不爱运动，太累了。",
+   "pinyin": "Wǒ bú ài yùndòng, tài lèi le.",
+   "vi": "Mình không thích thể thao, mệt lắm."
+  },
+  {
+   "who": "A",
+   "zh": "那你喜欢唱歌吗？",
+   "pinyin": "Nà nǐ xǐhuan chànggē ma?",
+   "vi": "Vậy cậu có thích hát không?"
+  },
+  {
+   "who": "B",
+   "zh": "喜欢！我很爱唱歌！",
+   "pinyin": "Xǐhuan! Wǒ hěn ài chànggē!",
+   "vi": "Thích chứ! Mình mê hát lắm!"
+  },
+  {
+   "who": "A",
+   "zh": "太好了！星期六我们和朋友一起去唱歌吧！",
+   "pinyin": "Tài hǎo le! Xīngqīliù wǒmen hé péngyou yìqǐ qù chànggē ba!",
+   "vi": "Tuyệt quá! Thứ Bảy chúng mình rủ bạn bè đi hát nhé!"
+  },
+  {
+   "who": "B",
+   "zh": "好啊！唱完歌再去看电影？",
+   "pinyin": "Hǎo a! Chàng wán gē zài qù kàn diànyǐng?",
+   "vi": "Được đấy! Hát xong đi xem phim luôn?"
+  },
+  {
+   "who": "A",
+   "zh": "没问题！这个周末一定很好玩！",
+   "pinyin": "Méi wèntí! Zhège zhōumò yídìng hěn hǎowán!",
+   "vi": "Không vấn đề! Cuối tuần này chắc chắn vui lắm!"
+  },
+  {
+   "who": "B",
+   "zh": "那星期天我在家休息！",
+   "pinyin": "Nà xīngqītiān wǒ zài jiā xiūxi!",
+   "vi": "Vậy Chủ nhật mình ở nhà nghỉ ngơi!"
+  }
+ ],
+ "quiz": [
+  {
+   "hanzi": "喜欢",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Thích",
+    "Ghét",
+    "Muốn"
+   ],
+   "answer": 0
+  },
+  {
+   "hanzi": "周末",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Đầu tuần",
+    "Cuối tuần",
+    "Cuối tháng"
+   ],
+   "answer": 1
+  },
+  {
+   "hanzi": "唱歌",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Nhảy múa",
+    "Xem phim",
+    "Hát"
+   ],
+   "answer": 2
+  },
+  {
+   "hanzi": "休息",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Nghỉ ngơi",
+    "Chạy bộ",
+    "Chơi bóng"
+   ],
+   "answer": 0
+  },
+  {
+   "hanzi": "朋友",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Người nhà",
+    "Bạn bè",
+    "Thầy cô"
+   ],
+   "answer": 1
+  }
+ ],
+ "outro_question_vi": "Cuối tuần này bạn định làm gì? Comment bằng tiếng Trung nhé: 周末我……",
+ "caption": "Nói về sở thích & rủ bạn đi chơi 🎤 HSK1 Bài 21 đầy đủ #hoctiengtrung #tiengtrung #hsk1"
+}

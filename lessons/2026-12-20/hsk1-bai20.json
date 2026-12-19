@@ -1,0 +1,67 @@
+{
+ "level": 1,
+ "lesson": 20,
+ "file": "HSK1 Bai 20 - Co the va suc khoe",
+ "topic_zh": "我生病了",
+ "topic_vi": "Cơ thể và sức khỏe",
+ "badge": "5 từ · 1 phút",
+ "hook": "Ốm ở Trung Quốc mà không biết nói 'mình bị ốm'? 5 từ cứu nguy đây!",
+ "words": [
+  {
+   "hanzi": "身体",
+   "pinyin": "shēntǐ",
+   "vi": "Cơ thể, sức khỏe",
+   "tip": "Hán Việt: thân thể. 身体好 = khỏe mạnh",
+   "ex_hanzi": "你身体好吗？",
+   "ex_pinyin": "Nǐ shēntǐ hǎo ma?",
+   "ex_vi": "Bạn có khỏe không?"
+  },
+  {
+   "hanzi": "头",
+   "pinyin": "tóu",
+   "vi": "Đầu",
+   "tip": "Hán Việt: đầu – y hệt! 头疼 = đau đầu",
+   "ex_hanzi": "我头疼。",
+   "ex_pinyin": "Wǒ tóu téng.",
+   "ex_vi": "Mình đau đầu."
+  },
+  {
+   "hanzi": "手",
+   "pinyin": "shǒu",
+   "vi": "Tay",
+   "tip": "Chữ tượng hình bàn tay. Hán Việt: thủ",
+   "ex_hanzi": "洗手！",
+   "ex_pinyin": "Xǐ shǒu!",
+   "ex_vi": "Rửa tay đi!"
+  },
+  {
+   "hanzi": "眼睛",
+   "pinyin": "yǎnjing",
+   "vi": "Mắt",
+   "tip": "Bộ 目 (mắt) ở cả hai chữ – nhìn là nhớ",
+   "ex_hanzi": "她的眼睛很大。",
+   "ex_pinyin": "Tā de yǎnjing hěn dà.",
+   "ex_vi": "Mắt cô ấy to quá."
+  },
+  {
+   "hanzi": "生病",
+   "pinyin": "shēngbìng",
+   "vi": "Bị ốm",
+   "tip": "生 (sinh) + 病 (bệnh) = sinh bệnh → bị ốm",
+   "ex_hanzi": "我生病了。",
+   "ex_pinyin": "Wǒ shēngbìng le.",
+   "ex_vi": "Mình bị ốm rồi."
+  }
+ ],
+ "quiz": {
+  "hanzi": "生病",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Khỏe mạnh",
+   "Bị ốm",
+   "Đau đầu"
+  ],
+  "say_vi": "Câu hỏi nhanh! Mùa đông này bạn đã bị ốm chưa? Comment nhé và nhớ giữ ấm!"
+ },
+ "caption": "Bị ốm nói thế nào bằng tiếng Trung? 🤒 HSK1 Bài 20 #hoctiengtrung #tiengtrung #hsk1"
+}
