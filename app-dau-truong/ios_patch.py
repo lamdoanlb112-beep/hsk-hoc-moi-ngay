@@ -13,6 +13,7 @@ d.update({
   'UISupportedInterfaceOrientations': ['UIInterfaceOrientationPortrait'],
   'UISupportedInterfaceOrientations~ipad': ['UIInterfaceOrientationPortrait', 'UIInterfaceOrientationPortraitUpsideDown'],
   'LSApplicationCategoryType': 'public.app-category.education',
+  'NSMicrophoneUsageDescription': 'Dùng micro để nói chuyện với bạn bè trong phòng Đấu online.',
 })
 pl.write_bytes(plistlib.dumps(d))
 pj = pathlib.Path('ios/App/App.xcodeproj/project.pbxproj')
