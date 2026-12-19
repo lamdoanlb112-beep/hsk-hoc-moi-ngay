@@ -1,3 +1,4 @@
 # Danh sach tap can dung (moi dong mot file). Phim 3D co "type": "3d" trong file json.
-episodes/tap04.json
-episodes/tap05.json
+episodes/tap06.json
+episodes/tap07.json
+episodes/tap08.json
