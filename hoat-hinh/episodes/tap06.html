@@ -191,7 +191,7 @@ function draw(t){
   const sit=(t>=LS(1)&&t<wash0)||t>=washEnd+2.2;
   const eating=t>=LS(19)-.3;
   // cake
-  const cakeN=eating?Math.max(1,5-Math.floor((t-LS(19))/1.2)):5;
+  const cakeN=eating?Math.min(5,Math.max(1,5-Math.floor((t-LS(19))/1.2))):5;
   if(t>=LS(3)){if(t<wash0)cake(bx-110,GY-40,5,.8);else if(t>=washEnd){cake((ux+bx)/2,GY+46,cakeN,.9)}else cake(980,GY+46,5,.8)}
   const scrub=t>=LS(10)&&t<LE(15);
   bear({X:bx,Y:GY+30,s:.95,face:-1,walk:bw?(t*1.6)%1:0,mouth:talk(t,'bear'),blink:blinkAt(t,4.3,0),mood:(t>=LS(6)&&t<LE(6))?'stern':'happy',sit:t>=washEnd+2.2,
