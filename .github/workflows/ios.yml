@@ -1,0 +1,98 @@
+name: Dung app iOS va tai len App Store Connect
+
+on:
+  push:
+    branches: [main]
+    paths: ['app-dau-truong/**', '.github/workflows/ios.yml']
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Phiên bản (ví dụ 1.0.0)"
+        required: true
+        default: "1.0.0"
+      upload:
+        description: "Tải lên App Store Connect (TestFlight)?"
+        type: boolean
+        default: true
+
+jobs:
+  ios:
+    runs-on: macos-15
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: app-dau-truong
+    env:
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Chon Xcode moi nhat
+        run: sudo xcode-select -s "$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)" && xcodebuild -version
+
+      - name: Sap xep tep (tai len qua web nen nam chung 1 thu muc)
+        run: |
+          mkdir -p www/fonts assets scripts store/screenshots
+          [ -f index.html ] && mv index.html www/ || true
+          for f in *.woff2; do [ -f "$f" ] && mv "$f" www/fonts/; done
+          for f in icon.png icon-only.png splash.png splash-dark.png; do [ -f "$f" ] && mv "$f" assets/; done
+          for f in ios_patch.py ExportOptions.plist; do [ -f "$f" ] && mv "$f" scripts/; done
+          ls -R www assets scripts
+
+      - name: Cai Capacitor
+        run: npm ci
+
+      - name: Tao du an iOS
+        run: |
+          [ -d ios ] || npx cap add ios
+          npx capacitor-assets generate --ios --iconBackgroundColor '#081e21' --splashBackgroundColor '#081e21'
+          npx cap sync ios
+          python3 scripts/ios_patch.py "${{ inputs.version || '1.0.0' }}" "${{ github.run_number }}"
+
+      - name: Kiem tra bien dich (khong ky)
+        if: ${{ inputs.upload != true }}
+        run: |
+          cd ios/App
+          xcodebuild -workspace App.xcworkspace -scheme App -configuration Release \
+            -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build | tail -20
+
+      - name: Luu khoa API
+        if: ${{ inputs.upload == true }}
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          test -n "$ASC_KEY_ID" -a -n "$ASC_ISSUER_ID" -a -n "$APPLE_TEAM_ID" -a -n "$ASC_KEY_P8" || { echo "::error::Thiếu secret ASC_KEY_ID / ASC_ISSUER_ID / APPLE_TEAM_ID / ASC_KEY_P8"; exit 1; }
+          mkdir -p ~/private_keys
+          printf '%s\n' "$ASC_KEY_P8" > ~/private_keys/AuthKey_${ASC_KEY_ID}.p8
+          sed -i '' "s/__TEAM__/${APPLE_TEAM_ID}/" scripts/ExportOptions.plist
+
+      - name: Dong goi (archive) va ky tu dong
+        if: ${{ inputs.upload == true }}
+        run: |
+          cd ios/App
+          xcodebuild -workspace App.xcworkspace -scheme App -configuration Release \
+            -destination 'generic/platform=iOS' -archivePath $RUNNER_TEMP/App.xcarchive \
+            DEVELOPMENT_TEAM=$APPLE_TEAM_ID CODE_SIGN_STYLE=Automatic \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath ~/private_keys/AuthKey_${ASC_KEY_ID}.p8 \
+            -authenticationKeyID $ASC_KEY_ID -authenticationKeyIssuerID $ASC_ISSUER_ID \
+            archive | tail -30
+
+      - name: Tai len App Store Connect
+        if: ${{ inputs.upload == true }}
+        run: |
+          xcodebuild -exportArchive -archivePath $RUNNER_TEMP/App.xcarchive \
+            -exportOptionsPlist scripts/ExportOptions.plist -exportPath $RUNNER_TEMP/export \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath ~/private_keys/AuthKey_${ASC_KEY_ID}.p8 \
+            -authenticationKeyID $ASC_KEY_ID -authenticationKeyIssuerID $ASC_ISSUER_ID | tail -30
+
+      - name: Xoa khoa
+        if: always()
+        run: rm -rf ~/private_keys
