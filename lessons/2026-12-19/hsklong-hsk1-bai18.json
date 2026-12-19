@@ -1,0 +1,251 @@
+{
+ "level": 1,
+ "lesson": 18,
+ "file": "HSK1 Bai 18 day du - Hoi duong",
+ "topic_zh": "怎么走？",
+ "topic_vi": "Hỏi đường",
+ "badge": "11 từ mới · hội thoại · quiz",
+ "hook": "Lạc đường ở Trung Quốc mà điện thoại hết pin? Chỉ cần 11 từ này là bạn tự hỏi đường được!",
+ "words": [
+  {
+   "hanzi": "怎么",
+   "pinyin": "zěnme",
+   "vi": "Thế nào, làm sao",
+   "hanviet": "chẩm ma",
+   "tip": "怎么 + động từ = làm thế nào: 怎么走 = đi thế nào",
+   "ex_hanzi": "去学校怎么走？",
+   "ex_pinyin": "Qù xuéxiào zěnme zǒu?",
+   "ex_vi": "Đến trường đi thế nào?"
+  },
+  {
+   "hanzi": "走",
+   "pinyin": "zǒu",
+   "vi": "Đi (bộ)",
+   "hanviet": "tẩu",
+   "tip": "走 là đi bộ; 走吧 = đi thôi!",
+   "ex_hanzi": "我们走吧！",
+   "ex_pinyin": "Wǒmen zǒu ba!",
+   "ex_vi": "Chúng mình đi thôi!"
+  },
+  {
+   "hanzi": "左边",
+   "pinyin": "zuǒbian",
+   "vi": "Bên trái",
+   "hanviet": "tả biên",
+   "tip": "Hán Việt 'tả' = trái, như 'tả hữu'",
+   "ex_hanzi": "在左边。",
+   "ex_pinyin": "Zài zuǒbian.",
+   "ex_vi": "Ở bên trái."
+  },
+  {
+   "hanzi": "右边",
+   "pinyin": "yòubian",
+   "vi": "Bên phải",
+   "hanviet": "hữu biên",
+   "tip": "Hán Việt 'hữu' = phải. Nhớ cặp 左右 = tả hữu",
+   "ex_hanzi": "往右边走。",
+   "ex_pinyin": "Wǎng yòubian zǒu.",
+   "ex_vi": "Đi về bên phải."
+  },
+  {
+   "hanzi": "前面",
+   "pinyin": "qiánmian",
+   "vi": "Phía trước",
+   "hanviet": "tiền diện",
+   "tip": "前 = tiền, như 'tiền đạo'",
+   "ex_hanzi": "一直往前面走。",
+   "ex_pinyin": "Yìzhí wǎng qiánmian zǒu.",
+   "ex_vi": "Cứ đi thẳng về phía trước."
+  },
+  {
+   "hanzi": "后面",
+   "pinyin": "hòumian",
+   "vi": "Phía sau",
+   "hanviet": "hậu diện",
+   "tip": "后 = hậu, như 'hậu vệ'",
+   "ex_hanzi": "学校后面有一个商店。",
+   "ex_pinyin": "Xuéxiào hòumian yǒu yí ge shāngdiàn.",
+   "ex_vi": "Phía sau trường có một cửa hàng."
+  },
+  {
+   "hanzi": "旁边",
+   "pinyin": "pángbiān",
+   "vi": "Bên cạnh",
+   "hanviet": "bàng biên",
+   "tip": "Hán Việt 'bàng' như 'bàng quan' – đứng cạnh nhìn",
+   "ex_hanzi": "银行在医院旁边。",
+   "ex_pinyin": "Yínháng zài yīyuàn pángbiān.",
+   "ex_vi": "Ngân hàng ở cạnh bệnh viện."
+  },
+  {
+   "hanzi": "远",
+   "pinyin": "yuǎn",
+   "vi": "Xa",
+   "hanviet": "viễn",
+   "tip": "Hán Việt 'viễn' như 'viễn thông'",
+   "ex_hanzi": "远不远？",
+   "ex_pinyin": "Yuǎn bu yuǎn?",
+   "ex_vi": "Có xa không?"
+  },
+  {
+   "hanzi": "近",
+   "pinyin": "jìn",
+   "vi": "Gần",
+   "hanviet": "cận",
+   "tip": "Hán Việt 'cận' như 'cận thị' – nhìn gần",
+   "ex_hanzi": "很近，走五分钟。",
+   "ex_pinyin": "Hěn jìn, zǒu wǔ fēnzhōng.",
+   "ex_vi": "Gần lắm, đi bộ 5 phút."
+  },
+  {
+   "hanzi": "路",
+   "pinyin": "lù",
+   "vi": "Đường",
+   "hanviet": "lộ",
+   "tip": "Hán Việt 'lộ' như 'quốc lộ'. 路口 = ngã tư",
+   "ex_hanzi": "我不认识路。",
+   "ex_pinyin": "Wǒ bú rènshi lù.",
+   "ex_vi": "Mình không biết đường."
+  },
+  {
+   "hanzi": "到",
+   "pinyin": "dào",
+   "vi": "Đến, tới",
+   "hanviet": "đáo",
+   "tip": "到了 = tới rồi! Hán Việt 'đáo' như 'đáo hạn'",
+   "ex_hanzi": "我们到了！",
+   "ex_pinyin": "Wǒmen dào le!",
+   "ex_vi": "Chúng mình tới rồi!"
+  }
+ ],
+ "dialogue_title_zh": "请问，地铁站怎么走？",
+ "dialogue_title_vi": "Cho hỏi, ga tàu điện đi thế nào?",
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "请问，地铁站怎么走？",
+   "pinyin": "Qǐngwèn, dìtiězhàn zěnme zǒu?",
+   "vi": "Cho hỏi, đến ga tàu điện ngầm đi thế nào ạ?"
+  },
+  {
+   "who": "B",
+   "zh": "地铁站？一直往前面走。",
+   "pinyin": "Dìtiězhàn? Yìzhí wǎng qiánmian zǒu.",
+   "vi": "Ga tàu điện à? Cứ đi thẳng về phía trước."
+  },
+  {
+   "who": "A",
+   "zh": "远不远？",
+   "pinyin": "Yuǎn bu yuǎn?",
+   "vi": "Có xa không ạ?"
+  },
+  {
+   "who": "B",
+   "zh": "不远，很近。走十分钟就到了。",
+   "pinyin": "Bù yuǎn, hěn jìn. Zǒu shí fēnzhōng jiù dào le.",
+   "vi": "Không xa, gần lắm. Đi bộ mười phút là tới."
+  },
+  {
+   "who": "A",
+   "zh": "然后呢？往左边还是右边？",
+   "pinyin": "Ránhòu ne? Wǎng zuǒbian háishi yòubian?",
+   "vi": "Sau đó thì sao ạ? Rẽ trái hay phải?"
+  },
+  {
+   "who": "B",
+   "zh": "到了路口，往右边走。",
+   "pinyin": "Dào le lùkǒu, wǎng yòubian zǒu.",
+   "vi": "Đến ngã tư thì rẽ phải."
+  },
+  {
+   "who": "A",
+   "zh": "地铁站在哪儿？",
+   "pinyin": "Dìtiězhàn zài nǎr?",
+   "vi": "Ga tàu ở chỗ nào ạ?"
+  },
+  {
+   "who": "B",
+   "zh": "在一个大商店旁边。",
+   "pinyin": "Zài yí ge dà shāngdiàn pángbiān.",
+   "vi": "Ở bên cạnh một cửa hàng lớn."
+  },
+  {
+   "who": "A",
+   "zh": "商店的后面还是前面？",
+   "pinyin": "Shāngdiàn de hòumian háishi qiánmian?",
+   "vi": "Phía sau hay phía trước cửa hàng ạ?"
+  },
+  {
+   "who": "B",
+   "zh": "前面，你一看就知道。",
+   "pinyin": "Qiánmian, nǐ yí kàn jiù zhīdào.",
+   "vi": "Phía trước, bạn nhìn là thấy ngay."
+  },
+  {
+   "who": "A",
+   "zh": "谢谢您！",
+   "pinyin": "Xièxie nín!",
+   "vi": "Cảm ơn bác ạ!"
+  },
+  {
+   "who": "B",
+   "zh": "不客气！路上小心！",
+   "pinyin": "Bú kèqi! Lùshang xiǎoxīn!",
+   "vi": "Không có gì! Đi đường cẩn thận nhé!"
+  }
+ ],
+ "quiz": [
+  {
+   "hanzi": "怎么走？",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Đi thế nào?",
+    "Đi đâu?",
+    "Đi lúc nào?"
+   ],
+   "answer": 0
+  },
+  {
+   "hanzi": "右边",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Bên trái",
+    "Bên phải",
+    "Bên cạnh"
+   ],
+   "answer": 1
+  },
+  {
+   "hanzi": "很近",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Rất xa",
+    "Rất dài",
+    "Rất gần"
+   ],
+   "answer": 2
+  },
+  {
+   "hanzi": "前面",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Phía trước",
+    "Phía sau",
+    "Bên cạnh"
+   ],
+   "answer": 0
+  },
+  {
+   "hanzi": "我们到了",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Chúng ta đi thôi",
+    "Chúng ta tới rồi",
+    "Chúng ta lạc rồi"
+   ],
+   "answer": 1
+  }
+ ],
+ "outro_question_vi": "Từ nhà bạn đến trường hoặc chỗ làm xa hay gần? Trả lời bằng tiếng Trung nhé: 很远 hay 很近?",
+ "caption": "Hỏi đường bằng tiếng Trung không sợ lạc 🧭 HSK1 Bài 18 đầy đủ #hoctiengtrung #tiengtrung #hsk1"
+}

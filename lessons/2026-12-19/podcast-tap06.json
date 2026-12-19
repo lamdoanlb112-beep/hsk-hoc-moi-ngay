@@ -1,0 +1,163 @@
+{
+ "type": "podcast",
+ "episode": 6,
+ "level": "HSK 2–3",
+ "file": "Podcast Tap 06 - Ngay dau di tap gym",
+ "title_zh": "健身第一天",
+ "title_pinyin": "Jiànshēn dì yī tiān",
+ "title_vi": "Ngày đầu đi tập gym",
+ "intro_vi": "Chào mừng bạn quay lại Podcast tiếng Trung mỗi ngày! Tập sáu: ngày đầu đi tập gym. Tiểu Mỹ quyết tâm giảm cân trước Tết và kéo A Minh đi cùng. Ai sẽ bỏ cuộc trước? Nghe đến cuối nhé!",
+ "lines": [
+  {
+   "who": "A",
+   "zh": "阿明，从今天开始，我们一起去健身！",
+   "pinyin": "Āmíng, cóng jīntiān kāishǐ, wǒmen yìqǐ qù jiànshēn!",
+   "vi": "A Minh, bắt đầu từ hôm nay, chúng mình cùng đi tập gym nhé!"
+  },
+  {
+   "who": "B",
+   "zh": "啊？外面这么冷，在家睡觉不好吗？",
+   "pinyin": "Á? Wàimiàn zhème lěng, zài jiā shuìjiào bù hǎo ma?",
+   "vi": "Hả? Ngoài trời lạnh thế này, ở nhà ngủ không sướng hơn à?"
+  },
+  {
+   "who": "A",
+   "zh": "不行！过年以前我要瘦五斤。",
+   "pinyin": "Bù xíng! Guònián yǐqián wǒ yào shòu wǔ jīn.",
+   "vi": "Không được! Trước Tết mình phải giảm năm cân."
+  },
+  {
+   "who": "B",
+   "zh": "好吧，我陪你。我们先跑步？",
+   "pinyin": "Hǎo ba, wǒ péi nǐ. Wǒmen xiān pǎobù?",
+   "vi": "Thôi được, mình đi cùng cậu. Chạy bộ trước nhé?"
+  },
+  {
+   "who": "A",
+   "zh": "好，先跑二十分钟。",
+   "pinyin": "Hǎo, xiān pǎo èrshí fēnzhōng.",
+   "vi": "Ừ, chạy hai mươi phút trước."
+  },
+  {
+   "who": "B",
+   "zh": "才跑了五分钟，我就跑不动了……",
+   "pinyin": "Cái pǎo le wǔ fēnzhōng, wǒ jiù pǎo bu dòng le…",
+   "vi": "Mới chạy năm phút mà mình đã không chạy nổi nữa rồi…"
+  },
+  {
+   "who": "A",
+   "zh": "你看那边的教练，他在看你呢。",
+   "pinyin": "Nǐ kàn nàbiān de jiàoliàn, tā zài kàn nǐ ne.",
+   "vi": "Cậu nhìn huấn luyện viên đằng kia kìa, anh ấy đang nhìn cậu đấy."
+  },
+  {
+   "who": "B",
+   "zh": "他笑什么？",
+   "pinyin": "Tā xiào shénme?",
+   "vi": "Anh ta cười cái gì?"
+  },
+  {
+   "who": "A",
+   "zh": "他说你的速度和散步一样。",
+   "pinyin": "Tā shuō nǐ de sùdù hé sànbù yíyàng.",
+   "vi": "Anh ấy bảo tốc độ của cậu y như đi dạo."
+  },
+  {
+   "who": "B",
+   "zh": "太过分了！我要证明给他看！",
+   "pinyin": "Tài guòfèn le! Wǒ yào zhèngmíng gěi tā kàn!",
+   "vi": "Quá đáng thật! Mình phải chứng minh cho anh ta thấy!"
+  },
+  {
+   "who": "A",
+   "zh": "加油！加油！",
+   "pinyin": "Jiāyóu! Jiāyóu!",
+   "vi": "Cố lên! Cố lên!"
+  },
+  {
+   "who": "B",
+   "zh": "呼……我跑了三公里！",
+   "pinyin": "Hū… wǒ pǎo le sān gōnglǐ!",
+   "vi": "Phù… mình chạy được ba cây số rồi!"
+  },
+  {
+   "who": "A",
+   "zh": "真厉害！现在去举重吧。",
+   "pinyin": "Zhēn lìhai! Xiànzài qù jǔzhòng ba.",
+   "vi": "Giỏi thật! Giờ đi nâng tạ nhé."
+  },
+  {
+   "who": "B",
+   "zh": "等一下，我先喝点儿水。",
+   "pinyin": "Děng yíxià, wǒ xiān hē diǎnr shuǐ.",
+   "vi": "Đợi chút, mình uống tí nước đã."
+  },
+  {
+   "who": "A",
+   "zh": "你喝的是……奶茶？",
+   "pinyin": "Nǐ hē de shì… nǎichá?",
+   "vi": "Cậu đang uống… trà sữa à?"
+  },
+  {
+   "who": "B",
+   "zh": "运动以后要补充能量嘛。",
+   "pinyin": "Yùndòng yǐhòu yào bǔchōng néngliàng ma.",
+   "vi": "Tập xong thì phải bổ sung năng lượng chứ."
+  },
+  {
+   "who": "A",
+   "zh": "你跑了三公里，又喝了一大杯奶茶……",
+   "pinyin": "Nǐ pǎo le sān gōnglǐ, yòu hē le yí dà bēi nǎichá…",
+   "vi": "Cậu chạy ba cây số, rồi lại uống một cốc trà sữa to…"
+  },
+  {
+   "who": "B",
+   "zh": "这叫平衡！",
+   "pinyin": "Zhè jiào pínghéng!",
+   "vi": "Cái này gọi là cân bằng!"
+  },
+  {
+   "who": "A",
+   "zh": "那明天还来吗？",
+   "pinyin": "Nà míngtiān hái lái ma?",
+   "vi": "Thế mai còn đến nữa không?"
+  },
+  {
+   "who": "B",
+   "zh": "来！不过明天我只喝半杯。",
+   "pinyin": "Lái! Búguò míngtiān wǒ zhǐ hē bàn bēi.",
+   "vi": "Đến chứ! Nhưng mai mình chỉ uống nửa cốc thôi."
+  }
+ ],
+ "vocab": [
+  {
+   "hanzi": "健身",
+   "pinyin": "jiànshēn",
+   "vi": "Tập gym"
+  },
+  {
+   "hanzi": "瘦",
+   "pinyin": "shòu",
+   "vi": "Gầy, giảm cân"
+  },
+  {
+   "hanzi": "跑不动",
+   "pinyin": "pǎo bu dòng",
+   "vi": "Chạy không nổi"
+  },
+  {
+   "hanzi": "加油",
+   "pinyin": "jiāyóu",
+   "vi": "Cố lên"
+  },
+  {
+   "hanzi": "厉害",
+   "pinyin": "lìhai",
+   "vi": "Giỏi, lợi hại"
+  }
+ ],
+ "question_zh": "你喜欢运动吗？",
+ "outro_question_vi": "Bạn có hay tập thể dục không?",
+ "outro_vi": "Tập sáu đến đây là hết rồi! Bạn có hay tập thể dục không? Comment bằng tiếng Trung nhé. Đăng ký kênh để nghe tập tiếp theo!",
+ "caption": "Tập gym xong uống trà sữa 🏃‍♂️🧋 Podcast Trung – Việt Tập 6 #hoctiengtrung #tiengtrung #podcast"
+}

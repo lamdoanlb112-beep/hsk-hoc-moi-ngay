@@ -1,0 +1,67 @@
+{
+ "level": 1,
+ "lesson": 17,
+ "file": "HSK1 Bai 17 - Phuong tien di lai",
+ "topic_zh": "坐车还是开车？",
+ "topic_vi": "Phương tiện đi lại",
+ "badge": "5 từ · 1 phút",
+ "hook": "Đi máy bay mà dùng sai động từ là người Trung bật cười – 坐 hay 开?",
+ "words": [
+  {
+   "hanzi": "车",
+   "pinyin": "chē",
+   "vi": "Xe",
+   "tip": "Chữ tượng hình: nhìn từ trên xuống thấy bánh xe và trục",
+   "ex_hanzi": "这是我的车。",
+   "ex_pinyin": "Zhè shì wǒ de chē.",
+   "ex_vi": "Đây là xe của mình."
+  },
+  {
+   "hanzi": "出租车",
+   "pinyin": "chūzūchē",
+   "vi": "Taxi",
+   "tip": "出租 (cho thuê) + 车 (xe) = xe cho thuê = taxi",
+   "ex_hanzi": "我们坐出租车吧。",
+   "ex_pinyin": "Wǒmen zuò chūzūchē ba.",
+   "ex_vi": "Chúng mình đi taxi nhé."
+  },
+  {
+   "hanzi": "飞机",
+   "pinyin": "fēijī",
+   "vi": "Máy bay",
+   "tip": "飞 = bay, 机 = máy. Hán Việt: phi cơ",
+   "ex_hanzi": "我坐飞机去北京。",
+   "ex_pinyin": "Wǒ zuò fēijī qù Běijīng.",
+   "ex_vi": "Mình đi máy bay đến Bắc Kinh."
+  },
+  {
+   "hanzi": "坐",
+   "pinyin": "zuò",
+   "vi": "Ngồi, đi (xe)",
+   "tip": "Hai người 人 ngồi trên đất 土. Đi xe là 坐车",
+   "ex_hanzi": "请坐！",
+   "ex_pinyin": "Qǐng zuò!",
+   "ex_vi": "Mời ngồi!"
+  },
+  {
+   "hanzi": "开",
+   "pinyin": "kāi",
+   "vi": "Lái, mở",
+   "tip": "开车 = lái xe, 开门 = mở cửa",
+   "ex_hanzi": "爸爸开车。",
+   "ex_pinyin": "Bàba kāichē.",
+   "ex_vi": "Bố lái xe."
+  }
+ ],
+ "quiz": {
+  "hanzi": "坐飞机",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Lái xe",
+   "Đi taxi",
+   "Đi máy bay"
+  ],
+  "say_vi": "Câu hỏi nhanh! Bạn đi học, đi làm bằng gì? Comment bằng tiếng Trung nhé!"
+ },
+ "caption": "坐 hay 开? Nói về xe cộ bằng tiếng Trung 🚕 HSK1 Bài 17 #hoctiengtrung #tiengtrung #hsk1"
+}

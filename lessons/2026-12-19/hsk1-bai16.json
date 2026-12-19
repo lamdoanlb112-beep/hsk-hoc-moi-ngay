@@ -1,0 +1,67 @@
+{
+ "level": 1,
+ "lesson": 16,
+ "file": "HSK1 Bai 16 - O dau day kia",
+ "topic_zh": "你在哪儿？",
+ "topic_vi": "Ở đâu, ở đây, ở kia",
+ "badge": "5 từ · 1 phút",
+ "hook": "Người Bắc Kinh nói 'nǎr' nghe như nói ngọng? Bí mật nằm ở chữ 儿!",
+ "words": [
+  {
+   "hanzi": "哪儿",
+   "pinyin": "nǎr",
+   "vi": "Ở đâu",
+   "tip": "Thanh 3 (nǎr) là 'đâu'; thanh 4 (nàr) là 'chỗ kia' – cẩn thận!",
+   "ex_hanzi": "你在哪儿？",
+   "ex_pinyin": "Nǐ zài nǎr?",
+   "ex_vi": "Bạn đang ở đâu?"
+  },
+  {
+   "hanzi": "这儿",
+   "pinyin": "zhèr",
+   "vi": "Ở đây",
+   "tip": "这 (này) + 儿 = chỗ này",
+   "ex_hanzi": "我在这儿！",
+   "ex_pinyin": "Wǒ zài zhèr!",
+   "ex_vi": "Mình ở đây nè!"
+  },
+  {
+   "hanzi": "那儿",
+   "pinyin": "nàr",
+   "vi": "Ở kia, ở đó",
+   "tip": "那 (kia) + 儿 = chỗ kia",
+   "ex_hanzi": "那儿有很多人。",
+   "ex_pinyin": "Nàr yǒu hěn duō rén.",
+   "ex_vi": "Ở đó có nhiều người lắm."
+  },
+  {
+   "hanzi": "在",
+   "pinyin": "zài",
+   "vi": "Ở, đang ở",
+   "tip": "Hán Việt: tại – như 'tại nhà'",
+   "ex_hanzi": "妈妈在家。",
+   "ex_pinyin": "Māma zài jiā.",
+   "ex_vi": "Mẹ đang ở nhà."
+  },
+  {
+   "hanzi": "去",
+   "pinyin": "qù",
+   "vi": "Đi (đến)",
+   "tip": "去 + nơi chốn: 去学校 = đi đến trường",
+   "ex_hanzi": "你去哪儿？",
+   "ex_pinyin": "Nǐ qù nǎr?",
+   "ex_vi": "Bạn đi đâu đấy?"
+  }
+ ],
+ "quiz": {
+  "hanzi": "你去哪儿？",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Bạn ở đâu?",
+   "Bạn đi đâu?",
+   "Bạn là ai?"
+  ],
+  "say_vi": "Câu hỏi nhanh! Bây giờ bạn đang ở đâu? Trả lời bằng tiếng Trung trong comment nhé!"
+ },
+ "caption": "Hỏi 'ở đâu' chuẩn giọng Bắc Kinh 📍 HSK1 Bài 16 #hoctiengtrung #tiengtrung #hsk1"
+}
