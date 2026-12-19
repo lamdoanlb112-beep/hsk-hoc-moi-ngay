@@ -1,0 +1,10 @@
+{
+  "appId": "vn.metiengtrung.dautruonghantu",
+  "appName": "Đấu Trường Hán Tự",
+  "webDir": "www",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#081e21",
+    "scrollEnabled": true
+  }
+}
