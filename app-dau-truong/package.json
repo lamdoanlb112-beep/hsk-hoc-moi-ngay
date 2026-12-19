@@ -9,11 +9,12 @@
   },
   "dependencies": {
     "@capacitor/core": "^9.2.0",
-    "@capacitor/ios": "^9.2.0"
+    "@capacitor/ios": "^9.2.0",
+    "@capgo/native-purchases": "^9.0.1"
   },
   "private": true,
   "devDependencies": {
-    "@capacitor/cli": "^9.2.0",
-    "@capacitor/assets": "^4.0.0"
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^9.2.0"
   }
 }
