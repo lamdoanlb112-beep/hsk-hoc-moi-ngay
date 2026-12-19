@@ -19,3 +19,10 @@ và lưu vào nhánh **`videos`** (thư mục `video/<ngày>/`, kèm caption đ�
 - Luôn đặt **"Nội dung dành cho trẻ em"** khi đăng.
 - Đăng **3 video mỗi ngày** (khung giờ VN: khoảng 8:00, 12:00, 18:00).
 - Lời thoại cách nhau đủ rộng để giọng đọc không chồng lên nhau (ước lượng ~0,28 giây/âm tiết).
+
+## Video bài học dạng phim hoạt hình (từ 19/12/2026)
+- Bài ngắn tiếng Trung (hsk1-baiXX) và tiếng Anh (en-baiXX) dựng bằng `build_phim.py` + khuôn `phimhoc/template.html`.
+- Lớp học hoạt hình: Mèo Mướp (cô giáo, nói tiếng Việt) và Chuột Tí (đọc tiếng Trung/Anh) nhép miệng, nhảy, chỉ bảng.
+- Câu mở đầu gây chú ý hiện ngay giây đầu; chữ hiện như nét bút; pinyin tô màu theo thanh điệu; emoji minh hoạ mỗi từ
+  (thêm trường `"emoji"` cho từng từ trong file bài để chọn hình đúng ý); câu ví dụ tô màu karaoke; đố vui đếm ngược 3-2-1 + pháo giấy; màn kết kêu gọi đăng ký.
+- Video đã dựng theo kiểu cũ thì giữ nguyên, vẫn đăng bình thường.

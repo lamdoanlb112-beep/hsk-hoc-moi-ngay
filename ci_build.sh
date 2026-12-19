@@ -27,10 +27,10 @@ LEFT=""
 for f in $TODO; do
   if [ $(( $(date +%s) - START )) -gt 5400 ]; then LEFT="$LEFT $f"; continue; fi
   case "$(basename "$f")" in
-    en*) python build_anim.py "$f" 2>&1 | tee -a out_log.txt ;;
+    en*) (python build_phim.py "$f" || python build_anim.py "$f") 2>&1 | tee -a out_log.txt ;;
     hsklong*) python build_hsk_long.py "$f" 2>&1 | tee -a out_log.txt ;;
     podcast*) python build_podcast.py "$f" 2>&1 | tee -a out_log.txt ;;
-    *) python build_anim.py "$f" 2>&1 | tee -a out_log.txt ;;
+    *) (python build_phim.py "$f" || python build_anim.py "$f") 2>&1 | tee -a out_log.txt ;;
   esac
   d=$(basename "$(dirname "$f")"); R=$(vroot "$f"); mkdir -p "/tmp/pub/$R/$d"
   name=$(python -c "import json,sys;print(json.load(open(sys.argv[1],encoding='utf-8'))['file'])" "$f")
