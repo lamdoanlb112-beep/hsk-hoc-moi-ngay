@@ -9,6 +9,13 @@
 - **Quyền riêng tư (App Privacy):** "Không thu thập dữ liệu" – tiến độ chỉ lưu trên máy người chơi
 - **Từ khoá (100 ký tự):** tiếng trung,hsk,học tiếng trung,hán tự,chữ hán,từ vựng,pinyin,game học,trung quốc,hsk1
 
+## Giá và mua trong ứng dụng (chốt 19/12/2026)
+- Tải app: **miễn phí**. Dùng thử toàn bộ game **3 ngày** (tính từ ngày tải app lần đầu, lấy từ Apple), sau đó phải mua gói.
+- Nhóm gói đăng ký (Subscription Group): **Đấu Trường Premium**
+  - `vn.metiengtrung.dautruonghantu.thang` – Gói tháng, tự gia hạn 1 tháng – giá **99.000đ – 149.000đ** (bắt đầu 99.000đ)
+  - `vn.metiengtrung.dautruonghantu.nam` – Gói năm, tự gia hạn 1 năm – giá **799.000đ – 990.000đ** (bắt đầu 799.000đ)
+- Không cần ưu đãi dùng thử của Apple (app đã cho dùng thử 3 ngày).
+
 ## Văn bản quảng cáo (170 ký tự)
 Mới: Đấu nhóm 2–5 người chung 1 máy và Từ của ngày! Học 3.491 từ HSK1–6 qua trận đấu đầy kịch tính.
 

@@ -464,10 +464,10 @@ h2.sec.hot{font-size:22px;color:var(--gold);margin:14px 0 8px}
 <div style="font-size:46px;line-height:1">🔓</div><h2 style="margin:6px 0 2px">Mở khóa Đấu Trường Hán Tự</h2>
 <p id="payMsg" class="pynote" style="margin:4px 0 10px"></p>
 <ul class="payben"><li>⚔️ Tất cả cách chơi, Tháp Trùm 10 tầng</li><li>📚 5.007 từ HSK1 → HSK9, cập nhật thêm</li><li>🌐 Đấu online, chat và nói chuyện với bạn bè</li><li>🚫 Không quảng cáo</li></ul>
-<button class="paybtn best" id="payLife"><b>Mua 1 lần – chơi mãi mãi</b><span id="payLifeP">…</span></button>
+<button class="paybtn best" id="payLife"><b>Gói năm <small id="paySave" style="display:block;font-size:12px;font-weight:700">Tiết kiệm nhất</small></b><span id="payLifeP">…</span></button>
 <button class="paybtn" id="payMonth"><b>Gói tháng</b><span id="payMonthP">…</span></button>
 <div class="row2" style="margin-top:6px"><button class="ghost" id="payRestore">Khôi phục giao dịch</button><button class="ghost" id="payLater">Để sau</button></div>
-<p class="paylegal">Gói tháng tự động gia hạn mỗi tháng với giá hiển thị ở trên, cho đến khi bạn hủy trong Cài đặt › Apple ID › Đăng ký (hủy ít nhất 24 giờ trước khi hết kỳ). Thanh toán qua tài khoản Apple của bạn. Gói "Mua 1 lần" không gia hạn.<br><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Điều khoản sử dụng</a> · <a id="payPrivacy" href="#" target="_blank" rel="noopener">Chính sách quyền riêng tư</a></p>
+<p class="paylegal">Gói tháng và gói năm tự động gia hạn theo kỳ (tháng hoặc năm) với giá hiển thị ở trên, cho đến khi bạn hủy trong Cài đặt › Apple ID › Đăng ký (hủy ít nhất 24 giờ trước khi hết kỳ). Thanh toán qua tài khoản Apple của bạn.<br><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Điều khoản sử dụng</a> · <a id="payPrivacy" href="#" target="_blank" rel="noopener">Chính sách quyền riêng tư</a></p>
 </div></div>
 <div class="modal" id="end"><div class="box"><h2 id="endT">Chiến thắng!</h2><div class="stars" id="endStars"></div><p id="endS" style="margin:0;color:var(--mute)"></p>
 <div class="kpis"><div><b id="kAcc">0%</b>Chính xác</div><div><b id="kKill">0</b>Lính hạ</div><div><b id="kCombo">0</b>Combo</div><div><b id="kGem">0</b>💎 nhận</div></div>
@@ -1228,23 +1228,23 @@ function kEnd(){if(K.end)return;K.end=true;const lv=K.lv,L=K.L,pr=kProg(lv),done
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&S&&!S.over&&!S.paused){S.paused=true;$('pause').classList.add('on')}});
 
 // ================= DÙNG THỬ 3 NGÀY + MUA (chỉ chạy trong app iPhone) =================
-const PAYID={life:'vn.metiengtrung.dautruonghantu.trondoi',month:'vn.metiengtrung.dautruonghantu.thang'},TRIAL=3,DAYMS=864e5,PRIVACY_URL='https://claude.ai/artifact/8Pys5XGCpThxudcWat4TD5';
-const PAY={native:!!(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform()),start:0,pro:false,prices:{},busy:false,NP:null};
+const PAYID={year:'vn.metiengtrung.dautruonghantu.nam',month:'vn.metiengtrung.dautruonghantu.thang'},TRIAL=3,DAYMS=864e5,PRIVACY_URL='https://claude.ai/artifact/8Pys5XGCpThxudcWat4TD5';
+const PAY={native:!!(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform()),start:0,pro:false,prices:{},num:{},busy:false,NP:null};
 try{const c=JSON.parse(localStorage.getItem('dthtPro')||'null');if(c&&(c.life||c.until>Date.now()))PAY.pro=true}catch(e){}
 function payLeft(){return PAY.start?Math.max(0,TRIAL*DAYMS-(Date.now()-PAY.start)):TRIAL*DAYMS}
 function payLocked(){return PAY.native&&!PAY.pro&&payLeft()<=0}
 function payDraw(){const bar=$('payBar');if(!PAY.native||PAY.pro){bar.hidden=true}else{const d=Math.ceil(payLeft()/DAYMS);bar.hidden=false;bar.innerHTML=d>0?`<span>🎁 Dùng thử miễn phí: còn ${d} ngày</span><button id="payOpenBtn">Mở khóa</button>`:`<span>⏰ Đã hết 3 ngày dùng thử</span><button id="payOpenBtn">Mở khóa</button>`}
- $('payLifeP').textContent=PAY.prices[PAYID.life]||'…';$('payMonthP').textContent=PAY.prices[PAYID.month]?PAY.prices[PAYID.month]+' / tháng':'…';
+ $('payLifeP').textContent=PAY.prices[PAYID.year]?PAY.prices[PAYID.year]+' / năm':'…';if(PAY.num[PAYID.year]&&PAY.num[PAYID.month]){const sv=Math.round((1-PAY.num[PAYID.year]/(PAY.num[PAYID.month]*12))*100);if(sv>0)$('paySave').textContent='Tiết kiệm '+sv+'% so với gói tháng'}$('payMonthP').textContent=PAY.prices[PAYID.month]?PAY.prices[PAYID.month]+' / tháng':'…';
  if(PRIVACY_URL)$('payPrivacy').href=PRIVACY_URL;
  if(payLocked())payOpen(true)}
 function payOpen(force){const m=$('pay');$('payLater').hidden=!!force;$('payMsg').textContent=force?'Bạn đã dùng hết 3 ngày chơi thử miễn phí. Mở khóa để tiếp tục học và chơi nhé!':`Bạn còn ${Math.ceil(payLeft()/DAYMS)} ngày dùng thử miễn phí. Mở khóa ngay để không bị gián đoạn.`;m.classList.add('on')}
 function payClose(){if(payLocked())return;$('pay').classList.remove('on')}
 async function payRefresh(){if(!PAY.NP)return;try{const {purchases}=await PAY.NP.getPurchases();let life=false,until=0;
-  for(const t of purchases||[]){if(t.revocationDate)continue;if(t.productIdentifier===PAYID.life)life=true;if(t.productIdentifier===PAYID.month){const e=t.expirationDate?Date.parse(t.expirationDate):0;if(t.isActive||e>Date.now())until=Math.max(until,e||Date.now()+DAYMS)}}
+  for(const t of purchases||[]){if(t.revocationDate)continue;if(t.productIdentifier===PAYID.month||t.productIdentifier===PAYID.year){const e=t.expirationDate?Date.parse(t.expirationDate):0;if(t.isActive||e>Date.now())until=Math.max(until,e||Date.now()+DAYMS)}}
   try{const c=JSON.parse(localStorage.getItem('dthtPro')||'null');if(c&&c.life)life=true}catch(e){}PAY.pro=life||until>Date.now();localStorage.setItem('dthtPro',JSON.stringify({life,until}))}catch(e){}
  if(PAY.pro)$('pay').classList.remove('on');payDraw()}
 async function payBuy(id){if(!PAY.NP||PAY.busy)return;PAY.busy=true;['payLife','payMonth','payRestore'].forEach(i=>$(i).disabled=true);
- try{await PAY.NP.purchaseProduct({productIdentifier:id,productType:id===PAYID.month?'subs':'inapp',quantity:1});await payRefresh();if(PAY.pro){toast('🎉 Cảm ơn bạn! Đã mở khóa toàn bộ game',2500);beep(1046,.2,'triangle')}}
+ try{await PAY.NP.purchaseProduct({productIdentifier:id,productType:'subs',quantity:1});await payRefresh();if(PAY.pro){toast('🎉 Cảm ơn bạn! Đã mở khóa toàn bộ game',2500);beep(1046,.2,'triangle')}}
  catch(e){const m=String(e&&e.message||e);if(!/cancel/i.test(m))toast('Chưa mua được: '+m.slice(0,80),3000)}
  PAY.busy=false;['payLife','payMonth','payRestore'].forEach(i=>$(i).disabled=false)}
 async function payInit(){if(!PAY.native)return;
@@ -1252,11 +1252,11 @@ async function payInit(){if(!PAY.native)return;
  let st=+localStorage.getItem('dthtFirst')||0;
  try{const {appTransaction}=await PAY.NP.getAppTransaction();const d=Date.parse(appTransaction.originalPurchaseDate);if(d)st=st?Math.min(st,d):d}catch(e){}
  if(!st)st=Date.now();localStorage.setItem('dthtFirst',st);PAY.start=st;payDraw();
- try{const {products}=await PAY.NP.getProducts({productIdentifiers:[PAYID.life,PAYID.month]});for(const p of products||[])PAY.prices[p.identifier]=p.priceString}catch(e){}
+ try{const {products}=await PAY.NP.getProducts({productIdentifiers:[PAYID.year,PAYID.month],productType:'subs'});for(const p of products||[]){PAY.prices[p.identifier]=p.priceString;PAY.num[p.identifier]=p.price}}catch(e){}
  try{PAY.NP.addListener('transactionUpdated',()=>payRefresh())}catch(e){}
  await payRefresh()}
 document.addEventListener('click',e=>{if(e.target.closest('#payOpenBtn'))payOpen(payLocked())});
-$('payLife').addEventListener('click',()=>payBuy(PAYID.life));$('payMonth').addEventListener('click',()=>payBuy(PAYID.month));
+$('payLife').addEventListener('click',()=>payBuy(PAYID.year));$('payMonth').addEventListener('click',()=>payBuy(PAYID.month));
 $('payLater').addEventListener('click',payClose);
 $('payRestore').addEventListener('click',async()=>{if(!PAY.NP)return;try{await PAY.NP.restorePurchases()}catch(e){}await payRefresh();toast(PAY.pro?'✅ Đã khôi phục giao dịch':'Không tìm thấy giao dịch nào trước đây',2200)});
 payInit();
