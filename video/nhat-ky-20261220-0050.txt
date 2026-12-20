@@ -1,0 +1,35 @@
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+khung 0 / 3007
+khung 600 / 3007
+khung 1200 / 3007
+khung 1800 / 3007
+khung 2400 / 3007
+khung 3000 / 3007
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 21 - Hoi gia va tra gia.mp4  (100.3s, 31 câu đọc)
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+khung 0 / 2805
+khung 600 / 2805
+khung 1200 / 2805
+khung 1800 / 2805
+khung 2400 / 2805
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 22 - Hoi duong tren pho.mp4  (93.5s, 31 câu đọc)
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+khung 0 / 2867
+khung 600 / 2867
+khung 1200 / 2867
+khung 1800 / 2867
+khung 2400 / 2867
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 23 - Noi ve so thich.mp4  (95.6s, 31 câu đọc)
+khung 0 / 3033
+khung 600 / 3033
+khung 1200 / 3033
+khung 1800 / 3033
+khung 2400 / 3033
+khung 3000 / 3033
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 24 - Chuc mung Giang sinh.mp4  (101.1s, 31 câu đọc)
+CÒN LẠI (lượt sau):
