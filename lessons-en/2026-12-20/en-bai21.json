@@ -1,0 +1,62 @@
+{
+  "lesson": 21,
+  "file": "EN Bai 21 - Hoi gia va tra gia",
+  "topic_en": "How much is it?",
+  "topic_vi": "5 câu hỏi giá và trả giá",
+  "badge": "5 câu · 1 phút",
+  "hook": "Đi chợ nước ngoài mà chỉ biết chỉ tay? 5 câu này giúp bạn hỏi giá và trả giá như dân bản xứ!",
+  "words": [
+    {
+      "en": "How much is this?",
+      "ipa": "/haʊ mʌtʃ ɪz ðɪs/",
+      "vi": "Cái này bao nhiêu tiền?",
+      "tip": "Câu hỏi giá cơ bản nhất",
+      "ex_en": "Excuse me, how much is this?",
+      "ex_vi": "Xin lỗi, cái này bao nhiêu tiền?"
+    },
+    {
+      "en": "That's too expensive",
+      "ipa": "/ðæts tuː ɪkˈspensɪv/",
+      "vi": "Đắt quá",
+      "tip": "Expensive = đắt",
+      "ex_en": "Fifty dollars? That's too expensive!",
+      "ex_vi": "Năm mươi đô? Đắt quá!"
+    },
+    {
+      "en": "Can you give me a discount?",
+      "ipa": "/kæn juː ɡɪv miː ə ˈdɪskaʊnt/",
+      "vi": "Bạn giảm giá được không?",
+      "tip": "Discount = giảm giá",
+      "ex_en": "I'll buy two. Can you give me a discount?",
+      "ex_vi": "Mình mua hai cái. Giảm giá được không?"
+    },
+    {
+      "en": "Do you take cards?",
+      "ipa": "/duː juː teɪk kɑːrdz/",
+      "vi": "Có nhận thẻ không?",
+      "tip": "Take = nhận (thanh toán)",
+      "ex_en": "Do you take cards or only cash?",
+      "ex_vi": "Có nhận thẻ không hay chỉ tiền mặt?"
+    },
+    {
+      "en": "I'll take it",
+      "ipa": "/aɪl teɪk ɪt/",
+      "vi": "Tôi lấy cái này",
+      "tip": "Câu chốt mua hàng",
+      "ex_en": "OK, twenty dollars. I'll take it!",
+      "ex_vi": "Ok, hai mươi đô. Tôi lấy!"
+    }
+  ],
+  "quiz": {
+    "en": "Can you give me a discount?",
+    "question_vi": "nghĩa là gì?",
+    "options": [
+      "Bạn tặng mình nhé?",
+      "Bạn giảm giá được không?",
+      "Bạn có tiền lẻ không?"
+    ],
+    "answer": 1,
+    "say_vi": "Câu hỏi nhanh! Bạn hay mặc cả khi đi chợ không? Comment nhé!"
+  },
+  "caption": "Đi chợ nước ngoài không bị hớ 🛍️ 5 câu hỏi giá và trả giá bằng tiếng Anh #hoctienganh #tienganhgiaotiep #english #shorts"
+}

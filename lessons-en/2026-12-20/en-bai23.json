@@ -1,0 +1,62 @@
+{
+  "lesson": 23,
+  "file": "EN Bai 23 - Noi ve so thich",
+  "topic_en": "Hobbies",
+  "topic_vi": "5 câu nói về sở thích",
+  "badge": "5 câu · 1 phút",
+  "hook": "Người nước ngoài hỏi 'What do you do for fun?' – đừng chỉ trả lời 'I like music'!",
+  "words": [
+    {
+      "en": "What do you do for fun?",
+      "ipa": "/wʌt duː juː duː fɔːr fʌn/",
+      "vi": "Bạn thường làm gì để giải trí?",
+      "tip": "Câu hỏi sở thích tự nhiên nhất",
+      "ex_en": "So, what do you do for fun?",
+      "ex_vi": "Vậy bạn thường làm gì để giải trí?"
+    },
+    {
+      "en": "I'm really into…",
+      "ipa": "/aɪm ˈrɪəli ˈɪntuː/",
+      "vi": "Mình rất mê…",
+      "tip": "Into = mê, thích",
+      "ex_en": "I'm really into cooking.",
+      "ex_vi": "Mình rất mê nấu ăn."
+    },
+    {
+      "en": "In my free time, I…",
+      "ipa": "/ɪn maɪ friː taɪm aɪ/",
+      "vi": "Lúc rảnh, mình…",
+      "tip": "Free time = thời gian rảnh",
+      "ex_en": "In my free time, I play badminton.",
+      "ex_vi": "Lúc rảnh mình chơi cầu lông."
+    },
+    {
+      "en": "I'm a big fan of…",
+      "ipa": "/aɪm ə bɪɡ fæn ʌv/",
+      "vi": "Mình là fan cứng của…",
+      "tip": "Fan = người hâm mộ",
+      "ex_en": "I'm a big fan of K-pop.",
+      "ex_vi": "Mình là fan cứng của K-pop."
+    },
+    {
+      "en": "It's not my thing",
+      "ipa": "/ɪts nɑːt maɪ θɪŋ/",
+      "vi": "Cái đó không hợp với mình",
+      "tip": "Nói nhẹ nhàng khi không thích",
+      "ex_en": "Football? It's not my thing.",
+      "ex_vi": "Bóng đá à? Không hợp với mình lắm."
+    }
+  ],
+  "quiz": {
+    "en": "I'm really into cooking",
+    "question_vi": "nghĩa là gì?",
+    "options": [
+      "Mình đang ở trong bếp",
+      "Mình rất mê nấu ăn",
+      "Mình không biết nấu ăn"
+    ],
+    "answer": 1,
+    "say_vi": "Câu hỏi nhanh! Sở thích của bạn là gì? Comment bằng tiếng Anh nhé!"
+  },
+  "caption": "Đừng chỉ nói 'I like music'! 5 câu nói về sở thích như người bản xứ 🎧 #hoctienganh #tienganhgiaotiep #english #shorts"
+}

@@ -1,0 +1,62 @@
+{
+  "lesson": 22,
+  "file": "EN Bai 22 - Hoi duong tren pho",
+  "topic_en": "Asking for directions",
+  "topic_vi": "5 câu hỏi đường trên phố",
+  "badge": "5 câu · 1 phút",
+  "hook": "Lạc đường ở nước ngoài? Đừng hoảng – 5 câu này giúp bạn hỏi đường ai cũng hiểu!",
+  "words": [
+    {
+      "en": "Excuse me, where is…?",
+      "ipa": "/ɪkˈskjuːz miː wer ɪz/",
+      "vi": "Xin lỗi, … ở đâu?",
+      "tip": "Mở đầu lịch sự trước khi hỏi",
+      "ex_en": "Excuse me, where is the train station?",
+      "ex_vi": "Xin lỗi, ga tàu ở đâu ạ?"
+    },
+    {
+      "en": "Is it far from here?",
+      "ipa": "/ɪz ɪt fɑːr frəm hɪr/",
+      "vi": "Có xa đây không?",
+      "tip": "Far = xa, near = gần",
+      "ex_en": "Is it far from here? Can I walk?",
+      "ex_vi": "Có xa đây không? Mình đi bộ được không?"
+    },
+    {
+      "en": "Go straight",
+      "ipa": "/ɡoʊ streɪt/",
+      "vi": "Đi thẳng",
+      "tip": "Straight = thẳng",
+      "ex_en": "Go straight for two blocks.",
+      "ex_vi": "Đi thẳng qua hai dãy nhà."
+    },
+    {
+      "en": "Turn left / Turn right",
+      "ipa": "/tɜːrn left · tɜːrn raɪt/",
+      "vi": "Rẽ trái / Rẽ phải",
+      "tip": "Turn = rẽ",
+      "ex_en": "Turn left at the bank.",
+      "ex_vi": "Rẽ trái ở chỗ ngân hàng."
+    },
+    {
+      "en": "It's on your right",
+      "ipa": "/ɪts ɑːn jʊr raɪt/",
+      "vi": "Nó ở bên tay phải bạn",
+      "tip": "On your left = bên tay trái",
+      "ex_en": "The café is on your right.",
+      "ex_vi": "Quán cà phê ở bên tay phải bạn."
+    }
+  ],
+  "quiz": {
+    "en": "Go straight",
+    "question_vi": "nghĩa là gì?",
+    "options": [
+      "Đi thẳng",
+      "Quay lại",
+      "Rẽ phải"
+    ],
+    "answer": 0,
+    "say_vi": "Câu hỏi nhanh! Bạn đã bao giờ bị lạc đường chưa? Comment nhé!"
+  },
+  "caption": "Lạc đường ở nước ngoài đừng hoảng 🗺️ 5 câu hỏi đường bằng tiếng Anh #hoctienganh #tienganhgiaotiep #english #shorts"
+}

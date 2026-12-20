@@ -1,0 +1,62 @@
+{
+  "lesson": 24,
+  "file": "EN Bai 24 - Chuc mung Giang sinh",
+  "topic_en": "Merry Christmas!",
+  "topic_vi": "5 câu chúc Giáng sinh",
+  "badge": "5 câu · 1 phút",
+  "hook": "Giáng sinh sắp đến rồi! Đừng chỉ nói 'Merry Christmas' – thêm 5 câu chúc này nhé 🎄",
+  "words": [
+    {
+      "en": "Merry Christmas!",
+      "ipa": "/ˈmeri ˈkrɪsməs/",
+      "vi": "Giáng sinh vui vẻ!",
+      "tip": "Câu chúc kinh điển",
+      "ex_en": "Merry Christmas, everyone!",
+      "ex_vi": "Giáng sinh vui vẻ nhé mọi người!"
+    },
+    {
+      "en": "Happy holidays!",
+      "ipa": "/ˈhæpi ˈhɑːlədeɪz/",
+      "vi": "Chúc kỳ nghỉ vui vẻ!",
+      "tip": "Dùng cho mọi người, mọi dịp cuối năm",
+      "ex_en": "Happy holidays to you and your family!",
+      "ex_vi": "Chúc bạn và gia đình kỳ nghỉ vui vẻ!"
+    },
+    {
+      "en": "Wishing you joy and peace",
+      "ipa": "/ˈwɪʃɪŋ juː dʒɔɪ ænd piːs/",
+      "vi": "Chúc bạn niềm vui và bình an",
+      "tip": "Joy = niềm vui, peace = bình an",
+      "ex_en": "Wishing you joy and peace this Christmas.",
+      "ex_vi": "Chúc bạn Giáng sinh này thật vui và bình an."
+    },
+    {
+      "en": "Have a cozy Christmas!",
+      "ipa": "/hæv ə ˈkoʊzi ˈkrɪsməs/",
+      "vi": "Chúc bạn Giáng sinh ấm áp!",
+      "tip": "Cozy = ấm cúng",
+      "ex_en": "Stay warm and have a cozy Christmas!",
+      "ex_vi": "Giữ ấm và có một Giáng sinh ấm áp nhé!"
+    },
+    {
+      "en": "See you next year!",
+      "ipa": "/siː juː nekst jɪr/",
+      "vi": "Hẹn gặp năm sau nhé!",
+      "tip": "Câu chào vui khi gần hết năm",
+      "ex_en": "Happy New Year! See you next year!",
+      "ex_vi": "Chúc mừng năm mới! Hẹn gặp năm sau!"
+    }
+  ],
+  "quiz": {
+    "en": "Have a cozy Christmas!",
+    "question_vi": "nghĩa là gì?",
+    "options": [
+      "Chúc bạn Giáng sinh ấm áp!",
+      "Giáng sinh này lạnh quá!",
+      "Bạn có quà Giáng sinh chưa?"
+    ],
+    "answer": 0,
+    "say_vi": "Câu hỏi nhanh! Bạn muốn chúc ai Giáng sinh vui vẻ? Comment bằng tiếng Anh nhé!"
+  },
+  "caption": "Đừng chỉ nói 'Merry Christmas'! 5 câu chúc Giáng sinh bằng tiếng Anh 🎄 #hoctienganh #tienganhgiaotiep #english #shorts"
+}
