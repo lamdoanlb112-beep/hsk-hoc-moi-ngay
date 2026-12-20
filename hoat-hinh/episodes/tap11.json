@@ -1,0 +1,139 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 11 - Giang sinh am ap",
+ "html": "tap11.html",
+ "audio": "tap11_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 6.6,
+   "text": "Thỏ Bông tinh nghịch. Tập mười một: Giáng sinh ấm áp."
+  },
+  {
+   "who": "narr",
+   "start": 8.0,
+   "end": 12.7,
+   "text": "Tuyết rơi trắng xóa. Giáng sinh sắp đến rồi!"
+  },
+  {
+   "who": "bunny",
+   "start": 13.3,
+   "end": 18.1,
+   "text": "Gấu Mập ơi, mình cùng trang trí cây thông đi!"
+  },
+  {
+   "who": "bear",
+   "start": 18.7,
+   "end": 23.5,
+   "text": "Hay quá! Tớ mang theo cả hộp đồ trang trí nè!"
+  },
+  {
+   "who": "narr",
+   "start": 24.7,
+   "end": 30.5,
+   "text": "Hai bạn treo từng quả châu lên cây thông. Cùng đếm nhé!"
+  },
+  {
+   "who": "bunny",
+   "start": 31.1,
+   "end": 32.7,
+   "text": "Một quả đỏ!"
+  },
+  {
+   "who": "bear",
+   "start": 33.3,
+   "end": 35.1,
+   "text": "Hai quả vàng!"
+  },
+  {
+   "who": "bunny",
+   "start": 35.7,
+   "end": 37.4,
+   "text": "Ba quả xanh!"
+  },
+  {
+   "who": "bear",
+   "start": 38.0,
+   "end": 39.7,
+   "text": "Bốn quả tím!"
+  },
+  {
+   "who": "bunny",
+   "start": 40.3,
+   "end": 42.1,
+   "text": "Năm quả hồng!"
+  },
+  {
+   "who": "bear",
+   "start": 43.3,
+   "end": 49.1,
+   "text": "Còn thiếu ngôi sao trên đỉnh. Thỏ Bông gắn giúp tớ nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 49.7,
+   "end": 57.0,
+   "text": "Gấu Mập nhấc Thỏ Bông lên thật cao. Thỏ Bông gắn ngôi sao lên đỉnh cây."
+  },
+  {
+   "who": "bunny",
+   "start": 58.6,
+   "end": 62.3,
+   "text": "Oa! Cây thông sáng lung linh quá!"
+  },
+  {
+   "who": "narr",
+   "start": 62.9,
+   "end": 67.1,
+   "text": "Hai bạn đều giấu một món quà sau lưng."
+  },
+  {
+   "who": "bunny",
+   "start": 67.7,
+   "end": 71.8,
+   "text": "Tặng cậu chiếc khăn len tớ tự đan nè!"
+  },
+  {
+   "who": "bear",
+   "start": 72.4,
+   "end": 76.9,
+   "text": "Còn đây là hũ mật ong tớ để dành tặng cậu!"
+  },
+  {
+   "who": "bunny",
+   "start": 77.5,
+   "end": 81.4,
+   "text": "Cảm ơn cậu! Giáng sinh này vui quá!"
+  },
+  {
+   "who": "bear",
+   "start": 82.0,
+   "end": 86.2,
+   "text": "Có bạn bên cạnh là món quà tuyệt nhất!"
+  },
+  {
+   "who": "narr",
+   "start": 88.8,
+   "end": 98.3,
+   "text": "Bài học hôm nay: Giáng sinh là dịp để yêu thương, chia sẻ và cảm ơn những người bên cạnh mình."
+  },
+  {
+   "who": "narr",
+   "start": 98.9,
+   "end": 102.7,
+   "text": "Giáng sinh vui vẻ nhé các bạn nhỏ!"
+  },
+  {
+   "who": "narr",
+   "start": 103.3,
+   "end": 106.7,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 107.3,
+   "end": 109.6,
+   "text": "Giáng sinh vui vẻ!"
+  }
+ ]
+}

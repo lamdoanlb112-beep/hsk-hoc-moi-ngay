@@ -1,0 +1,127 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 9 - An rau xanh mau lon",
+ "html": "tap09.html",
+ "audio": "tap09_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 6.5,
+   "text": "Thỏ Bông tinh nghịch. Tập chín: Ăn rau xanh mau lớn."
+  },
+  {
+   "who": "narr",
+   "start": 7.9,
+   "end": 12.9,
+   "text": "Trưa nay, Thỏ Bông mời Gấu Mập sang nhà ăn cơm."
+  },
+  {
+   "who": "bunny",
+   "start": 13.5,
+   "end": 18.0,
+   "text": "Gấu Mập ơi, tớ nấu nhiều rau ngon lắm nè!"
+  },
+  {
+   "who": "bear",
+   "start": 18.6,
+   "end": 25.2,
+   "text": "Ối, rau à? Tớ không thích ăn rau đâu. Tớ chỉ thích mật ong thôi!"
+  },
+  {
+   "who": "narr",
+   "start": 25.8,
+   "end": 28.8,
+   "text": "Gấu Mập đẩy đĩa rau ra xa."
+  },
+  {
+   "who": "bunny",
+   "start": 29.8,
+   "end": 35.1,
+   "text": "Rau xanh giúp cậu khỏe mạnh đó. Mình cùng xem nhé!"
+  },
+  {
+   "who": "bunny",
+   "start": 36.3,
+   "end": 40.2,
+   "text": "Cà rốt màu cam, giúp mắt sáng tinh!"
+  },
+  {
+   "who": "bunny",
+   "start": 41.2,
+   "end": 45.2,
+   "text": "Bông cải xanh giúp cơ thể khỏe mạnh!"
+  },
+  {
+   "who": "bunny",
+   "start": 46.2,
+   "end": 49.5,
+   "text": "Cà chua đỏ, giúp da hồng hào!"
+  },
+  {
+   "who": "bunny",
+   "start": 50.5,
+   "end": 55.2,
+   "text": "Bắp ngô vàng, cho cậu thật nhiều năng lượng!"
+  },
+  {
+   "who": "bear",
+   "start": 56.4,
+   "end": 60.6,
+   "text": "Ừm... vậy tớ thử một miếng cà rốt nhé."
+  },
+  {
+   "who": "bear",
+   "start": 62.4,
+   "end": 66.2,
+   "text": "Ồ! Giòn giòn, ngọt ngọt, ngon quá!"
+  },
+  {
+   "who": "narr",
+   "start": 66.8,
+   "end": 71.6,
+   "text": "Gấu Mập ăn hết đĩa rau, rồi còn xin thêm nữa!"
+  },
+  {
+   "who": "bear",
+   "start": 72.8,
+   "end": 77.3,
+   "text": "Tớ thấy khỏe hơn rồi! Mình ra sân chơi đi!"
+  },
+  {
+   "who": "narr",
+   "start": 77.9,
+   "end": 84.5,
+   "text": "Hai bạn chạy nhảy thật vui. Gấu Mập chạy nhanh hơn hẳn mọi ngày!"
+  },
+  {
+   "who": "bunny",
+   "start": 86.1,
+   "end": 89.6,
+   "text": "Thấy chưa, ăn rau là khỏe ngay!"
+  },
+  {
+   "who": "narr",
+   "start": 92.2,
+   "end": 100.4,
+   "text": "Bài học hôm nay: ăn nhiều rau xanh và trái cây để cơ thể khỏe mạnh, mau lớn nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 101.0,
+   "end": 104.7,
+   "text": "Các bạn nhỏ thích ăn rau gì nhất?"
+  },
+  {
+   "who": "narr",
+   "start": 105.3,
+   "end": 108.7,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 109.3,
+   "end": 110.7,
+   "text": "Tạm biệt!"
+  }
+ ]
+}

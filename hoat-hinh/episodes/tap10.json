@@ -1,0 +1,133 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 10 - Don dep do choi",
+ "html": "tap10.html",
+ "audio": "tap10_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 6.1,
+   "text": "Thỏ Bông tinh nghịch. Tập mười: Dọn dẹp đồ chơi."
+  },
+  {
+   "who": "narr",
+   "start": 7.5,
+   "end": 12.9,
+   "text": "Thỏ Bông chơi suốt buổi sáng. Đồ chơi bày khắp sân."
+  },
+  {
+   "who": "bunny",
+   "start": 13.5,
+   "end": 17.5,
+   "text": "Chơi vui quá! Giờ tớ đi ăn bánh đây!"
+  },
+  {
+   "who": "narr",
+   "start": 18.1,
+   "end": 22.7,
+   "text": "Thỏ Bông chạy đi, bỏ lại đồ chơi lung tung."
+  },
+  {
+   "who": "bear",
+   "start": 23.9,
+   "end": 28.3,
+   "text": "Ối! Ai làm rơi đồ chơi khắp nơi thế này?"
+  },
+  {
+   "who": "narr",
+   "start": 28.9,
+   "end": 32.8,
+   "text": "Gấu Mập vấp phải một khối gỗ. Oạch!"
+  },
+  {
+   "who": "bunny",
+   "start": 34.0,
+   "end": 38.5,
+   "text": "Gấu Mập ơi, cậu có sao không? Tớ xin lỗi!"
+  },
+  {
+   "who": "bear",
+   "start": 39.1,
+   "end": 44.9,
+   "text": "Tớ không sao. Nhưng mình phải cất đồ chơi gọn gàng nhé!"
+  },
+  {
+   "who": "bunny",
+   "start": 45.5,
+   "end": 49.0,
+   "text": "Cậu giúp tớ dọn dẹp được không?"
+  },
+  {
+   "who": "bear",
+   "start": 49.6,
+   "end": 53.9,
+   "text": "Được chứ! Mình chia vào ba cái hộp nhé."
+  },
+  {
+   "who": "bear",
+   "start": 55.1,
+   "end": 57.2,
+   "text": "Hộp đỏ cho bóng."
+  },
+  {
+   "who": "bunny",
+   "start": 58.4,
+   "end": 60.9,
+   "text": "Hộp vàng cho khối gỗ."
+  },
+  {
+   "who": "bear",
+   "start": 62.1,
+   "end": 64.7,
+   "text": "Hộp xanh cho gấu bông."
+  },
+  {
+   "who": "narr",
+   "start": 65.9,
+   "end": 71.7,
+   "text": "Một, hai, ba... Hai bạn nhặt từng món, bỏ đúng vào hộp."
+  },
+  {
+   "who": "bunny",
+   "start": 73.5,
+   "end": 76.7,
+   "text": "Xong rồi! Sân nhà sạch bong!"
+  },
+  {
+   "who": "bear",
+   "start": 77.3,
+   "end": 81.9,
+   "text": "Lần sau chơi xong nhớ cất đồ chơi ngay nhé!"
+  },
+  {
+   "who": "bunny",
+   "start": 82.5,
+   "end": 87.1,
+   "text": "Tớ nhớ rồi! Dọn dẹp cùng nhau cũng vui ghê!"
+  },
+  {
+   "who": "narr",
+   "start": 89.7,
+   "end": 98.7,
+   "text": "Bài học hôm nay: chơi xong thì cất đồ chơi vào đúng chỗ, nhà cửa gọn gàng và an toàn hơn!"
+  },
+  {
+   "who": "narr",
+   "start": 99.3,
+   "end": 103.6,
+   "text": "Các bạn nhỏ đã tự cất đồ chơi chưa nào?"
+  },
+  {
+   "who": "narr",
+   "start": 104.2,
+   "end": 107.6,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 108.2,
+   "end": 109.6,
+   "text": "Tạm biệt!"
+  }
+ ]
+}
