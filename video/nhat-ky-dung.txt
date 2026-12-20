@@ -1,125 +1,125 @@
-+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python render.py episodes/tap06.html video build/tap06/video.mp4
-frame 0 / 3780
-frame 300 / 3780
-frame 600 / 3780
-frame 900 / 3780
-frame 1200 / 3780
-frame 1500 / 3780
-frame 1800 / 3780
-frame 2100 / 3780
-frame 2400 / 3780
-frame 2700 / 3780
-frame 3000 / 3780
-frame 3300 / 3780
-frame 3600 / 3780
++ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python render.py episodes/tap09.html video build/tap09/video.mp4
+frame 0 / 3450
+frame 300 / 3450
+frame 600 / 3450
+frame 900 / 3450
+frame 1200 / 3450
+frame 1500 / 3450
+frame 1800 / 3450
+frame 2100 / 3450
+frame 2400 / 3450
+frame 2700 / 3450
+frame 3000 / 3450
+frame 3300 / 3450
 rc 0
 errors: []
-+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python episodes/tap06_audio.py
++ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python episodes/tap09_audio.py
 ok
-[edge-tts vi-VN-HoaiMyNeural] narr    1.0s  3.63s  Thỏ Bông tinh nghịch. Tập sáu: Rửa tay thật sạch.
-[edge-tts vi-VN-HoaiMyNeural] narr    7.6s  3.93s  Hôm nay trời nắng đẹp. Thỏ Bông ngồi xây lâu đài cát.
-[edge-tts vi-VN-HoaiMyNeural] bunny  13.8s  1.60s  Lâu đài của tớ to chưa này!
-[edge-tts vi-VN-HoaiMyNeural] narr   18.1s  2.89s  Gấu Mập đi tới, mang theo một đĩa bánh thơm phức.
-[edge-tts vi-VN-NamMinhNeural] bear   25.1s  2.21s  Thỏ Bông ơi, nghỉ tay ăn bánh đi!
-[edge-tts vi-VN-HoaiMyNeural] bunny  29.4s  2.47s  A, bánh! Tớ ăn liền đây!
-[edge-tts vi-VN-NamMinhNeural] bear   32.8s  3.47s  Khoan đã! Tay cậu toàn là cát bẩn kìa!
-[edge-tts vi-VN-HoaiMyNeural] narr   37.6s  4.14s  Trên đôi tay bẩn có rất nhiều vi khuẩn nhỏ xíu, mắt mình không nhìn thấy được.
-[edge-tts vi-VN-HoaiMyNeural] bunny  46.2s  1.71s  Ối! Ghê quá đi!
-[edge-tts vi-VN-NamMinhNeural] bear   48.8s  3.92s  Mình cùng đi rửa tay nhé. Tớ chỉ cho cậu sáu bước!
-[edge-tts vi-VN-NamMinhNeural] bear   56.1s  2.32s  Một: làm ướt tay rồi xoa xà phòng.
-[edge-tts vi-VN-NamMinhNeural] bear   60.5s  2.30s  Hai: chà hai lòng bàn tay vào nhau.
-[edge-tts vi-VN-NamMinhNeural] bear   65.0s  1.62s  Ba: chà mu bàn tay.
-[edge-tts vi-VN-NamMinhNeural] bear   68.0s  1.84s  Bốn: chà các kẽ ngón tay.
-[edge-tts vi-VN-NamMinhNeural] bear   71.5s  2.09s  Năm: xoay chà hai ngón cái.
-[edge-tts vi-VN-NamMinhNeural] bear   75.2s  3.26s  Sáu: chà đầu ngón tay, rồi xả sạch bằng nước.
-[edge-tts vi-VN-HoaiMyNeural] narr   80.6s  4.60s  Bong bóng xà phòng bay lên. Vi khuẩn sợ quá, bỏ chạy hết!
-[edge-tts vi-VN-HoaiMyNeural] bunny  87.2s  1.93s  Tay tớ thơm tho, sạch bong rồi!
-[edge-tts vi-VN-NamMinhNeural] bear   91.3s  3.19s  Giỏi lắm! Giờ thì cùng ăn bánh thôi!
-[edge-tts vi-VN-HoaiMyNeural] bunny  96.9s  2.72s  Bánh ngon quá! Cảm ơn Gấu Mập nhé!
-[edge-tts vi-VN-HoaiMyNeural] narr  103.8s  4.20s  Bài học hôm nay: rửa tay với xà phòng trước khi ăn và sau khi chơi nhé!
-[edge-tts vi-VN-HoaiMyNeural] narr  111.7s  2.41s  Các bạn nhỏ nhớ sáu bước rửa tay chưa nào?
-[edge-tts vi-VN-HoaiMyNeural] narr  116.8s  1.91s  Hẹn gặp lại các bạn ở tập sau!
-[edge-tts vi-VN-HoaiMyNeural] bunny 120.8s  0.39s  Tạm biệt!
-+ ffmpeg -v error -y -i build/tap06/video.mp4 -i build/tap06/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Tho Bong Tinh Nghich - Tap 6 - Rua tay that sach.mp4
-XONG: out/Tho Bong Tinh Nghich - Tap 6 - Rua tay that sach.mp4
-+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python render.py episodes/tap07.html video build/tap07/video.mp4
-frame 0 / 3540
-frame 300 / 3540
-frame 600 / 3540
-frame 900 / 3540
-frame 1200 / 3540
-frame 1500 / 3540
-frame 1800 / 3540
-frame 2100 / 3540
-frame 2400 / 3540
-frame 2700 / 3540
-frame 3000 / 3540
-frame 3300 / 3540
+[edge-tts vi-VN-HoaiMyNeural] narr    1.0s  3.95s  Thỏ Bông tinh nghịch. Tập chín: Ăn rau xanh mau lớn.
+[edge-tts vi-VN-HoaiMyNeural] narr    7.9s  2.93s  Trưa nay, Thỏ Bông mời Gấu Mập sang nhà ăn cơm.
+[edge-tts vi-VN-HoaiMyNeural] bunny  13.5s  2.48s  Gấu Mập ơi, tớ nấu nhiều rau ngon lắm nè!
+[edge-tts vi-VN-NamMinhNeural] bear   18.6s  6.08s  Ối, rau à? Tớ không thích ăn rau đâu. Tớ chỉ thích mật ong thôi!
+[edge-tts vi-VN-HoaiMyNeural] narr   25.8s  1.84s  Gấu Mập đẩy đĩa rau ra xa.
+[edge-tts vi-VN-HoaiMyNeural] bunny  29.8s  3.43s  Rau xanh giúp cậu khỏe mạnh đó. Mình cùng xem nhé!
+[edge-tts vi-VN-HoaiMyNeural] bunny  36.3s  2.02s  Cà rốt màu cam, giúp mắt sáng tinh!
+[edge-tts vi-VN-HoaiMyNeural] bunny  41.2s  1.82s  Bông cải xanh giúp cơ thể khỏe mạnh!
+[edge-tts vi-VN-HoaiMyNeural] bunny  46.2s  1.91s  Cà chua đỏ, giúp da hồng hào!
+[edge-tts vi-VN-HoaiMyNeural] bunny  50.5s  2.33s  Bắp ngô vàng, cho cậu thật nhiều năng lượng!
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+[edge-tts vi-VN-NamMinhNeural] bear   56.4s  2.37s  Ừm... vậy tớ thử một miếng cà rốt nhé.
+[edge-tts vi-VN-NamMinhNeural] bear   62.4s  3.59s  Ồ! Giòn giòn, ngọt ngọt, ngon quá!
+[edge-tts vi-VN-HoaiMyNeural] narr   66.8s  3.01s  Gấu Mập ăn hết đĩa rau, rồi còn xin thêm nữa!
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+[edge-tts vi-VN-NamMinhNeural] bear   72.8s  3.55s  Tớ thấy khỏe hơn rồi! Mình ra sân chơi đi!
+[edge-tts vi-VN-HoaiMyNeural] narr   77.9s  4.59s  Hai bạn chạy nhảy thật vui. Gấu Mập chạy nhanh hơn hẳn mọi ngày!
+[edge-tts vi-VN-HoaiMyNeural] bunny  86.1s  1.89s  Thấy chưa, ăn rau là khỏe ngay!
+[edge-tts vi-VN-HoaiMyNeural] narr   92.2s  5.01s  Bài học hôm nay: ăn nhiều rau xanh và trái cây để cơ thể khỏe mạnh, mau lớn nhé!
+[edge-tts vi-VN-HoaiMyNeural] narr  101.0s  1.82s  Các bạn nhỏ thích ăn rau gì nhất?
+[edge-tts vi-VN-HoaiMyNeural] narr  105.3s  1.91s  Hẹn gặp lại các bạn ở tập sau!
+[edge-tts vi-VN-HoaiMyNeural] bunny 109.3s  0.39s  Tạm biệt!
++ ffmpeg -v error -y -i build/tap09/video.mp4 -i build/tap09/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Tho Bong Tinh Nghich - Tap 9 - An rau xanh mau lon.mp4
+XONG: out/Tho Bong Tinh Nghich - Tap 9 - An rau xanh mau lon.mp4
++ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python render.py episodes/tap10.html video build/tap10/video.mp4
+frame 0 / 3420
+frame 300 / 3420
+frame 600 / 3420
+frame 900 / 3420
+frame 1200 / 3420
+frame 1500 / 3420
+frame 1800 / 3420
+frame 2100 / 3420
+frame 2400 / 3420
+frame 2700 / 3420
+frame 3000 / 3420
+frame 3300 / 3420
 rc 0
 errors: []
-+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python episodes/tap07_audio.py
++ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python episodes/tap10_audio.py
 ok
-[edge-tts vi-VN-HoaiMyNeural] narr    1.0s  3.65s  Thỏ Bông tinh nghịch. Tập bảy: Cùng học màu sắc.
-[edge-tts vi-VN-HoaiMyNeural] narr    7.5s  2.27s  Gấu Mập đang ngồi vẽ một bức tranh thật đẹp.
-[edge-tts vi-VN-HoaiMyNeural] bunny  12.8s  2.13s  Gấu Mập ơi, cho tớ vẽ cùng với!
-[edge-tts vi-VN-HoaiMyNeural] narr   16.9s  2.64s  Thỏ Bông chạy vội tới, vấp phải hòn đá.
-[edge-tts vi-VN-HoaiMyNeural] narr   21.8s  3.23s  Ối! Cả hộp màu đổ tung tóe ra cỏ!
-[edge-tts vi-VN-HoaiMyNeural] bunny  26.5s  2.36s  Ôi không! Tớ xin lỗi Gấu Mập!
-[edge-tts vi-VN-NamMinhNeural] bear   30.4s  4.19s  Không sao đâu! Mình cùng nhặt lại và học tên các màu nhé!
-[edge-tts vi-VN-NamMinhNeural] bear   37.6s  1.82s  Màu đỏ, giống quả táo!
-[edge-tts vi-VN-HoaiMyNeural] bunny  41.3s  1.77s  Màu vàng, giống ông mặt trời!
-[edge-tts vi-VN-NamMinhNeural] bear   45.7s  1.97s  Màu xanh lá, giống chiếc lá!
-[edge-tts vi-VN-HoaiMyNeural] bunny  50.0s  1.74s  Màu xanh dương, giống bầu trời!
-[edge-tts vi-VN-NamMinhNeural] bear   54.6s  1.89s  Màu cam, giống củ cà rốt!
-[edge-tts vi-VN-HoaiMyNeural] bunny  58.6s  1.48s  Màu tím, giống chùm nho!
-[edge-tts vi-VN-HoaiMyNeural] narr   62.5s  6.38s  Các bạn nhỏ ơi, cùng nhắc lại nhé: đỏ, vàng, xanh lá, xanh dương, cam, tím!
-[edge-tts vi-VN-NamMinhNeural] bear   71.2s  2.07s  Giờ mình cùng vẽ một chiếc cầu vồng nào!
-[edge-tts vi-VN-HoaiMyNeural] narr   76.2s  2.22s  Hai bạn tô từng màu, từng màu một.
-[edge-tts vi-VN-HoaiMyNeural] bunny  81.8s  2.04s  Oa! Cầu vồng đẹp quá!
-[edge-tts vi-VN-NamMinhNeural] bear   84.9s  2.08s  Vẽ cùng nhau vui hơn vẽ một mình nhiều!
-[edge-tts vi-VN-HoaiMyNeural] bunny  89.8s  1.79s  Lần sau tớ sẽ đi cẩn thận hơn!
-[edge-tts vi-VN-HoaiMyNeural] narr   95.8s  4.63s  Bài học hôm nay: làm sai thì nói lời xin lỗi, và cùng nhau sửa lại nhé!
-[edge-tts vi-VN-HoaiMyNeural] narr  103.7s  1.81s  Hôm nay các bạn thích màu nào nhất?
-[edge-tts vi-VN-HoaiMyNeural] narr  108.2s  1.91s  Hẹn gặp lại các bạn ở tập sau!
-[edge-tts vi-VN-HoaiMyNeural] bunny 112.2s  0.39s  Tạm biệt!
-+ ffmpeg -v error -y -i build/tap07/video.mp4 -i build/tap07/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Tho Bong Tinh Nghich - Tap 7 - Cung hoc mau sac.mp4
-XONG: out/Tho Bong Tinh Nghich - Tap 7 - Cung hoc mau sac.mp4
-+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python render.py episodes/tap08.html video build/tap08/video.mp4
-frame 0 / 3390
-frame 300 / 3390
-frame 600 / 3390
-frame 900 / 3390
-frame 1200 / 3390
-frame 1500 / 3390
-frame 1800 / 3390
-frame 2100 / 3390
-frame 2400 / 3390
-frame 2700 / 3390
-frame 3000 / 3390
-frame 3300 / 3390
+[edge-tts vi-VN-HoaiMyNeural] narr    1.0s  3.85s  Thỏ Bông tinh nghịch. Tập mười: Dọn dẹp đồ chơi.
+[edge-tts vi-VN-HoaiMyNeural] narr    7.5s  3.93s  Thỏ Bông chơi suốt buổi sáng. Đồ chơi bày khắp sân.
+[edge-tts vi-VN-HoaiMyNeural] bunny  13.5s  2.92s  Chơi vui quá! Giờ tớ đi ăn bánh đây!
+[edge-tts vi-VN-HoaiMyNeural] narr   18.1s  2.70s  Thỏ Bông chạy đi, bỏ lại đồ chơi lung tung.
+[edge-tts vi-VN-NamMinhNeural] bear   23.9s  3.32s  Ối! Ai làm rơi đồ chơi khắp nơi thế này?
+[edge-tts vi-VN-HoaiMyNeural] narr   28.9s  2.85s  Gấu Mập vấp phải một khối gỗ. Oạch!
+[edge-tts vi-VN-HoaiMyNeural] bunny  34.0s  3.37s  Gấu Mập ơi, cậu có sao không? Tớ xin lỗi!
+[edge-tts vi-VN-NamMinhNeural] bear   39.1s  3.93s  Tớ không sao. Nhưng mình phải cất đồ chơi gọn gàng nhé!
+[edge-tts vi-VN-HoaiMyNeural] bunny  45.5s  1.53s  Cậu giúp tớ dọn dẹp được không?
+[edge-tts vi-VN-NamMinhNeural] bear   49.6s  3.31s  Được chứ! Mình chia vào ba cái hộp nhé.
+[edge-tts vi-VN-NamMinhNeural] bear   55.1s  1.04s  Hộp đỏ cho bóng.
+[edge-tts vi-VN-HoaiMyNeural] bunny  58.4s  1.23s  Hộp vàng cho khối gỗ.
+[edge-tts vi-VN-NamMinhNeural] bear   62.1s  1.27s  Hộp xanh cho gấu bông.
+[edge-tts vi-VN-HoaiMyNeural] narr   65.9s  4.14s  Một, hai, ba... Hai bạn nhặt từng món, bỏ đúng vào hộp.
+[edge-tts vi-VN-HoaiMyNeural] bunny  73.5s  2.29s  Xong rồi! Sân nhà sạch bong!
+[edge-tts vi-VN-NamMinhNeural] bear   77.3s  2.40s  Lần sau chơi xong nhớ cất đồ chơi ngay nhé!
+[edge-tts vi-VN-HoaiMyNeural] bunny  82.5s  3.13s  Tớ nhớ rồi! Dọn dẹp cùng nhau cũng vui ghê!
+[edge-tts vi-VN-HoaiMyNeural] narr   89.7s  5.48s  Bài học hôm nay: chơi xong thì cất đồ chơi vào đúng chỗ, nhà cửa gọn gàng và an toàn hơn!
+[edge-tts vi-VN-HoaiMyNeural] narr   99.3s  2.37s  Các bạn nhỏ đã tự cất đồ chơi chưa nào?
+[edge-tts vi-VN-HoaiMyNeural] narr  104.2s  1.91s  Hẹn gặp lại các bạn ở tập sau!
+[edge-tts vi-VN-HoaiMyNeural] bunny 108.2s  0.39s  Tạm biệt!
++ ffmpeg -v error -y -i build/tap10/video.mp4 -i build/tap10/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Tho Bong Tinh Nghich - Tap 10 - Don dep do choi.mp4
+XONG: out/Tho Bong Tinh Nghich - Tap 10 - Don dep do choi.mp4
++ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python render.py episodes/tap11.html video build/tap11/video.mp4
+frame 0 / 3420
+frame 300 / 3420
+frame 600 / 3420
+frame 900 / 3420
+frame 1200 / 3420
+frame 1500 / 3420
+frame 1800 / 3420
+frame 2100 / 3420
+frame 2400 / 3420
+frame 2700 / 3420
+frame 3000 / 3420
+frame 3300 / 3420
 rc 0
 errors: []
-+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python episodes/tap08_audio.py
++ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python episodes/tap11_audio.py
 ok
-[edge-tts vi-VN-HoaiMyNeural] narr    1.0s  3.97s  Thỏ Bông tinh nghịch. Tập tám: Chơi cùng nhau vui hơn.
-[edge-tts vi-VN-HoaiMyNeural] narr    8.1s  3.44s  Thỏ Bông vừa được mẹ tặng một quả bóng mới tinh, nhiều màu sắc.
-[edge-tts vi-VN-HoaiMyNeural] bunny  15.2s  3.09s  Bóng của tớ đẹp nhất! Tớ chơi một mình thôi!
-[edge-tts vi-VN-NamMinhNeural] bear   21.1s  2.28s  Thỏ Bông ơi, cho tớ chơi cùng với!
-[edge-tts vi-VN-HoaiMyNeural] bunny  25.5s  2.42s  Không cho đâu! Bóng này của tớ!
-[edge-tts vi-VN-HoaiMyNeural] narr   29.6s  2.41s  Gấu Mập buồn bã đi ra ngồi dưới gốc cây.
-[edge-tts vi-VN-HoaiMyNeural] narr   35.2s  6.11s  Thỏ Bông tung bóng một mình. Tung lên, bắt lấy. Tung lên, bắt lấy.
-[edge-tts vi-VN-HoaiMyNeural] bunny  43.2s  2.28s  Ơ... sao chơi một mình chẳng vui gì cả?
-[edge-tts vi-VN-HoaiMyNeural] narr   48.5s  3.62s  Bất ngờ, quả bóng lăn xa, lăn mãi tới chỗ Gấu Mập.
-[edge-tts vi-VN-NamMinhNeural] bear   54.4s  3.26s  Bóng của cậu đây. Tớ trả cậu nè!
-[edge-tts vi-VN-HoaiMyNeural] bunny  58.6s  3.50s  Gấu Mập ơi, tớ xin lỗi. Mình cùng chơi nhé!
-[edge-tts vi-VN-NamMinhNeural] bear   63.8s  2.11s  Thật hả? Hay quá!
-[edge-tts vi-VN-HoaiMyNeural] narr   66.6s  5.13s  Hai bạn chuyền bóng cho nhau. Một, hai, ba, bốn, năm!
-[edge-tts vi-VN-HoaiMyNeural] bunny  73.8s  1.38s  Chơi cùng nhau vui hơn nhiều!
-[edge-tts vi-VN-NamMinhNeural] bear   77.7s  2.24s  Lần sau mình rủ thêm các bạn khác nữa nhé!
-[edge-tts vi-VN-HoaiMyNeural] bunny  82.8s  2.66s  Đồng ý! Chia sẻ thì ai cũng vui!
-[edge-tts vi-VN-HoaiMyNeural] narr   89.0s  4.97s  Bài học hôm nay: biết chia sẻ đồ chơi, chúng ta sẽ có thêm nhiều bạn và vui hơn!
-[edge-tts vi-VN-HoaiMyNeural] narr   97.8s  2.84s  Các bạn nhỏ đã chia sẻ đồ chơi với bạn bè chưa?
-[edge-tts vi-VN-HoaiMyNeural] narr  103.4s  1.91s  Hẹn gặp lại các bạn ở tập sau!
-[edge-tts vi-VN-HoaiMyNeural] bunny 107.4s  0.39s  Tạm biệt!
-+ ffmpeg -v error -y -i build/tap08/video.mp4 -i build/tap08/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Tho Bong Tinh Nghich - Tap 8 - Choi cung nhau vui hon.mp4
-XONG: out/Tho Bong Tinh Nghich - Tap 8 - Choi cung nhau vui hon.mp4
+[edge-tts vi-VN-HoaiMyNeural] narr    1.0s  3.83s  Thỏ Bông tinh nghịch. Tập mười một: Giáng sinh ấm áp.
+[edge-tts vi-VN-HoaiMyNeural] narr    8.0s  3.37s  Tuyết rơi trắng xóa. Giáng sinh sắp đến rồi!
+[edge-tts vi-VN-HoaiMyNeural] bunny  13.3s  2.46s  Gấu Mập ơi, mình cùng trang trí cây thông đi!
+[edge-tts vi-VN-NamMinhNeural] bear   18.7s  3.61s  Hay quá! Tớ mang theo cả hộp đồ trang trí nè!
+[edge-tts vi-VN-HoaiMyNeural] narr   24.7s  3.94s  Hai bạn treo từng quả châu lên cây thông. Cùng đếm nhé!
+[edge-tts vi-VN-HoaiMyNeural] bunny  31.1s  0.74s  Một quả đỏ!
+[edge-tts vi-VN-NamMinhNeural] bear   33.3s  0.78s  Hai quả vàng!
+[edge-tts vi-VN-HoaiMyNeural] bunny  35.7s  0.74s  Ba quả xanh!
+[edge-tts vi-VN-NamMinhNeural] bear   38.0s  0.84s  Bốn quả tím!
+[edge-tts vi-VN-HoaiMyNeural] bunny  40.3s  0.76s  Năm quả hồng!
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+[edge-tts vi-VN-NamMinhNeural] bear   43.3s  4.06s  Còn thiếu ngôi sao trên đỉnh. Thỏ Bông gắn giúp tớ nhé!
+[edge-tts vi-VN-HoaiMyNeural] narr   49.7s  5.02s  Gấu Mập nhấc Thỏ Bông lên thật cao. Thỏ Bông gắn ngôi sao lên đỉnh cây.
+[edge-tts vi-VN-HoaiMyNeural] bunny  58.6s  2.43s  Oa! Cây thông sáng lung linh quá!
+[edge-tts vi-VN-HoaiMyNeural] narr   62.9s  2.24s  Hai bạn đều giấu một món quà sau lưng.
+[edge-tts vi-VN-HoaiMyNeural] bunny  67.7s  2.01s  Tặng cậu chiếc khăn len tớ tự đan nè!
+[edge-tts vi-VN-NamMinhNeural] bear   72.4s  2.48s  Còn đây là hũ mật ong tớ để dành tặng cậu!
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+[edge-tts vi-VN-HoaiMyNeural] bunny  77.5s  2.73s  Cảm ơn cậu! Giáng sinh này vui quá!
+[edge-tts vi-VN-NamMinhNeural] bear   82.0s  2.00s  Có bạn bên cạnh là món quà tuyệt nhất!
+[edge-tts vi-VN-HoaiMyNeural] narr   88.8s  5.26s  Bài học hôm nay: Giáng sinh là dịp để yêu thương, chia sẻ và cảm ơn những người bên cạnh mình.
+[edge-tts vi-VN-HoaiMyNeural] narr   98.9s  2.02s  Giáng sinh vui vẻ nhé các bạn nhỏ!
+[edge-tts vi-VN-HoaiMyNeural] narr  103.3s  1.91s  Hẹn gặp lại các bạn ở tập sau!
+[edge-tts vi-VN-HoaiMyNeural] bunny 107.3s  1.00s  Giáng sinh vui vẻ!
++ ffmpeg -v error -y -i build/tap11/video.mp4 -i build/tap11/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Tho Bong Tinh Nghich - Tap 11 - Giang sinh am ap.mp4
+XONG: out/Tho Bong Tinh Nghich - Tap 11 - Giang sinh am ap.mp4
