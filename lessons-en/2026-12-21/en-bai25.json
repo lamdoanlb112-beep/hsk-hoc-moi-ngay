@@ -1,0 +1,62 @@
+{
+  "lesson": 25,
+  "file": "EN Bai 25 - Di kham benh",
+  "topic_en": "At the doctor's",
+  "topic_vi": "5 câu khi đi khám bệnh",
+  "badge": "5 câu · 1 phút",
+  "hook": "Ốm ở nước ngoài mà không biết nói với bác sĩ? 5 câu này cứu bạn! 🏥",
+  "words": [
+    {
+      "en": "I don't feel well",
+      "ipa": "/aɪ doʊnt fiːl wel/",
+      "vi": "Tôi thấy không khỏe",
+      "tip": "Câu mở đầu khi đi khám",
+      "ex_en": "I don't feel well today.",
+      "ex_vi": "Hôm nay tôi thấy không khỏe."
+    },
+    {
+      "en": "I have a headache",
+      "ipa": "/aɪ hæv ə ˈhedeɪk/",
+      "vi": "Tôi bị đau đầu",
+      "tip": "Head + ache = đau đầu",
+      "ex_en": "I have a terrible headache.",
+      "ex_vi": "Tôi bị đau đầu kinh khủng."
+    },
+    {
+      "en": "I have a fever",
+      "ipa": "/aɪ hæv ə ˈfiːvər/",
+      "vi": "Tôi bị sốt",
+      "tip": "Fever = sốt",
+      "ex_en": "I think I have a fever.",
+      "ex_vi": "Tôi nghĩ là tôi bị sốt."
+    },
+    {
+      "en": "It hurts here",
+      "ipa": "/ɪt hɜːrts hɪr/",
+      "vi": "Chỗ này đau",
+      "tip": "Chỉ vào chỗ đau khi nói",
+      "ex_en": "It hurts here when I walk.",
+      "ex_vi": "Chỗ này đau khi tôi đi bộ."
+    },
+    {
+      "en": "How often should I take it?",
+      "ipa": "/haʊ ˈɔːfn ʃʊd aɪ teɪk ɪt/",
+      "vi": "Tôi uống thuốc mấy lần?",
+      "tip": "Hỏi cách dùng thuốc",
+      "ex_en": "How often should I take this medicine?",
+      "ex_vi": "Thuốc này tôi uống mấy lần một ngày?"
+    }
+  ],
+  "quiz": {
+    "en": "I have a fever",
+    "question_vi": "nghĩa là gì?",
+    "options": [
+      "Tôi bị sốt",
+      "Tôi bị đau răng",
+      "Tôi muốn nghỉ ngơi"
+    ],
+    "answer": 0,
+    "say_vi": "Câu hỏi nhanh! Lần gần nhất bạn bị ốm là khi nào? Comment nhé!"
+  },
+  "caption": "Ốm ở nước ngoài đừng lo! 5 câu đi khám bệnh bằng tiếng Anh 🏥 #hoctienganh #tienganhgiaotiep #english #shorts"
+}

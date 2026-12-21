@@ -1,0 +1,62 @@
+{
+  "lesson": 28,
+  "file": "EN Bai 28 - Hoi thoi gian va hen gio",
+  "topic_en": "Making plans",
+  "topic_vi": "5 câu hỏi giờ và hẹn gặp",
+  "badge": "5 câu · 1 phút",
+  "hook": "Hẹn bạn nước ngoài mà cứ lúng túng? 5 câu hỏi giờ và hẹn gặp siêu dễ ⏰",
+  "words": [
+    {
+      "en": "What time is it?",
+      "ipa": "/wʌt taɪm ɪz ɪt/",
+      "vi": "Mấy giờ rồi?",
+      "tip": "Câu hỏi giờ cơ bản nhất",
+      "ex_en": "Excuse me, what time is it?",
+      "ex_vi": "Xin lỗi, mấy giờ rồi?"
+    },
+    {
+      "en": "Are you free tomorrow?",
+      "ipa": "/ɑːr juː friː təˈmɑːroʊ/",
+      "vi": "Mai bạn rảnh không?",
+      "tip": "Free = rảnh",
+      "ex_en": "Are you free tomorrow evening?",
+      "ex_vi": "Tối mai bạn rảnh không?"
+    },
+    {
+      "en": "How about 7 o'clock?",
+      "ipa": "/haʊ əˈbaʊt ˈsevn əˈklɑːk/",
+      "vi": "7 giờ được không?",
+      "tip": "How about = thế còn… thì sao",
+      "ex_en": "How about 7 o'clock at the cafe?",
+      "ex_vi": "7 giờ ở quán cà phê nhé?"
+    },
+    {
+      "en": "Let's meet at…",
+      "ipa": "/lets miːt æt/",
+      "vi": "Mình gặp nhau ở…",
+      "tip": "At + địa điểm",
+      "ex_en": "Let's meet at the station.",
+      "ex_vi": "Mình gặp nhau ở nhà ga nhé."
+    },
+    {
+      "en": "I'm running late",
+      "ipa": "/aɪm ˈrʌnɪŋ leɪt/",
+      "vi": "Mình sẽ đến muộn chút",
+      "tip": "Nhắn khi sắp trễ hẹn",
+      "ex_en": "Sorry, I'm running late!",
+      "ex_vi": "Xin lỗi, mình đến muộn chút!"
+    }
+  ],
+  "quiz": {
+    "en": "I'm running late",
+    "question_vi": "nghĩa là gì?",
+    "options": [
+      "Mình sẽ đến muộn chút",
+      "Mình đang chạy bộ",
+      "Mình đến sớm rồi"
+    ],
+    "answer": 0,
+    "say_vi": "Câu hỏi nhanh! Bạn hay đến đúng giờ hay trễ hẹn? Comment nhé!"
+  },
+  "caption": "Hẹn gặp bằng tiếng Anh! 5 câu hỏi giờ và hẹn gặp ⏰ #hoctienganh #tienganhgiaotiep #english #shorts"
+}

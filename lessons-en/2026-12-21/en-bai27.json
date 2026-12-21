@@ -1,0 +1,62 @@
+{
+  "lesson": 27,
+  "file": "EN Bai 27 - Mua sam giam gia cuoi nam",
+  "topic_en": "Year-end sale",
+  "topic_vi": "5 câu khi mua đồ giảm giá",
+  "badge": "5 câu · 1 phút",
+  "hook": "Mùa sale cuối năm đến rồi! 5 câu tiếng Anh để săn đồ giảm giá 🛒",
+  "words": [
+    {
+      "en": "Is this on sale?",
+      "ipa": "/ɪz ðɪs ɑːn seɪl/",
+      "vi": "Cái này có giảm giá không?",
+      "tip": "On sale = đang giảm giá",
+      "ex_en": "Excuse me, is this on sale?",
+      "ex_vi": "Xin lỗi, cái này có giảm giá không?"
+    },
+    {
+      "en": "Buy one, get one free",
+      "ipa": "/baɪ wʌn ɡet wʌn friː/",
+      "vi": "Mua 1 tặng 1",
+      "tip": "Hay thấy trên biển quảng cáo",
+      "ex_en": "It's buy one, get one free today!",
+      "ex_vi": "Hôm nay mua 1 tặng 1 đó!"
+    },
+    {
+      "en": "Can I try it on?",
+      "ipa": "/kæn aɪ traɪ ɪt ɑːn/",
+      "vi": "Tôi mặc thử được không?",
+      "tip": "Try on = mặc thử",
+      "ex_en": "Can I try this jacket on?",
+      "ex_vi": "Tôi mặc thử áo khoác này được không?"
+    },
+    {
+      "en": "Do you have a bigger size?",
+      "ipa": "/duː juː hæv ə ˈbɪɡər saɪz/",
+      "vi": "Có cỡ lớn hơn không?",
+      "tip": "Smaller size = cỡ nhỏ hơn",
+      "ex_en": "Do you have this in a bigger size?",
+      "ex_vi": "Cái này có cỡ lớn hơn không?"
+    },
+    {
+      "en": "Can I get a receipt?",
+      "ipa": "/kæn aɪ ɡet ə rɪˈsiːt/",
+      "vi": "Cho tôi xin hóa đơn",
+      "tip": "Chữ p trong receipt câm",
+      "ex_en": "Can I get a receipt, please?",
+      "ex_vi": "Cho tôi xin hóa đơn nhé?"
+    }
+  ],
+  "quiz": {
+    "en": "Can I try it on?",
+    "question_vi": "nghĩa là gì?",
+    "options": [
+      "Tôi mặc thử được không?",
+      "Tôi mua cái này được không?",
+      "Tôi trả thẻ được không?"
+    ],
+    "answer": 0,
+    "say_vi": "Câu hỏi nhanh! Mùa sale này bạn định mua gì? Comment bằng tiếng Anh nhé!"
+  },
+  "caption": "Săn sale cuối năm! 5 câu tiếng Anh khi mua đồ giảm giá 🛒 #hoctienganh #tienganhgiaotiep #english #shorts"
+}

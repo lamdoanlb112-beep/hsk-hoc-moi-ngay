@@ -1,0 +1,62 @@
+{
+  "lesson": 26,
+  "file": "EN Bai 26 - Tu gioi thieu ban than",
+  "topic_en": "Introduce yourself",
+  "topic_vi": "5 câu giới thiệu bản thân",
+  "badge": "5 câu · 1 phút",
+  "hook": "Đừng chỉ nói 'My name is…'! 5 câu giới thiệu bản thân ấn tượng hơn 👋",
+  "words": [
+    {
+      "en": "Nice to meet you, I'm…",
+      "ipa": "/naɪs tə miːt juː aɪm/",
+      "vi": "Rất vui được gặp bạn, mình là…",
+      "tip": "Tự nhiên hơn 'My name is'",
+      "ex_en": "Nice to meet you, I'm Lan.",
+      "ex_vi": "Rất vui được gặp bạn, mình là Lan."
+    },
+    {
+      "en": "I'm from Vietnam",
+      "ipa": "/aɪm frʌm ˌviːetˈnɑːm/",
+      "vi": "Mình đến từ Việt Nam",
+      "tip": "From + tên nước",
+      "ex_en": "I'm from Hanoi, Vietnam.",
+      "ex_vi": "Mình đến từ Hà Nội, Việt Nam."
+    },
+    {
+      "en": "I work as a…",
+      "ipa": "/aɪ wɜːrk æz ə/",
+      "vi": "Mình làm nghề…",
+      "tip": "Nói về công việc",
+      "ex_en": "I work as a teacher.",
+      "ex_vi": "Mình làm giáo viên."
+    },
+    {
+      "en": "In my free time, I love…",
+      "ipa": "/ɪn maɪ friː taɪm aɪ lʌv/",
+      "vi": "Lúc rảnh mình thích…",
+      "tip": "Kể sở thích",
+      "ex_en": "In my free time, I love cooking.",
+      "ex_vi": "Lúc rảnh mình thích nấu ăn."
+    },
+    {
+      "en": "I'm learning English",
+      "ipa": "/aɪm ˈlɜːrnɪŋ ˈɪŋɡlɪʃ/",
+      "vi": "Mình đang học tiếng Anh",
+      "tip": "Mở đầu câu chuyện rất dễ",
+      "ex_en": "I'm learning English every day.",
+      "ex_vi": "Mình học tiếng Anh mỗi ngày."
+    }
+  ],
+  "quiz": {
+    "en": "I work as a…",
+    "question_vi": "nghĩa là gì?",
+    "options": [
+      "Mình làm nghề…",
+      "Mình đi làm bằng…",
+      "Mình làm việc ở…"
+    ],
+    "answer": 0,
+    "say_vi": "Câu hỏi nhanh! Bạn hãy giới thiệu bản thân bằng 1 câu tiếng Anh dưới comment nhé!"
+  },
+  "caption": "Đừng chỉ nói 'My name is'! 5 câu giới thiệu bản thân bằng tiếng Anh 👋 #hoctienganh #tienganhgiaotiep #english #shorts"
+}
