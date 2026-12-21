@@ -1,0 +1,133 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 12 - Cam on va xin loi",
+ "html": "tap12.html",
+ "audio": "tap12_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 7.5,
+   "text": "Thỏ Bông tinh nghịch. Tập mười hai: Lời cảm ơn và lời xin lỗi."
+  },
+  {
+   "who": "narr",
+   "start": 8.9,
+   "end": 13.9,
+   "text": "Thỏ Bông và Gấu Mập cùng nhau xếp tháp khối gỗ."
+  },
+  {
+   "who": "bunny",
+   "start": 14.5,
+   "end": 17.8,
+   "text": "Tháp của mình cao quá rồi nè!"
+  },
+  {
+   "who": "narr",
+   "start": 18.8,
+   "end": 24.5,
+   "text": "Thỏ Bông nhảy cẫng lên vì vui, làm đổ cả tháp khối gỗ."
+  },
+  {
+   "who": "bear",
+   "start": 26.1,
+   "end": 29.2,
+   "text": "Ôi, tháp của tớ đổ mất rồi!"
+  },
+  {
+   "who": "bunny",
+   "start": 29.8,
+   "end": 34.5,
+   "text": "Tớ... tớ xin lỗi Gấu Mập! Tớ không cố ý đâu."
+  },
+  {
+   "who": "bear",
+   "start": 35.1,
+   "end": 39.2,
+   "text": "Không sao đâu! Mình cùng xếp lại nhé."
+  },
+  {
+   "who": "narr",
+   "start": 40.4,
+   "end": 45.2,
+   "text": "Hai bạn cùng xếp lại từng khối. Cùng đếm nhé!"
+  },
+  {
+   "who": "bunny",
+   "start": 45.8,
+   "end": 46.7,
+   "text": "Một!"
+  },
+  {
+   "who": "bear",
+   "start": 47.3,
+   "end": 48.2,
+   "text": "Hai!"
+  },
+  {
+   "who": "bunny",
+   "start": 48.8,
+   "end": 49.6,
+   "text": "Ba!"
+  },
+  {
+   "who": "bear",
+   "start": 50.2,
+   "end": 51.1,
+   "text": "Bốn!"
+  },
+  {
+   "who": "bunny",
+   "start": 51.7,
+   "end": 52.6,
+   "text": "Năm!"
+  },
+  {
+   "who": "bear",
+   "start": 53.8,
+   "end": 57.5,
+   "text": "Tháp mới còn đẹp hơn tháp cũ nữa!"
+  },
+  {
+   "who": "narr",
+   "start": 58.1,
+   "end": 63.1,
+   "text": "Gấu Mập lấy cho Thỏ Bông một củ cà rốt thật to."
+  },
+  {
+   "who": "bunny",
+   "start": 63.7,
+   "end": 66.6,
+   "text": "Cảm ơn Gấu Mập nhiều lắm!"
+  },
+  {
+   "who": "bear",
+   "start": 67.2,
+   "end": 70.9,
+   "text": "Không có gì! Bạn bè giúp nhau mà."
+  },
+  {
+   "who": "narr",
+   "start": 73.5,
+   "end": 80.4,
+   "text": "Bài học hôm nay: làm sai thì nói xin lỗi, được giúp thì nói cảm ơn."
+  },
+  {
+   "who": "narr",
+   "start": 81.0,
+   "end": 85.5,
+   "text": "Hai lời nói nhỏ, mà làm bạn bè thêm thân!"
+  },
+  {
+   "who": "narr",
+   "start": 86.1,
+   "end": 89.5,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 90.1,
+   "end": 93.1,
+   "text": "Cảm ơn các bạn đã xem nhé!"
+  }
+ ]
+}

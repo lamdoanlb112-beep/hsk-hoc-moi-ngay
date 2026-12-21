@@ -1,0 +1,127 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 13 - Vuon hoa cua Tho Bong",
+ "html": "tap13.html",
+ "audio": "tap13_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 7.0,
+   "text": "Thỏ Bông tinh nghịch. Tập mười ba: Vườn hoa của Thỏ Bông."
+  },
+  {
+   "who": "narr",
+   "start": 8.4,
+   "end": 13.3,
+   "text": "Thỏ Bông vừa gieo năm hạt giống nhỏ xuống đất."
+  },
+  {
+   "who": "bunny",
+   "start": 13.9,
+   "end": 18.4,
+   "text": "Sao hạt giống mãi chưa mọc thành hoa nhỉ?"
+  },
+  {
+   "who": "bear",
+   "start": 19.0,
+   "end": 25.6,
+   "text": "Cây cần có nước, có ánh nắng, và cần mình kiên nhẫn chờ đợi đấy!"
+  },
+  {
+   "who": "narr",
+   "start": 26.8,
+   "end": 32.4,
+   "text": "Thỏ Bông cầm bình tưới, tưới nước cho từng hạt giống."
+  },
+  {
+   "who": "narr",
+   "start": 34.0,
+   "end": 40.8,
+   "text": "Ông mặt trời chiếu nắng thật ấm. Ngày qua ngày, hạt giống nảy mầm."
+  },
+  {
+   "who": "narr",
+   "start": 42.6,
+   "end": 48.3,
+   "text": "Rồi những bông hoa nở ra! Cùng đếm và gọi tên màu nhé!"
+  },
+  {
+   "who": "bunny",
+   "start": 48.9,
+   "end": 51.0,
+   "text": "Một bông hoa đỏ!"
+  },
+  {
+   "who": "bear",
+   "start": 51.6,
+   "end": 53.9,
+   "text": "Hai bông hoa vàng!"
+  },
+  {
+   "who": "bunny",
+   "start": 54.5,
+   "end": 56.6,
+   "text": "Ba bông hoa tím!"
+  },
+  {
+   "who": "bear",
+   "start": 57.2,
+   "end": 59.5,
+   "text": "Bốn bông hoa hồng!"
+  },
+  {
+   "who": "bunny",
+   "start": 60.1,
+   "end": 62.3,
+   "text": "Năm bông hoa cam!"
+  },
+  {
+   "who": "bunny",
+   "start": 63.5,
+   "end": 66.7,
+   "text": "Oa! Vườn hoa của tớ đẹp quá!"
+  },
+  {
+   "who": "narr",
+   "start": 67.3,
+   "end": 72.0,
+   "text": "Một chú ong bay đến, vo ve hút mật trên hoa."
+  },
+  {
+   "who": "bear",
+   "start": 72.6,
+   "end": 76.4,
+   "text": "Cậu chăm cây giỏi lắm, Thỏ Bông ạ!"
+  },
+  {
+   "who": "bunny",
+   "start": 77.0,
+   "end": 79.8,
+   "text": "Tớ sẽ tưới cây mỗi ngày!"
+  },
+  {
+   "who": "narr",
+   "start": 82.4,
+   "end": 89.1,
+   "text": "Bài học hôm nay: cây cần nước, ánh nắng, và sự chăm sóc mỗi ngày."
+  },
+  {
+   "who": "narr",
+   "start": 89.7,
+   "end": 94.4,
+   "text": "Các bạn nhỏ cũng hãy trồng một chậu cây nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 95.0,
+   "end": 98.4,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 99.0,
+   "end": 101.2,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}
