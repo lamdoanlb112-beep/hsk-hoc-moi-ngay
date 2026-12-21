@@ -1,0 +1,30 @@
+khung 0 / 2659
+khung 600 / 2659
+khung 1200 / 2659
+khung 1800 / 2659
+khung 2400 / 2659
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 25 - Di kham benh.mp4  (88.6s, 31 câu đọc)
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+khung 0 / 2787
+khung 600 / 2787
+khung 1200 / 2787
+khung 1800 / 2787
+khung 2400 / 2787
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 26 - Tu gioi thieu ban than.mp4  (92.9s, 31 câu đọc)
+khung 0 / 2797
+khung 600 / 2797
+khung 1200 / 2797
+khung 1800 / 2797
+khung 2400 / 2797
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 27 - Mua sam giam gia cuoi nam.mp4  (93.2s, 31 câu đọc)
+khung 0 / 2683
+khung 600 / 2683
+khung 1200 / 2683
+khung 1800 / 2683
+khung 2400 / 2683
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 28 - Hoi thoi gian va hen gio.mp4  (89.5s, 31 câu đọc)
+CÒN LẠI (lượt sau):
