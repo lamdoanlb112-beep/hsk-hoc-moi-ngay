@@ -1,0 +1,163 @@
+{
+ "type": "podcast",
+ "episode": 8,
+ "level": "HSK 2–3",
+ "file": "Podcast Tap 08 - An lau cay qua",
+ "title_zh": "火锅太辣了！",
+ "title_pinyin": "Huǒguō tài là le!",
+ "title_vi": "Lẩu cay muốn khóc!",
+ "intro_vi": "Chào mừng bạn quay lại Podcast tiếng Trung mỗi ngày! Tập tám: ăn lẩu cay Tứ Xuyên. A Minh khoe mình ăn cay giỏi nhất lớp, nhưng nồi lẩu Tứ Xuyên đã dạy cho cậu ấy một bài học. Nghe đến cuối nhé!",
+ "lines": [
+  {
+   "who": "A",
+   "zh": "阿明，天气这么冷，我们去吃火锅吧！",
+   "pinyin": "Āmíng, tiānqì zhème lěng, wǒmen qù chī huǒguō ba!",
+   "vi": "A Minh, trời lạnh thế này, tụi mình đi ăn lẩu đi!"
+  },
+  {
+   "who": "B",
+   "zh": "好啊！我最喜欢吃火锅了。",
+   "pinyin": "Hǎo a! Wǒ zuì xǐhuan chī huǒguō le.",
+   "vi": "Được đó! Mình thích ăn lẩu nhất luôn."
+  },
+  {
+   "who": "A",
+   "zh": "你能吃辣吗？这家是四川火锅。",
+   "pinyin": "Nǐ néng chī là ma? Zhè jiā shì Sìchuān huǒguō.",
+   "vi": "Cậu ăn cay được không? Quán này là lẩu Tứ Xuyên đấy."
+  },
+  {
+   "who": "B",
+   "zh": "没问题！我是我们班最能吃辣的人。",
+   "pinyin": "Méi wèntí! Wǒ shì wǒmen bān zuì néng chī là de rén.",
+   "vi": "Không vấn đề! Mình là người ăn cay giỏi nhất lớp."
+  },
+  {
+   "who": "A",
+   "zh": "真的吗？那我们点特辣的。",
+   "pinyin": "Zhēn de ma? Nà wǒmen diǎn tè là de.",
+   "vi": "Thật không? Vậy mình gọi loại siêu cay nhé."
+  },
+  {
+   "who": "B",
+   "zh": "好！服务员，要一个特辣锅！",
+   "pinyin": "Hǎo! Fúwùyuán, yào yí ge tè là guō!",
+   "vi": "Được! Phục vụ ơi, cho một nồi siêu cay!"
+  },
+  {
+   "who": "A",
+   "zh": "再要一些牛肉、鱼和青菜。",
+   "pinyin": "Zài yào yìxiē niúròu, yú hé qīngcài.",
+   "vi": "Thêm ít thịt bò, cá và rau xanh nữa."
+  },
+  {
+   "who": "B",
+   "zh": "哇，好香啊！我先吃一块牛肉。",
+   "pinyin": "Wà, hǎo xiāng a! Wǒ xiān chī yí kuài niúròu.",
+   "vi": "Oa, thơm quá! Mình ăn một miếng thịt bò trước."
+  },
+  {
+   "who": "A",
+   "zh": "怎么样？辣不辣？",
+   "pinyin": "Zěnmeyàng? Là bu là?",
+   "vi": "Sao rồi? Có cay không?"
+  },
+  {
+   "who": "B",
+   "zh": "还……还可以。",
+   "pinyin": "Hái… hái kěyǐ.",
+   "vi": "Cũng… cũng được."
+  },
+  {
+   "who": "A",
+   "zh": "你的脸怎么这么红？",
+   "pinyin": "Nǐ de liǎn zěnme zhème hóng?",
+   "vi": "Sao mặt cậu đỏ thế?"
+  },
+  {
+   "who": "B",
+   "zh": "没事，是火锅太热了。",
+   "pinyin": "Méishì, shì huǒguō tài rè le.",
+   "vi": "Không sao, tại lẩu nóng quá thôi."
+  },
+  {
+   "who": "A",
+   "zh": "你在哭吗？",
+   "pinyin": "Nǐ zài kū ma?",
+   "vi": "Cậu đang khóc à?"
+  },
+  {
+   "who": "B",
+   "zh": "我没哭！是……是辣的眼泪。",
+   "pinyin": "Wǒ méi kū! Shì… shì là de yǎnlèi.",
+   "vi": "Mình đâu có khóc! Là… là nước mắt vì cay."
+  },
+  {
+   "who": "A",
+   "zh": "哈哈哈！快喝一杯冰牛奶。",
+   "pinyin": "Hāhāhā! Kuài hē yì bēi bīng niúnǎi.",
+   "vi": "Hahaha! Mau uống một cốc sữa lạnh đi."
+  },
+  {
+   "who": "B",
+   "zh": "牛奶有用吗？",
+   "pinyin": "Niúnǎi yǒuyòng ma?",
+   "vi": "Sữa có tác dụng không?"
+  },
+  {
+   "who": "A",
+   "zh": "有用，比水好。",
+   "pinyin": "Yǒuyòng, bǐ shuǐ hǎo.",
+   "vi": "Có, tốt hơn uống nước."
+  },
+  {
+   "who": "B",
+   "zh": "啊，好多了。小美，你不辣吗？",
+   "pinyin": "À, hǎo duō le. Xiǎoměi, nǐ bú là ma?",
+   "vi": "À, đỡ nhiều rồi. Tiểu Mỹ, cậu không thấy cay à?"
+  },
+  {
+   "who": "A",
+   "zh": "我是四川人啊，这个不辣。",
+   "pinyin": "Wǒ shì Sìchuān rén a, zhège bú là.",
+   "vi": "Mình là người Tứ Xuyên mà, cái này không cay."
+  },
+  {
+   "who": "B",
+   "zh": "下次我们吃不辣的锅吧……",
+   "pinyin": "Xià cì wǒmen chī bú là de guō ba…",
+   "vi": "Lần sau tụi mình ăn nồi không cay nhé…"
+  }
+ ],
+ "vocab": [
+  {
+   "hanzi": "火锅",
+   "pinyin": "huǒguō",
+   "vi": "Lẩu"
+  },
+  {
+   "hanzi": "辣",
+   "pinyin": "là",
+   "vi": "Cay"
+  },
+  {
+   "hanzi": "特辣",
+   "pinyin": "tè là",
+   "vi": "Siêu cay"
+  },
+  {
+   "hanzi": "牛肉",
+   "pinyin": "niúròu",
+   "vi": "Thịt bò"
+  },
+  {
+   "hanzi": "眼泪",
+   "pinyin": "yǎnlèi",
+   "vi": "Nước mắt"
+  }
+ ],
+ "question_zh": "你能吃辣吗？",
+ "outro_question_vi": "Bạn ăn cay được cấp độ nào?",
+ "outro_vi": "Tập tám đến đây là hết rồi! Bạn ăn cay được cấp độ nào? Comment bằng tiếng Trung nhé. Đăng ký kênh để nghe tập tiếp theo!",
+ "caption": "Khoe ăn cay giỏi rồi khóc 🌶️🔥 Podcast Trung – Việt Tập 8 #hoctiengtrung #tiengtrung #podcast"
+}

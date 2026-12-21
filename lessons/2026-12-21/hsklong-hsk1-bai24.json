@@ -1,0 +1,255 @@
+{
+ "level": 1,
+ "lesson": 24,
+ "file": "HSK1 Bai 24 day du - Gioi thieu ban than",
+ "topic_zh": "你是哪国人？",
+ "topic_vi": "Giới thiệu bản thân",
+ "badge": "12 từ mới · hội thoại · quiz",
+ "hook": "Lần đầu gặp người Trung Quốc, bạn sẽ bị hỏi 3 câu: tên gì, người nước nào, làm nghề gì. Học 12 từ này là trả lời trơn tru!",
+ "words": [
+  {
+   "hanzi": "是",
+   "pinyin": "shì",
+   "vi": "Là",
+   "hanviet": "thị",
+   "tip": "Động từ \"là\" – dùng nhiều nhất tiếng Trung",
+   "ex_hanzi": "我是越南人。",
+   "ex_pinyin": "Wǒ shì Yuènán rén.",
+   "ex_vi": "Mình là người Việt Nam."
+  },
+  {
+   "hanzi": "人",
+   "pinyin": "rén",
+   "vi": "Người",
+   "hanviet": "nhân",
+   "tip": "Chữ 人 như người đang dang hai chân bước đi",
+   "ex_hanzi": "你是哪国人？",
+   "ex_pinyin": "Nǐ shì nǎ guó rén?",
+   "ex_vi": "Bạn là người nước nào?"
+  },
+  {
+   "hanzi": "中国",
+   "pinyin": "Zhōngguó",
+   "vi": "Trung Quốc",
+   "hanviet": "trung quốc",
+   "tip": "中 = giữa, 国 = nước → \"nước ở giữa\"",
+   "ex_hanzi": "我想去中国。",
+   "ex_pinyin": "Wǒ xiǎng qù Zhōngguó.",
+   "ex_vi": "Mình muốn đi Trung Quốc."
+  },
+  {
+   "hanzi": "越南",
+   "pinyin": "Yuènán",
+   "vi": "Việt Nam",
+   "hanviet": "việt nam",
+   "tip": "Hán Việt: Việt Nam – đọc gần giống \"duê nán\"",
+   "ex_hanzi": "越南菜很好吃。",
+   "ex_pinyin": "Yuènán cài hěn hǎochī.",
+   "ex_vi": "Món Việt ngon lắm."
+  },
+  {
+   "hanzi": "哪",
+   "pinyin": "nǎ",
+   "vi": "Nào",
+   "hanviet": "na",
+   "tip": "哪国 = nước nào, 哪个 = cái nào",
+   "ex_hanzi": "你喜欢哪个？",
+   "ex_pinyin": "Nǐ xǐhuan nǎge?",
+   "ex_vi": "Bạn thích cái nào?"
+  },
+  {
+   "hanzi": "岁",
+   "pinyin": "suì",
+   "vi": "Tuổi",
+   "hanviet": "tuế",
+   "tip": "Hỏi tuổi bạn bè: 你多大？ Hỏi trẻ em: 你几岁？",
+   "ex_hanzi": "我二十岁。",
+   "ex_pinyin": "Wǒ èrshí suì.",
+   "ex_vi": "Mình 20 tuổi."
+  },
+  {
+   "hanzi": "认识",
+   "pinyin": "rènshi",
+   "vi": "Quen biết",
+   "hanviet": "nhận thức",
+   "tip": "Câu xã giao: 认识你很高兴",
+   "ex_hanzi": "你认识他吗？",
+   "ex_pinyin": "Nǐ rènshi tā ma?",
+   "ex_vi": "Bạn có quen anh ấy không?"
+  },
+  {
+   "hanzi": "高兴",
+   "pinyin": "gāoxìng",
+   "vi": "Vui mừng",
+   "hanviet": "cao hứng",
+   "tip": "Hán Việt \"cao hứng\" – rất vui!",
+   "ex_hanzi": "认识你很高兴！",
+   "ex_pinyin": "Rènshi nǐ hěn gāoxìng!",
+   "ex_vi": "Rất vui được làm quen!"
+  },
+  {
+   "hanzi": "工作",
+   "pinyin": "gōngzuò",
+   "vi": "Công việc, làm việc",
+   "hanviet": "công tác",
+   "tip": "Hỏi nghề: 你做什么工作？",
+   "ex_hanzi": "你做什么工作？",
+   "ex_pinyin": "Nǐ zuò shénme gōngzuò?",
+   "ex_vi": "Bạn làm nghề gì?"
+  },
+  {
+   "hanzi": "医生",
+   "pinyin": "yīshēng",
+   "vi": "Bác sĩ",
+   "hanviet": "y sinh",
+   "tip": "医 = y (chữa bệnh) + 生 = người",
+   "ex_hanzi": "我妈妈是医生。",
+   "ex_pinyin": "Wǒ māma shì yīshēng.",
+   "ex_vi": "Mẹ mình là bác sĩ."
+  },
+  {
+   "hanzi": "也",
+   "pinyin": "yě",
+   "vi": "Cũng",
+   "hanviet": "dã",
+   "tip": "也 luôn đứng TRƯỚC động từ: 我也是",
+   "ex_hanzi": "我也是学生。",
+   "ex_pinyin": "Wǒ yě shì xuésheng.",
+   "ex_vi": "Mình cũng là học sinh."
+  },
+  {
+   "hanzi": "很",
+   "pinyin": "hěn",
+   "vi": "Rất",
+   "hanviet": "ngận",
+   "tip": "Trước tính từ gần như luôn có 很: 我很好",
+   "ex_hanzi": "他很高。",
+   "ex_pinyin": "Tā hěn gāo.",
+   "ex_vi": "Anh ấy rất cao."
+  }
+ ],
+ "dialogue_title_zh": "认识你很高兴",
+ "dialogue_title_vi": "Làm quen ở quán cà phê",
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "你好！这儿有人吗？",
+   "pinyin": "Nǐ hǎo! Zhèr yǒu rén ma?",
+   "vi": "Chào bạn! Chỗ này có ai ngồi chưa?"
+  },
+  {
+   "who": "B",
+   "zh": "没有，请坐。",
+   "pinyin": "Méiyǒu, qǐng zuò.",
+   "vi": "Chưa có, mời ngồi."
+  },
+  {
+   "who": "A",
+   "zh": "谢谢！我叫小林。你叫什么名字？",
+   "pinyin": "Xièxie! Wǒ jiào Xiǎo Lín. Nǐ jiào shénme míngzi?",
+   "vi": "Cảm ơn! Mình tên Tiểu Lâm. Bạn tên gì?"
+  },
+  {
+   "who": "B",
+   "zh": "我叫王明。你是哪国人？",
+   "pinyin": "Wǒ jiào Wáng Míng. Nǐ shì nǎ guó rén?",
+   "vi": "Mình tên Vương Minh. Bạn là người nước nào?"
+  },
+  {
+   "who": "A",
+   "zh": "我是越南人。你呢？",
+   "pinyin": "Wǒ shì Yuènán rén. Nǐ ne?",
+   "vi": "Mình là người Việt Nam. Còn bạn?"
+  },
+  {
+   "who": "B",
+   "zh": "我是中国人。你的汉语很好！",
+   "pinyin": "Wǒ shì Zhōngguó rén. Nǐ de Hànyǔ hěn hǎo!",
+   "vi": "Mình là người Trung Quốc. Tiếng Trung của bạn tốt ghê!"
+  },
+  {
+   "who": "A",
+   "zh": "谢谢！你做什么工作？",
+   "pinyin": "Xièxie! Nǐ zuò shénme gōngzuò?",
+   "vi": "Cảm ơn! Bạn làm nghề gì?"
+  },
+  {
+   "who": "B",
+   "zh": "我是医生。你也工作吗？",
+   "pinyin": "Wǒ shì yīshēng. Nǐ yě gōngzuò ma?",
+   "vi": "Mình là bác sĩ. Bạn cũng đi làm à?"
+  },
+  {
+   "who": "A",
+   "zh": "不，我是学生，今年二十岁。",
+   "pinyin": "Bù, wǒ shì xuésheng, jīnnián èrshí suì.",
+   "vi": "Không, mình là sinh viên, năm nay 20 tuổi."
+  },
+  {
+   "who": "B",
+   "zh": "认识你很高兴！",
+   "pinyin": "Rènshi nǐ hěn gāoxìng!",
+   "vi": "Rất vui được làm quen với bạn!"
+  },
+  {
+   "who": "A",
+   "zh": "我也很高兴认识你！",
+   "pinyin": "Wǒ yě hěn gāoxìng rènshi nǐ!",
+   "vi": "Mình cũng rất vui được quen bạn!"
+  }
+ ],
+ "quiz": [
+  {
+   "hanzi": "认识",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Quen biết",
+    "Làm việc",
+    "Vui mừng"
+   ],
+   "answer": 0
+  },
+  {
+   "hanzi": "岁",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Năm",
+    "Tuổi",
+    "Người"
+   ],
+   "answer": 1
+  },
+  {
+   "hanzi": "医生",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Giáo viên",
+    "Học sinh",
+    "Bác sĩ"
+   ],
+   "answer": 2
+  },
+  {
+   "hanzi": "也",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Rất",
+    "Cũng",
+    "Là"
+   ],
+   "answer": 1
+  },
+  {
+   "hanzi": "你是哪国人？",
+   "question_vi": "hỏi điều gì?",
+   "options": [
+    "Bạn tên gì?",
+    "Bạn bao nhiêu tuổi?",
+    "Bạn là người nước nào?"
+   ],
+   "answer": 2
+  }
+ ],
+ "outro_question_vi": "Bạn tự giới thiệu bằng tiếng Trung thử nhé: 我叫……，我是越南人，我是……",
+ "caption": "Tự giới thiệu bằng tiếng Trung trơn tru 🙋 HSK1 Bài 24 đầy đủ #hoctiengtrung #tiengtrung #hsk1"
+}

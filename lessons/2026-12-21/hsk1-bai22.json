@@ -1,0 +1,72 @@
+{
+ "level": 1,
+ "lesson": 22,
+ "file": "HSK1 Bai 22 - Con vat de thuong",
+ "topic_zh": "你喜欢猫还是狗？",
+ "topic_vi": "Con vật dễ thương",
+ "badge": "5 từ · 1 phút",
+ "hook": "Người Trung Quốc gọi chó mèo cưng là gì? 5 từ con vật ai nuôi thú cưng cũng phải biết!",
+ "words": [
+  {
+   "hanzi": "猫",
+   "pinyin": "māo",
+   "vi": "Con mèo",
+   "tip": "Đọc \"mao\" giống tiếng mèo kêu meo meo!",
+   "ex_hanzi": "我家有一只猫。",
+   "ex_pinyin": "Wǒ jiā yǒu yì zhī māo.",
+   "ex_vi": "Nhà mình có một con mèo.",
+   "emoji": "🐱"
+  },
+  {
+   "hanzi": "狗",
+   "pinyin": "gǒu",
+   "vi": "Con chó",
+   "tip": "Bộ 犭 bên trái = bộ khuyển (chó, thú vật)",
+   "ex_hanzi": "小狗很可爱。",
+   "ex_pinyin": "Xiǎo gǒu hěn kě'ài.",
+   "ex_vi": "Cún con dễ thương quá.",
+   "emoji": "🐶"
+  },
+  {
+   "hanzi": "鱼",
+   "pinyin": "yú",
+   "vi": "Con cá",
+   "tip": "Chữ 鱼 nhìn như con cá: đầu, thân vảy, đuôi",
+   "ex_hanzi": "猫喜欢吃鱼。",
+   "ex_pinyin": "Māo xǐhuan chī yú.",
+   "ex_vi": "Mèo thích ăn cá.",
+   "emoji": "🐟"
+  },
+  {
+   "hanzi": "鸟",
+   "pinyin": "niǎo",
+   "vi": "Con chim",
+   "tip": "Chữ 鸟 giống con chim đang đậu, có mắt chấm ở trên",
+   "ex_hanzi": "树上有一只鸟。",
+   "ex_pinyin": "Shù shang yǒu yì zhī niǎo.",
+   "ex_vi": "Trên cây có một con chim.",
+   "emoji": "🐦"
+  },
+  {
+   "hanzi": "可爱",
+   "pinyin": "kě'ài",
+   "vi": "Dễ thương",
+   "tip": "Hán Việt: khả ái – đáng yêu. Khen ai cũng dùng được!",
+   "ex_hanzi": "你的狗真可爱！",
+   "ex_pinyin": "Nǐ de gǒu zhēn kě'ài!",
+   "ex_vi": "Chó của bạn dễ thương ghê!",
+   "emoji": "🥰"
+  }
+ ],
+ "quiz": {
+  "hanzi": "猫",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Con chó",
+   "Con mèo",
+   "Con cá"
+  ],
+  "say_vi": "Bạn là team 猫 hay team 狗? Comment cho mình biết nhé!"
+ },
+ "caption": "Team mèo hay team chó? 🐱🐶 HSK1 Bài 22 #hoctiengtrung #tiengtrung #hsk1"
+}

@@ -1,0 +1,72 @@
+{
+ "level": 1,
+ "lesson": 23,
+ "file": "HSK1 Bai 23 - Do an hang ngay",
+ "topic_zh": "你早上吃什么？",
+ "topic_vi": "Đồ ăn hằng ngày",
+ "badge": "5 từ · 1 phút",
+ "hook": "Bữa sáng của người Trung Quốc có gì? 5 món quen thuộc học một lần nhớ luôn!",
+ "words": [
+  {
+   "hanzi": "鸡蛋",
+   "pinyin": "jīdàn",
+   "vi": "Trứng gà",
+   "tip": "鸡 = gà, 蛋 = trứng → trứng gà",
+   "ex_hanzi": "我早上吃两个鸡蛋。",
+   "ex_pinyin": "Wǒ zǎoshang chī liǎng ge jīdàn.",
+   "ex_vi": "Sáng mình ăn hai quả trứng.",
+   "emoji": "🥚"
+  },
+  {
+   "hanzi": "肉",
+   "pinyin": "ròu",
+   "vi": "Thịt",
+   "tip": "Chữ 肉 như miếng thịt có vân mỡ bên trong",
+   "ex_hanzi": "我不吃肉。",
+   "ex_pinyin": "Wǒ bù chī ròu.",
+   "ex_vi": "Mình không ăn thịt.",
+   "emoji": "🍖"
+  },
+  {
+   "hanzi": "苹果",
+   "pinyin": "píngguǒ",
+   "vi": "Quả táo",
+   "tip": "Hán Việt: bình quả. iPhone cũng gọi là 苹果手机!",
+   "ex_hanzi": "一个苹果多少钱？",
+   "ex_pinyin": "Yí ge píngguǒ duōshao qián?",
+   "ex_vi": "Một quả táo bao nhiêu tiền?",
+   "emoji": "🍎"
+  },
+  {
+   "hanzi": "水果",
+   "pinyin": "shuǐguǒ",
+   "vi": "Trái cây",
+   "tip": "水 (nước) + 果 (quả) = quả mọng nước",
+   "ex_hanzi": "多吃水果！",
+   "ex_pinyin": "Duō chī shuǐguǒ!",
+   "ex_vi": "Ăn nhiều trái cây vào!",
+   "emoji": "🍉"
+  },
+  {
+   "hanzi": "面包",
+   "pinyin": "miànbāo",
+   "vi": "Bánh mì",
+   "tip": "面 = bột mì, 包 = gói → bánh mì",
+   "ex_hanzi": "越南面包很好吃！",
+   "ex_pinyin": "Yuènán miànbāo hěn hǎochī!",
+   "ex_vi": "Bánh mì Việt Nam ngon lắm!",
+   "emoji": "🥖"
+  }
+ ],
+ "quiz": {
+  "hanzi": "水果",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Nước uống",
+   "Trái cây",
+   "Bánh mì"
+  ],
+  "say_vi": "Sáng nay bạn ăn gì? Comment bằng tiếng Trung thử nhé: 我吃……"
+ },
+ "caption": "Bữa sáng nói bằng tiếng Trung 🥚🥖 HSK1 Bài 23 #hoctiengtrung #tiengtrung #hsk1"
+}
