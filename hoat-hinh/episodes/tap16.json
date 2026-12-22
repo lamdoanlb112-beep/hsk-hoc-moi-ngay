@@ -1,0 +1,121 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 16 - Qua duong an toan",
+ "html": "tap16.html",
+ "audio": "tap16_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 6.7,
+   "text": "Thỏ Bông tinh nghịch. Tập mười sáu: Qua đường an toàn."
+  },
+  {
+   "who": "narr",
+   "start": 8.1,
+   "end": 12.1,
+   "text": "Bên kia đường có tiệm kem thật ngon."
+  },
+  {
+   "who": "bunny",
+   "start": 12.7,
+   "end": 16.5,
+   "text": "Kem kìa! Tớ chạy qua mua ngay đây!"
+  },
+  {
+   "who": "bear",
+   "start": 17.1,
+   "end": 21.7,
+   "text": "Khoan đã Thỏ Bông! Dừng lại! Nguy hiểm lắm!"
+  },
+  {
+   "who": "narr",
+   "start": 23.5,
+   "end": 27.4,
+   "text": "Bíp bíp! Một chiếc xe vừa chạy qua."
+  },
+  {
+   "who": "bunny",
+   "start": 28.0,
+   "end": 33.0,
+   "text": "Ôi, suýt nữa thì nguy! Tớ phải làm sao bây giờ?"
+  },
+  {
+   "who": "bear",
+   "start": 33.6,
+   "end": 36.9,
+   "text": "Mình nhìn đèn giao thông nhé!"
+  },
+  {
+   "who": "bear",
+   "start": 38.0,
+   "end": 40.2,
+   "text": "Đèn đỏ: dừng lại."
+  },
+  {
+   "who": "bear",
+   "start": 41.4,
+   "end": 44.1,
+   "text": "Đèn vàng: chờ một chút."
+  },
+  {
+   "who": "bear",
+   "start": 45.3,
+   "end": 49.6,
+   "text": "Đèn xanh dành cho người đi bộ: được đi."
+  },
+  {
+   "who": "narr",
+   "start": 51.0,
+   "end": 56.0,
+   "text": "Trước khi đi, nhớ nhìn bên trái, nhìn bên phải."
+  },
+  {
+   "who": "bunny",
+   "start": 56.6,
+   "end": 61.2,
+   "text": "Bên trái không có xe! Bên phải không có xe!"
+  },
+  {
+   "who": "bear",
+   "start": 61.8,
+   "end": 67.0,
+   "text": "Giờ mình nắm tay nhau, đi trên vạch kẻ trắng nhé!"
+  },
+  {
+   "who": "bunny",
+   "start": 72.6,
+   "end": 75.7,
+   "text": "Tới nơi rồi! Hai cây kem ạ!"
+  },
+  {
+   "who": "bear",
+   "start": 76.3,
+   "end": 80.6,
+   "text": "Ngon quá! Đi an toàn thì kem càng ngon!"
+  },
+  {
+   "who": "narr",
+   "start": 83.2,
+   "end": 88.5,
+   "text": "Bài học hôm nay: đèn đỏ dừng lại, đèn xanh mới đi."
+  },
+  {
+   "who": "narr",
+   "start": 89.1,
+   "end": 94.4,
+   "text": "Qua đường, các bạn nhỏ luôn nắm tay người lớn nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 95.0,
+   "end": 98.4,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 99.0,
+   "end": 101.2,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}

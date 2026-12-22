@@ -1,0 +1,133 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 15 - Cung hoc hinh khoi",
+ "html": "tap15.html",
+ "audio": "tap15_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 6.8,
+   "text": "Thỏ Bông tinh nghịch. Tập mười lăm: Cùng học hình khối."
+  },
+  {
+   "who": "narr",
+   "start": 8.2,
+   "end": 13.1,
+   "text": "Hôm nay Gấu Mập mang đến một chiếc hộp bí mật."
+  },
+  {
+   "who": "bunny",
+   "start": 13.7,
+   "end": 17.3,
+   "text": "Trong hộp có gì thế, Gấu Mập ơi?"
+  },
+  {
+   "who": "bear",
+   "start": 17.9,
+   "end": 22.5,
+   "text": "Có thật nhiều hình khối! Mình cùng xem nhé!"
+  },
+  {
+   "who": "bear",
+   "start": 23.7,
+   "end": 27.5,
+   "text": "Hình tròn, giống như ông mặt trời."
+  },
+  {
+   "who": "bunny",
+   "start": 28.1,
+   "end": 32.0,
+   "text": "Hình vuông, giống như khung cửa sổ."
+  },
+  {
+   "who": "bear",
+   "start": 32.6,
+   "end": 36.3,
+   "text": "Hình tam giác, giống như mái nhà."
+  },
+  {
+   "who": "bunny",
+   "start": 36.9,
+   "end": 40.7,
+   "text": "Hình chữ nhật, giống như cánh cửa."
+  },
+  {
+   "who": "bear",
+   "start": 41.3,
+   "end": 45.1,
+   "text": "Hình ngôi sao, lấp lánh trên trời."
+  },
+  {
+   "who": "narr",
+   "start": 46.3,
+   "end": 51.6,
+   "text": "Các bạn nhỏ ơi, ghép các hình lại sẽ thành gì nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 53.2,
+   "end": 56.3,
+   "text": "Hình vuông làm thân nhà nè!"
+  },
+  {
+   "who": "bear",
+   "start": 56.9,
+   "end": 59.9,
+   "text": "Hình tam giác làm mái nhà!"
+  },
+  {
+   "who": "bunny",
+   "start": 60.5,
+   "end": 63.6,
+   "text": "Hình chữ nhật làm cánh cửa!"
+  },
+  {
+   "who": "bear",
+   "start": 64.2,
+   "end": 67.3,
+   "text": "Hình tròn làm ông mặt trời!"
+  },
+  {
+   "who": "bunny",
+   "start": 68.7,
+   "end": 72.4,
+   "text": "Oa! Thành một ngôi nhà thật xinh!"
+  },
+  {
+   "who": "narr",
+   "start": 74.4,
+   "end": 78.3,
+   "text": "Đố các bạn: bánh xe có hình gì nào?"
+  },
+  {
+   "who": "bear",
+   "start": 81.3,
+   "end": 84.5,
+   "text": "Đúng rồi! Bánh xe hình tròn!"
+  },
+  {
+   "who": "narr",
+   "start": 86.1,
+   "end": 91.8,
+   "text": "Bài học hôm nay: hình khối có ở khắp mọi nơi quanh ta!"
+  },
+  {
+   "who": "narr",
+   "start": 92.4,
+   "end": 98.4,
+   "text": "Các bạn thử tìm hình tròn, hình vuông trong nhà mình nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 99.0,
+   "end": 102.4,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 103.0,
+   "end": 105.2,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}

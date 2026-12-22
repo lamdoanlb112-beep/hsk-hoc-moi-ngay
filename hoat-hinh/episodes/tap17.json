@@ -1,0 +1,121 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 17 - Ai dang keu the nhi",
+ "html": "tap17.html",
+ "audio": "tap17_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 6.9,
+   "text": "Thỏ Bông tinh nghịch. Tập mười bảy: Ai đang kêu thế nhỉ?"
+  },
+  {
+   "who": "narr",
+   "start": 8.3,
+   "end": 13.3,
+   "text": "Hôm nay Thỏ Bông và Gấu Mập đến thăm nông trại."
+  },
+  {
+   "who": "bunny",
+   "start": 13.9,
+   "end": 18.1,
+   "text": "Suỵt! Có tiếng ai kêu sau bụi cây kìa!"
+  },
+  {
+   "who": "bear",
+   "start": 18.7,
+   "end": 22.0,
+   "text": "Mình cùng đoán xem là ai nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 23.2,
+   "end": 26.1,
+   "text": "Meo meo! Bạn nào đây nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 28.1,
+   "end": 31.0,
+   "text": "Bạn mèo! Mèo kêu meo meo!"
+  },
+  {
+   "who": "narr",
+   "start": 32.4,
+   "end": 35.3,
+   "text": "Gâu gâu! Bạn nào đây nhỉ?"
+  },
+  {
+   "who": "bear",
+   "start": 37.3,
+   "end": 40.2,
+   "text": "Bạn chó! Chó sủa gâu gâu!"
+  },
+  {
+   "who": "narr",
+   "start": 41.6,
+   "end": 44.5,
+   "text": "Cạp cạp! Bạn nào đây nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 46.5,
+   "end": 49.4,
+   "text": "Bạn vịt! Vịt kêu cạp cạp!"
+  },
+  {
+   "who": "narr",
+   "start": 50.8,
+   "end": 53.5,
+   "text": "Ụm bò! Bạn nào đây nhỉ?"
+  },
+  {
+   "who": "bear",
+   "start": 55.5,
+   "end": 58.0,
+   "text": "Bạn bò! Bò kêu ụm bò!"
+  },
+  {
+   "who": "narr",
+   "start": 59.4,
+   "end": 62.1,
+   "text": "Ò ó o! Bạn nào đây nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 64.1,
+   "end": 67.2,
+   "text": "Bạn gà trống! Gà gáy ò ó o!"
+  },
+  {
+   "who": "bear",
+   "start": 68.8,
+   "end": 72.6,
+   "text": "Đông vui quá! Cả nhà cùng hát nào!"
+  },
+  {
+   "who": "narr",
+   "start": 76.6,
+   "end": 82.1,
+   "text": "Bài học hôm nay: mỗi bạn vật có một tiếng kêu riêng."
+  },
+  {
+   "who": "narr",
+   "start": 82.7,
+   "end": 88.2,
+   "text": "Các bạn thử bắt chước tiếng kêu mình thích nhất nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 88.8,
+   "end": 92.2,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 92.8,
+   "end": 95.0,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}
