@@ -1,0 +1,67 @@
+{
+  "lesson": 30,
+  "file": "EN Bai 30 - Dien thoai va wifi co van de",
+  "topic_en": "Phone problems",
+  "topic_vi": "5 câu khi điện thoại gặp sự cố",
+  "badge": "5 câu · 1 phút",
+  "hook": "Điện thoại hết pin, wifi thì rớt? Nói tiếng Anh thế nào đây 🔋",
+  "words": [
+    {
+      "en": "My battery is dying",
+      "ipa": "/maɪ ˈbætəri ɪz ˈdaɪɪŋ/",
+      "vi": "Điện thoại tôi sắp hết pin",
+      "tip": "Dead = hết sạch pin",
+      "ex_en": "I can't talk now, my battery is dying.",
+      "ex_vi": "Giờ mình không nói được, sắp hết pin rồi.",
+      "emoji": "🔋"
+    },
+    {
+      "en": "Can I borrow your charger?",
+      "ipa": "/kæn aɪ ˈbɑːroʊ jʊr ˈtʃɑːrdʒər/",
+      "vi": "Cho mình mượn sạc nhé?",
+      "tip": "Charger = cục sạc",
+      "ex_en": "Can I borrow your charger for a minute?",
+      "ex_vi": "Cho mình mượn sạc một chút nhé?",
+      "emoji": "🔌"
+    },
+    {
+      "en": "The Wi-Fi is down",
+      "ipa": "/ðə ˈwaɪ faɪ ɪz daʊn/",
+      "vi": "Mất wifi rồi",
+      "tip": "Down = ngừng hoạt động",
+      "ex_en": "The Wi-Fi is down again!",
+      "ex_vi": "Lại mất wifi rồi!",
+      "emoji": "📶"
+    },
+    {
+      "en": "My phone froze",
+      "ipa": "/maɪ foʊn froʊz/",
+      "vi": "Điện thoại tôi bị đơ",
+      "tip": "Freeze → froze: đóng băng, bị đơ",
+      "ex_en": "My phone froze, so I restarted it.",
+      "ex_vi": "Điện thoại bị đơ nên mình khởi động lại.",
+      "emoji": "🥶"
+    },
+    {
+      "en": "You're breaking up",
+      "ipa": "/jʊr ˈbreɪkɪŋ ʌp/",
+      "vi": "Tiếng bạn bị ngắt quãng",
+      "tip": "Dùng khi đang gọi điện",
+      "ex_en": "Hello? You're breaking up!",
+      "ex_vi": "A lô? Tiếng bạn bị ngắt quãng!",
+      "emoji": "📵"
+    }
+  ],
+  "quiz": {
+    "en": "You're breaking up",
+    "question_vi": "khi gọi điện nghĩa là gì?",
+    "options": [
+      "Tiếng bạn bị ngắt quãng",
+      "Bạn làm vỡ điện thoại",
+      "Bạn dậy rồi à"
+    ],
+    "answer": 0,
+    "say_vi": "Câu hỏi nhanh! Điện thoại bạn còn bao nhiêu phần trăm pin? Comment nhé!"
+  },
+  "caption": "Hết pin, mất wifi nói tiếng Anh thế nào? 🔋 #hoctienganh #tienganhgiaotiep #english #shorts"
+}

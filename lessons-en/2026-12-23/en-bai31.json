@@ -1,0 +1,67 @@
+{
+  "lesson": 31,
+  "file": "EN Bai 31 - Noi ve cam xuc",
+  "topic_en": "Feelings",
+  "topic_vi": "5 câu nói cảm xúc",
+  "badge": "5 câu · 1 phút",
+  "hook": "Đừng chỉ nói I'm fine nữa! 5 cách nói cảm xúc thật tự nhiên 💛",
+  "words": [
+    {
+      "en": "I'm over the moon",
+      "ipa": "/aɪm ˈoʊvər ðə muːn/",
+      "vi": "Mình vui sướng vô cùng",
+      "tip": "Nghĩa đen: ở trên cả mặt trăng",
+      "ex_en": "I passed! I'm over the moon!",
+      "ex_vi": "Mình đỗ rồi! Vui quá đi mất!",
+      "emoji": "🌙"
+    },
+    {
+      "en": "I'm exhausted",
+      "ipa": "/aɪm ɪɡˈzɔːstɪd/",
+      "vi": "Mình mệt rã rời",
+      "tip": "Mạnh hơn tired",
+      "ex_en": "I worked all day. I'm exhausted.",
+      "ex_vi": "Mình làm cả ngày. Mệt rã rời.",
+      "emoji": "😩"
+    },
+    {
+      "en": "I'm so nervous",
+      "ipa": "/aɪm soʊ ˈnɜːrvəs/",
+      "vi": "Mình hồi hộp quá",
+      "tip": "Hay dùng trước khi thi, phỏng vấn",
+      "ex_en": "I'm so nervous about the test.",
+      "ex_vi": "Mình hồi hộp vì bài kiểm tra quá.",
+      "emoji": "😬"
+    },
+    {
+      "en": "I'm proud of you",
+      "ipa": "/aɪm praʊd əv juː/",
+      "vi": "Mình tự hào về bạn",
+      "tip": "Proud of + người",
+      "ex_en": "You did it! I'm so proud of you.",
+      "ex_vi": "Bạn làm được rồi! Mình tự hào về bạn lắm.",
+      "emoji": "🏅"
+    },
+    {
+      "en": "I feel left out",
+      "ipa": "/aɪ fiːl left aʊt/",
+      "vi": "Mình thấy bị bỏ rơi",
+      "tip": "Left out = bị cho ra rìa",
+      "ex_en": "They all went without me. I feel left out.",
+      "ex_vi": "Họ đi hết mà không có mình. Mình thấy bị bỏ rơi.",
+      "emoji": "🥺"
+    }
+  ],
+  "quiz": {
+    "en": "I'm over the moon",
+    "question_vi": "nghĩa là gì?",
+    "options": [
+      "Mình vui sướng vô cùng",
+      "Mình đang ngắm trăng",
+      "Mình mệt rã rời"
+    ],
+    "answer": 0,
+    "say_vi": "Câu hỏi nhanh! Hôm nay bạn thấy thế nào? Comment bằng tiếng Anh nhé!"
+  },
+  "caption": "Thay I'm fine bằng 5 câu cảm xúc tự nhiên hơn 💛 #hoctienganh #tienganhgiaotiep #english #shorts"
+}

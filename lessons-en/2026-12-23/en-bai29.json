@@ -1,0 +1,67 @@
+{
+  "lesson": 29,
+  "file": "EN Bai 29 - Di taxi va goi xe",
+  "topic_en": "Taking a taxi",
+  "topic_vi": "5 câu khi đi taxi",
+  "badge": "5 câu · 1 phút",
+  "hook": "Lên taxi mà không biết nói gì? 5 câu tiếng Anh cứu bạn ngay 🚕",
+  "words": [
+    {
+      "en": "Take me to the airport, please",
+      "ipa": "/teɪk mi tə ði ˈerpɔːrt pliːz/",
+      "vi": "Cho tôi đến sân bay",
+      "tip": "Take me to + nơi muốn đến",
+      "ex_en": "Take me to the airport, please.",
+      "ex_vi": "Cho tôi đến sân bay nhé.",
+      "emoji": "✈️"
+    },
+    {
+      "en": "How long will it take?",
+      "ipa": "/haʊ lɔːŋ wɪl ɪt teɪk/",
+      "vi": "Đi mất bao lâu?",
+      "tip": "Take = mất (thời gian)",
+      "ex_en": "How long will it take to get there?",
+      "ex_vi": "Đến đó mất bao lâu?",
+      "emoji": "⏱️"
+    },
+    {
+      "en": "I'm in a hurry",
+      "ipa": "/aɪm ɪn ə ˈhɜːri/",
+      "vi": "Tôi đang vội",
+      "tip": "In a hurry = đang vội",
+      "ex_en": "Sorry, I'm in a hurry.",
+      "ex_vi": "Xin lỗi, tôi đang vội.",
+      "emoji": "🏃"
+    },
+    {
+      "en": "You can drop me off here",
+      "ipa": "/juː kæn drɑːp mi ɔːf hɪr/",
+      "vi": "Cho tôi xuống đây được rồi",
+      "tip": "Drop off = thả xuống",
+      "ex_en": "You can drop me off at the corner.",
+      "ex_vi": "Cho tôi xuống ở góc phố nhé.",
+      "emoji": "📍"
+    },
+    {
+      "en": "Could you open the trunk?",
+      "ipa": "/kʊd juː ˈoʊpən ðə trʌŋk/",
+      "vi": "Mở cốp xe giúp tôi nhé?",
+      "tip": "Trunk = cốp xe (Anh - Mỹ)",
+      "ex_en": "Could you open the trunk, please?",
+      "ex_vi": "Anh mở cốp xe giúp tôi nhé?",
+      "emoji": "🧳"
+    }
+  ],
+  "quiz": {
+    "en": "You can drop me off here",
+    "question_vi": "nghĩa là gì?",
+    "options": [
+      "Cho tôi xuống đây được rồi",
+      "Tôi bị rơi đồ ở đây",
+      "Đón tôi ở đây nhé"
+    ],
+    "answer": 0,
+    "say_vi": "Câu hỏi nhanh! Bạn thích đi taxi hay xe buýt? Comment bằng tiếng Anh nhé!"
+  },
+  "caption": "Đi taxi ở nước ngoài không lo! 5 câu tiếng Anh cần nhớ 🚕 #hoctienganh #tienganhgiaotiep #english #shorts"
+}

@@ -1,0 +1,67 @@
+{
+  "lesson": 32,
+  "file": "EN Bai 32 - Cap tu de nham 4",
+  "topic_en": "Confusing words",
+  "topic_vi": "5 cặp từ hay nhầm",
+  "badge": "5 cặp · 1 phút",
+  "hook": "90 giây sửa ngay 5 cặp từ tiếng Anh ai cũng nhầm 😵",
+  "words": [
+    {
+      "en": "Later / Latter",
+      "ipa": "/ˈleɪtər/ – /ˈlætər/",
+      "vi": "Sau đó / Cái thứ hai (trong hai cái)",
+      "tip": "Later đọc \"lây-tờ\", latter đọc \"lát-tờ\"",
+      "ex_en": "See you later!",
+      "ex_vi": "Gặp lại bạn sau nhé!",
+      "emoji": "⏳"
+    },
+    {
+      "en": "Quiet / Quite",
+      "ipa": "/ˈkwaɪət/ – /kwaɪt/",
+      "vi": "Yên lặng / Khá là",
+      "tip": "Quiet có 2 âm tiết",
+      "ex_en": "This room is quite quiet.",
+      "ex_vi": "Phòng này khá yên tĩnh.",
+      "emoji": "🤫"
+    },
+    {
+      "en": "Dessert / Desert",
+      "ipa": "/dɪˈzɜːrt/ – /ˈdezərt/",
+      "vi": "Món tráng miệng / Sa mạc",
+      "tip": "Dessert 2 chữ s: ngọt nên muốn ăn 2 lần",
+      "ex_en": "I want ice cream for dessert.",
+      "ex_vi": "Mình muốn ăn kem tráng miệng.",
+      "emoji": "🍨"
+    },
+    {
+      "en": "Advice / Advise",
+      "ipa": "/ədˈvaɪs/ – /ədˈvaɪz/",
+      "vi": "Lời khuyên / Khuyên",
+      "tip": "Advice là danh từ, advise là động từ",
+      "ex_en": "Can you give me some advice?",
+      "ex_vi": "Bạn cho mình lời khuyên nhé?",
+      "emoji": "💡"
+    },
+    {
+      "en": "Beside / Besides",
+      "ipa": "/bɪˈsaɪd/ – /bɪˈsaɪdz/",
+      "vi": "Bên cạnh / Ngoài ra",
+      "tip": "Thêm s là đổi nghĩa",
+      "ex_en": "She sits beside me.",
+      "ex_vi": "Cô ấy ngồi cạnh mình.",
+      "emoji": "🪑"
+    }
+  ],
+  "quiz": {
+    "en": "Dessert",
+    "question_vi": "nghĩa là gì?",
+    "options": [
+      "Món tráng miệng",
+      "Sa mạc",
+      "Bữa sáng"
+    ],
+    "answer": 0,
+    "say_vi": "Câu hỏi nhanh! Món tráng miệng bạn thích nhất là gì? Comment nhé!"
+  },
+  "caption": "5 cặp từ tiếng Anh dễ nhầm nhất 😵 #hoctienganh #tienganhgiaotiep #english #shorts"
+}
