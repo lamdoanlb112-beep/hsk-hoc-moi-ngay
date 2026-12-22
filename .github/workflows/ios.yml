@@ -39,9 +39,11 @@ jobs:
 
       - name: Sap xep tep (tai len qua web nen nam chung 1 thu muc)
         run: |
-          mkdir -p www/fonts assets scripts store/screenshots
+          mkdir -p www/fonts www/lib assets scripts store/screenshots
           [ -f index.html ] && mv index.html www/ || true
           [ -f capacitor.js ] && mv capacitor.js www/ || true
+          for f in three.min.js GLTFLoader.js SkeletonUtils.js meshopt_decoder.js models.js; do [ -f "$f" ] && mv "$f" www/lib/; done
+          test -f www/lib/models.js -a -f www/lib/three.min.js
           for f in *.woff2; do [ -f "$f" ] && mv "$f" www/fonts/; done
           for f in icon.png icon-only.png splash.png splash-dark.png; do [ -f "$f" ] && mv "$f" assets/; done
           for f in ios_patch.py ExportOptions.plist; do [ -f "$f" ] && mv "$f" scripts/; done
