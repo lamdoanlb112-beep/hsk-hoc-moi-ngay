@@ -1,0 +1,31 @@
+khung 0 / 2784
+khung 600 / 2784
+khung 1200 / 2784
+khung 1800 / 2784
+khung 2400 / 2784
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 29 - Di taxi va goi xe.mp4  (92.8s, 31 câu đọc)
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+khung 0 / 2900
+khung 600 / 2900
+khung 1200 / 2900
+khung 1800 / 2900
+khung 2400 / 2900
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 30 - Dien thoai va wifi co van de.mp4  (96.7s, 31 câu đọc)
+khung 0 / 3066
+khung 600 / 3066
+khung 1200 / 3066
+khung 1800 / 3066
+khung 2400 / 3066
+khung 3000 / 3066
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 31 - Noi ve cam xuc.mp4  (102.2s, 31 câu đọc)
+khung 0 / 2715
+khung 600 / 2715
+khung 1200 / 2715
+khung 1800 / 2715
+khung 2400 / 2715
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 32 - Cap tu de nham 4.mp4  (90.5s, 31 câu đọc)
+CÒN LẠI (lượt sau):
