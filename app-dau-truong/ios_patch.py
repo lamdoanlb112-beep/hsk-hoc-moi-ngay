@@ -13,6 +13,8 @@ d.update({
   'UISupportedInterfaceOrientations': ['UIInterfaceOrientationPortrait'],
   'UISupportedInterfaceOrientations~ipad': ['UIInterfaceOrientationPortrait', 'UIInterfaceOrientationPortraitUpsideDown'],
   'LSApplicationCategoryType': 'public.app-category.education',
+  'NSCameraUsageDescription': 'Chụp ảnh để làm ảnh đại diện trong game.',
+  'NSPhotoLibraryUsageDescription': 'Chọn ảnh của bạn để làm ảnh đại diện trong game.',
   'NSMicrophoneUsageDescription': 'Dùng micro để nói chuyện với bạn bè trong phòng Đấu online.',
 })
 pl.write_bytes(plistlib.dumps(d))
