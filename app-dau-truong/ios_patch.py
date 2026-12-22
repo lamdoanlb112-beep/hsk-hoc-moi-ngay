@@ -22,5 +22,6 @@ pj = pathlib.Path('ios/App/App.xcodeproj/project.pbxproj')
 s = pj.read_text()
 s = re.sub(r'MARKETING_VERSION = [^;]+;', f'MARKETING_VERSION = {ver};', s)
 s = re.sub(r'CURRENT_PROJECT_VERSION = [^;]+;', f'CURRENT_PROJECT_VERSION = {build};', s)
+s = re.sub(r'TARGETED_DEVICE_FAMILY = [^;]+;', 'TARGETED_DEVICE_FAMILY = 1;', s)  # chi iPhone
 pj.write_text(s)
 print('Info.plist + version', ver, build)
