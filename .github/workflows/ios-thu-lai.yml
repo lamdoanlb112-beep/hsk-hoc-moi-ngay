@@ -1,0 +1,32 @@
+name: Tu thu lai khi GitHub het may Mac
+
+# Chỉ chạy lại khi máy Mac chưa hề được cấp (job không chạy bước nào).
+# Nếu app lỗi thật thì KHÔNG chạy lại.
+on:
+  workflow_run:
+    workflows: ["Dung app iOS va tai len App Store Connect"]
+    types: [completed]
+
+permissions:
+  actions: write
+
+jobs:
+  thu-lai:
+    if: >-
+      github.event.workflow_run.event == 'workflow_dispatch' &&
+      github.event.workflow_run.conclusion != 'success' &&
+      github.event.workflow_run.run_attempt < 40
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          R: ${{ github.repository }}
+          ID: ${{ github.event.workflow_run.id }}
+          N: ${{ github.event.workflow_run.run_attempt }}
+        run: |
+          steps=$(gh api "repos/$R/actions/runs/$ID/attempts/$N/jobs" --jq '[.jobs[] | select((.runner_id // 0) != 0)] | length')
+          echo "Số job đã được cấp máy: $steps"
+          if [ "$steps" = "0" ]; then
+            sleep 60
+            gh api -X POST "repos/$R/actions/runs/$ID/rerun"
+          fi
