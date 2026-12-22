@@ -11,15 +11,23 @@ on:
         description: "Tải lên App Store Connect (TestFlight)?"
         type: boolean
         default: true
-      runner:
-        description: "Máy Mac của GitHub"
-        type: choice
-        default: macos-26-intel
-        options: [macos-26-intel, macos-26, macos-15, macos-15-intel]
 
+permissions:
+  contents: read
+  actions: read
+
+# Xếp hàng ở 4 loại máy Mac cùng lúc; máy nào được cấp trước thì dựng, các máy sau tự dừng.
 jobs:
   ios:
-    runs-on: ${{ inputs.runner }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { may: macos-26-intel, so: 1 }
+          - { may: macos-15-intel, so: 2 }
+          - { may: macos-26, so: 3 }
+          - { may: macos-15, so: 4 }
+    runs-on: ${{ matrix.may }}
     timeout-minutes: 60
     defaults:
       run:
@@ -30,16 +38,31 @@ jobs:
       ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
       APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
     steps:
+      - name: Co may khac dang dung chua
+        working-directory: /
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TEN: ios (${{ matrix.may }}, ${{ matrix.so }})
+        run: |
+          sleep $(( ${{ matrix.so }} * 4 ))
+          n=$(curl -sf -H "Authorization: Bearer $GH_TOKEN" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT/jobs" | python3 -c "import json,sys;print(sum(1 for j in json.load(sys.stdin)['jobs'] if (j.get('runner_id') or 0) and j['name']!='$TEN' and any(s['name']=='Cai Capacitor' and s['status']!='queued' and s.get('conclusion')!='skipped' for s in j.get('steps',[])) and j.get('conclusion') in (None,'success')))" || echo 0)
+          echo "Máy khác đang dựng: $n"
+          if [ "$n" != "0" ]; then echo "BO=1" >> "$GITHUB_ENV"; fi
+
       - uses: actions/checkout@v4
+        if: ${{ env.BO != '1' }}
 
       - uses: actions/setup-node@v4
+        if: ${{ env.BO != '1' }}
         with:
           node-version: 24
 
       - name: Chon Xcode moi nhat
+        if: ${{ env.BO != '1' }}
         run: sudo xcode-select -s "$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)" && xcodebuild -version
 
       - name: Sap xep tep (tai len qua web nen nam chung 1 thu muc)
+        if: ${{ env.BO != '1' }}
         run: |
           mkdir -p www/fonts www/lib assets scripts store/screenshots
           [ -f index.html ] && mv index.html www/ || true
@@ -52,24 +75,26 @@ jobs:
           ls -R www assets scripts
 
       - name: Cai Capacitor
+        if: ${{ env.BO != '1' }}
         run: npm ci
 
       - name: Tao du an iOS
+        if: ${{ env.BO != '1' }}
         run: |
           [ -d ios ] || npx cap add ios
           npx capacitor-assets generate --ios --iconBackgroundColor '#081e21' --splashBackgroundColor '#081e21'
           npx cap sync ios
-          python3 scripts/ios_patch.py "${{ inputs.version || '1.0.0' }}" "${{ github.run_number }}"
+          python3 scripts/ios_patch.py "${{ inputs.version || '1.0.0' }}" "${{ github.run_number }}.${{ github.run_attempt }}.${{ matrix.so }}"
 
       - name: Kiem tra bien dich (khong ky)
-        if: ${{ inputs.upload != true }}
+        if: ${{ env.BO != '1' && (inputs.upload != true) }}
         run: |
           cd ios/App
           xcodebuild -project App.xcodeproj -scheme App -configuration Release \
             -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build | tail -20
 
       - name: Luu khoa API
-        if: ${{ inputs.upload == true }}
+        if: ${{ env.BO != '1' && (inputs.upload == true) }}
         env:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
         run: |
@@ -79,7 +104,7 @@ jobs:
           sed -i '' "s/__TEAM__/${APPLE_TEAM_ID}/" scripts/ExportOptions.plist
 
       - name: Dong goi (archive), chua ky (ky khi xuat, vi tai khoan chua dang ky may nao)
-        if: ${{ inputs.upload == true }}
+        if: ${{ env.BO != '1' && (inputs.upload == true) }}
         run: |
           cd ios/App
           xcodebuild -project App.xcodeproj -scheme App -configuration Release \
@@ -88,7 +113,7 @@ jobs:
             archive | tail -40
 
       - name: Tai len App Store Connect
-        if: ${{ inputs.upload == true }}
+        if: ${{ env.BO != '1' && (inputs.upload == true) }}
         run: |
           xcodebuild -exportArchive -archivePath $RUNNER_TEMP/App.xcarchive \
             -exportOptionsPlist scripts/ExportOptions.plist -exportPath $RUNNER_TEMP/export \
