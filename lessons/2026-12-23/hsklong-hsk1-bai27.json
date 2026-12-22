@@ -1,0 +1,248 @@
+{
+ "level": 1,
+ "lesson": 27,
+ "file": "HSK1 Bai 27 day du - Goi dien thoai",
+ "topic_zh": "喂，你在哪儿？",
+ "topic_vi": "Gọi điện thoại",
+ "badge": "12 từ mới · hội thoại · quiz",
+ "hook": "Người Trung Quốc nhấc máy câu đầu tiên luôn là \"喂\"! Học 12 từ để gọi điện, hẹn bạn, xin số điện thoại.",
+ "words": [
+  {
+   "hanzi": "手机",
+   "pinyin": "shǒujī",
+   "vi": "Điện thoại di động",
+   "hanviet": "thủ cơ",
+   "tip": "手 (tay) + 机 (máy) = máy cầm tay",
+   "ex_hanzi": "我的手机没电了。",
+   "ex_pinyin": "Wǒ de shǒujī méi diàn le.",
+   "ex_vi": "Điện thoại mình hết pin rồi."
+  },
+  {
+   "hanzi": "电话",
+   "pinyin": "diànhuà",
+   "vi": "Điện thoại, cuộc gọi",
+   "hanviet": "điện thoại",
+   "tip": "Hán Việt y hệt: điện thoại",
+   "ex_hanzi": "你的电话！",
+   "ex_pinyin": "Nǐ de diànhuà!",
+   "ex_vi": "Có điện thoại của bạn này!"
+  },
+  {
+   "hanzi": "打",
+   "pinyin": "dǎ",
+   "vi": "Gọi (điện), đánh",
+   "hanviet": "đả",
+   "tip": "打电话 = gọi điện",
+   "ex_hanzi": "我给你打电话。",
+   "ex_pinyin": "Wǒ gěi nǐ dǎ diànhuà.",
+   "ex_vi": "Mình gọi điện cho bạn nhé."
+  },
+  {
+   "hanzi": "喂",
+   "pinyin": "wéi",
+   "vi": "A lô",
+   "tip": "Nghe máy nói 喂 (wéi), thanh 2 nghe lịch sự hơn",
+   "ex_hanzi": "喂，你好！",
+   "ex_pinyin": "Wéi, nǐ hǎo!",
+   "ex_vi": "A lô, xin chào!"
+  },
+  {
+   "hanzi": "号码",
+   "pinyin": "hàomǎ",
+   "vi": "Số (điện thoại)",
+   "hanviet": "hiệu mã",
+   "tip": "电话号码 = số điện thoại",
+   "ex_hanzi": "你的手机号码是多少？",
+   "ex_pinyin": "Nǐ de shǒujī hàomǎ shì duōshao?",
+   "ex_vi": "Số điện thoại của bạn là bao nhiêu?"
+  },
+  {
+   "hanzi": "给",
+   "pinyin": "gěi",
+   "vi": "Cho, đưa; cho (ai)",
+   "hanviet": "cấp",
+   "tip": "给 + người + động từ: 给妈妈打电话",
+   "ex_hanzi": "给我一杯水。",
+   "ex_pinyin": "Gěi wǒ yì bēi shuǐ.",
+   "ex_vi": "Cho mình một cốc nước."
+  },
+  {
+   "hanzi": "回",
+   "pinyin": "huí",
+   "vi": "Về, trở lại",
+   "hanviet": "hồi",
+   "tip": "Hán Việt: hồi – như \"hồi hương\". 回家 = về nhà",
+   "ex_hanzi": "我一会儿回你电话。",
+   "ex_pinyin": "Wǒ yíhuìr huí nǐ diànhuà.",
+   "ex_vi": "Lát mình gọi lại cho bạn."
+  },
+  {
+   "hanzi": "能",
+   "pinyin": "néng",
+   "vi": "Có thể (có khả năng)",
+   "hanviet": "năng",
+   "tip": "能 = có điều kiện làm được",
+   "ex_hanzi": "你明天能来吗？",
+   "ex_pinyin": "Nǐ míngtiān néng lái ma?",
+   "ex_vi": "Mai bạn đến được không?"
+  },
+  {
+   "hanzi": "可以",
+   "pinyin": "kěyǐ",
+   "vi": "Có thể, được phép",
+   "hanviet": "khả dĩ",
+   "tip": "Hỏi xin phép: 可以吗？ = Được không?",
+   "ex_hanzi": "我可以坐这儿吗？",
+   "ex_pinyin": "Wǒ kěyǐ zuò zhèr ma?",
+   "ex_vi": "Mình ngồi đây được không?"
+  },
+  {
+   "hanzi": "忙",
+   "pinyin": "máng",
+   "vi": "Bận",
+   "hanviet": "mang",
+   "tip": "Bộ 忄 (tim) + 亡 (mất) = bận đến mất cả tâm trí",
+   "ex_hanzi": "你忙不忙？",
+   "ex_pinyin": "Nǐ máng bu máng?",
+   "ex_vi": "Bạn có bận không?"
+  },
+  {
+   "hanzi": "一会儿",
+   "pinyin": "yíhuìr",
+   "vi": "Một lát",
+   "hanviet": "nhất hội nhi",
+   "tip": "Nói nhanh: 等一会儿 = đợi chút",
+   "ex_hanzi": "请等一会儿。",
+   "ex_pinyin": "Qǐng děng yíhuìr.",
+   "ex_vi": "Xin đợi một lát."
+  },
+  {
+   "hanzi": "事",
+   "pinyin": "shì",
+   "vi": "Việc, chuyện",
+   "hanviet": "sự",
+   "tip": "有事 = có việc. 没事 = không sao!",
+   "ex_hanzi": "你有什么事？",
+   "ex_pinyin": "Nǐ yǒu shénme shì?",
+   "ex_vi": "Bạn có việc gì thế?"
+  }
+ ],
+ "dialogue_title_zh": "喂，你在哪儿？",
+ "dialogue_title_vi": "Gọi điện rủ bạn đi ăn",
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "喂，你好！是小王吗？",
+   "pinyin": "Wéi, nǐ hǎo! Shì Xiǎo Wáng ma?",
+   "vi": "A lô, chào bạn! Tiểu Vương phải không?"
+  },
+  {
+   "who": "B",
+   "zh": "是我。你有什么事？",
+   "pinyin": "Shì wǒ. Nǐ yǒu shénme shì?",
+   "vi": "Mình đây. Có việc gì thế?"
+  },
+  {
+   "who": "A",
+   "zh": "你现在忙不忙？",
+   "pinyin": "Nǐ xiànzài máng bu máng?",
+   "vi": "Bây giờ bạn có bận không?"
+  },
+  {
+   "who": "B",
+   "zh": "有一点儿忙，我在工作。",
+   "pinyin": "Yǒu yìdiǎnr máng, wǒ zài gōngzuò.",
+   "vi": "Hơi bận chút, mình đang làm việc."
+  },
+  {
+   "who": "A",
+   "zh": "晚上能一起吃饭吗？",
+   "pinyin": "Wǎnshang néng yìqǐ chīfàn ma?",
+   "vi": "Tối nay cùng đi ăn được không?"
+  },
+  {
+   "who": "B",
+   "zh": "可以！几点？",
+   "pinyin": "Kěyǐ! Jǐ diǎn?",
+   "vi": "Được! Mấy giờ?"
+  },
+  {
+   "who": "A",
+   "zh": "七点，在学校对面的饭店。",
+   "pinyin": "Qī diǎn, zài xuéxiào duìmiàn de fàndiàn.",
+   "vi": "Bảy giờ, ở nhà hàng đối diện trường."
+  },
+  {
+   "who": "B",
+   "zh": "好。我一会儿给你打电话。",
+   "pinyin": "Hǎo. Wǒ yíhuìr gěi nǐ dǎ diànhuà.",
+   "vi": "Được. Lát nữa mình gọi lại cho bạn."
+  },
+  {
+   "who": "A",
+   "zh": "你有我的手机号码吗？",
+   "pinyin": "Nǐ yǒu wǒ de shǒujī hàomǎ ma?",
+   "vi": "Bạn có số điện thoại của mình chưa?"
+  },
+  {
+   "who": "B",
+   "zh": "有，我回家给你打。再见！",
+   "pinyin": "Yǒu, wǒ huí jiā gěi nǐ dǎ. Zàijiàn!",
+   "vi": "Có rồi, về nhà mình gọi cho bạn. Tạm biệt!"
+  }
+ ],
+ "quiz": [
+  {
+   "hanzi": "喂",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "A lô",
+    "Tạm biệt",
+    "Cảm ơn"
+   ],
+   "answer": 0
+  },
+  {
+   "hanzi": "忙",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Mệt",
+    "Bận",
+    "Vui"
+   ],
+   "answer": 1
+  },
+  {
+   "hanzi": "一会儿",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Một ngày",
+    "Một lát",
+    "Một lần"
+   ],
+   "answer": 1
+  },
+  {
+   "hanzi": "号码",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Số điện thoại",
+    "Tên",
+    "Địa chỉ"
+   ],
+   "answer": 0
+  },
+  {
+   "hanzi": "打电话",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Xem tivi",
+    "Đánh nhau",
+    "Gọi điện thoại"
+   ],
+   "answer": 2
+  }
+ ],
+ "outro_question_vi": "Nếu bạn gọi cho người bạn Trung Quốc, câu đầu tiên bạn nói là gì? Comment nhé!",
+ "caption": "Nhấc máy nói 喂 chuẩn giọng bản xứ 📱 HSK1 Bài 27 đầy đủ #hoctiengtrung #tiengtrung #hsk1"
+}

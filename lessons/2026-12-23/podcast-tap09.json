@@ -1,0 +1,163 @@
+{
+ "type": "podcast",
+ "episode": 9,
+ "level": "HSK 2–3",
+ "file": "Podcast Tap 09 - Mat dien thoai",
+ "title_zh": "我的手机呢？",
+ "title_pinyin": "Wǒ de shǒujī ne?",
+ "title_vi": "Điện thoại của mình đâu rồi?",
+ "intro_vi": "Chào mừng bạn quay lại Podcast tiếng Trung mỗi ngày! Tập chín: tưởng mất điện thoại. Tiểu Mỹ hốt hoảng vì không tìm thấy điện thoại. Cuối cùng nó ở đâu? Câu trả lời sẽ làm bạn bật cười!",
+ "lines": [
+  {
+   "who": "A",
+   "zh": "阿明！我的手机不见了！",
+   "pinyin": "Āmíng! Wǒ de shǒujī bú jiàn le!",
+   "vi": "A Minh! Điện thoại của mình mất rồi!"
+  },
+  {
+   "who": "B",
+   "zh": "别急，你最后一次用是什么时候？",
+   "pinyin": "Bié jí, nǐ zuìhòu yí cì yòng shì shénme shíhou?",
+   "vi": "Đừng cuống, lần cuối cậu dùng là lúc nào?"
+  },
+  {
+   "who": "A",
+   "zh": "在咖啡店，我拍了一张照片。",
+   "pinyin": "Zài kāfēidiàn, wǒ pāi le yì zhāng zhàopiàn.",
+   "vi": "Ở quán cà phê, mình chụp một tấm ảnh."
+  },
+  {
+   "who": "B",
+   "zh": "那我们回咖啡店找找。",
+   "pinyin": "Nà wǒmen huí kāfēidiàn zhǎozhao.",
+   "vi": "Vậy tụi mình quay lại quán cà phê tìm thử."
+  },
+  {
+   "who": "A",
+   "zh": "可是咖啡店已经关门了！",
+   "pinyin": "Kěshì kāfēidiàn yǐjīng guānmén le!",
+   "vi": "Nhưng quán cà phê đóng cửa rồi!"
+  },
+  {
+   "who": "B",
+   "zh": "你的包里面找了吗？",
+   "pinyin": "Nǐ de bāo lǐmiàn zhǎo le ma?",
+   "vi": "Cậu tìm trong túi chưa?"
+  },
+  {
+   "who": "A",
+   "zh": "找了，没有。口袋里也没有。",
+   "pinyin": "Zhǎo le, méiyǒu. Kǒudai li yě méiyǒu.",
+   "vi": "Tìm rồi, không có. Trong túi áo cũng không."
+  },
+  {
+   "who": "B",
+   "zh": "我给你打电话，你听听。",
+   "pinyin": "Wǒ gěi nǐ dǎ diànhuà, nǐ tīngting.",
+   "vi": "Mình gọi cho cậu, cậu nghe thử xem."
+  },
+  {
+   "who": "A",
+   "zh": "好，快打！",
+   "pinyin": "Hǎo, kuài dǎ!",
+   "vi": "Được, gọi nhanh lên!"
+  },
+  {
+   "who": "B",
+   "zh": "……你听到了吗？",
+   "pinyin": "…Nǐ tīngdào le ma?",
+   "vi": "…Cậu nghe thấy gì không?"
+  },
+  {
+   "who": "A",
+   "zh": "没有声音。完了，我的照片都在里面！",
+   "pinyin": "Méiyǒu shēngyīn. Wán le, wǒ de zhàopiàn dōu zài lǐmiàn!",
+   "vi": "Không có tiếng. Toi rồi, ảnh của mình đều ở trong đó!"
+  },
+  {
+   "who": "B",
+   "zh": "你是不是开了静音？",
+   "pinyin": "Nǐ shì bu shì kāi le jìngyīn?",
+   "vi": "Có phải cậu bật chế độ im lặng không?"
+  },
+  {
+   "who": "A",
+   "zh": "对！我上课的时候开了静音。",
+   "pinyin": "Duì! Wǒ shàngkè de shíhou kāi le jìngyīn.",
+   "vi": "Đúng! Lúc vào lớp mình bật im lặng."
+  },
+  {
+   "who": "B",
+   "zh": "那我们看看手机的灯。",
+   "pinyin": "Nà wǒmen kànkan shǒujī de dēng.",
+   "vi": "Vậy tụi mình nhìn đèn điện thoại xem."
+  },
+  {
+   "who": "A",
+   "zh": "等等……你手里的是什么？",
+   "pinyin": "Děngdeng… nǐ shǒu li de shì shénme?",
+   "vi": "Khoan đã… cái trong tay cậu là gì thế?"
+  },
+  {
+   "who": "B",
+   "zh": "我的手机啊。",
+   "pinyin": "Wǒ de shǒujī a.",
+   "vi": "Điện thoại của mình mà."
+  },
+  {
+   "who": "A",
+   "zh": "不对！粉色的是我的手机！",
+   "pinyin": "Bú duì! Fěnsè de shì wǒ de shǒujī!",
+   "vi": "Không phải! Cái màu hồng là điện thoại của mình!"
+  },
+  {
+   "who": "B",
+   "zh": "啊？我拿错了！对不起对不起！",
+   "pinyin": "Á? Wǒ ná cuò le! Duìbuqǐ duìbuqǐ!",
+   "vi": "Hả? Mình cầm nhầm rồi! Xin lỗi xin lỗi!"
+  },
+  {
+   "who": "A",
+   "zh": "阿明！你请我喝奶茶！",
+   "pinyin": "Āmíng! Nǐ qǐng wǒ hē nǎichá!",
+   "vi": "A Minh! Cậu phải mời mình trà sữa!"
+  },
+  {
+   "who": "B",
+   "zh": "好好好，两杯！",
+   "pinyin": "Hǎo hǎo hǎo, liǎng bēi!",
+   "vi": "Được được được, hai cốc luôn!"
+  }
+ ],
+ "vocab": [
+  {
+   "hanzi": "不见了",
+   "pinyin": "bú jiàn le",
+   "vi": "Không thấy đâu, mất"
+  },
+  {
+   "hanzi": "别急",
+   "pinyin": "bié jí",
+   "vi": "Đừng vội, đừng cuống"
+  },
+  {
+   "hanzi": "口袋",
+   "pinyin": "kǒudai",
+   "vi": "Túi áo, túi quần"
+  },
+  {
+   "hanzi": "静音",
+   "pinyin": "jìngyīn",
+   "vi": "Chế độ im lặng"
+  },
+  {
+   "hanzi": "拿错",
+   "pinyin": "ná cuò",
+   "vi": "Cầm nhầm"
+  }
+ ],
+ "question_zh": "你丢过手机吗？",
+ "outro_question_vi": "Bạn đã bao giờ \"mất\" điện thoại kiểu này chưa?",
+ "outro_vi": "Tập chín đến đây là hết rồi! Bạn đã bao giờ \"mất\" điện thoại kiểu này chưa? Comment bằng tiếng Trung nhé. Đăng ký kênh để nghe tập tiếp theo!",
+ "caption": "Mất điện thoại mà nó ở ngay đây 📱😂 Podcast Trung – Việt Tập 9 #hoctiengtrung #tiengtrung #podcast"
+}

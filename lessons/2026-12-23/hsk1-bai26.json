@@ -1,0 +1,72 @@
+{
+ "level": 1,
+ "lesson": 26,
+ "file": "HSK1 Bai 26 - Mau sac",
+ "topic_zh": "你喜欢什么颜色？",
+ "topic_vi": "Màu sắc",
+ "badge": "5 từ · 1 phút",
+ "hook": "Vì sao người Trung Quốc mê màu đỏ? Học 5 từ màu sắc + một bí mật văn hoá!",
+ "words": [
+  {
+   "hanzi": "颜色",
+   "pinyin": "yánsè",
+   "vi": "Màu sắc",
+   "tip": "Hán Việt: nhan sắc – nhưng tiếng Trung nghĩa là MÀU!",
+   "ex_hanzi": "你喜欢什么颜色？",
+   "ex_pinyin": "Nǐ xǐhuan shénme yánsè?",
+   "ex_vi": "Bạn thích màu gì?",
+   "emoji": "🎨"
+  },
+  {
+   "hanzi": "红",
+   "pinyin": "hóng",
+   "vi": "Màu đỏ",
+   "tip": "Màu may mắn! Lì xì = 红包 (bao đỏ)",
+   "ex_hanzi": "过年要穿红衣服。",
+   "ex_pinyin": "Guònián yào chuān hóng yīfu.",
+   "ex_vi": "Tết phải mặc đồ đỏ.",
+   "emoji": "🧧"
+  },
+  {
+   "hanzi": "白",
+   "pinyin": "bái",
+   "vi": "Màu trắng",
+   "tip": "Hán Việt: bạch – như \"bạch tuyết\"",
+   "ex_hanzi": "外面下雪了，都是白的。",
+   "ex_pinyin": "Wàimiàn xià xuě le, dōu shì bái de.",
+   "ex_vi": "Ngoài trời tuyết rơi, trắng xoá.",
+   "emoji": "⚪"
+  },
+  {
+   "hanzi": "黑",
+   "pinyin": "hēi",
+   "vi": "Màu đen",
+   "tip": "Bốn chấm 灬 ở dưới là lửa – khói lửa làm đen",
+   "ex_hanzi": "我的猫是黑的。",
+   "ex_pinyin": "Wǒ de māo shì hēi de.",
+   "ex_vi": "Mèo của mình màu đen.",
+   "emoji": "⚫"
+  },
+  {
+   "hanzi": "好看",
+   "pinyin": "hǎokàn",
+   "vi": "Đẹp, ưa nhìn",
+   "tip": "好 (tốt) + 看 (nhìn) = nhìn thấy tốt → đẹp",
+   "ex_hanzi": "这个颜色很好看！",
+   "ex_pinyin": "Zhège yánsè hěn hǎokàn!",
+   "ex_vi": "Màu này đẹp quá!",
+   "emoji": "✨"
+  }
+ ],
+ "quiz": {
+  "hanzi": "红",
+  "question_vi": "là màu gì?",
+  "options": [
+   "Màu trắng",
+   "Màu đen",
+   "Màu đỏ"
+  ],
+  "say_vi": "Màu yêu thích của bạn là gì? Comment bằng tiếng Trung nhé!"
+ },
+ "caption": "Vì sao người Trung mê màu đỏ? 🧧 HSK1 Bài 26 #hoctiengtrung #tiengtrung #hsk1"
+}

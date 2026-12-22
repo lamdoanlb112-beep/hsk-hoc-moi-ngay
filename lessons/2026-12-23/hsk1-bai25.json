@@ -1,0 +1,72 @@
+{
+ "level": 1,
+ "lesson": 25,
+ "file": "HSK1 Bai 25 - Ngay thang va sinh nhat",
+ "topic_zh": "你的生日是几月几号？",
+ "topic_vi": "Ngày tháng và sinh nhật",
+ "badge": "5 từ · 1 phút",
+ "hook": "Nói ngày tháng tiếng Trung dễ hơn tiếng Việt! Học 5 từ để hỏi sinh nhật crush nhé!",
+ "words": [
+  {
+   "hanzi": "年",
+   "pinyin": "nián",
+   "vi": "Năm",
+   "tip": "Năm mới = 新年. Đọc năm từng số: 2026 = 二零二六年",
+   "ex_hanzi": "今年是二零二六年。",
+   "ex_pinyin": "Jīnnián shì èr líng èr liù nián.",
+   "ex_vi": "Năm nay là năm 2026.",
+   "emoji": "📅"
+  },
+  {
+   "hanzi": "月",
+   "pinyin": "yuè",
+   "vi": "Tháng",
+   "tip": "Chữ 月 là mặt trăng – một tháng trăng tròn một lần",
+   "ex_hanzi": "现在是十二月。",
+   "ex_pinyin": "Xiànzài shì shí'èr yuè.",
+   "ex_vi": "Bây giờ là tháng mười hai.",
+   "emoji": "🌙"
+  },
+  {
+   "hanzi": "号",
+   "pinyin": "hào",
+   "vi": "Ngày (trong tháng)",
+   "tip": "Nói ngày: số + 号. 23 tháng 12 = 十二月二十三号",
+   "ex_hanzi": "今天几号？",
+   "ex_pinyin": "Jīntiān jǐ hào?",
+   "ex_vi": "Hôm nay ngày mấy?",
+   "emoji": "🗓️"
+  },
+  {
+   "hanzi": "生日",
+   "pinyin": "shēngrì",
+   "vi": "Sinh nhật",
+   "tip": "Hán Việt: sinh nhật – y hệt tiếng Việt!",
+   "ex_hanzi": "生日快乐！",
+   "ex_pinyin": "Shēngrì kuàilè!",
+   "ex_vi": "Chúc mừng sinh nhật!",
+   "emoji": "🎂"
+  },
+  {
+   "hanzi": "今年",
+   "pinyin": "jīnnián",
+   "vi": "Năm nay",
+   "tip": "今 = nay (như 今天 hôm nay) + 年 = năm",
+   "ex_hanzi": "你今年多大？",
+   "ex_pinyin": "Nǐ jīnnián duō dà?",
+   "ex_vi": "Năm nay bạn bao nhiêu tuổi?",
+   "emoji": "🎉"
+  }
+ ],
+ "quiz": {
+  "hanzi": "生日",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Sinh nhật",
+   "Năm mới",
+   "Ngày mai"
+  ],
+  "say_vi": "Sinh nhật bạn là ngày mấy? Comment theo kiểu: 我的生日是……月……号!"
+ },
+ "caption": "Hỏi sinh nhật crush bằng tiếng Trung 🎂 HSK1 Bài 25 #hoctiengtrung #tiengtrung #hsk1"
+}
