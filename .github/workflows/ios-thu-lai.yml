@@ -26,6 +26,8 @@ jobs:
         run: |
           steps=$(gh api "repos/$R/actions/runs/$ID/attempts/$N/jobs" --jq '[.jobs[] | select((.runner_id // 0) != 0)] | length')
           echo "Số job đã được cấp máy: $steps"
+          moi=$(gh api "repos/$R/actions/workflows/ios.yml/runs?per_page=1" --jq '.workflow_runs[0].id')
+          if [ "$moi" != "$ID" ]; then echo "Đã có lượt mới hơn, bỏ lượt này."; exit 0; fi
           if [ "$steps" = "0" ]; then
             sleep 60
             gh api -X POST "repos/$R/actions/runs/$ID/rerun"
