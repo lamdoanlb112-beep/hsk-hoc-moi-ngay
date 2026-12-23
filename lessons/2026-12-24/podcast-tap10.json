@@ -1,0 +1,163 @@
+{
+ "type": "podcast",
+ "episode": 10,
+ "level": "HSK 2–3",
+ "file": "Podcast Tap 10 - Dem Giang sinh xem den",
+ "title_zh": "平安夜去看灯",
+ "title_pinyin": "Píng'ānyè qù kàn dēng",
+ "title_vi": "Đêm Giáng sinh đi xem đèn",
+ "intro_vi": "Chào mừng bạn quay lại Podcast tiếng Trung mỗi ngày! Tập mười: đêm Giáng sinh đi dạo phố. Đêm Giáng sinh, A Minh rủ Tiểu Mỹ đi xem đèn và tặng cô ấy một quả táo. Vì sao lại là quả táo? Nghe nhé!",
+ "lines": [
+  {
+   "who": "B",
+   "zh": "小美，今天是平安夜，你有安排吗？",
+   "pinyin": "Xiǎoměi, jīntiān shì Píng'ānyè, nǐ yǒu ānpái ma?",
+   "vi": "Tiểu Mỹ, hôm nay là đêm Giáng sinh, cậu có kế hoạch gì chưa?"
+  },
+  {
+   "who": "A",
+   "zh": "没有，我想在家看电影。",
+   "pinyin": "Méiyǒu, wǒ xiǎng zài jiā kàn diànyǐng.",
+   "vi": "Chưa, mình định ở nhà xem phim."
+  },
+  {
+   "who": "B",
+   "zh": "别在家了！我们去广场看灯吧。",
+   "pinyin": "Bié zài jiā le! Wǒmen qù guǎngchǎng kàn dēng ba.",
+   "vi": "Đừng ở nhà nữa! Tụi mình ra quảng trường xem đèn đi."
+  },
+  {
+   "who": "A",
+   "zh": "外面很冷啊。",
+   "pinyin": "Wàimiàn hěn lěng a.",
+   "vi": "Ngoài trời lạnh lắm."
+  },
+  {
+   "who": "B",
+   "zh": "多穿点儿衣服，我请你喝热巧克力。",
+   "pinyin": "Duō chuān diǎnr yīfu, wǒ qǐng nǐ hē rè qiǎokèlì.",
+   "vi": "Mặc thêm áo vào, mình mời cậu uống sô-cô-la nóng."
+  },
+  {
+   "who": "A",
+   "zh": "那好吧，八点见。",
+   "pinyin": "Nà hǎo ba, bā diǎn jiàn.",
+   "vi": "Vậy được, tám giờ gặp nhé."
+  },
+  {
+   "who": "B",
+   "zh": "哇，你看，那棵圣诞树好高啊！",
+   "pinyin": "Wà, nǐ kàn, nà kē shèngdànshù hǎo gāo a!",
+   "vi": "Oa, cậu nhìn kìa, cây thông Noel kia cao quá!"
+  },
+  {
+   "who": "A",
+   "zh": "真漂亮！有红色的灯，还有白色的灯。",
+   "pinyin": "Zhēn piàoliang! Yǒu hóngsè de dēng, hái yǒu báisè de dēng.",
+   "vi": "Đẹp thật! Có đèn đỏ, còn có đèn trắng nữa."
+  },
+  {
+   "who": "B",
+   "zh": "人好多啊，你别走丢了。",
+   "pinyin": "Rén hǎo duō a, nǐ bié zǒu diū le.",
+   "vi": "Đông người quá, cậu đừng đi lạc nhé."
+  },
+  {
+   "who": "A",
+   "zh": "我又不是小孩子！",
+   "pinyin": "Wǒ yòu bú shì xiǎo háizi!",
+   "vi": "Mình có phải trẻ con đâu!"
+  },
+  {
+   "who": "B",
+   "zh": "来，我们拍一张照片吧。",
+   "pinyin": "Lái, wǒmen pāi yì zhāng zhàopiàn ba.",
+   "vi": "Nào, tụi mình chụp một tấm ảnh đi."
+  },
+  {
+   "who": "A",
+   "zh": "好！一、二、三，茄子！",
+   "pinyin": "Hǎo! Yī, èr, sān, qiézi!",
+   "vi": "Được! Một, hai, ba, cười lên nào!"
+  },
+  {
+   "who": "B",
+   "zh": "对了，这个给你。",
+   "pinyin": "Duì le, zhège gěi nǐ.",
+   "vi": "À đúng rồi, cái này cho cậu."
+  },
+  {
+   "who": "A",
+   "zh": "一个苹果？为什么送我苹果？",
+   "pinyin": "Yí ge píngguǒ? Wèi shénme sòng wǒ píngguǒ?",
+   "vi": "Một quả táo? Sao lại tặng mình táo?"
+  },
+  {
+   "who": "B",
+   "zh": "在中国，平安夜要送苹果。",
+   "pinyin": "Zài Zhōngguó, Píng'ānyè yào sòng píngguǒ.",
+   "vi": "Ở Trung Quốc, đêm Giáng sinh phải tặng táo."
+  },
+  {
+   "who": "A",
+   "zh": "为什么？",
+   "pinyin": "Wèi shénme?",
+   "vi": "Tại sao?"
+  },
+  {
+   "who": "B",
+   "zh": "因为\"苹\"和\"平安\"的\"平\"一样，意思是平平安安。",
+   "pinyin": "Yīnwèi \"píng\" hé \"píng'ān\" de \"píng\" yíyàng, yìsi shì píngpíng'ān'ān.",
+   "vi": "Vì chữ \"bình\" trong táo đọc giống \"bình\" trong \"bình an\", nghĩa là bình bình an an."
+  },
+  {
+   "who": "A",
+   "zh": "原来是这样！谢谢你，阿明。",
+   "pinyin": "Yuánlái shì zhèyàng! Xièxie nǐ, Āmíng.",
+   "vi": "Hoá ra là vậy! Cảm ơn cậu, A Minh."
+  },
+  {
+   "who": "B",
+   "zh": "祝你平安夜快乐！",
+   "pinyin": "Zhù nǐ Píng'ānyè kuàilè!",
+   "vi": "Chúc cậu đêm Giáng sinh vui vẻ!"
+  },
+  {
+   "who": "A",
+   "zh": "你也是！明天见！",
+   "pinyin": "Nǐ yě shì! Míngtiān jiàn!",
+   "vi": "Cậu cũng vậy! Mai gặp nhé!"
+  }
+ ],
+ "vocab": [
+  {
+   "hanzi": "平安夜",
+   "pinyin": "Píng'ānyè",
+   "vi": "Đêm Giáng sinh (đêm bình an)"
+  },
+  {
+   "hanzi": "圣诞树",
+   "pinyin": "shèngdànshù",
+   "vi": "Cây thông Noel"
+  },
+  {
+   "hanzi": "灯",
+   "pinyin": "dēng",
+   "vi": "Đèn"
+  },
+  {
+   "hanzi": "平安",
+   "pinyin": "píng'ān",
+   "vi": "Bình an"
+  },
+  {
+   "hanzi": "拍照片",
+   "pinyin": "pāi zhàopiàn",
+   "vi": "Chụp ảnh"
+  }
+ ],
+ "question_zh": "平安夜你吃苹果了吗？",
+ "outro_question_vi": "Đêm Giáng sinh này bạn đã ăn táo bình an chưa?",
+ "outro_vi": "Tập mười đến đây là hết rồi! Đêm Giáng sinh này bạn đã ăn táo bình an chưa? Comment bằng tiếng Trung nhé. Đăng ký kênh để nghe tập tiếp theo!",
+ "caption": "Vì sao đêm Noel người Trung tặng táo? 🍎🎄 Podcast Trung – Việt Tập 10 #hoctiengtrung #tiengtrung #podcast"
+}

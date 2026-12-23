@@ -1,0 +1,72 @@
+{
+ "level": 1,
+ "lesson": 28,
+ "file": "HSK1 Bai 28 - Cam xuc",
+ "topic_zh": "你今天开心吗？",
+ "topic_vi": "Cảm xúc",
+ "badge": "5 từ · 1 phút",
+ "hook": "Hôm nay bạn vui hay mệt? 5 từ cảm xúc để than thở bằng tiếng Trung!",
+ "words": [
+  {
+   "hanzi": "开心",
+   "pinyin": "kāixīn",
+   "vi": "Vui vẻ",
+   "tip": "开 (mở) + 心 (tim) = mở lòng ra → vui",
+   "ex_hanzi": "今天我很开心！",
+   "ex_pinyin": "Jīntiān wǒ hěn kāixīn!",
+   "ex_vi": "Hôm nay mình vui lắm!",
+   "emoji": "😄"
+  },
+  {
+   "hanzi": "累",
+   "pinyin": "lèi",
+   "vi": "Mệt",
+   "tip": "Câu cửa miệng dân văn phòng: 好累啊！",
+   "ex_hanzi": "上班好累啊！",
+   "ex_pinyin": "Shàngbān hǎo lèi a!",
+   "ex_vi": "Đi làm mệt quá trời!",
+   "emoji": "😩"
+  },
+  {
+   "hanzi": "笑",
+   "pinyin": "xiào",
+   "vi": "Cười",
+   "tip": "Hán Việt: tiếu – như \"tiếu lâm\"",
+   "ex_hanzi": "你笑什么？",
+   "ex_pinyin": "Nǐ xiào shénme?",
+   "ex_vi": "Bạn cười gì thế?",
+   "emoji": "😂"
+  },
+  {
+   "hanzi": "哭",
+   "pinyin": "kū",
+   "vi": "Khóc",
+   "tip": "Hai chữ 口 ở trên như hai con mắt đang khóc",
+   "ex_hanzi": "别哭了！",
+   "ex_pinyin": "Bié kū le!",
+   "ex_vi": "Đừng khóc nữa!",
+   "emoji": "😭"
+  },
+  {
+   "hanzi": "生气",
+   "pinyin": "shēngqì",
+   "vi": "Tức giận",
+   "tip": "生 (sinh ra) + 气 (khí) = sinh khí → nổi giận",
+   "ex_hanzi": "你生气了吗？",
+   "ex_pinyin": "Nǐ shēngqì le ma?",
+   "ex_vi": "Bạn giận rồi à?",
+   "emoji": "😠"
+  }
+ ],
+ "quiz": {
+  "hanzi": "累",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Vui",
+   "Mệt",
+   "Khóc"
+  ],
+  "say_vi": "Hôm nay bạn 开心 hay 累? Comment một chữ thôi cũng được!"
+ },
+ "caption": "Than mệt bằng tiếng Trung 😩 HSK1 Bài 28 #hoctiengtrung #tiengtrung #hsk1"
+}

@@ -1,0 +1,255 @@
+{
+ "level": 1,
+ "lesson": 30,
+ "file": "HSK1 Bai 30 day du - Mot ngay cua toi",
+ "topic_zh": "你每天几点起床？",
+ "topic_vi": "Một ngày của tôi",
+ "badge": "12 từ mới · hội thoại · quiz",
+ "hook": "Bạn dậy lúc mấy giờ? Kể về một ngày của mình bằng tiếng Trung chỉ với 12 từ – từ lúc thức dậy tới lúc đi ngủ!",
+ "words": [
+  {
+   "hanzi": "起床",
+   "pinyin": "qǐchuáng",
+   "vi": "Thức dậy",
+   "hanviet": "khởi sàng",
+   "tip": "起 (dậy) + 床 (giường) = rời giường",
+   "ex_hanzi": "我每天六点起床。",
+   "ex_pinyin": "Wǒ měitiān liù diǎn qǐchuáng.",
+   "ex_vi": "Ngày nào mình cũng dậy lúc 6 giờ."
+  },
+  {
+   "hanzi": "睡觉",
+   "pinyin": "shuìjiào",
+   "vi": "Đi ngủ",
+   "hanviet": "thụy giác",
+   "tip": "Chúc ngủ ngon: 晚安. Đi ngủ thôi: 睡觉吧!",
+   "ex_hanzi": "你几点睡觉？",
+   "ex_pinyin": "Nǐ jǐ diǎn shuìjiào?",
+   "ex_vi": "Mấy giờ bạn đi ngủ?"
+  },
+  {
+   "hanzi": "洗澡",
+   "pinyin": "xǐzǎo",
+   "vi": "Tắm",
+   "hanviet": "tẩy táo",
+   "tip": "Hai chữ đều có bộ 氵(nước)",
+   "ex_hanzi": "我先洗澡。",
+   "ex_pinyin": "Wǒ xiān xǐzǎo.",
+   "ex_vi": "Mình đi tắm trước."
+  },
+  {
+   "hanzi": "早饭",
+   "pinyin": "zǎofàn",
+   "vi": "Bữa sáng",
+   "hanviet": "tảo phạn",
+   "tip": "早 (sáng) + 饭 (cơm)",
+   "ex_hanzi": "你吃早饭了吗？",
+   "ex_pinyin": "Nǐ chī zǎofàn le ma?",
+   "ex_vi": "Bạn ăn sáng chưa?"
+  },
+  {
+   "hanzi": "午饭",
+   "pinyin": "wǔfàn",
+   "vi": "Bữa trưa",
+   "hanviet": "ngọ phạn",
+   "tip": "午 = ngọ, giờ ngọ là buổi trưa",
+   "ex_hanzi": "我们一起吃午饭吧！",
+   "ex_pinyin": "Wǒmen yìqǐ chī wǔfàn ba!",
+   "ex_vi": "Tụi mình cùng ăn trưa nhé!"
+  },
+  {
+   "hanzi": "晚饭",
+   "pinyin": "wǎnfàn",
+   "vi": "Bữa tối",
+   "hanviet": "vãn phạn",
+   "tip": "晚 = muộn, tối",
+   "ex_hanzi": "妈妈在做晚饭。",
+   "ex_pinyin": "Māma zài zuò wǎnfàn.",
+   "ex_vi": "Mẹ đang nấu bữa tối."
+  },
+  {
+   "hanzi": "上班",
+   "pinyin": "shàngbān",
+   "vi": "Đi làm",
+   "hanviet": "thượng ban",
+   "tip": "上 = lên, bắt đầu; 班 = ca làm",
+   "ex_hanzi": "我八点上班。",
+   "ex_pinyin": "Wǒ bā diǎn shàngbān.",
+   "ex_vi": "Mình đi làm lúc 8 giờ."
+  },
+  {
+   "hanzi": "下班",
+   "pinyin": "xiàbān",
+   "vi": "Tan làm",
+   "hanviet": "hạ ban",
+   "tip": "Ngược lại với 上班",
+   "ex_hanzi": "你几点下班？",
+   "ex_pinyin": "Nǐ jǐ diǎn xiàbān?",
+   "ex_vi": "Mấy giờ bạn tan làm?"
+  },
+  {
+   "hanzi": "每天",
+   "pinyin": "měitiān",
+   "vi": "Mỗi ngày",
+   "hanviet": "mỗi thiên",
+   "tip": "每 = mỗi – Hán Việt cũng là \"mỗi\"!",
+   "ex_hanzi": "我每天学习汉语。",
+   "ex_pinyin": "Wǒ měitiān xuéxí Hànyǔ.",
+   "ex_vi": "Ngày nào mình cũng học tiếng Trung."
+  },
+  {
+   "hanzi": "上午",
+   "pinyin": "shàngwǔ",
+   "vi": "Buổi sáng (trước trưa)",
+   "hanviet": "thượng ngọ",
+   "tip": "上午 = nửa trên của ngày, trước 12 giờ",
+   "ex_hanzi": "上午我有课。",
+   "ex_pinyin": "Shàngwǔ wǒ yǒu kè.",
+   "ex_vi": "Buổi sáng mình có tiết học."
+  },
+  {
+   "hanzi": "中午",
+   "pinyin": "zhōngwǔ",
+   "vi": "Buổi trưa",
+   "hanviet": "trung ngọ",
+   "tip": "中 = giữa → giữa ngày",
+   "ex_hanzi": "中午你休息吗？",
+   "ex_pinyin": "Zhōngwǔ nǐ xiūxi ma?",
+   "ex_vi": "Buổi trưa bạn có nghỉ không?"
+  },
+  {
+   "hanzi": "下午",
+   "pinyin": "xiàwǔ",
+   "vi": "Buổi chiều",
+   "hanviet": "hạ ngọ",
+   "tip": "下午 = nửa dưới của ngày, sau 12 giờ",
+   "ex_hanzi": "下午三点见！",
+   "ex_pinyin": "Xiàwǔ sān diǎn jiàn!",
+   "ex_vi": "Hẹn gặp lúc 3 giờ chiều!"
+  }
+ ],
+ "dialogue_title_zh": "你太早了！",
+ "dialogue_title_vi": "Một ngày của dân văn phòng",
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "你每天几点起床？",
+   "pinyin": "Nǐ měitiān jǐ diǎn qǐchuáng?",
+   "vi": "Mỗi ngày bạn dậy lúc mấy giờ?"
+  },
+  {
+   "who": "B",
+   "zh": "六点。我先洗澡，再吃早饭。",
+   "pinyin": "Liù diǎn. Wǒ xiān xǐzǎo, zài chī zǎofàn.",
+   "vi": "Sáu giờ. Mình tắm trước rồi ăn sáng."
+  },
+  {
+   "who": "A",
+   "zh": "你太早了！我八点才起床。",
+   "pinyin": "Nǐ tài zǎo le! Wǒ bā diǎn cái qǐchuáng.",
+   "vi": "Bạn dậy sớm quá! Mình 8 giờ mới dậy."
+  },
+  {
+   "who": "B",
+   "zh": "你几点上班？",
+   "pinyin": "Nǐ jǐ diǎn shàngbān?",
+   "vi": "Mấy giờ bạn đi làm?"
+  },
+  {
+   "who": "A",
+   "zh": "九点。我不吃早饭。",
+   "pinyin": "Jiǔ diǎn. Wǒ bù chī zǎofàn.",
+   "vi": "Chín giờ. Mình không ăn sáng."
+  },
+  {
+   "who": "B",
+   "zh": "不吃早饭不好！中午吃什么？",
+   "pinyin": "Bù chī zǎofàn bù hǎo! Zhōngwǔ chī shénme?",
+   "vi": "Không ăn sáng không tốt đâu! Trưa ăn gì?"
+  },
+  {
+   "who": "A",
+   "zh": "中午和同事一起吃午饭。",
+   "pinyin": "Zhōngwǔ hé tóngshì yìqǐ chī wǔfàn.",
+   "vi": "Trưa ăn cơm cùng đồng nghiệp."
+  },
+  {
+   "who": "B",
+   "zh": "你几点下班？",
+   "pinyin": "Nǐ jǐ diǎn xiàbān?",
+   "vi": "Mấy giờ bạn tan làm?"
+  },
+  {
+   "who": "A",
+   "zh": "下午六点。回家吃晚饭，看电视。",
+   "pinyin": "Xiàwǔ liù diǎn. Huí jiā chī wǎnfàn, kàn diànshì.",
+   "vi": "Sáu giờ chiều. Về nhà ăn tối, xem tivi."
+  },
+  {
+   "who": "B",
+   "zh": "晚上几点睡觉？",
+   "pinyin": "Wǎnshang jǐ diǎn shuìjiào?",
+   "vi": "Buổi tối mấy giờ đi ngủ?"
+  },
+  {
+   "who": "A",
+   "zh": "十二点……所以我每天都很累！",
+   "pinyin": "Shí'èr diǎn… suǒyǐ wǒ měitiān dōu hěn lèi!",
+   "vi": "Mười hai giờ… nên ngày nào mình cũng mệt!"
+  }
+ ],
+ "quiz": [
+  {
+   "hanzi": "起床",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Đi ngủ",
+    "Thức dậy",
+    "Đi làm"
+   ],
+   "answer": 1
+  },
+  {
+   "hanzi": "下班",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Tan làm",
+    "Đi làm",
+    "Đi học"
+   ],
+   "answer": 0
+  },
+  {
+   "hanzi": "午饭",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Bữa sáng",
+    "Bữa trưa",
+    "Bữa tối"
+   ],
+   "answer": 1
+  },
+  {
+   "hanzi": "每天",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Hôm nay",
+    "Ngày mai",
+    "Mỗi ngày"
+   ],
+   "answer": 2
+  },
+  {
+   "hanzi": "下午",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Buổi sáng",
+    "Buổi trưa",
+    "Buổi chiều"
+   ],
+   "answer": 2
+  }
+ ],
+ "outro_question_vi": "Bạn dậy lúc mấy giờ? Comment bằng tiếng Trung nhé: 我每天……点起床。",
+ "caption": "Kể một ngày của bạn bằng tiếng Trung ⏰ HSK1 Bài 30 đầy đủ #hoctiengtrung #tiengtrung #hsk1"
+}

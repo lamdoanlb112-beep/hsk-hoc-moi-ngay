@@ -1,0 +1,72 @@
+{
+ "level": 1,
+ "lesson": 29,
+ "file": "HSK1 Bai 29 - Do vat trong nha",
+ "topic_zh": "桌子上有什么？",
+ "topic_vi": "Đồ vật trong nhà",
+ "badge": "5 từ · 1 phút",
+ "hook": "Nhìn quanh phòng bạn đi! 5 đồ vật này nói tiếng Trung là gì?",
+ "words": [
+  {
+   "hanzi": "桌子",
+   "pinyin": "zhuōzi",
+   "vi": "Cái bàn",
+   "tip": "Hán Việt: trác – 子 ở cuối chỉ là đuôi danh từ",
+   "ex_hanzi": "书在桌子上。",
+   "ex_pinyin": "Shū zài zhuōzi shang.",
+   "ex_vi": "Sách ở trên bàn.",
+   "emoji": "🪑"
+  },
+  {
+   "hanzi": "椅子",
+   "pinyin": "yǐzi",
+   "vi": "Cái ghế",
+   "tip": "Bộ 木 (gỗ) bên trái – ghế làm bằng gỗ",
+   "ex_hanzi": "请坐这个椅子。",
+   "ex_pinyin": "Qǐng zuò zhège yǐzi.",
+   "ex_vi": "Mời ngồi ghế này.",
+   "emoji": "💺"
+  },
+  {
+   "hanzi": "杯子",
+   "pinyin": "bēizi",
+   "vi": "Cái cốc",
+   "tip": "Hán Việt: bôi – \"cạn chén\" = 干杯",
+   "ex_hanzi": "我的杯子在哪儿？",
+   "ex_pinyin": "Wǒ de bēizi zài nǎr?",
+   "ex_vi": "Cốc của mình đâu rồi?",
+   "emoji": "🥤"
+  },
+  {
+   "hanzi": "门",
+   "pinyin": "mén",
+   "vi": "Cửa",
+   "tip": "Chữ 门 nhìn như cái cửa hai cánh",
+   "ex_hanzi": "请开门！",
+   "ex_pinyin": "Qǐng kāi mén!",
+   "ex_vi": "Làm ơn mở cửa!",
+   "emoji": "🚪"
+  },
+  {
+   "hanzi": "东西",
+   "pinyin": "dōngxi",
+   "vi": "Đồ vật",
+   "tip": "Đông + Tây = ĐỒ VẬT! Đọc dōngxi (xi thanh nhẹ)",
+   "ex_hanzi": "你买什么东西？",
+   "ex_pinyin": "Nǐ mǎi shénme dōngxi?",
+   "ex_vi": "Bạn mua đồ gì vậy?",
+   "emoji": "📦"
+  }
+ ],
+ "quiz": {
+  "hanzi": "东西",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Đông và Tây",
+   "Đồ vật",
+   "Cái cửa"
+  ],
+  "say_vi": "Bất ngờ chưa: 东西 là đồ vật chứ không phải Đông Tây! Bạn đoán đúng không? Comment nhé!"
+ },
+ "caption": "Đông + Tây = Đồ vật?! 📦 HSK1 Bài 29 #hoctiengtrung #tiengtrung #hsk1"
+}
