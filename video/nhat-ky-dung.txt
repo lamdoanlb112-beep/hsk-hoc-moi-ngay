@@ -1,113 +1,108 @@
-+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python render.py episodes/tap15.html video build/tap15/video.mp4
-frame 0 / 3270
-frame 300 / 3270
-frame 600 / 3270
-frame 900 / 3270
-frame 1200 / 3270
-frame 1500 / 3270
-frame 1800 / 3270
-frame 2100 / 3270
-frame 2400 / 3270
-frame 2700 / 3270
-frame 3000 / 3270
++ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python render.py episodes/tap18.html video build/tap18/video.mp4
+frame 0 / 3000
+frame 300 / 3000
+frame 600 / 3000
+frame 900 / 3000
+frame 1200 / 3000
+frame 1500 / 3000
+frame 1800 / 3000
+frame 2100 / 3000
+frame 2400 / 3000
+frame 2700 / 3000
 rc 0
 errors: []
-+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python episodes/tap15_audio.py
++ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python episodes/tap18_audio.py
 ok
-[edge-tts vi-VN-HoaiMyNeural] narr    1.0s  3.94s  Thỏ Bông tinh nghịch. Tập mười lăm: Cùng học hình khối.
-[edge-tts vi-VN-HoaiMyNeural] narr    8.2s  2.41s  Hôm nay Gấu Mập mang đến một chiếc hộp bí mật.
-[edge-tts vi-VN-HoaiMyNeural] bunny  13.7s  1.97s  Trong hộp có gì thế, Gấu Mập ơi?
-[edge-tts vi-VN-NamMinhNeural] bear   17.9s  3.36s  Có thật nhiều hình khối! Mình cùng xem nhé!
-[edge-tts vi-VN-NamMinhNeural] bear   23.7s  2.05s  Hình tròn, giống như ông mặt trời.
-[edge-tts vi-VN-HoaiMyNeural] bunny  28.1s  1.91s  Hình vuông, giống như khung cửa sổ.
-[edge-tts vi-VN-NamMinhNeural] bear   32.6s  2.06s  Hình tam giác, giống như mái nhà.
-[edge-tts vi-VN-HoaiMyNeural] bunny  36.9s  1.89s  Hình chữ nhật, giống như cánh cửa.
-[edge-tts vi-VN-NamMinhNeural] bear   41.3s  2.18s  Hình ngôi sao, lấp lánh trên trời.
-[edge-tts vi-VN-HoaiMyNeural] narr   46.3s  3.06s  Các bạn nhỏ ơi, ghép các hình lại sẽ thành gì nhỉ?
-[edge-tts vi-VN-HoaiMyNeural] bunny  53.2s  1.41s  Hình vuông làm thân nhà nè!
-[edge-tts vi-VN-NamMinhNeural] bear   56.9s  1.51s  Hình tam giác làm mái nhà!
-[edge-tts vi-VN-HoaiMyNeural] bunny  60.5s  1.46s  Hình chữ nhật làm cánh cửa!
-[edge-tts vi-VN-NamMinhNeural] bear   64.2s  1.48s  Hình tròn làm ông mặt trời!
-[edge-tts vi-VN-HoaiMyNeural] bunny  68.7s  2.47s  Oa! Thành một ngôi nhà thật xinh!
-[edge-tts vi-VN-HoaiMyNeural] narr   74.4s  2.49s  Đố các bạn: bánh xe có hình gì nào?
-[edge-tts vi-VN-NamMinhNeural] bear   81.3s  2.61s  Đúng rồi! Bánh xe hình tròn!
-[edge-tts vi-VN-HoaiMyNeural] narr   86.1s  3.37s  Bài học hôm nay: hình khối có ở khắp mọi nơi quanh ta!
-[edge-tts vi-VN-HoaiMyNeural] narr   92.4s  3.13s  Các bạn thử tìm hình tròn, hình vuông trong nhà mình nhé!
-[edge-tts vi-VN-HoaiMyNeural] narr   99.0s  1.91s  Hẹn gặp lại các bạn ở tập sau!
-[edge-tts vi-VN-HoaiMyNeural] bunny 103.0s  0.89s  Tạm biệt các bạn!
-+ ffmpeg -v error -y -i build/tap15/video.mp4 -i build/tap15/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Tho Bong Tinh Nghich - Tap 15 - Cung hoc hinh khoi.mp4
-XONG: out/Tho Bong Tinh Nghich - Tap 15 - Cung hoc hinh khoi.mp4
-+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python render.py episodes/tap16.html video build/tap16/video.mp4
-frame 0 / 3150
-frame 300 / 3150
-frame 600 / 3150
-frame 900 / 3150
-frame 1200 / 3150
-frame 1500 / 3150
-frame 1800 / 3150
-frame 2100 / 3150
-frame 2400 / 3150
-frame 2700 / 3150
-frame 3000 / 3150
-rc 0
-errors: []
-+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python episodes/tap16_audio.py
-ok
-[edge-tts vi-VN-HoaiMyNeural] narr    1.0s  4.01s  Thỏ Bông tinh nghịch. Tập mười sáu: Qua đường an toàn.
-[edge-tts vi-VN-HoaiMyNeural] narr    8.1s  2.01s  Bên kia đường có tiệm kem thật ngon.
-[edge-tts vi-VN-HoaiMyNeural] bunny  12.7s  2.65s  Kem kìa! Tớ chạy qua mua ngay đây!
-[edge-tts vi-VN-NamMinhNeural] bear   17.1s  4.43s  Khoan đã Thỏ Bông! Dừng lại! Nguy hiểm lắm!
-[edge-tts vi-VN-HoaiMyNeural] narr   23.5s  3.02s  Bíp bíp! Một chiếc xe vừa chạy qua.
-[edge-tts vi-VN-HoaiMyNeural] bunny  28.0s  3.60s  Ôi, suýt nữa thì nguy! Tớ phải làm sao bây giờ?
-[edge-tts vi-VN-NamMinhNeural] bear   33.6s  1.37s  Mình nhìn đèn giao thông nhé!
-[edge-tts vi-VN-NamMinhNeural] bear   38.0s  1.57s  Đèn đỏ: dừng lại.
-[edge-tts vi-VN-NamMinhNeural] bear   41.4s  1.65s  Đèn vàng: chờ một chút.
-[edge-tts vi-VN-NamMinhNeural] bear   45.3s  2.34s  Đèn xanh dành cho người đi bộ: được đi.
-[edge-tts vi-VN-HoaiMyNeural] narr   51.0s  3.12s  Trước khi đi, nhớ nhìn bên trái, nhìn bên phải.
-[edge-tts vi-VN-HoaiMyNeural] bunny  56.6s  3.25s  Bên trái không có xe! Bên phải không có xe!
-[edge-tts vi-VN-NamMinhNeural] bear   61.8s  2.91s  Giờ mình nắm tay nhau, đi trên vạch kẻ trắng nhé!
-[edge-tts vi-VN-HoaiMyNeural] bunny  72.6s  2.48s  Tới nơi rồi! Hai cây kem ạ!
-[edge-tts vi-VN-NamMinhNeural] bear   76.3s  3.42s  Ngon quá! Đi an toàn thì kem càng ngon!
-[edge-tts vi-VN-HoaiMyNeural] narr   83.2s  3.54s  Bài học hôm nay: đèn đỏ dừng lại, đèn xanh mới đi.
-edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-HoaiMyNeural] narr   89.1s  3.00s  Qua đường, các bạn nhỏ luôn nắm tay người lớn nhé!
-[edge-tts vi-VN-HoaiMyNeural] narr   95.0s  1.91s  Hẹn gặp lại các bạn ở tập sau!
-[edge-tts vi-VN-HoaiMyNeural] bunny  99.0s  0.89s  Tạm biệt các bạn!
-+ ffmpeg -v error -y -i build/tap16/video.mp4 -i build/tap16/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Tho Bong Tinh Nghich - Tap 16 - Qua duong an toan.mp4
-XONG: out/Tho Bong Tinh Nghich - Tap 16 - Qua duong an toan.mp4
-+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python render.py episodes/tap17.html video build/tap17/video.mp4
-frame 0 / 2970
-frame 300 / 2970
-frame 600 / 2970
-frame 900 / 2970
-frame 1200 / 2970
-frame 1500 / 2970
-frame 1800 / 2970
-frame 2100 / 2970
-frame 2400 / 2970
-frame 2700 / 2970
-rc 0
-errors: []
-+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python episodes/tap17_audio.py
-ok
-[edge-tts vi-VN-HoaiMyNeural] narr    1.0s  4.18s  Thỏ Bông tinh nghịch. Tập mười bảy: Ai đang kêu thế nhỉ?
-[edge-tts vi-VN-HoaiMyNeural] narr    8.3s  2.65s  Hôm nay Thỏ Bông và Gấu Mập đến thăm nông trại.
-[edge-tts vi-VN-HoaiMyNeural] bunny  13.9s  2.88s  Suỵt! Có tiếng ai kêu sau bụi cây kìa!
-[edge-tts vi-VN-NamMinhNeural] bear   18.7s  1.67s  Mình cùng đoán xem là ai nhé!
-[edge-tts vi-VN-HoaiMyNeural] narr   23.2s  2.61s  Meo meo! Bạn nào đây nhỉ?
-[edge-tts vi-VN-HoaiMyNeural] bunny  28.1s  2.37s  Bạn mèo! Mèo kêu meo meo!
-[edge-tts vi-VN-HoaiMyNeural] narr   32.4s  2.55s  Gâu gâu! Bạn nào đây nhỉ?
-[edge-tts vi-VN-NamMinhNeural] bear   37.3s  2.65s  Bạn chó! Chó sủa gâu gâu!
-[edge-tts vi-VN-HoaiMyNeural] narr   41.6s  2.51s  Cạp cạp! Bạn nào đây nhỉ?
-[edge-tts vi-VN-HoaiMyNeural] bunny  46.5s  2.15s  Bạn vịt! Vịt kêu cạp cạp!
-[edge-tts vi-VN-HoaiMyNeural] narr   50.8s  2.59s  Ụm bò! Bạn nào đây nhỉ?
-[edge-tts vi-VN-NamMinhNeural] bear   55.5s  2.73s  Bạn bò! Bò kêu ụm bò!  <-- DÀI HƠN PHỤ ĐỀ
-[edge-tts vi-VN-HoaiMyNeural] narr   59.4s  2.86s  Ò ó o! Bạn nào đây nhỉ?  <-- DÀI HƠN PHỤ ĐỀ
-[edge-tts vi-VN-HoaiMyNeural] bunny  64.1s  2.82s  Bạn gà trống! Gà gáy ò ó o!
-[edge-tts vi-VN-NamMinhNeural] bear   68.8s  3.03s  Đông vui quá! Cả nhà cùng hát nào!
-[edge-tts vi-VN-HoaiMyNeural] narr   76.6s  3.10s  Bài học hôm nay: mỗi bạn vật có một tiếng kêu riêng.
-[edge-tts vi-VN-HoaiMyNeural] narr   82.7s  2.48s  Các bạn thử bắt chước tiếng kêu mình thích nhất nhé!
+[edge-tts vi-VN-HoaiMyNeural] narr    1.0s  3.92s  Thỏ Bông tinh nghịch. Tập mười tám: Trang trí cây thông.
+[edge-tts vi-VN-HoaiMyNeural] narr    8.3s  3.40s  Sắp đến Giáng sinh rồi! Tuyết rơi trắng xóa.
+[edge-tts vi-VN-HoaiMyNeural] bunny  13.6s  2.27s  Gấu Mập ơi, mình trang trí cây thông nhé!
+[edge-tts vi-VN-NamMinhNeural] bear   18.7s  3.29s  Được thôi! Tớ mang quả châu đến rồi đây!
+[edge-tts vi-VN-HoaiMyNeural] narr   24.3s  2.05s  Các bạn nhỏ cùng đếm quả châu nào!
+[edge-tts vi-VN-HoaiMyNeural] bunny  28.7s  1.02s  Một quả màu đỏ!
+[edge-tts vi-VN-NamMinhNeural] bear   31.6s  1.69s  Hai quả, thêm màu vàng!
+[edge-tts vi-VN-HoaiMyNeural] bunny  35.2s  1.69s  Ba quả, thêm màu xanh dương!
+[edge-tts vi-VN-NamMinhNeural] bear   39.3s  1.72s  Bốn quả, thêm màu hồng!
+[edge-tts vi-VN-HoaiMyNeural] bunny  42.9s  1.55s  Năm quả, thêm màu tím!
+[edge-tts vi-VN-HoaiMyNeural] narr   46.7s  3.62s  Còn ngôi sao trên ngọn cây thì sao nhỉ? Cao quá!
+[edge-tts vi-VN-HoaiMyNeural] bunny  52.4s  0.95s  Tớ với không tới!
+[edge-tts vi-VN-NamMinhNeural] bear   55.2s  1.39s  Để tớ cõng cậu lên nhé!
+[edge-tts vi-VN-HoaiMyNeural] bunny  60.1s  2.34s  Được rồi! Ngôi sao sáng quá!
+[edge-tts vi-VN-HoaiMyNeural] narr   64.7s  2.79s  Ba, hai, một, bật đèn lên nào!
+[edge-tts vi-VN-NamMinhNeural] bear   71.3s  2.86s  Oa! Cây thông đẹp nhất khu rừng!
+[edge-tts vi-VN-HoaiMyNeural] narr   76.9s  3.50s  Bài học hôm nay: cùng giúp nhau, việc khó cũng thành dễ!
+[edge-tts vi-VN-HoaiMyNeural] narr   83.4s  2.37s  Chúc các bạn nhỏ một mùa Giáng sinh thật vui!
 [edge-tts vi-VN-HoaiMyNeural] narr   88.8s  1.91s  Hẹn gặp lại các bạn ở tập sau!
-[edge-tts vi-VN-HoaiMyNeural] bunny  92.8s  0.89s  Tạm biệt các bạn!
-+ ffmpeg -v error -y -i build/tap17/video.mp4 -i build/tap17/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Tho Bong Tinh Nghich - Tap 17 - Ai dang keu the nhi.mp4
-XONG: out/Tho Bong Tinh Nghich - Tap 17 - Ai dang keu the nhi.mp4
+[edge-tts vi-VN-HoaiMyNeural] bunny  92.8s  1.12s  Giáng sinh vui vẻ nhé!
++ ffmpeg -v error -y -i build/tap18/video.mp4 -i build/tap18/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Tho Bong Tinh Nghich - Tap 18 - Trang tri cay thong.mp4
+XONG: out/Tho Bong Tinh Nghich - Tap 18 - Trang tri cay thong.mp4
++ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python render.py episodes/tap19.html video build/tap19/video.mp4
+frame 0 / 2790
+frame 300 / 2790
+frame 600 / 2790
+frame 900 / 2790
+frame 1200 / 2790
+frame 1500 / 2790
+frame 1800 / 2790
+frame 2100 / 2790
+frame 2400 / 2790
+frame 2700 / 2790
+rc 0
+errors: []
++ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python episodes/tap19_audio.py
+ok
+[edge-tts vi-VN-HoaiMyNeural] narr    1.0s  4.20s  Thỏ Bông tinh nghịch. Tập mười chín: Đến giờ đi ngủ rồi.
+[edge-tts vi-VN-HoaiMyNeural] narr    8.3s  3.13s  Tám giờ tối. Ông trăng đã lên cao.
+[edge-tts vi-VN-NamMinhNeural] bear   12.7s  2.27s  Thỏ Bông ơi, đến giờ đi ngủ rồi!
+[edge-tts vi-VN-HoaiMyNeural] bunny  16.9s  2.64s  Không đâu! Tớ còn muốn chơi nữa cơ!
+[edge-tts vi-VN-HoaiMyNeural] narr   22.4s  2.19s  Nhưng mà Thỏ Bông ngáp một cái thật to.
+[edge-tts vi-VN-HoaiMyNeural] bunny  27.3s  2.62s  Oáp! Hình như tớ buồn ngủ thật rồi.
+[edge-tts vi-VN-NamMinhNeural] bear   31.8s  1.88s  Mình làm bốn việc trước khi ngủ nhé!
+[edge-tts vi-VN-NamMinhNeural] bear   36.9s  1.68s  Một: cất đồ chơi vào hộp.
+[edge-tts vi-VN-HoaiMyNeural] bunny  41.4s  1.37s  Hai: đánh răng thật sạch.
+[edge-tts vi-VN-NamMinhNeural] bear   45.9s  1.75s  Ba: mặc áo ngủ ấm áp.
+[edge-tts vi-VN-HoaiMyNeural] bunny  50.0s  1.66s  Bốn: đọc một cuốn truyện hay.
+[edge-tts vi-VN-HoaiMyNeural] narr   55.3s  2.97s  Tắt đèn nào. Đắp chăn thật ấm nhé.
+[edge-tts vi-VN-HoaiMyNeural] bunny  60.7s  1.14s  Chúc Gấu Mập ngủ ngon!
+[edge-tts vi-VN-NamMinhNeural] bear   63.9s  1.16s  Chúc Thỏ Bông mơ đẹp!
+[edge-tts vi-VN-HoaiMyNeural] narr   71.0s  3.40s  Bài học hôm nay: ngủ sớm giúp mình cao lớn và khỏe mạnh.
+[edge-tts vi-VN-HoaiMyNeural] narr   77.5s  2.67s  Tối nay, các bạn nhỏ cũng đi ngủ sớm nhé!
+[edge-tts vi-VN-HoaiMyNeural] narr   82.6s  1.91s  Hẹn gặp lại các bạn ở tập sau!
+[edge-tts vi-VN-HoaiMyNeural] bunny  86.6s  1.10s  Chúc các bạn ngủ ngon!
++ ffmpeg -v error -y -i build/tap19/video.mp4 -i build/tap19/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Tho Bong Tinh Nghich - Tap 19 - Den gio di ngu roi.mp4
+XONG: out/Tho Bong Tinh Nghich - Tap 19 - Den gio di ngu roi.mp4
++ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python render.py episodes/tap20.html video build/tap20/video.mp4
+frame 0 / 3120
+frame 300 / 3120
+frame 600 / 3120
+frame 900 / 3120
+frame 1200 / 3120
+frame 1500 / 3120
+frame 1800 / 3120
+frame 2100 / 3120
+frame 2400 / 3120
+frame 2700 / 3120
+frame 3000 / 3120
+rc 0
+errors: []
++ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python episodes/tap20_audio.py
+ok
+[edge-tts vi-VN-HoaiMyNeural] narr    1.0s  4.38s  Thỏ Bông tinh nghịch. Tập hai mươi: Hôm nay bạn thấy thế nào?
+[edge-tts vi-VN-HoaiMyNeural] narr    8.8s  2.81s  Mỗi ngày, chúng mình có nhiều cảm xúc khác nhau.
+[edge-tts vi-VN-NamMinhNeural] bear   14.5s  2.72s  Đố các bạn, Thỏ Bông đang cảm thấy thế nào nhé!
+[edge-tts vi-VN-HoaiMyNeural] bunny  20.7s  2.71s  Hi hi! Tớ được tặng một quả bóng bay!
+[edge-tts vi-VN-HoaiMyNeural] narr   27.0s  1.05s  Thỏ Bông đang vui!
+[edge-tts vi-VN-HoaiMyNeural] bunny  30.7s  2.11s  Ôi, bóng bay của tớ bay mất rồi!
+[edge-tts vi-VN-HoaiMyNeural] narr   36.5s  1.05s  Thỏ Bông đang buồn.
+[edge-tts vi-VN-HoaiMyNeural] bunny  40.3s  2.79s  Hừ! Ai làm đổ cốc nước của tớ thế?
+[edge-tts vi-VN-HoaiMyNeural] narr   46.3s  1.05s  Thỏ Bông đang giận.
+[edge-tts vi-VN-HoaiMyNeural] bunny  50.1s  1.99s  Ối! Tiếng sấm to quá!
+[edge-tts vi-VN-HoaiMyNeural] narr   54.8s  1.08s  Thỏ Bông đang sợ.
+[edge-tts vi-VN-NamMinhNeural] bear   58.6s  3.12s  Khi buồn, giận hay sợ, cậu cứ nói với tớ nhé!
+[edge-tts vi-VN-NamMinhNeural] bear   64.0s  2.88s  Mình cùng hít vào thật sâu, rồi thở ra từ từ.
+[edge-tts vi-VN-HoaiMyNeural] bunny  73.8s  3.18s  Tớ thấy dễ chịu hơn rồi! Cảm ơn Gấu Mập!
+[edge-tts vi-VN-HoaiMyNeural] narr   80.2s  4.17s  Bài học hôm nay: cảm xúc nào cũng được, hãy nói ra với người mình tin.
+[edge-tts vi-VN-HoaiMyNeural] narr   88.0s  2.23s  Còn bạn, hôm nay bạn thấy thế nào?
+[edge-tts vi-VN-HoaiMyNeural] narr   94.0s  1.91s  Hẹn gặp lại các bạn ở tập sau!
+[edge-tts vi-VN-HoaiMyNeural] bunny  98.0s  0.89s  Tạm biệt các bạn!
++ ffmpeg -v error -y -i build/tap20/video.mp4 -i build/tap20/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Tho Bong Tinh Nghich - Tap 20 - Hom nay ban thay the nao.mp4
+XONG: out/Tho Bong Tinh Nghich - Tap 20 - Hom nay ban thay the nao.mp4
