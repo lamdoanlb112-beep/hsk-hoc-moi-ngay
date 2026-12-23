@@ -1,0 +1,43 @@
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+khung 0 / 3133
+khung 600 / 3133
+khung 1200 / 3133
+khung 1800 / 3133
+khung 2400 / 3133
+khung 3000 / 3133
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 33 - Tang qua Giang sinh - giong em.mp4  (104.5s, 31 câu đọc)
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+khung 0 / 3053
+khung 600 / 3053
+khung 1200 / 3053
+khung 1800 / 3053
+khung 2400 / 3053
+khung 3000 / 3053
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 34 - Di cat toc - giong em.mp4  (101.8s, 31 câu đọc)
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 3): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+khung 0 / 2864
+khung 600 / 2864
+khung 1200 / 2864
+khung 1800 / 2864
+khung 2400 / 2864
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 35 - Thanh ngu ve do an - giong em.mp4  (95.5s, 31 câu đọc)
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+khung 0 / 2457
+khung 600 / 2457
+khung 1200 / 2457
+khung 1800 / 2457
+khung 2400 / 2457
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 36 - 5 tu ai cung doc sai - giong em.mp4  (81.9s, 31 câu đọc)
+CÒN LẠI (lượt sau):
