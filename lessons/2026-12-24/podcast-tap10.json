@@ -2,7 +2,7 @@
  "type": "podcast",
  "episode": 10,
  "level": "HSK 2–3",
- "file": "Podcast Tap 10 - Dem Giang sinh xem den",
+ "file": "Podcast Tap 10 - Dem Giang sinh di xem den",
  "title_zh": "平安夜去看灯",
  "title_pinyin": "Píng'ānyè qù kàn dēng",
  "title_vi": "Đêm Giáng sinh đi xem đèn",
@@ -133,7 +133,7 @@
   {
    "hanzi": "平安夜",
    "pinyin": "Píng'ānyè",
-   "vi": "Đêm Giáng sinh (đêm bình an)"
+   "vi": "Đêm Giáng sinh"
   },
   {
    "hanzi": "圣诞树",
