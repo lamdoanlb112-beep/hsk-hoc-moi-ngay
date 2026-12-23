@@ -1,0 +1,51 @@
+name: Thu giong nhe nhang
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/giong-nhe.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  giong:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install edge-tts
+      - name: Tao giong
+        run: |
+          mkdir -p /tmp/g
+          cat > /tmp/g.py <<'PY'
+          import asyncio, edge_tts
+          Z = '今天晚上很安静，我们慢慢走，听一听下雨的声音。'
+          E = 'Take a deep breath. You did your best today, and that is enough.'
+          V = 'Bạn vất vả cả ngày rồi. Thả lỏng một chút, nghe cùng mình nhé.'
+          M = ['en-US-AvaMultilingualNeural', 'en-US-EmmaMultilingualNeural', 'de-DE-SeraphinaMultilingualNeural', 'fr-FR-VivienneMultilingualNeural']
+          L = {}
+          for v, r, p in [('zh-CN-XiaoxiaoNeural','-15%','+0Hz'), ('zh-CN-XiaoxiaoNeural','-24%','-10Hz'), ('zh-CN-XiaoyiNeural','-20%','-14Hz'), ('zh-CN-XiaoyiNeural','-20%','-30Hz'), ('zh-CN-YunxiNeural','-22%','-10Hz'), ('zh-CN-YunyangNeural','-20%','-6Hz'), ('zh-TW-HsiaoChenNeural','-20%','-8Hz')] + [(m, '-15%', '+0Hz') for m in M]:
+              L['zh_' + v + r + p] = (v, Z, r, p)
+          for v in ['en-US-AriaNeural', 'en-US-AvaNeural', 'en-US-EmmaNeural', 'en-US-JennyNeural', 'en-GB-SoniaNeural', 'en-US-AvaMultilingualNeural', 'en-US-EmmaMultilingualNeural']:
+              L['en_' + v] = (v, E, '-14%', '-4Hz')
+          for v, r, p in [('vi-VN-HoaiMyNeural','+0%','+0Hz'), ('vi-VN-HoaiMyNeural','-7%','-8Hz')] + [(m, '-5%', '+0Hz') for m in M]:
+              L['vi_' + v + r + p] = (v, V, r, p)
+          async def main():
+              for k, (v, t, r, p) in L.items():
+                  for n in range(4):
+                      try:
+                          await edge_tts.Communicate(t, v, rate=r, pitch=p).save(f'/tmp/g/{k}.mp3'); break
+                      except Exception as e:
+                          print(k, e); await asyncio.sleep(2 * (n + 1))
+          asyncio.run(main())
+          PY
+          python /tmp/g.py; ls -la /tmp/g; find /tmp/g -size -1k -delete
+      - name: Luu
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git checkout --orphan giong-nhe && git rm -rf -q .
+          mkdir -p giong && cp /tmp/g/*.mp3 giong/
+          git add giong && git commit -q -m "Giong nhe" && git push -f origin giong-nhe
