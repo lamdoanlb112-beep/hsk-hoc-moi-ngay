@@ -1,0 +1,24 @@
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+khung 0 / 2186
+khung 600 / 2186
+khung 1200 / 2186
+khung 1800 / 2186
+lỗi trang: []
+XONG (phim bài học): out/HSK1 Bai 28 - Cam xuc - giong em.mp4  (72.9s, 31 câu đọc)
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+khung 0 / 2311
+khung 600 / 2311
+khung 1200 / 2311
+khung 1800 / 2311
+lỗi trang: []
+XONG (phim bài học): out/HSK1 Bai 29 - Do vat trong nha - giong em.mp4  (77.0s, 31 câu đọc)
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+XONG: out/HSK1 Bai 30 day du - Mot ngay cua toi - giong em.mp4  (333.8s, 121 câu đọc)
+XONG: out/Podcast Tap 10 - Dem Giang sinh di xem den - giong em.mp4  (150.6s, 27 câu đọc)
+CÒN LẠI (lượt sau):
