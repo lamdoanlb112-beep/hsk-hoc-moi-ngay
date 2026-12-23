@@ -1,0 +1,67 @@
+{
+  "lesson": 35,
+  "file": "EN Bai 35 - Thanh ngu ve do an",
+  "topic_en": "Food idioms",
+  "topic_vi": "5 thành ngữ về đồ ăn",
+  "badge": "5 thành ngữ · 1 phút",
+  "hook": "Piece of cake không phải là miếng bánh đâu nhé! 🍰",
+  "words": [
+    {
+      "en": "A piece of cake",
+      "ipa": "/ə piːs əv keɪk/",
+      "vi": "Dễ như ăn bánh",
+      "tip": "Dùng khi việc gì đó rất dễ",
+      "ex_en": "The test was a piece of cake!",
+      "ex_vi": "Bài kiểm tra dễ như ăn bánh!",
+      "emoji": "🍰"
+    },
+    {
+      "en": "Spill the beans",
+      "ipa": "/spɪl ðə biːnz/",
+      "vi": "Lỡ nói ra bí mật",
+      "tip": "Nghĩa đen: làm đổ đậu",
+      "ex_en": "Come on, spill the beans!",
+      "ex_vi": "Thôi nào, kể bí mật ra đi!",
+      "emoji": "🫘"
+    },
+    {
+      "en": "Not my cup of tea",
+      "ipa": "/nɑːt maɪ kʌp əv tiː/",
+      "vi": "Không hợp gu của mình",
+      "tip": "Chê thật lịch sự",
+      "ex_en": "Horror movies are not my cup of tea.",
+      "ex_vi": "Phim kinh dị không hợp gu của mình.",
+      "emoji": "🍵"
+    },
+    {
+      "en": "A couch potato",
+      "ipa": "/ə kaʊtʃ pəˈteɪtoʊ/",
+      "vi": "Người lười, chỉ nằm xem tivi",
+      "tip": "Couch = ghế sofa",
+      "ex_en": "I was a couch potato all weekend.",
+      "ex_vi": "Cả cuối tuần mình chỉ nằm xem tivi.",
+      "emoji": "🥔"
+    },
+    {
+      "en": "Go bananas",
+      "ipa": "/ɡoʊ bəˈnænəz/",
+      "vi": "Phát cuồng lên",
+      "tip": "Vì quá vui hoặc quá giận",
+      "ex_en": "The crowd went bananas!",
+      "ex_vi": "Đám đông phát cuồng lên!",
+      "emoji": "🍌"
+    }
+  ],
+  "quiz": {
+    "en": "A piece of cake",
+    "question_vi": "nghĩa là gì?",
+    "options": [
+      "Dễ như ăn bánh",
+      "Một miếng bánh ngon",
+      "Thích ăn ngọt"
+    ],
+    "answer": 0,
+    "say_vi": "Câu hỏi nhanh! Với bạn việc gì là a piece of cake? Comment nhé!"
+  },
+  "caption": "5 thành ngữ tiếng Anh về đồ ăn cực vui 🍰 #hoctienganh #tienganhgiaotiep #english #shorts"
+}

@@ -1,0 +1,67 @@
+{
+  "lesson": 36,
+  "file": "EN Bai 36 - 5 tu ai cung doc sai",
+  "topic_en": "Tricky pronunciation",
+  "topic_vi": "5 từ ai cũng đọc sai",
+  "badge": "5 từ · 1 phút",
+  "hook": "Chắc chắn bạn đang đọc sai ít nhất 1 trong 5 từ này 😱",
+  "words": [
+    {
+      "en": "Island",
+      "ipa": "/ˈaɪlənd/",
+      "vi": "Hòn đảo",
+      "tip": "Chữ s câm: đọc \"ai-lần\"",
+      "ex_en": "Phu Quoc is a beautiful island.",
+      "ex_vi": "Phú Quốc là một hòn đảo đẹp.",
+      "emoji": "🏝️"
+    },
+    {
+      "en": "Wednesday",
+      "ipa": "/ˈwenzdeɪ/",
+      "vi": "Thứ Tư",
+      "tip": "Chữ d đầu câm: \"goen-dây\"",
+      "ex_en": "See you on Wednesday!",
+      "ex_vi": "Hẹn gặp bạn thứ Tư!",
+      "emoji": "📅"
+    },
+    {
+      "en": "Vegetable",
+      "ipa": "/ˈvedʒtəbl/",
+      "vi": "Rau củ",
+      "tip": "Chỉ có 3 âm tiết: \"vét-tờ-bồ\"",
+      "ex_en": "Eat more vegetables!",
+      "ex_vi": "Ăn nhiều rau vào nhé!",
+      "emoji": "🥦"
+    },
+    {
+      "en": "Salmon",
+      "ipa": "/ˈsæmən/",
+      "vi": "Cá hồi",
+      "tip": "Chữ l câm: \"xe-mần\"",
+      "ex_en": "I love grilled salmon.",
+      "ex_vi": "Mình thích cá hồi nướng.",
+      "emoji": "🐟"
+    },
+    {
+      "en": "Comfortable",
+      "ipa": "/ˈkʌmftəbl/",
+      "vi": "Thoải mái",
+      "tip": "Đọc gọn \"căm-tờ-bồ\"",
+      "ex_en": "This chair is so comfortable.",
+      "ex_vi": "Cái ghế này thoải mái quá.",
+      "emoji": "🛋️"
+    }
+  ],
+  "quiz": {
+    "en": "Island",
+    "question_vi": "chữ cái nào bị câm?",
+    "options": [
+      "Chữ s",
+      "Chữ l",
+      "Chữ d"
+    ],
+    "answer": 0,
+    "say_vi": "Câu hỏi nhanh! Bạn từng đọc sai từ nào? Comment nhé!"
+  },
+  "caption": "5 từ tiếng Anh rất nhiều người Việt đọc sai 😱 #hoctienganh #tienganhgiaotiep #english #shorts"
+}

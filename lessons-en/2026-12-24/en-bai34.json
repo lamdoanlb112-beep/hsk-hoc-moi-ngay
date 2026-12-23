@@ -1,0 +1,67 @@
+{
+  "lesson": 34,
+  "file": "EN Bai 34 - Di cat toc",
+  "topic_en": "At the hair salon",
+  "topic_vi": "5 câu khi đi cắt tóc",
+  "badge": "5 câu · 1 phút",
+  "hook": "Ra tiệm tóc nước ngoài mà nói sai là hỏng cả mái tóc 💇",
+  "words": [
+    {
+      "en": "I'd like a haircut",
+      "ipa": "/aɪd laɪk ə ˈherkʌt/",
+      "vi": "Tôi muốn cắt tóc",
+      "tip": "Haircut = kiểu tóc, việc cắt tóc",
+      "ex_en": "Hi, I'd like a haircut, please.",
+      "ex_vi": "Chào bạn, tôi muốn cắt tóc.",
+      "emoji": "💇"
+    },
+    {
+      "en": "Just a trim, please",
+      "ipa": "/dʒʌst ə trɪm pliːz/",
+      "vi": "Tỉa một chút thôi",
+      "tip": "Trim = tỉa bớt",
+      "ex_en": "Just a trim, please. Not too short.",
+      "ex_vi": "Tỉa một chút thôi. Đừng ngắn quá.",
+      "emoji": "✂️"
+    },
+    {
+      "en": "A little shorter here",
+      "ipa": "/ə ˈlɪtl ˈʃɔːrtər hɪr/",
+      "vi": "Ngắn hơn một chút ở đây",
+      "tip": "Vừa nói vừa chỉ tay vào chỗ đó",
+      "ex_en": "Could you make it a little shorter here?",
+      "ex_vi": "Cắt chỗ này ngắn hơn chút nhé?",
+      "emoji": "👉"
+    },
+    {
+      "en": "I'd like to dye my hair",
+      "ipa": "/aɪd laɪk tə daɪ maɪ her/",
+      "vi": "Tôi muốn nhuộm tóc",
+      "tip": "Dye đọc giống hệt die",
+      "ex_en": "I'd like to dye my hair brown.",
+      "ex_vi": "Tôi muốn nhuộm tóc màu nâu.",
+      "emoji": "🎨"
+    },
+    {
+      "en": "It looks great, thank you!",
+      "ipa": "/ɪt lʊks ɡreɪt ˈθæŋk juː/",
+      "vi": "Đẹp lắm, cảm ơn bạn!",
+      "tip": "Khen thợ sau khi cắt xong",
+      "ex_en": "I love it! It looks great, thank you!",
+      "ex_vi": "Mình thích lắm! Đẹp lắm, cảm ơn bạn!",
+      "emoji": "😊"
+    }
+  ],
+  "quiz": {
+    "en": "Just a trim, please",
+    "question_vi": "nghĩa là gì?",
+    "options": [
+      "Tỉa một chút thôi",
+      "Cạo hết luôn nhé",
+      "Nhuộm giúp tôi"
+    ],
+    "answer": 0,
+    "say_vi": "Câu hỏi nhanh! Bạn thích tóc ngắn hay tóc dài? Comment bằng tiếng Anh nhé!"
+  },
+  "caption": "Đi cắt tóc nói tiếng Anh thế nào? 💇 #hoctienganh #tienganhgiaotiep #english #shorts"
+}

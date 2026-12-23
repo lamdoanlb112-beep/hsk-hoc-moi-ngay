@@ -1,0 +1,67 @@
+{
+  "lesson": 33,
+  "file": "EN Bai 33 - Tang qua Giang sinh",
+  "topic_en": "Christmas gifts",
+  "topic_vi": "5 câu khi tặng quà",
+  "badge": "5 câu · 1 phút",
+  "hook": "Tặng quà Giáng sinh mà chỉ biết nói For you? Học 5 câu này nhé 🎁",
+  "words": [
+    {
+      "en": "I got you something",
+      "ipa": "/aɪ ɡɑːt juː ˈsʌmθɪŋ/",
+      "vi": "Mình có quà cho bạn này",
+      "tip": "Got = mua / kiếm được cho",
+      "ex_en": "Hey, I got you something for Christmas!",
+      "ex_vi": "Này, mình có quà Giáng sinh cho bạn!",
+      "emoji": "🎁"
+    },
+    {
+      "en": "You shouldn't have!",
+      "ipa": "/juː ˈʃʊdnt hæv/",
+      "vi": "Bày vẽ quá, cảm ơn nha!",
+      "tip": "Nói khi được tặng quà, rất lịch sự",
+      "ex_en": "Wow, you shouldn't have!",
+      "ex_vi": "Ôi, bày vẽ quá, cảm ơn nha!",
+      "emoji": "🥹"
+    },
+    {
+      "en": "It's just what I wanted",
+      "ipa": "/ɪts dʒʌst wʌt aɪ ˈwɑːntɪd/",
+      "vi": "Đúng thứ mình đang thích",
+      "tip": "Khen món quà hợp ý",
+      "ex_en": "Thank you! It's just what I wanted.",
+      "ex_vi": "Cảm ơn! Đúng thứ mình đang thích.",
+      "emoji": "😍"
+    },
+    {
+      "en": "What's on your wish list?",
+      "ipa": "/wʌts ɑːn jʊr ˈwɪʃ lɪst/",
+      "vi": "Bạn muốn được tặng gì?",
+      "tip": "Wish list = danh sách mong ước",
+      "ex_en": "What's on your Christmas wish list?",
+      "ex_vi": "Giáng sinh này bạn muốn được tặng gì?",
+      "emoji": "📝"
+    },
+    {
+      "en": "It's the thought that counts",
+      "ipa": "/ɪts ðə θɔːt ðæt kaʊnts/",
+      "vi": "Tấm lòng mới là quan trọng",
+      "tip": "Quà nhỏ hay to không quan trọng",
+      "ex_en": "Don't worry, it's the thought that counts.",
+      "ex_vi": "Đừng lo, tấm lòng mới là quan trọng.",
+      "emoji": "❤️"
+    }
+  ],
+  "quiz": {
+    "en": "You shouldn't have!",
+    "question_vi": "khi được tặng quà nghĩa là gì?",
+    "options": [
+      "Bày vẽ quá, cảm ơn nha!",
+      "Bạn không được làm thế",
+      "Bạn không có quà à?"
+    ],
+    "answer": 0,
+    "say_vi": "Câu hỏi nhanh! Giáng sinh này bạn muốn được tặng gì? Comment bằng tiếng Anh nhé!"
+  },
+  "caption": "Tặng quà Giáng sinh bằng tiếng Anh thật xịn 🎁 #hoctienganh #tienganhgiaotiep #english #shorts"
+}
