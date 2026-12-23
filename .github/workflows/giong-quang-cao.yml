@@ -1,0 +1,54 @@
+name: Giong doc quang cao game
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/giong-quang-cao.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  giong:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install edge-tts
+      - name: Tao giong
+        run: |
+          mkdir -p /tmp/g
+          cat > /tmp/g.py <<'PY'
+          import asyncio, edge_tts
+          V = 'vi-VN-HoaiMyNeural'; Z = 'zh-CN-XiaoxiaoNeural'
+          L = {
+           '01': (V, 'Học tiếng Trung, hôm nay nhớ, mai lại quên?'),
+           '02': (V, 'Thử vừa chơi game, vừa học từ vựng xem! Đây là Đấu Trường Hán Tự.'),
+           '03': (V, 'Cách chơi rất dễ. Bước một: chọn cấp độ của bạn, từ HSK một đến HSK chín.'),
+           '04': (V, 'Bước hai: vào Đấu Trường. Nhìn chữ Hán, chọn đúng nghĩa, là tướng của bạn ra chiêu.'),
+           '05': (V, 'Hạ hết lính, phá được trụ địch là thắng!'),
+           '06': (V, 'Muốn đổi không khí thì lật thẻ, hứng mưa chữ, xếp câu, hay leo Tháp Trùm mười tầng.'),
+           '07': (V, 'Rủ bạn bè vào cùng phòng, đấu online từ hai đến năm người.'),
+           '08': (V, 'Chơi xong bạn được gì? Nhớ mặt chữ, nghe phát âm, thuộc pinyin. Từ nào sai, game lưu lại cho bạn ôn.'),
+           '09': (V, 'Mỗi ngày còn có nhiệm vụ, ngọc thưởng, và chuỗi ngày học để giữ thói quen.'),
+           '10': (V, 'Chơi miễn phí ngay trên điện thoại. Bấm vào link, hoặc quét mã này nhé!'),
+           'z1': (Z, '朋友'), 'z2': (Z, '喝茶'), 'z3': (Z, '学习'), 'z4': (Z, '老师'), 'z5': (Z, '喜欢'), 'z6': (Z, '苹果'),
+          }
+          async def main():
+              for k, (v, t) in L.items():
+                  for n in range(6):
+                      try:
+                          await edge_tts.Communicate(t, v, rate='+6%' if v == V else '-10%').save(f'/tmp/g/{k}.mp3'); break
+                      except Exception as e:
+                          print(k, e); await asyncio.sleep(3 * (n + 1))
+          asyncio.run(main())
+          PY
+          python /tmp/g.py; ls -la /tmp/g
+      - name: Luu
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git checkout --orphan giong-quang-cao && git rm -rf -q .
+          mkdir -p giong && cp /tmp/g/*.mp3 giong/
+          git add giong && git commit -m "Giong quang cao" && git push -f origin giong-quang-cao
