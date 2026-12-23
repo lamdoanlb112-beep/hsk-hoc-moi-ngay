@@ -121,7 +121,7 @@ def build(path):
             chime(b['m']['reveal'], [72, 76, 79, 84, 88, 91], .14)
     talkenv = np.convolve((np.abs(vox) > .02).astype(float), np.ones(int(.3 * SR)), 'same') > 0
     mus = B.music(N / SR); mus = np.pad(mus, (0, max(0, N - len(mus))))[:N]
-    mix = vox * .95 + mus * np.where(talkenv, .3, .8) + fx
+    mix = vox * .95 + mus * np.where(talkenv, .35, .8) + fx * .5
     mix = mix / max(1e-6, np.max(np.abs(mix))) * .9
     wav = os.path.join(work, 'mix.wav')
     wf = wave.open(wav, 'wb'); wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(SR)

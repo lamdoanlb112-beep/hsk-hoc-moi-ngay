@@ -14,20 +14,8 @@ V = {
 }
 
 def tts(text, kind, out):
-    if os.environ.get('HSK_FAKE_TTS'):
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'lavfi', '-i', f'sine=f=300:d={max(.5, len(text) * .07):.2f}', out], check=True); return
-    voice, rate = V[kind]
-    for attempt in range(5):
-        try:
-            import edge_tts
-            asyncio.run(edge_tts.Communicate(text, voice, rate=rate).save(out))
-            if os.path.getsize(out) > 1000: return
-        except Exception as e:
-            print(f'edge-tts lỗi (lần {attempt + 1}):', str(e)[:120], flush=True)
-        time.sleep(2 + attempt * 3)
-    print('CHUYỂN SANG gTTS cho:', text, flush=True)
-    from gtts import gTTS
-    gTTS(text, lang='vi' if kind.startswith('vi') else 'zh-CN').save(out)
+    import giong
+    giong.speak(text, kind, out)
 
 # ---------- vẽ ----------
 def base(L, section='', prog=None):

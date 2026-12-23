@@ -22,20 +22,8 @@ def T(d, y, text, size, fill, bold=True, maxw=920, lh=1.22):
     return B.draw_text(d, W / 2, y, text, 'vib' if bold else 'vi', size, fill, maxw=maxw, lh=lh)
 
 def tts(text, kind, out):
-    if os.environ.get('HSK_FAKE_TTS'):
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'lavfi', '-i', f'sine=f=300:d={max(.5, len(text) * .06):.2f}', out], check=True); return
-    voice, rate = VOICES[kind]
-    for attempt in range(5):
-        try:
-            import edge_tts
-            asyncio.run(edge_tts.Communicate(text, voice, rate=rate).save(out))
-            if os.path.getsize(out) > 1000: return
-        except Exception as e:
-            print(f'edge-tts lỗi (lần {attempt + 1}):', str(e)[:120], flush=True)
-        time.sleep(2 + attempt * 3)
-    print('CHUYỂN SANG gTTS cho:', text, flush=True)
-    from gtts import gTTS
-    gTTS(text, lang='vi' if kind == 'vi' else 'en').save(out)
+    import giong
+    giong.speak(text, kind, out)
 
 def base(L, idx=None, total=None):
     im = Image.new('RGB', (W, H), BG); d = ImageDraw.Draw(im)

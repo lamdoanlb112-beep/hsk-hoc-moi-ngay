@@ -169,22 +169,8 @@ def scene_quiz(L):
 
 # ---------------- audio ----------------
 def tts(text, kind, out):
-    if os.environ.get('HSK_FAKE_TTS'):  # chỉ để thử máy, không dùng thật
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'lavfi', '-i', f'sine=f=300:d={max(.5, len(text) * .08):.2f}', out], check=True); return 'fake'
-    v = ZH_VOICE if kind == 'zh' else ZH_VOICE_SENT if kind == 'zhs' else VI_VOICE
-    import time
-    for attempt in range(5):
-        try:
-            import edge_tts
-            asyncio.run(edge_tts.Communicate(text, v['voice'], rate=v['rate']).save(out))
-            if os.path.getsize(out) > 1000: return 'edge'
-        except Exception as e:
-            print(f'edge-tts lỗi (lần {attempt + 1}):', str(e)[:120], flush=True)
-        time.sleep(2 + attempt * 3)
-    if True:
-        print('CHUYỂN SANG gTTS cho:', text, flush=True)
-        from gtts import gTTS
-        gTTS(text, lang='zh-CN' if kind in ('zh', 'zhs') else 'vi', slow=(kind == 'zh')).save(out); return 'gtts'
+    import giong
+    return giong.speak(text, kind if kind in ('zh', 'zhs') else 'vi', out)
 
 def read_audio(path):
     raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', path, '-f', 'f32le', '-ac', '1', '-ar', str(SR), '-'],
@@ -196,19 +182,9 @@ def read_audio(path):
 
 def silence(s): return np.zeros(int(s * SR))
 
-def music(dur):
-    t_beat = 60 / 100; mel = [72, 74, 76, 79, 81, 79, 76, 74, 72, 76, 79, 76, 74, 72, 69, 72]
-    out = np.zeros(int(round(dur * SR)) + 1); k = 0; t = 0.0
-    while t < dur:
-        f = 440 * 2 ** ((mel[k % len(mel)] - 69) / 12)
-        x = np.arange(int(0.5 * SR)) / SR
-        s = np.exp(-x * 6) * (np.sin(2 * np.pi * f * x) + .3 * np.sin(4 * np.pi * f * x)) * 0.05
-        if k % 2 == 0:
-            fb = 440 * 2 ** (([48, 55, 52, 55][(k // 2) % 4] - 69) / 12)
-            s = s + np.exp(-x * 3) * np.sin(2 * np.pi * fb * x) * 0.06
-        i = int(t * SR); j = min(len(out), i + len(s)); out[i:j] += s[:j - i]
-        k += 1; t += t_beat / 2
-    return out
+def music(dur):   # nhạc nền êm, dùng chung cho mọi bài học
+    import giong
+    return np.append(giong.healing(dur, seed=5, rain=False) * .26, 0)
 
 # ---------------- build ----------------
 def build(path):

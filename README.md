@@ -6,7 +6,9 @@ và lưu vào nhánh **`videos`** (thư mục `video/<ngày>/`, kèm caption đ�
 
 - `build_hsk.py`: dựng video từ file bài học `.json`
 - `curriculum/tien_do.json`: tiến độ (cấp hiện tại, bài tiếp theo, các từ đã dạy)
-- Giọng đọc: edge-tts (zh-CN-XiaoxiaoNeural, vi-VN-HoaiMyNeural); dự phòng Google TTS.
+- **Giọng đọc nhẹ nhàng (yêu cầu 23/12/2026, áp dụng cho mọi video tiếng Trung và tiếng Anh từ nay về sau):** giọng chậm, trầm, êm. Bảng giọng ở `giong.py` (Trung: Xiaoyi hạ tông, Anh: Ava, Việt: HoaiMy đọc chậm); nhạc nền là đệm êm và piano thưa.
+- **Podcast kiểu "nghe để chữa lành":** hai giọng nhẹ, nghỉ lâu giữa các câu, nền piano chậm và mưa rất nhỏ, hình đêm sao màu dịu. Chọn chủ đề yên bình, lời thoại an ủi, không ồn ào.
+- **Mỗi ngày đăng đủ cả YouTube và Facebook.** Đăng xong thì làm luôn video cho ngày hôm sau.
 - Font Montserrat (OFL) trong `fonts/`.
 - **Bắt buộc dùng nhân vật hoạt hình động vật (yêu cầu 17/12/2026):** mọi video dạy tiếng Trung và tiếng Anh phải có hình động vật hoạt hình (chó – mèo hoặc mèo – chuột), có chuyển cảnh, để thu hút người xem. Bài ngắn (hsk1-*, en-*) dựng bằng `build_anim.py` + `dongvat.py`: Mèo Mướp (mèo cam, nói tiếng Việt) và Chuột Tí (chuột xám, đọc tiếng Trung/Anh) đứng trên sân cỏ dưới bảng bài học, nhép miệng theo giọng đọc, cảnh mới trượt vào. Bài dài (hsklong) và podcast cần làm tiếp bản có nhân vật.
 
