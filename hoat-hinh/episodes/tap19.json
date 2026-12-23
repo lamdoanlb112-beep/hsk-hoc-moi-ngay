@@ -1,0 +1,115 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 19 - Den gio di ngu roi",
+ "html": "tap19.html",
+ "audio": "tap19_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 6.9,
+   "text": "Thỏ Bông tinh nghịch. Tập mười chín: Đến giờ đi ngủ rồi."
+  },
+  {
+   "who": "narr",
+   "start": 8.3,
+   "end": 12.1,
+   "text": "Tám giờ tối. Ông trăng đã lên cao."
+  },
+  {
+   "who": "bear",
+   "start": 12.7,
+   "end": 16.3,
+   "text": "Thỏ Bông ơi, đến giờ đi ngủ rồi!"
+  },
+  {
+   "who": "bunny",
+   "start": 16.9,
+   "end": 20.8,
+   "text": "Không đâu! Tớ còn muốn chơi nữa cơ!"
+  },
+  {
+   "who": "narr",
+   "start": 22.4,
+   "end": 26.7,
+   "text": "Nhưng mà Thỏ Bông ngáp một cái thật to."
+  },
+  {
+   "who": "bunny",
+   "start": 27.3,
+   "end": 31.2,
+   "text": "Oáp! Hình như tớ buồn ngủ thật rồi."
+  },
+  {
+   "who": "bear",
+   "start": 31.8,
+   "end": 35.8,
+   "text": "Mình làm bốn việc trước khi ngủ nhé!"
+  },
+  {
+   "who": "bear",
+   "start": 36.9,
+   "end": 39.8,
+   "text": "Một: cất đồ chơi vào hộp."
+  },
+  {
+   "who": "bunny",
+   "start": 41.4,
+   "end": 44.3,
+   "text": "Hai: đánh răng thật sạch."
+  },
+  {
+   "who": "bear",
+   "start": 45.9,
+   "end": 48.4,
+   "text": "Ba: mặc áo ngủ ấm áp."
+  },
+  {
+   "who": "bunny",
+   "start": 50.0,
+   "end": 53.3,
+   "text": "Bốn: đọc một cuốn truyện hay."
+  },
+  {
+   "who": "narr",
+   "start": 55.3,
+   "end": 59.1,
+   "text": "Tắt đèn nào. Đắp chăn thật ấm nhé."
+  },
+  {
+   "who": "bunny",
+   "start": 60.7,
+   "end": 63.3,
+   "text": "Chúc Gấu Mập ngủ ngon!"
+  },
+  {
+   "who": "bear",
+   "start": 63.9,
+   "end": 66.4,
+   "text": "Chúc Thỏ Bông mơ đẹp!"
+  },
+  {
+   "who": "narr",
+   "start": 71.0,
+   "end": 76.9,
+   "text": "Bài học hôm nay: ngủ sớm giúp mình cao lớn và khỏe mạnh."
+  },
+  {
+   "who": "narr",
+   "start": 77.5,
+   "end": 82.0,
+   "text": "Tối nay, các bạn nhỏ cũng đi ngủ sớm nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 82.6,
+   "end": 86.0,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 86.6,
+   "end": 89.2,
+   "text": "Chúc các bạn ngủ ngon!"
+  }
+ ]
+}

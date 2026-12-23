@@ -1,0 +1,127 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 18 - Trang tri cay thong",
+ "html": "tap18.html",
+ "audio": "tap18_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 6.9,
+   "text": "Thỏ Bông tinh nghịch. Tập mười tám: Trang trí cây thông."
+  },
+  {
+   "who": "narr",
+   "start": 8.3,
+   "end": 13.0,
+   "text": "Sắp đến Giáng sinh rồi! Tuyết rơi trắng xóa."
+  },
+  {
+   "who": "bunny",
+   "start": 13.6,
+   "end": 18.1,
+   "text": "Gấu Mập ơi, mình trang trí cây thông nhé!"
+  },
+  {
+   "who": "bear",
+   "start": 18.7,
+   "end": 23.1,
+   "text": "Được thôi! Tớ mang quả châu đến rồi đây!"
+  },
+  {
+   "who": "narr",
+   "start": 24.3,
+   "end": 28.1,
+   "text": "Các bạn nhỏ cùng đếm quả châu nào!"
+  },
+  {
+   "who": "bunny",
+   "start": 28.7,
+   "end": 30.7,
+   "text": "Một quả màu đỏ!"
+  },
+  {
+   "who": "bear",
+   "start": 31.6,
+   "end": 34.3,
+   "text": "Hai quả, thêm màu vàng!"
+  },
+  {
+   "who": "bunny",
+   "start": 35.2,
+   "end": 38.4,
+   "text": "Ba quả, thêm màu xanh dương!"
+  },
+  {
+   "who": "bear",
+   "start": 39.3,
+   "end": 42.0,
+   "text": "Bốn quả, thêm màu hồng!"
+  },
+  {
+   "who": "bunny",
+   "start": 42.9,
+   "end": 45.5,
+   "text": "Năm quả, thêm màu tím!"
+  },
+  {
+   "who": "narr",
+   "start": 46.7,
+   "end": 51.8,
+   "text": "Còn ngôi sao trên ngọn cây thì sao nhỉ? Cao quá!"
+  },
+  {
+   "who": "bunny",
+   "start": 52.4,
+   "end": 54.6,
+   "text": "Tớ với không tới!"
+  },
+  {
+   "who": "bear",
+   "start": 55.2,
+   "end": 57.9,
+   "text": "Để tớ cõng cậu lên nhé!"
+  },
+  {
+   "who": "bunny",
+   "start": 60.1,
+   "end": 63.3,
+   "text": "Được rồi! Ngôi sao sáng quá!"
+  },
+  {
+   "who": "narr",
+   "start": 64.7,
+   "end": 68.1,
+   "text": "Ba, hai, một, bật đèn lên nào!"
+  },
+  {
+   "who": "bear",
+   "start": 71.3,
+   "end": 74.9,
+   "text": "Oa! Cây thông đẹp nhất khu rừng!"
+  },
+  {
+   "who": "narr",
+   "start": 76.9,
+   "end": 82.8,
+   "text": "Bài học hôm nay: cùng giúp nhau, việc khó cũng thành dễ!"
+  },
+  {
+   "who": "narr",
+   "start": 83.4,
+   "end": 88.2,
+   "text": "Chúc các bạn nhỏ một mùa Giáng sinh thật vui!"
+  },
+  {
+   "who": "narr",
+   "start": 88.8,
+   "end": 92.2,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 92.8,
+   "end": 95.4,
+   "text": "Giáng sinh vui vẻ nhé!"
+  }
+ ]
+}
