@@ -1,0 +1,72 @@
+{
+ "level": 1,
+ "lesson": 32,
+ "file": "HSK1 Bai 32 - Nguoi quanh ta",
+ "topic_zh": "这是我弟弟。",
+ "topic_vi": "Những người quanh ta",
+ "badge": "5 từ · 1 phút",
+ "hook": "Khoe em trai, em gái bằng tiếng Trung thế nào? Học ngay 5 từ này!",
+ "words": [
+  {
+   "hanzi": "弟弟",
+   "pinyin": "dìdi",
+   "vi": "Em trai",
+   "tip": "Hán Việt: đệ – như \"huynh đệ\"",
+   "ex_hanzi": "这是我弟弟。",
+   "ex_pinyin": "Zhè shì wǒ dìdi.",
+   "ex_vi": "Đây là em trai mình.",
+   "emoji": "👦"
+  },
+  {
+   "hanzi": "妹妹",
+   "pinyin": "mèimei",
+   "vi": "Em gái",
+   "tip": "Hán Việt: muội – như \"tỷ muội\"",
+   "ex_hanzi": "妹妹很可爱。",
+   "ex_pinyin": "Mèimei hěn kě'ài.",
+   "ex_vi": "Em gái rất đáng yêu.",
+   "emoji": "👧"
+  },
+  {
+   "hanzi": "孩子",
+   "pinyin": "háizi",
+   "vi": "Trẻ con, con cái",
+   "tip": "Hỏi có con chưa: 你有孩子吗？",
+   "ex_hanzi": "她有两个孩子。",
+   "ex_pinyin": "Tā yǒu liǎng ge háizi.",
+   "ex_vi": "Cô ấy có hai đứa con.",
+   "emoji": "🧒"
+  },
+  {
+   "hanzi": "男人",
+   "pinyin": "nánrén",
+   "vi": "Đàn ông",
+   "tip": "男 = 田 (ruộng) + 力 (sức): người làm ruộng",
+   "ex_hanzi": "那个男人是谁？",
+   "ex_pinyin": "Nàge nánrén shì shéi?",
+   "ex_vi": "Người đàn ông kia là ai?",
+   "emoji": "👨"
+  },
+  {
+   "hanzi": "女人",
+   "pinyin": "nǚrén",
+   "vi": "Phụ nữ",
+   "tip": "女 là hình người con gái ngồi",
+   "ex_hanzi": "那个女人是老师。",
+   "ex_pinyin": "Nàge nǚrén shì lǎoshī.",
+   "ex_vi": "Người phụ nữ kia là giáo viên.",
+   "emoji": "👩"
+  }
+ ],
+ "quiz": {
+  "hanzi": "妹妹",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Em gái",
+   "Em trai",
+   "Trẻ con"
+  ],
+  "say_vi": "Bạn có em trai hay em gái? Comment bằng tiếng Trung nhé!"
+ },
+ "caption": "Khoe em trai em gái bằng tiếng Trung 👧👦 HSK1 Bài 32 #hoctiengtrung #tiengtrung #hsk1"
+}

@@ -1,0 +1,72 @@
+{
+ "level": 1,
+ "lesson": 31,
+ "file": "HSK1 Bai 31 - Co hay khong",
+ "topic_zh": "你有时间吗？",
+ "topic_vi": "Có hay không?",
+ "badge": "5 từ · 1 phút",
+ "hook": "5 chữ nhỏ xíu này câu tiếng Trung nào cũng cần. Bạn thuộc hết chưa?",
+ "words": [
+  {
+   "hanzi": "有",
+   "pinyin": "yǒu",
+   "vi": "Có",
+   "tip": "Hán Việt: hữu – như \"sở hữu\"",
+   "ex_hanzi": "我有一个哥哥。",
+   "ex_pinyin": "Wǒ yǒu yí ge gēge.",
+   "ex_vi": "Mình có một anh trai.",
+   "emoji": "🙌"
+  },
+  {
+   "hanzi": "没有",
+   "pinyin": "méiyǒu",
+   "vi": "Không có",
+   "tip": "Phủ định của 有 là 没有, không nói 不有",
+   "ex_hanzi": "我没有时间。",
+   "ex_pinyin": "Wǒ méiyǒu shíjiān.",
+   "ex_vi": "Mình không có thời gian.",
+   "emoji": "🤷"
+  },
+  {
+   "hanzi": "不",
+   "pinyin": "bù",
+   "vi": "Không",
+   "tip": "Đứng trước động từ: 不去, 不吃, 不喝",
+   "ex_hanzi": "我不喝咖啡。",
+   "ex_pinyin": "Wǒ bù hē kāfēi.",
+   "ex_vi": "Mình không uống cà phê.",
+   "emoji": "🙅"
+  },
+  {
+   "hanzi": "和",
+   "pinyin": "hé",
+   "vi": "Và",
+   "tip": "Nối hai danh từ: 我和你",
+   "ex_hanzi": "我和妈妈在家。",
+   "ex_pinyin": "Wǒ hé māma zài jiā.",
+   "ex_vi": "Mình và mẹ ở nhà.",
+   "emoji": "🤝"
+  },
+  {
+   "hanzi": "都",
+   "pinyin": "dōu",
+   "vi": "Đều",
+   "tip": "Luôn đứng trước động từ",
+   "ex_hanzi": "我们都喜欢你。",
+   "ex_pinyin": "Wǒmen dōu xǐhuan nǐ.",
+   "ex_vi": "Chúng mình đều thích bạn.",
+   "emoji": "👨‍👩‍👧‍👦"
+  }
+ ],
+ "quiz": {
+  "hanzi": "没有",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Đều",
+   "Không có",
+   "Và"
+  ],
+  "say_vi": "Bạn có thời gian học tiếng Trung không? Comment có hoặc không bằng chữ Hán nhé!"
+ },
+ "caption": "有 hay 没有? 5 chữ nhỏ mà câu nào cũng cần 🙌 HSK1 Bài 31 #hoctiengtrung #tiengtrung #hsk1"
+}

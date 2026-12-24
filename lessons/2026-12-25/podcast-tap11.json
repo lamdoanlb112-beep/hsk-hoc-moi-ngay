@@ -1,0 +1,163 @@
+{
+ "type": "podcast",
+ "episode": 11,
+ "level": "HSK 2–3",
+ "file": "Podcast Tap 11 - Met thi nghi mot chut",
+ "title_zh": "累了就休息一下",
+ "title_pinyin": "Lèi le jiù xiūxi yíxià",
+ "title_vi": "Mệt thì nghỉ một chút",
+ "intro_vi": "",
+ "lines": [
+  {
+   "who": "A",
+   "zh": "阿明，你听，下雨了。",
+   "pinyin": "Āmíng, nǐ tīng, xiàyǔ le.",
+   "vi": "A Minh, cậu nghe này, mưa rồi."
+  },
+  {
+   "who": "B",
+   "zh": "嗯，雨声真好听。",
+   "pinyin": "Ń, yǔshēng zhēn hǎotīng.",
+   "vi": "Ừ, tiếng mưa nghe thích thật."
+  },
+  {
+   "who": "B",
+   "zh": "你今天怎么不说话？",
+   "pinyin": "Nǐ jīntiān zěnme bù shuōhuà?",
+   "vi": "Sao hôm nay cậu ít nói thế?"
+  },
+  {
+   "who": "A",
+   "zh": "我有点儿累。",
+   "pinyin": "Wǒ yǒudiǎnr lèi.",
+   "vi": "Mình hơi mệt."
+  },
+  {
+   "who": "B",
+   "zh": "工作太忙了吗？",
+   "pinyin": "Gōngzuò tài máng le ma?",
+   "vi": "Công việc bận quá à?"
+  },
+  {
+   "who": "A",
+   "zh": "是啊，每天都有很多事。",
+   "pinyin": "Shì a, měitiān dōu yǒu hěn duō shì.",
+   "vi": "Ừ, ngày nào cũng có rất nhiều việc."
+  },
+  {
+   "who": "A",
+   "zh": "我觉得自己做得不够好。",
+   "pinyin": "Wǒ juéde zìjǐ zuò de bú gòu hǎo.",
+   "vi": "Mình thấy mình làm chưa đủ tốt."
+  },
+  {
+   "who": "B",
+   "zh": "你已经很努力了。",
+   "pinyin": "Nǐ yǐjīng hěn nǔlì le.",
+   "vi": "Cậu đã cố gắng lắm rồi."
+  },
+  {
+   "who": "B",
+   "zh": "累了，就休息一下。",
+   "pinyin": "Lèi le, jiù xiūxi yíxià.",
+   "vi": "Mệt rồi thì nghỉ một chút."
+  },
+  {
+   "who": "A",
+   "zh": "可是，事情还没做完。",
+   "pinyin": "Kěshì, shìqing hái méi zuòwán.",
+   "vi": "Nhưng mà việc vẫn chưa làm xong."
+  },
+  {
+   "who": "B",
+   "zh": "没关系，明天再做。",
+   "pinyin": "Méi guānxi, míngtiān zài zuò.",
+   "vi": "Không sao, mai làm tiếp."
+  },
+  {
+   "who": "B",
+   "zh": "来，喝一杯热茶吧。",
+   "pinyin": "Lái, hē yì bēi rè chá ba.",
+   "vi": "Nào, uống một cốc trà nóng đi."
+  },
+  {
+   "who": "A",
+   "zh": "谢谢，真暖和。",
+   "pinyin": "Xièxie, zhēn nuǎnhuo.",
+   "vi": "Cảm ơn cậu, ấm thật."
+  },
+  {
+   "who": "B",
+   "zh": "慢慢喝，不着急。",
+   "pinyin": "Mànmàn hē, bù zháojí.",
+   "vi": "Uống từ từ thôi, không vội."
+  },
+  {
+   "who": "A",
+   "zh": "有你在，真好。",
+   "pinyin": "Yǒu nǐ zài, zhēn hǎo.",
+   "vi": "Có cậu ở đây, thật tốt."
+  },
+  {
+   "who": "B",
+   "zh": "难过的时候，可以告诉我。",
+   "pinyin": "Nánguò de shíhou, kěyǐ gàosu wǒ.",
+   "vi": "Lúc nào buồn, cậu có thể nói với mình."
+  },
+  {
+   "who": "A",
+   "zh": "好。我现在觉得好多了。",
+   "pinyin": "Hǎo. Wǒ xiànzài juéde hǎo duō le.",
+   "vi": "Ừ. Giờ mình thấy đỡ nhiều rồi."
+  },
+  {
+   "who": "B",
+   "zh": "你看，雨小了。",
+   "pinyin": "Nǐ kàn, yǔ xiǎo le.",
+   "vi": "Cậu nhìn kìa, mưa ngớt rồi."
+  },
+  {
+   "who": "A",
+   "zh": "今天晚上，我想早点儿睡。",
+   "pinyin": "Jīntiān wǎnshang, wǒ xiǎng zǎodiǎnr shuì.",
+   "vi": "Tối nay mình muốn ngủ sớm một chút."
+  },
+  {
+   "who": "B",
+   "zh": "好，晚安。明天会更好的。",
+   "pinyin": "Hǎo, wǎn'ān. Míngtiān huì gèng hǎo de.",
+   "vi": "Ừ, ngủ ngon nhé. Ngày mai sẽ tốt hơn."
+  }
+ ],
+ "vocab": [
+  {
+   "hanzi": "努力",
+   "pinyin": "nǔlì",
+   "vi": "Cố gắng"
+  },
+  {
+   "hanzi": "休息",
+   "pinyin": "xiūxi",
+   "vi": "Nghỉ ngơi"
+  },
+  {
+   "hanzi": "暖和",
+   "pinyin": "nuǎnhuo",
+   "vi": "Ấm áp"
+  },
+  {
+   "hanzi": "慢慢",
+   "pinyin": "mànmàn",
+   "vi": "Từ từ"
+  },
+  {
+   "hanzi": "晚安",
+   "pinyin": "wǎn'ān",
+   "vi": "Chúc ngủ ngon"
+  }
+ ],
+ "question_zh": "你今天累不累？",
+ "outro_question_vi": "Hôm nay bạn có mệt không?",
+ "outro_vi": "",
+ "caption": "Mệt thì nghỉ một chút nhé 🌧️🍵 Podcast tiếng Trung nghe để chữa lành, tập 11 #hoctiengtrung #tiengtrung #podcast #chualanh"
+}

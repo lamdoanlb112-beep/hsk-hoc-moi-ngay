@@ -1,0 +1,255 @@
+{
+ "level": 1,
+ "lesson": 33,
+ "file": "HSK1 Bai 33 day du - Cac dia diem trong thanh pho",
+ "topic_zh": "洗手间在哪儿？",
+ "topic_vi": "Các địa điểm trong thành phố",
+ "badge": "12 từ mới · hội thoại · quiz",
+ "hook": "Sang Trung Quốc mà không tìm được nhà vệ sinh thì sao? Học 12 địa điểm hay gặp nhất, đi đâu cũng không lạc!",
+ "words": [
+  {
+   "hanzi": "商店",
+   "pinyin": "shāngdiàn",
+   "vi": "Cửa hàng",
+   "hanviet": "thương điếm",
+   "tip": "商 = buôn bán; 店 = tiệm",
+   "ex_hanzi": "我去商店买东西。",
+   "ex_pinyin": "Wǒ qù shāngdiàn mǎi dōngxi.",
+   "ex_vi": "Mình đi cửa hàng mua đồ."
+  },
+  {
+   "hanzi": "书店",
+   "pinyin": "shūdiàn",
+   "vi": "Hiệu sách",
+   "hanviet": "thư điếm",
+   "tip": "书 (sách) + 店 (tiệm)",
+   "ex_hanzi": "书店在前面。",
+   "ex_pinyin": "Shūdiàn zài qiánmiàn.",
+   "ex_vi": "Hiệu sách ở phía trước."
+  },
+  {
+   "hanzi": "饭店",
+   "pinyin": "fàndiàn",
+   "vi": "Nhà hàng, khách sạn",
+   "hanviet": "phạn điếm",
+   "tip": "饭 (cơm) + 店 (tiệm)",
+   "ex_hanzi": "这个饭店很好。",
+   "ex_pinyin": "Zhège fàndiàn hěn hǎo.",
+   "ex_vi": "Nhà hàng này rất tốt."
+  },
+  {
+   "hanzi": "医院",
+   "pinyin": "yīyuàn",
+   "vi": "Bệnh viện",
+   "hanviet": "y viện",
+   "tip": "医 = y, chữa bệnh – như 医生",
+   "ex_hanzi": "他在医院工作。",
+   "ex_pinyin": "Tā zài yīyuàn gōngzuò.",
+   "ex_vi": "Anh ấy làm việc ở bệnh viện."
+  },
+  {
+   "hanzi": "图书馆",
+   "pinyin": "túshūguǎn",
+   "vi": "Thư viện",
+   "hanviet": "đồ thư quán",
+   "tip": "图 (tranh) + 书 (sách) + 馆 (nhà)",
+   "ex_hanzi": "我在图书馆看书。",
+   "ex_pinyin": "Wǒ zài túshūguǎn kàn shū.",
+   "ex_vi": "Mình đọc sách ở thư viện."
+  },
+  {
+   "hanzi": "火车站",
+   "pinyin": "huǒchēzhàn",
+   "vi": "Ga tàu hoả",
+   "hanviet": "hoả xa trạm",
+   "tip": "火车 = xe lửa; 站 = trạm",
+   "ex_hanzi": "火车站远吗？",
+   "ex_pinyin": "Huǒchēzhàn yuǎn ma?",
+   "ex_vi": "Ga tàu có xa không?"
+  },
+  {
+   "hanzi": "机场",
+   "pinyin": "jīchǎng",
+   "vi": "Sân bay",
+   "hanviet": "cơ trường",
+   "tip": "飞机 (máy bay) + 场 (sân)",
+   "ex_hanzi": "我们坐出租车去机场。",
+   "ex_pinyin": "Wǒmen zuò chūzūchē qù jīchǎng.",
+   "ex_vi": "Chúng mình đi taxi ra sân bay."
+  },
+  {
+   "hanzi": "洗手间",
+   "pinyin": "xǐshǒujiān",
+   "vi": "Nhà vệ sinh",
+   "hanviet": "tẩy thủ gian",
+   "tip": "洗手 = rửa tay – cách nói lịch sự",
+   "ex_hanzi": "请问，洗手间在哪儿？",
+   "ex_pinyin": "Qǐngwèn, xǐshǒujiān zài nǎr?",
+   "ex_vi": "Xin hỏi, nhà vệ sinh ở đâu ạ?"
+  },
+  {
+   "hanzi": "房间",
+   "pinyin": "fángjiān",
+   "vi": "Căn phòng",
+   "hanviet": "phòng gian",
+   "tip": "房 = phòng – nghe gần giống tiếng Việt",
+   "ex_hanzi": "我的房间很小。",
+   "ex_pinyin": "Wǒ de fángjiān hěn xiǎo.",
+   "ex_vi": "Phòng của mình rất nhỏ."
+  },
+  {
+   "hanzi": "地方",
+   "pinyin": "dìfang",
+   "vi": "Nơi, chỗ",
+   "hanviet": "địa phương",
+   "tip": "Hán Việt: địa phương",
+   "ex_hanzi": "你去什么地方？",
+   "ex_pinyin": "Nǐ qù shénme dìfang?",
+   "ex_vi": "Bạn đi chỗ nào thế?"
+  },
+  {
+   "hanzi": "里面",
+   "pinyin": "lǐmiàn",
+   "vi": "Bên trong",
+   "hanviet": "lý diện",
+   "tip": "里 = trong; 面 = phía",
+   "ex_hanzi": "他在里面等你。",
+   "ex_pinyin": "Tā zài lǐmiàn děng nǐ.",
+   "ex_vi": "Anh ấy đợi bạn ở bên trong."
+  },
+  {
+   "hanzi": "外面",
+   "pinyin": "wàimiàn",
+   "vi": "Bên ngoài",
+   "hanviet": "ngoại diện",
+   "tip": "外 = ngoài – như \"ngoại quốc\"",
+   "ex_hanzi": "外面很冷。",
+   "ex_pinyin": "Wàimiàn hěn lěng.",
+   "ex_vi": "Bên ngoài rất lạnh."
+  }
+ ],
+ "dialogue_title_zh": "你在哪儿？",
+ "dialogue_title_vi": "Tìm nhau giữa thành phố",
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "喂，你在哪儿？",
+   "pinyin": "Wéi, nǐ zài nǎr?",
+   "vi": "A lô, bạn đang ở đâu?"
+  },
+  {
+   "who": "B",
+   "zh": "我在火车站。你呢？",
+   "pinyin": "Wǒ zài huǒchēzhàn. Nǐ ne?",
+   "vi": "Mình ở ga tàu. Còn bạn?"
+  },
+  {
+   "who": "A",
+   "zh": "我在书店里面看书。",
+   "pinyin": "Wǒ zài shūdiàn lǐmiàn kàn shū.",
+   "vi": "Mình đang đọc sách trong hiệu sách."
+  },
+  {
+   "who": "B",
+   "zh": "书店在什么地方？",
+   "pinyin": "Shūdiàn zài shénme dìfang?",
+   "vi": "Hiệu sách ở chỗ nào?"
+  },
+  {
+   "who": "A",
+   "zh": "在医院旁边，很近。",
+   "pinyin": "Zài yīyuàn pángbiān, hěn jìn.",
+   "vi": "Ở cạnh bệnh viện, gần lắm."
+  },
+  {
+   "who": "B",
+   "zh": "好，我走路去。",
+   "pinyin": "Hǎo, wǒ zǒulù qù.",
+   "vi": "Được, mình đi bộ tới."
+  },
+  {
+   "who": "A",
+   "zh": "外面冷吗？",
+   "pinyin": "Wàimiàn lěng ma?",
+   "vi": "Bên ngoài lạnh không?"
+  },
+  {
+   "who": "B",
+   "zh": "很冷！我想去洗手间。",
+   "pinyin": "Hěn lěng! Wǒ xiǎng qù xǐshǒujiān.",
+   "vi": "Lạnh lắm! Mình muốn đi vệ sinh."
+  },
+  {
+   "who": "A",
+   "zh": "商店里面有洗手间。",
+   "pinyin": "Shāngdiàn lǐmiàn yǒu xǐshǒujiān.",
+   "vi": "Trong cửa hàng có nhà vệ sinh đó."
+  },
+  {
+   "who": "B",
+   "zh": "谢谢！我们中午吃什么？",
+   "pinyin": "Xièxie! Wǒmen zhōngwǔ chī shénme?",
+   "vi": "Cảm ơn! Trưa nay mình ăn gì?"
+  },
+  {
+   "who": "A",
+   "zh": "去前面的饭店吧，那儿的面条很好吃！",
+   "pinyin": "Qù qiánmiàn de fàndiàn ba, nàr de miàntiáo hěn hǎochī!",
+   "vi": "Đến nhà hàng phía trước nhé, mì ở đó ngon lắm!"
+  }
+ ],
+ "quiz": [
+  {
+   "hanzi": "洗手间",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Căn phòng",
+    "Nhà vệ sinh",
+    "Hiệu sách"
+   ],
+   "answer": 1
+  },
+  {
+   "hanzi": "机场",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Sân bay",
+    "Ga tàu hoả",
+    "Bệnh viện"
+   ],
+   "answer": 0
+  },
+  {
+   "hanzi": "图书馆",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Nhà hàng",
+    "Cửa hàng",
+    "Thư viện"
+   ],
+   "answer": 2
+  },
+  {
+   "hanzi": "外面",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Bên trong",
+    "Bên ngoài",
+    "Phía trước"
+   ],
+   "answer": 1
+  },
+  {
+   "hanzi": "医院",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Bệnh viện",
+    "Thư viện",
+    "Sân bay"
+   ],
+   "answer": 0
+  }
+ ],
+ "outro_question_vi": "Bây giờ bạn đang ở đâu? Comment bằng tiếng Trung nhé: 我在……",
+ "caption": "Đi Trung Quốc không sợ lạc: 12 địa điểm phải biết 🏙️ HSK1 Bài 33 đầy đủ #hoctiengtrung #tiengtrung #hsk1"
+}
