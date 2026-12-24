@@ -1,0 +1,41 @@
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+khung 0 / 2872
+khung 600 / 2872
+khung 1200 / 2872
+khung 1800 / 2872
+khung 2400 / 2872
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 37 - Tren ban tiec.mp4  (95.8s, 31 câu đọc)
+khung 0 / 3014
+khung 600 / 3014
+khung 1200 / 3014
+khung 1800 / 3014
+khung 2400 / 3014
+khung 3000 / 3014
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 38 - Nho nguoi khac giup.mp4  (100.5s, 31 câu đọc)
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+khung 0 / 3092
+khung 600 / 3092
+khung 1200 / 3092
+khung 1800 / 3092
+khung 2400 / 3092
+khung 3000 / 3092
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 39 - Thanh ngu ve thoi tiet.mp4  (103.1s, 31 câu đọc)
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+khung 0 / 2477
+khung 600 / 2477
+khung 1200 / 2477
+khung 1800 / 2477
+khung 2400 / 2477
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 40 - 5 tu hay doc sai phan 2.mp4  (82.6s, 31 câu đọc)
+CÒN LẠI (lượt sau):
