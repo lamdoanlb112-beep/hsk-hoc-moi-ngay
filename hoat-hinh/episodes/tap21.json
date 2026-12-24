@@ -1,0 +1,109 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 21 - To va nho",
+ "html": "tap21.html",
+ "audio": "tap21_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 6.0,
+   "text": "Thỏ Bông tinh nghịch. Tập hai mươi mốt: Cái nào to, cái nào nhỏ?"
+  },
+  {
+   "who": "bear",
+   "start": 7.4,
+   "end": 11.6,
+   "text": "Thỏ Bông ơi, mình cùng chơi trò to và nhỏ nhé!"
+  },
+  {
+   "who": "bunny",
+   "start": 12.3,
+   "end": 14.6,
+   "text": "Hay quá! Bắt đầu thôi!"
+  },
+  {
+   "who": "narr",
+   "start": 15.8,
+   "end": 19.3,
+   "text": "Đây là hai quả táo. Quả nào to nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 21.9,
+   "end": 24.1,
+   "text": "Quả bên trái to hơn!"
+  },
+  {
+   "who": "narr",
+   "start": 25.1,
+   "end": 28.3,
+   "text": "Đúng rồi! Một quả to, một quả nhỏ."
+  },
+  {
+   "who": "narr",
+   "start": 29.7,
+   "end": 33.5,
+   "text": "Còn đây là hai cái cây. Cây nào cao nhỉ?"
+  },
+  {
+   "who": "bear",
+   "start": 36.1,
+   "end": 39.3,
+   "text": "Cây bên phải cao, cao tới tận mây!"
+  },
+  {
+   "who": "narr",
+   "start": 40.3,
+   "end": 43.5,
+   "text": "Giỏi quá! Một cây cao, một cây thấp."
+  },
+  {
+   "who": "narr",
+   "start": 44.9,
+   "end": 47.7,
+   "text": "Bây giờ, ai to, ai nhỏ nào?"
+  },
+  {
+   "who": "bear",
+   "start": 50.1,
+   "end": 52.7,
+   "text": "Tớ to! Tớ là Gấu Mập!"
+  },
+  {
+   "who": "bunny",
+   "start": 53.5,
+   "end": 56.7,
+   "text": "Tớ nhỏ! Nhưng tớ nhảy cao lắm nhé!"
+  },
+  {
+   "who": "bear",
+   "start": 58.3,
+   "end": 61.8,
+   "text": "To hay nhỏ, chúng mình vẫn là bạn thân!"
+  },
+  {
+   "who": "narr",
+   "start": 63.2,
+   "end": 67.6,
+   "text": "Bài học hôm nay: mỗi người một khác, ai cũng đáng yêu."
+  },
+  {
+   "who": "narr",
+   "start": 68.4,
+   "end": 71.6,
+   "text": "Trong nhà bạn, cái gì to nhất nhỉ?"
+  },
+  {
+   "who": "narr",
+   "start": 73.4,
+   "end": 76.6,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 77.4,
+   "end": 79.4,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}

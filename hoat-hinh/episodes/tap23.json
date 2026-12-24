@@ -1,0 +1,109 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 23 - Bo rac vao thung",
+ "html": "tap23.html",
+ "audio": "tap23_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 5.7,
+   "text": "Thỏ Bông tinh nghịch. Tập hai mươi ba: Bỏ rác vào thùng nhé!"
+  },
+  {
+   "who": "bunny",
+   "start": 7.1,
+   "end": 11.2,
+   "text": "Chuối ngon quá! Ăn xong rồi, vứt vỏ ở đây thôi!"
+  },
+  {
+   "who": "bear",
+   "start": 12.2,
+   "end": 14.8,
+   "text": "La la la, trời đẹp quá!"
+  },
+  {
+   "who": "bear",
+   "start": 15.6,
+   "end": 18.2,
+   "text": "Ối! Trơn quá! Tớ ngã rồi!"
+  },
+  {
+   "who": "bunny",
+   "start": 19.2,
+   "end": 23.0,
+   "text": "Ôi, tại tớ vứt vỏ chuối. Tớ xin lỗi cậu!"
+  },
+  {
+   "who": "bear",
+   "start": 23.8,
+   "end": 26.9,
+   "text": "Tớ không sao. Mình cùng nhặt rác nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 27.9,
+   "end": 32.4,
+   "text": "Thùng màu xanh lá là để vỏ trái cây và lá cây."
+  },
+  {
+   "who": "bunny",
+   "start": 33.2,
+   "end": 35.7,
+   "text": "Vỏ chuối vào thùng xanh lá!"
+  },
+  {
+   "who": "narr",
+   "start": 37.5,
+   "end": 41.6,
+   "text": "Thùng màu vàng là để chai và giấy, để dùng lại."
+  },
+  {
+   "who": "bear",
+   "start": 42.4,
+   "end": 45.0,
+   "text": "Cái chai vào thùng màu vàng!"
+  },
+  {
+   "who": "bunny",
+   "start": 46.8,
+   "end": 49.7,
+   "text": "Tờ giấy cũng vào thùng màu vàng!"
+  },
+  {
+   "who": "narr",
+   "start": 51.5,
+   "end": 54.9,
+   "text": "Sạch quá rồi! Hoa và bươm bướm cũng vui."
+  },
+  {
+   "who": "narr",
+   "start": 55.9,
+   "end": 59.7,
+   "text": "Nhớ nhé: nhặt rác xong, mình rửa tay thật sạch."
+  },
+  {
+   "who": "narr",
+   "start": 60.7,
+   "end": 65.5,
+   "text": "Bài học hôm nay: bỏ rác đúng chỗ, cho công viên sạch đẹp."
+  },
+  {
+   "who": "narr",
+   "start": 66.3,
+   "end": 69.1,
+   "text": "Nhà bạn có thùng rác màu gì?"
+  },
+  {
+   "who": "narr",
+   "start": 70.9,
+   "end": 74.1,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 74.9,
+   "end": 76.9,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}

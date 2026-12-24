@@ -1,0 +1,109 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 22 - Cho den luot minh",
+ "html": "tap22.html",
+ "audio": "tap22_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 5.4,
+   "text": "Thỏ Bông tinh nghịch. Tập hai mươi hai: Chờ đến lượt mình!"
+  },
+  {
+   "who": "narr",
+   "start": 6.8,
+   "end": 10.6,
+   "text": "Hôm nay, công viên có một chiếc cầu trượt mới."
+  },
+  {
+   "who": "bunny",
+   "start": 11.4,
+   "end": 14.3,
+   "text": "Oa, cầu trượt! Tớ muốn chơi trước!"
+  },
+  {
+   "who": "bear",
+   "start": 15.1,
+   "end": 18.3,
+   "text": "Thỏ Bông ơi, tớ đang xếp hàng mà."
+  },
+  {
+   "who": "bunny",
+   "start": 19.1,
+   "end": 21.6,
+   "text": "Nhưng tớ muốn chơi ngay cơ!"
+  },
+  {
+   "who": "narr",
+   "start": 22.6,
+   "end": 27.0,
+   "text": "Nếu ai cũng chen lên, các bạn sẽ dễ bị ngã đấy."
+  },
+  {
+   "who": "bear",
+   "start": 27.8,
+   "end": 31.6,
+   "text": "Mình xếp hàng nhé! Tớ trước, rồi đến lượt cậu."
+  },
+  {
+   "who": "bunny",
+   "start": 32.4,
+   "end": 35.9,
+   "text": "Ừ, tớ sẽ chờ. Xin lỗi Gấu Mập nhé!"
+  },
+  {
+   "who": "bear",
+   "start": 37.1,
+   "end": 39.4,
+   "text": "Tớ trượt đây! Vui quá!"
+  },
+  {
+   "who": "bear",
+   "start": 42.0,
+   "end": 44.5,
+   "text": "Đến lượt cậu rồi, Thỏ Bông!"
+  },
+  {
+   "who": "bunny",
+   "start": 45.5,
+   "end": 48.4,
+   "text": "Yeah! Cảm ơn cậu! Tớ trượt đây!"
+  },
+  {
+   "who": "narr",
+   "start": 51.2,
+   "end": 55.3,
+   "text": "Trong lúc chờ, mình có thể đếm từ một đến năm."
+  },
+  {
+   "who": "narr",
+   "start": 55.9,
+   "end": 58.2,
+   "text": "Một, hai, ba, bốn, năm!"
+  },
+  {
+   "who": "narr",
+   "start": 60.0,
+   "end": 65.0,
+   "text": "Bài học hôm nay: xếp hàng và chờ đến lượt, ai cũng được chơi."
+  },
+  {
+   "who": "narr",
+   "start": 65.8,
+   "end": 69.0,
+   "text": "Bạn thích chơi trò gì ở công viên?"
+  },
+  {
+   "who": "narr",
+   "start": 70.8,
+   "end": 74.0,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 74.8,
+   "end": 76.8,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}
