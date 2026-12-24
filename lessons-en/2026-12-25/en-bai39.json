@@ -1,0 +1,67 @@
+{
+ "lesson": 39,
+ "file": "EN Bai 39 - Thanh ngu ve thoi tiet",
+ "topic_en": "Weather idioms",
+ "topic_vi": "5 thành ngữ về thời tiết",
+ "badge": "5 thành ngữ · 1 phút",
+ "hook": "Under the weather không phải là đứng dưới trời đâu nhé 🌧️",
+ "words": [
+  {
+   "en": "Under the weather",
+   "ipa": "/ˈʌndər ðə ˈweðər/",
+   "vi": "Không khoẻ trong người",
+   "tip": "Nói nhẹ nhàng khi hơi ốm",
+   "ex_en": "I'm feeling a bit under the weather.",
+   "ex_vi": "Mình thấy không khoẻ lắm.",
+   "emoji": "🤒"
+  },
+  {
+   "en": "Break the ice",
+   "ipa": "/breɪk ðə aɪs/",
+   "vi": "Phá tan sự ngại ngùng",
+   "tip": "Nghĩa đen: phá băng",
+   "ex_en": "He told a joke to break the ice.",
+   "ex_vi": "Anh ấy kể chuyện vui cho đỡ ngại.",
+   "emoji": "🧊"
+  },
+  {
+   "en": "On cloud nine",
+   "ipa": "/ɑːn klaʊd naɪn/",
+   "vi": "Vui như trên mây",
+   "tip": "Giống tiếng Việt: vui như bay trên mây",
+   "ex_en": "She's on cloud nine today!",
+   "ex_vi": "Hôm nay cô ấy vui như trên mây!",
+   "emoji": "☁️"
+  },
+  {
+   "en": "A storm in a teacup",
+   "ipa": "/ə stɔːrm ɪn ə ˈtiːkʌp/",
+   "vi": "Chuyện bé xé ra to",
+   "tip": "Nghĩa đen: cơn bão trong tách trà",
+   "ex_en": "Don't worry. It's a storm in a teacup.",
+   "ex_vi": "Đừng lo. Chuyện bé xé ra to thôi.",
+   "emoji": "🍵"
+  },
+  {
+   "en": "Every cloud has a silver lining",
+   "ipa": "/ˈevri klaʊd hæz ə ˈsɪlvər ˈlaɪnɪŋ/",
+   "vi": "Trong cái rủi có cái may",
+   "tip": "Mây nào cũng có viền bạc phía sau",
+   "ex_en": "Stay strong. Every cloud has a silver lining.",
+   "ex_vi": "Cố lên. Trong cái rủi có cái may mà.",
+   "emoji": "🌤️"
+  }
+ ],
+ "quiz": {
+  "en": "Under the weather",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Đứng dưới mưa",
+   "Trời đang đẹp",
+   "Không khoẻ trong người"
+  ],
+  "answer": 2,
+  "say_vi": "Câu hỏi nhanh! Hôm nay bạn đang on cloud nine hay under the weather? Comment nhé!"
+ },
+ "caption": "5 thành ngữ thời tiết nghe là hiểu ngay 🌧️ #hoctienganh #idioms #english #shorts"
+}

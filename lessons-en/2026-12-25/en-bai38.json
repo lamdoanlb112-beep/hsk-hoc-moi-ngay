@@ -1,0 +1,67 @@
+{
+ "lesson": 38,
+ "file": "EN Bai 38 - Nho nguoi khac giup",
+ "topic_en": "Asking for help",
+ "topic_vi": "5 câu nhờ giúp đỡ",
+ "badge": "5 câu · 1 phút",
+ "hook": "Đừng chỉ nói Help me! Nhờ thế này mới lịch sự 🙏",
+ "words": [
+  {
+   "en": "Could you give me a hand?",
+   "ipa": "/kʊd juː ɡɪv miː ə hænd/",
+   "vi": "Giúp mình một tay nhé?",
+   "tip": "Give a hand = giúp một tay, giống hệt tiếng Việt",
+   "ex_en": "Could you give me a hand with this box?",
+   "ex_vi": "Bạn giúp mình bê cái hộp này nhé?",
+   "emoji": "🤲"
+  },
+  {
+   "en": "Could you do me a favor?",
+   "ipa": "/kʊd juː duː miː ə ˈfeɪvər/",
+   "vi": "Giúp mình việc này được không?",
+   "tip": "Dùng để mở lời trước khi nhờ",
+   "ex_en": "Hey, could you do me a favor?",
+   "ex_vi": "Này, bạn giúp mình một việc được không?",
+   "emoji": "🙏"
+  },
+  {
+   "en": "Whenever you have time",
+   "ipa": "/wenˈevər juː hæv taɪm/",
+   "vi": "Khi nào bạn rảnh cũng được",
+   "tip": "Nói thêm để người kia không thấy gấp",
+   "ex_en": "Please call me whenever you have time.",
+   "ex_vi": "Khi nào rảnh bạn gọi mình nhé.",
+   "emoji": "⏰"
+  },
+  {
+   "en": "I owe you one",
+   "ipa": "/aɪ oʊ juː wʌn/",
+   "vi": "Mình nợ bạn lần này",
+   "tip": "Cảm ơn thân mật sau khi được giúp",
+   "ex_en": "Thanks so much. I owe you one!",
+   "ex_vi": "Cảm ơn nhiều. Mình nợ bạn lần này!",
+   "emoji": "🤝"
+  },
+  {
+   "en": "Thanks anyway",
+   "ipa": "/θæŋks ˈeniweɪ/",
+   "vi": "Dù sao cũng cảm ơn nhé",
+   "tip": "Khi người ta không giúp được",
+   "ex_en": "That's okay. Thanks anyway!",
+   "ex_vi": "Không sao đâu. Dù sao cũng cảm ơn nhé!",
+   "emoji": "😊"
+  }
+ ],
+ "quiz": {
+  "en": "I owe you one",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Mình nợ bạn lần này",
+   "Bạn nợ mình tiền",
+   "Mình có một cái"
+  ],
+  "answer": 0,
+  "say_vi": "Câu hỏi nhanh! Gần đây ai đã giúp bạn? Comment cảm ơn họ bằng tiếng Anh nhé!"
+ },
+ "caption": "Nhờ giúp đỡ bằng tiếng Anh sao cho lịch sự? 🙏 #hoctienganh #tienganhgiaotiep #english #shorts"
+}

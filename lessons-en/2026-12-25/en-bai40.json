@@ -1,0 +1,67 @@
+{
+ "lesson": 40,
+ "file": "EN Bai 40 - 5 tu hay doc sai phan 2",
+ "topic_en": "Tricky words 2",
+ "topic_vi": "5 từ hay đọc sai (phần 2)",
+ "badge": "5 từ · 1 phút",
+ "hook": "Clothes đọc là gì? Rất nhiều người đọc sai 😱",
+ "words": [
+  {
+   "en": "Clothes",
+   "ipa": "/kloʊz/",
+   "vi": "Quần áo",
+   "tip": "Đọc gần giống close, không đọc clo-thét",
+   "ex_en": "I need some new clothes.",
+   "ex_vi": "Mình cần vài bộ quần áo mới.",
+   "emoji": "👕"
+  },
+  {
+   "en": "Receipt",
+   "ipa": "/rɪˈsiːt/",
+   "vi": "Hoá đơn",
+   "tip": "Chữ p câm: ri-SÍT",
+   "ex_en": "Can I have the receipt, please?",
+   "ex_vi": "Cho mình xin hoá đơn nhé?",
+   "emoji": "🧾"
+  },
+  {
+   "en": "Recipe",
+   "ipa": "/ˈresəpi/",
+   "vi": "Công thức nấu ăn",
+   "tip": "Có 3 âm tiết: RÉ-xờ-pi",
+   "ex_en": "This is my mom's recipe.",
+   "ex_vi": "Đây là công thức của mẹ mình.",
+   "emoji": "📖"
+  },
+  {
+   "en": "Chocolate",
+   "ipa": "/ˈtʃɔːklət/",
+   "vi": "Sô-cô-la",
+   "tip": "Chỉ 2 âm tiết: CHÓC-lợt",
+   "ex_en": "I love hot chocolate.",
+   "ex_vi": "Mình mê sô-cô-la nóng.",
+   "emoji": "🍫"
+  },
+  {
+   "en": "Debt",
+   "ipa": "/det/",
+   "vi": "Món nợ",
+   "tip": "Chữ b câm: đọc là đét",
+   "ex_en": "He is in debt.",
+   "ex_vi": "Anh ấy đang mắc nợ.",
+   "emoji": "💸"
+  }
+ ],
+ "quiz": {
+  "en": "Receipt",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Công thức nấu ăn",
+   "Hoá đơn",
+   "Món nợ"
+  ],
+  "answer": 1,
+  "say_vi": "Câu hỏi nhanh! Từ nào bạn từng đọc sai? Comment cho mình biết nhé!"
+ },
+ "caption": "5 từ tiếng Anh rất hay đọc sai, phần 2 😱 #hoctienganh #phatam #english #shorts"
+}
