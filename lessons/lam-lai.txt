@@ -1,0 +1,5 @@
+# Bai can dung lai
+lessons/2026-12-27/hsk1-bai37.json
+lessons/2026-12-27/hsk1-bai38.json
+lessons/2026-12-27/hsklong-hsk1-bai39.json
+lessons-en/2026-12-27/en-bai47.json
