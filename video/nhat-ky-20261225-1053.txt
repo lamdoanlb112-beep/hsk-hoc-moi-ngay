@@ -1,0 +1,114 @@
+[0;93m2026-12-25 10:34:52.043090619 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.95 lần 1 | HSK 1, bài 37. Con mèo ở trên bàn hay dưới bàn? Học 5 từ này là chỉ đúng chỗ ngay! | nghe: HXK1-737, con mèo ở trên bàn hay dưới bàn, học 5 từ này là chỉ đúng chỗ ngay.
+[Hà Nội Đoan Trang] 1.00 lần 2 | Phía trên | nghe: Phía trên
+[Hà Nội Đoan Trang] 1.00 lần 1 | Điện thoại ở trên bàn. | nghe: Điện thoại ở trên bàn.
+[Hà Nội Đoan Trang] 1.00 lần 2 | Phía dưới | nghe: Phía dưới
+[Hà Nội Đoan Trang] 0.97 lần 1 | Con mèo ở dưới ghế. | nghe: Con mèo ở dưới gế
+[Hà Nội Đoan Trang] 0.55 lần 5 | Ở giữa | nghe: Ở dựa?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình ngồi ở giữa họ. | nghe: Mình ngồi ở giữa họ.
+[Hà Nội Đoan Trang] 0.88 lần 5 | Đối diện | nghe: Nối diện
+[Hà Nội Đoan Trang] 0.94 lần 1 | Hiệu sách ở đối diện trường học. | nghe: liều sách ở đối diện trường học.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Gần đây | nghe: gần đây
+[Hà Nội Đoan Trang] 0.91 lần 1 | Gần đây có quán ăn không? | nghe: Nhìn gần đây có quán ăn không?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Đố vui! Chữ này nghĩa là gì? | nghe: Đố vui. Chữ này nghĩa là gì?
+[Hà Nội Đoan Trang] 0.90 lần 1 | Đáp án là B: Phía dưới! | nghe: Đắp Ản là B, phía dưới.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Đối diện nhà bạn có gì? Comment cho mình biết nhé! | nghe: Đối diện nhà bạn có gì? Comment cho mình biết nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhớ đăng ký kênh để học mỗi ngày nhé!
+khung 0 / 2229
+khung 600 / 2229
+khung 1200 / 2229
+khung 1800 / 2229
+lỗi trang: []
+XONG (phim bài học): out/HSK1 Bai 37 - Tren duoi giua.mp4  (74.3s, 31 câu đọc)
+[0;93m2026-12-25 10:38:18.672426303 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.94 lần 1 | HSK 1, bài 38. Tiếng Việt nói một con mèo, một quyển sách. Vậy tiếng Trung nói thế nào? | nghe: HSK1-738, tiếng Việt nói một con mèo, một quần sách. Vậy tiếng Trung nói thế nào?
+[Hà Nội Đoan Trang] 1.00 lần 4 | Cái, người | nghe: Cái Người
+[Hà Nội Đoan Trang] 1.00 lần 4 | Mình có hai chị gái. | nghe: Mình có hai chị gái.
+[Hà Nội Đoan Trang] 0.80 lần 5 | Quyển | nghe: Quyên
+[Hà Nội Đoan Trang] 0.96 lần 1 | Mình đã mua ba quyển sách. | nghe: Mình đã mua ba quyền sách.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Con | nghe: Con!
+[Hà Nội Đoan Trang] 0.91 lần 2 | Nhà cô ấy có một con mèo nhỏ. | nghe: Nhà của ấy có một con meo nhỏ.
+[Hà Nội Đoan Trang] 0.92 lần 5 | Chiếc (áo); việc | nghe: Chiếc ảo việc.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Chiếc áo này rất đẹp. | nghe: Chiếc áo này rất đẹp.
+[Hà Nội Đoan Trang] 0.83 lần 5 | Cốc, ly | nghe: Cóc ly.
+[Hà Nội Đoan Trang] 0.83 lần 5 | Cho mình một cốc trà nóng. | nghe: Cho mình 1 cốc chà nóng.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Đố vui! Chữ này nghĩa là gì? | nghe: Đố vui. Chữ này nghĩa là gì?
+[Hà Nội Đoan Trang] 0.95 lần 1 | Đáp án là C: Quyển sách! | nghe: Đáp án là C, quyền sách.
+[Hà Nội Đoan Trang] 0.92 lần 1 | Nhà bạn có mấy con mèo? Comment bằng tiếng Trung nhé! | nghe: Nhà bạn có mấy con mèo? Comment đẳng tiếng chung nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhớ đăng ký kênh để học mỗi ngày nhé!
+khung 0 / 2214
+khung 600 / 2214
+khung 1200 / 2214
+khung 1800 / 2214
+lỗi trang: []
+XONG (phim bài học): out/HSK1 Bai 38 - Luong tu.mp4  (73.8s, 31 câu đọc)
+[0;93m2026-12-25 10:42:12.234425437 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.97 lần 1 | HSK 1, bài 39: 12 từ giúp nói câu dài hơn. Bạn chỉ nói được câu ngắn thôi? Hôm nay cùng học 12 từ nhỏ xíu, giúp bạn nối thành câu dài và tự nhiên hơn! | nghe: HSEC 1-739-12 từ giúp nói câu dài hơn.  Bạn chỉ nói được câu ngắn thôi.  Hôm nay cùng học 12 từ nhỏ xíu, giúp bạn nối thành câu dài và tự nhiên hơn.
+[Hà Nội Đoan Trang] 0.96 lần 1 | Hôm nay chúng ta học 12 từ mới, một đoạn hội thoại và làm quiz cuối bài. Bắt đầu nhé! | nghe: Hôm nay chúng ta học 12 cửa mới, một đoạn hội thoại và làm quiz cuối bài. Bắt đầu nha!
+[Hà Nội Đoan Trang] 1.00 lần 3 | Bởi vì | nghe: Bởi vì...
+[Hà Nội Đoan Trang] 0.94 lần 1 | Hay đi cùng 所以 thành một cặp | nghe: Hay đi cùng thành một cặp.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Vì trời mưa nên mình không đi. | nghe: Vì trời mưa nên mình không đi.
+[Hà Nội Đoan Trang] 0.93 lần 5 | Cho nên | nghe: chào nên
+[Hà Nội Đoan Trang] 0.92 lần 2 | Đứng đầu vế kết quả | nghe: Đứng đầu với kết quả.
+[Hà Nội Đoan Trang] 0.96 lần 2 | Mình rất mệt nên muốn nghỉ. | nghe: Mình rất mệt nên muốn nghĩ.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nhưng mà | nghe: Nhưng mà...
+[Hà Nội Đoan Trang] 0.93 lần 2 | Nói vế sau trái với vế trước | nghe: Nói về sau trái với về trước.
+[Hà Nội Đoan Trang] 0.95 lần 1 | Tiếng Trung khó, nhưng mình thích. | nghe: Tiện trung khó, nhưng mình thích.
+[Hà Nội Đoan Trang] 0.67 lần 5 | Hay là | nghe: Hãy la!
+[Hà Nội Đoan Trang] 0.89 lần 5 | Dùng trong câu hỏi để chọn một trong hai | nghe: Dùng trong câu hỏi để chọn 1 trong 2.
+[Hà Nội Đoan Trang] 0.93 lần 1 | Bạn uống trà hay uống cà phê? | nghe: Bạn uống chà hay uống cà phê?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Vẫn, còn | nghe: vẫn còn
+[Hà Nội Đoan Trang] 0.84 lần 5 | Nói thêm: 还有 = còn có | nghe: Nói thêm, mang còn có.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Anh ấy vẫn đang ngủ. | nghe: Anh ấy vẫn đang ngủ.
+[Hà Nội Đoan Trang] 0.88 lần 5 | Thì, ngay | nghe: Tìm ngay!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nói việc xảy ra sớm hoặc ngay lập tức | nghe: Nói việc xảy ra sớm hoặc ngay lập tức.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình đi ngay bây giờ. | nghe: Mình đi ngay bây giờ.
+[Hà Nội Đoan Trang] 1.00 lần 2 | Lại, nữa | nghe: Lại nữa.
+[Hà Nội Đoan Trang] 0.92 lần 2 | Trong 再见: hẹn gặp lại | nghe: Trong hẹn gặp lại!
+[Hà Nội Đoan Trang] 0.96 lần 1 | Bạn nói lại một lần nữa nhé. | nghe: Bạn nói lại một lần nữa nhe.
+[Hà Nội Đoan Trang] 1.00 lần 2 | Đã | nghe: Đã.
+[Hà Nội Đoan Trang] 0.77 lần 5 | Cuối câu hay có 了 | nghe: Hũi câu hay có?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình đã ăn cơm rồi. | nghe: Mình đã ăn cơm rồi.
+[Hà Nội Đoan Trang] 0.50 lần 5 | Trước, trước tiên | nghe: Chiếc chiếc tiên
+[Hà Nội Đoan Trang] 1.00 lần 1 | Đứng trước động từ | nghe: Đứng trước động từ.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Bạn ăn trước đi, mình đợi anh ấy. | nghe: Bạn ăn trước đi, mình đợi anh ấy.
+[Hà Nội Đoan Trang] 1.00 lần 5 | Từ | nghe: Từ...
+[Hà Nội Đoan Trang] 0.67 lần 5 | 从,到, = từ, đến | nghe: Đăng từ đến.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình đến từ Việt Nam. | nghe: Mình đến từ Việt Nam.
+[Hà Nội Đoan Trang] 1.00 lần 3 | Cùng, với | nghe: Cùng với...
+[Hà Nội Đoan Trang] 0.73 lần 5 | 跟 + người + 一起 = cùng với ai | nghe: Cậu người cậu bằng cùng với ai?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình nấu cơm cùng mẹ. | nghe: Mình nấu cơm cùng mẹ.
+[Hà Nội Đoan Trang] 1.00 lần 2 | Dùng, bằng | nghe: Dùng bằng
+[Hà Nội Đoan Trang] 1.00 lần 1 | Dùng cái gì để làm việc gì | nghe: Dùng cái gì để làm việc gì?
+[Hà Nội Đoan Trang] 0.94 lần 1 | Mình học tiếng Trung bằng điện thoại. | nghe: Mình học tiếng chung bằng điện thoại.
+[Hà Nội Đoan Trang] 0.98 lần 1 | Bây giờ cùng nghe một đoạn hội thoại dùng các từ vừa học nhé! | nghe: Bây giờ cùng nghe một đoạn hội thoại dung các từ vừa học nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Bạn vẫn đang học à? | nghe: bạn vẫn đang học à?
+[Hà Nội Thiền Tâm Đức] 0.95 lần 1 | Ừ, mình đang học tiếng Trung bằng điện thoại. | nghe: Ừ, mình đang học tiếng chung bằng điện thoại.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Sao bạn học tiếng Trung? | nghe: Sao bạn học tiếng Trung?
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Vì mình thích xem phim Trung Quốc. | nghe: vì mình thích xem phim Trung Quốc.
+[Hà Nội Đoan Trang] 0.83 lần 5 | Tiếng Trung có khó không? | nghe: Thiên chung có khó không?
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Hơi khó, nhưng rất thú vị. | nghe: Hơi khó, nhưng rất thú vị.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mỗi ngày bạn học bao lâu? | nghe: Mỗi ngày bạn học bao lâu?
+[Hà Nội Thiền Tâm Đức] 0.78 lần 5 | Từ tám giờ đến chín giờ. | nghe: Từ 8 giờ đến 9 giờ.
+[Hà Nội Đoan Trang] 1.00 lần 2 | Bây giờ đã chín rưỡi rồi! | nghe: Bây giờ đã chín rưỡi rồi.
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Thật à? Mình đói rồi. | nghe: Thật à! Mình đói rồi!
+[Hà Nội Đoan Trang] 0.96 lần 1 | Ăn trước đã. Bạn muốn ăn mì hay ăn cơm? | nghe: Hẳn trước đã, bạn muốn ăn mì hay ăn cơm.
+[Hà Nội Thiền Tâm Đức] 0.95 lần 1 | Mì! Mình đi cùng bạn. | nghe: Mỳ, mình đi cùng bạn.
+[Hà Nội Đoan Trang] 0.94 lần 1 | Ôn tập nhanh. Đọc to theo mình nhé! | nghe: Ôn cập nhanh, lọc to theo mình nhé!
+[Hà Nội Đoan Trang] 0.92 lần 5 | Câu 1. 但是 nghĩa là gì? | nghe: Câu 1, nghĩa là gì?
+[Hà Nội Đoan Trang] 0.94 lần 4 | Đáp án là Nhưng mà. | nghe: Đắp án là nhưng mà
+[Hà Nội Đoan Trang] 0.92 lần 1 | Câu 2. 已经 nghĩa là gì? | nghe: Câu 2 nghĩa là gì?
+[Hà Nội Đoan Trang] 0.92 lần 1 | Đáp án là Đã. | nghe: Đắp án là đã.
+[Hà Nội Đoan Trang] 0.92 lần 3 | Câu 3. 还是 nghĩa là gì? | nghe: Câu 3 nghĩa là gì?
+[Hà Nội Đoan Trang] 0.88 lần 5 | Đáp án là Hay là. | nghe: Đắp Ản là hay là...
+[Hà Nội Đoan Trang] 0.94 lần 2 | Câu 4. 用 nghĩa là gì? | nghe: Câu 4, nghĩa là gì?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Đáp án là Dùng, bằng. | nghe: Đáp án là dùng bằng.
+[Hà Nội Đoan Trang] 0.92 lần 1 | Câu 5. 所以 nghĩa là gì? | nghe: Câu 5 nghĩa là gì?
+[Hà Nội Đoan Trang] 0.94 lần 2 | Đáp án là Cho nên. | nghe: Đắp án là cho nên
+[Hà Nội Đoan Trang] 0.99 lần 1 | Bài học hôm nay đến đây là hết. Bạn nhớ được bao nhiêu từ? Comment cho mình biết và đăng ký kênh để học bài tiếp theo nhé! | nghe: Bài học hôm nay đến đây là hết. Bạn nhớ được bao nhiêu tử?  Comment cho mình biết và đăng ký kênh để học bài tiếp theo nhé!
+XONG: out/HSK1 Bai 39 day du - 12 tu noi cau.mp4  (318.6s, 123 câu đọc)
+XONG: out/Podcast Tap 13 - Nho nha thi goi cho me.mp4  (143.9s, 27 câu đọc)
+CÒN LẠI (lượt sau):
