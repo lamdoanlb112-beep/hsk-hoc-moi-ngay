@@ -1,0 +1,73 @@
+{
+ "level": 1,
+ "lesson": 34,
+ "file": "HSK1 Bai 34 - Nam tu de hoi",
+ "topic_zh": "他是谁？",
+ "topic_vi": "Năm từ để hỏi",
+ "badge": "5 từ · 1 phút",
+ "hook": "Muốn hỏi ai, tại sao, thế nào bằng tiếng Trung? Chỉ cần 5 từ này!",
+ "words": [
+  {
+   "hanzi": "谁",
+   "pinyin": "shéi",
+   "vi": "Ai",
+   "tip": "Đứng đúng chỗ của câu trả lời, không cần lên đầu câu",
+   "ex_hanzi": "他是谁？",
+   "ex_pinyin": "Tā shì shéi?",
+   "ex_vi": "Anh ấy là ai?",
+   "emoji": "🕵️"
+  },
+  {
+   "hanzi": "为什么",
+   "pinyin": "wèishénme",
+   "vi": "Tại sao",
+   "tip": "Trả lời bằng 因为 – bởi vì",
+   "ex_hanzi": "你为什么不高兴？",
+   "ex_pinyin": "Nǐ wèishénme bù gāoxìng?",
+   "ex_vi": "Sao bạn không vui?",
+   "emoji": "🤔"
+  },
+  {
+   "hanzi": "怎么样",
+   "pinyin": "zěnmeyàng",
+   "vi": "Thế nào",
+   "tip": "Đặt cuối câu để hỏi ý kiến",
+   "ex_hanzi": "这个电影怎么样？",
+   "ex_pinyin": "Zhège diànyǐng zěnmeyàng?",
+   "ex_vi": "Phim này thế nào?",
+   "emoji": "🎬"
+  },
+  {
+   "hanzi": "多大",
+   "pinyin": "duō dà",
+   "vi": "Bao nhiêu tuổi",
+   "tip": "Hỏi người lớn dùng 多大, hỏi em bé dùng 几岁",
+   "ex_hanzi": "你今年多大？",
+   "ex_pinyin": "Nǐ jīnnián duō dà?",
+   "ex_vi": "Năm nay bạn bao nhiêu tuổi?",
+   "emoji": "🎂"
+  },
+  {
+   "hanzi": "什么时候",
+   "pinyin": "shénme shíhou",
+   "vi": "Khi nào",
+   "tip": "什么 (gì) + 时候 (lúc) = lúc nào",
+   "ex_hanzi": "你什么时候来？",
+   "ex_pinyin": "Nǐ shénme shíhou lái?",
+   "ex_vi": "Khi nào bạn đến?",
+   "emoji": "⏰"
+  }
+ ],
+ "quiz": {
+  "hanzi": "为什么",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Ai",
+   "Khi nào",
+   "Tại sao"
+  ],
+  "answer": 2,
+  "say_vi": "Vì sao bạn học tiếng Trung? Comment cho mình biết nhé!"
+ },
+ "caption": "Ai? Tại sao? Khi nào? 5 từ để hỏi phải thuộc 🤔 HSK1 Bài 34 #hoctiengtrung #tiengtrung #hsk1"
+}

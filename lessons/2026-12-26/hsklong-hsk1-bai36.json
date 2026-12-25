@@ -1,0 +1,261 @@
+{
+ "level": 1,
+ "lesson": 36,
+ "file": "HSK1 Bai 36 day du - 12 dong tu moi ngay",
+ "topic_zh": "你会做饭吗？",
+ "topic_vi": "12 động từ dùng mỗi ngày",
+ "badge": "12 từ mới · hội thoại · quiz",
+ "hook": "Bạn biết nấu ăn không? Hôm nay cùng học 12 động từ dùng mỗi ngày, học xong là kể được cả buổi ở nhà!",
+ "words": [
+  {
+   "hanzi": "来",
+   "pinyin": "lái",
+   "vi": "Đến, tới",
+   "hanviet": "lai",
+   "tip": "Ngược với 去 (đi)",
+   "ex_hanzi": "你来我家吧。",
+   "ex_pinyin": "Nǐ lái wǒ jiā ba.",
+   "ex_vi": "Bạn đến nhà mình đi."
+  },
+  {
+   "hanzi": "住",
+   "pinyin": "zhù",
+   "vi": "Ở, sống",
+   "hanviet": "trú",
+   "tip": "Nói nơi ở: 住在 + địa điểm",
+   "ex_hanzi": "我住在河内。",
+   "ex_pinyin": "Wǒ zhù zài Hénèi.",
+   "ex_vi": "Mình sống ở Hà Nội."
+  },
+  {
+   "hanzi": "会",
+   "pinyin": "huì",
+   "vi": "Biết (làm gì)",
+   "hanviet": "hội",
+   "tip": "Biết nhờ đã học: 会说, 会做",
+   "ex_hanzi": "我会说汉语。",
+   "ex_pinyin": "Wǒ huì shuō Hànyǔ.",
+   "ex_vi": "Mình biết nói tiếng Trung."
+  },
+  {
+   "hanzi": "做",
+   "pinyin": "zuò",
+   "vi": "Làm",
+   "hanviet": "tố",
+   "tip": "做饭 = nấu cơm, 做菜 = nấu món ăn",
+   "ex_hanzi": "爸爸在做饭。",
+   "ex_pinyin": "Bàba zài zuò fàn.",
+   "ex_vi": "Bố đang nấu cơm."
+  },
+  {
+   "hanzi": "知道",
+   "pinyin": "zhīdào",
+   "vi": "Biết (thông tin)",
+   "hanviet": "tri đạo",
+   "tip": "Biết một điều gì đó, khác với 会",
+   "ex_hanzi": "我不知道他在哪儿。",
+   "ex_pinyin": "Wǒ bù zhīdào tā zài nǎr.",
+   "ex_vi": "Mình không biết anh ấy ở đâu."
+  },
+  {
+   "hanzi": "找",
+   "pinyin": "zhǎo",
+   "vi": "Tìm",
+   "hanviet": "trảo",
+   "tip": "Cũng dùng để nói tìm người",
+   "ex_hanzi": "你在找什么？",
+   "ex_pinyin": "Nǐ zài zhǎo shénme?",
+   "ex_vi": "Bạn đang tìm gì thế?"
+  },
+  {
+   "hanzi": "穿",
+   "pinyin": "chuān",
+   "vi": "Mặc, đi (giày)",
+   "hanviet": "xuyên",
+   "tip": "Dùng cho cả quần áo và giày",
+   "ex_hanzi": "她穿红色的衣服。",
+   "ex_pinyin": "Tā chuān hóngsè de yīfu.",
+   "ex_vi": "Cô ấy mặc áo màu đỏ."
+  },
+  {
+   "hanzi": "洗",
+   "pinyin": "xǐ",
+   "vi": "Rửa, giặt",
+   "hanviet": "tẩy",
+   "tip": "洗手 = rửa tay; 洗衣服 = giặt quần áo",
+   "ex_hanzi": "吃饭前要洗手。",
+   "ex_pinyin": "Chī fàn qián yào xǐ shǒu.",
+   "ex_vi": "Trước khi ăn phải rửa tay."
+  },
+  {
+   "hanzi": "拿",
+   "pinyin": "ná",
+   "vi": "Cầm, lấy",
+   "hanviet": "nã",
+   "tip": "Bên dưới là 手 (tay): tay khép lại để cầm",
+   "ex_hanzi": "请拿一个杯子。",
+   "ex_pinyin": "Qǐng ná yí ge bēizi.",
+   "ex_vi": "Lấy giúp một cái cốc nhé."
+  },
+  {
+   "hanzi": "放",
+   "pinyin": "fàng",
+   "vi": "Đặt, để",
+   "hanviet": "phóng",
+   "tip": "放在 + chỗ = để ở đâu",
+   "ex_hanzi": "书放在桌子上。",
+   "ex_pinyin": "Shū fàng zài zhuōzi shang.",
+   "ex_vi": "Sách để trên bàn."
+  },
+  {
+   "hanzi": "送",
+   "pinyin": "sòng",
+   "vi": "Tặng, tiễn",
+   "hanviet": "tống",
+   "tip": "Tặng quà hay tiễn người đều dùng 送",
+   "ex_hanzi": "我送你一本书。",
+   "ex_pinyin": "Wǒ sòng nǐ yì běn shū.",
+   "ex_vi": "Mình tặng bạn một quyển sách."
+  },
+  {
+   "hanzi": "帮",
+   "pinyin": "bāng",
+   "vi": "Giúp",
+   "hanviet": "bang",
+   "tip": "Nhờ giúp: 帮我 + động từ",
+   "ex_hanzi": "你能帮我吗？",
+   "ex_pinyin": "Nǐ néng bāng wǒ ma?",
+   "ex_vi": "Bạn giúp mình được không?"
+  }
+ ],
+ "dialogue_title_zh": "来我家吃饭吧",
+ "dialogue_title_vi": "Đến nhà mình ăn cơm nhé",
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "今天来我家吃饭吧！",
+   "pinyin": "Jīntiān lái wǒ jiā chī fàn ba!",
+   "vi": "Hôm nay đến nhà mình ăn cơm nhé!"
+  },
+  {
+   "who": "B",
+   "zh": "好啊！你会做饭吗？",
+   "pinyin": "Hǎo a! Nǐ huì zuò fàn ma?",
+   "vi": "Được chứ! Bạn biết nấu ăn à?"
+  },
+  {
+   "who": "A",
+   "zh": "会一点儿。你知道我住在哪儿吗？",
+   "pinyin": "Huì yìdiǎnr. Nǐ zhīdào wǒ zhù zài nǎr ma?",
+   "vi": "Biết một chút. Bạn biết mình sống ở đâu không?"
+  },
+  {
+   "who": "B",
+   "zh": "知道，在学校旁边。",
+   "pinyin": "Zhīdào, zài xuéxiào pángbiān.",
+   "vi": "Biết, ở cạnh trường học."
+  },
+  {
+   "who": "A",
+   "zh": "你来了！请坐。",
+   "pinyin": "Nǐ lái le! Qǐng zuò.",
+   "vi": "Bạn đến rồi! Mời ngồi."
+  },
+  {
+   "who": "B",
+   "zh": "这个送给你，是水果。",
+   "pinyin": "Zhège sòng gěi nǐ, shì shuǐguǒ.",
+   "vi": "Tặng bạn cái này, là hoa quả."
+  },
+  {
+   "who": "A",
+   "zh": "谢谢！放在桌子上吧。",
+   "pinyin": "Xièxie! Fàng zài zhuōzi shang ba.",
+   "vi": "Cảm ơn! Để trên bàn nhé."
+  },
+  {
+   "who": "B",
+   "zh": "我能帮你做什么？",
+   "pinyin": "Wǒ néng bāng nǐ zuò shénme?",
+   "vi": "Mình giúp bạn làm gì được nào?"
+  },
+  {
+   "who": "A",
+   "zh": "你帮我洗菜，好吗？",
+   "pinyin": "Nǐ bāng wǒ xǐ cài, hǎo ma?",
+   "vi": "Bạn rửa rau giúp mình nhé?"
+  },
+  {
+   "who": "B",
+   "zh": "好！碗在哪儿？我去拿。",
+   "pinyin": "Hǎo! Wǎn zài nǎr? Wǒ qù ná.",
+   "vi": "Được! Bát ở đâu? Để mình đi lấy."
+  },
+  {
+   "who": "A",
+   "zh": "在那儿。吃饭吧！",
+   "pinyin": "Zài nàr. Chī fàn ba!",
+   "vi": "Ở kia kìa. Ăn cơm thôi!"
+  },
+  {
+   "who": "B",
+   "zh": "太好吃了！明天我还来！",
+   "pinyin": "Tài hǎochī le! Míngtiān wǒ hái lái!",
+   "vi": "Ngon quá! Mai mình lại đến!"
+  }
+ ],
+ "quiz": [
+  {
+   "hanzi": "找",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Tìm",
+    "Mặc",
+    "Tặng"
+   ],
+   "answer": 0
+  },
+  {
+   "hanzi": "洗",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Cầm",
+    "Đặt",
+    "Rửa, giặt"
+   ],
+   "answer": 2
+  },
+  {
+   "hanzi": "知道",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Ở, sống",
+    "Biết (thông tin)",
+    "Giúp"
+   ],
+   "answer": 1
+  },
+  {
+   "hanzi": "送",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Tặng, tiễn",
+    "Đến, tới",
+    "Làm"
+   ],
+   "answer": 0
+  },
+  {
+   "hanzi": "穿",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Rửa, giặt",
+    "Tìm",
+    "Mặc, đi (giày)"
+   ],
+   "answer": 2
+  }
+ ],
+ "outro_question_vi": "Bạn biết nấu món gì? Comment bằng tiếng Trung nhé: 我会做……",
+ "caption": "12 động từ tiếng Trung dùng mỗi ngày 🍳 HSK1 Bài 36 đầy đủ #hoctiengtrung #tiengtrung #hsk1"
+}

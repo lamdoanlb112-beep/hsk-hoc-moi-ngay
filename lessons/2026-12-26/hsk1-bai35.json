@@ -1,0 +1,73 @@
+{
+ "level": 1,
+ "lesson": 35,
+ "file": "HSK1 Bai 35 - Rat, that, nhat",
+ "topic_zh": "你真好看！",
+ "topic_vi": "Rất, thật, nhất",
+ "badge": "5 từ · 1 phút",
+ "hook": "Khen ai cũng chỉ biết nói 很好? Thêm 5 từ này, lời khen ngọt hơn hẳn!",
+ "words": [
+  {
+   "hanzi": "真",
+   "pinyin": "zhēn",
+   "vi": "Thật là",
+   "tip": "Khen ngay khi vừa nhìn thấy",
+   "ex_hanzi": "你今天真好看！",
+   "ex_pinyin": "Nǐ jīntiān zhēn hǎokàn!",
+   "ex_vi": "Hôm nay bạn đẹp thật!",
+   "emoji": "😍"
+  },
+  {
+   "hanzi": "非常",
+   "pinyin": "fēicháng",
+   "vi": "Vô cùng, rất",
+   "tip": "Mạnh hơn 很. Hán Việt: phi thường",
+   "ex_hanzi": "我非常喜欢中国菜。",
+   "ex_pinyin": "Wǒ fēicháng xǐhuan Zhōngguó cài.",
+   "ex_vi": "Mình vô cùng thích món Trung.",
+   "emoji": "🥰"
+  },
+  {
+   "hanzi": "最",
+   "pinyin": "zuì",
+   "vi": "Nhất",
+   "tip": "Đứng trước, ngược với tiếng Việt: 最好 = tốt nhất",
+   "ex_hanzi": "妈妈做的饭最好吃。",
+   "ex_pinyin": "Māma zuò de fàn zuì hǎochī.",
+   "ex_vi": "Cơm mẹ nấu là ngon nhất.",
+   "emoji": "🏆"
+  },
+  {
+   "hanzi": "多",
+   "pinyin": "duō",
+   "vi": "Nhiều",
+   "tip": "Hán Việt: đa – như \"đa số\"",
+   "ex_hanzi": "今天人很多。",
+   "ex_pinyin": "Jīntiān rén hěn duō.",
+   "ex_vi": "Hôm nay rất đông người.",
+   "emoji": "👥"
+  },
+  {
+   "hanzi": "少",
+   "pinyin": "shǎo",
+   "vi": "Ít",
+   "tip": "Hán Việt: thiểu – như \"thiểu số\"",
+   "ex_hanzi": "今天的东西很少。",
+   "ex_pinyin": "Jīntiān de dōngxi hěn shǎo.",
+   "ex_vi": "Đồ hôm nay rất ít.",
+   "emoji": "🤏"
+  }
+ ],
+ "quiz": {
+  "hanzi": "最",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Nhất",
+   "Nhiều",
+   "Ít"
+  ],
+  "answer": 0,
+  "say_vi": "Món nào bạn thấy ngon nhất? Comment bằng tiếng Trung nhé!"
+ },
+ "caption": "Khen bằng tiếng Trung sao cho ngọt? 😍 HSK1 Bài 35 #hoctiengtrung #tiengtrung #hsk1"
+}
