@@ -32,7 +32,7 @@
    "pinyin": "dànshì",
    "vi": "Nhưng mà",
    "hanviet": "đãn thị",
-   "tip": "Nói vế sau trái với vế trước",
+   "tip": "Vế sau trái ngược với vế trước",
    "ex_hanzi": "汉语很难，但是我喜欢。",
    "ex_pinyin": "Hànyǔ hěn nán, dànshì wǒ xǐhuan.",
    "ex_vi": "Tiếng Trung khó, nhưng mình thích."
@@ -72,7 +72,7 @@
    "pinyin": "zài",
    "vi": "Lại, nữa",
    "hanviet": "tái",
-   "tip": "Trong 再见: hẹn gặp lại",
+   "tip": "Có mặt trong từ 再见, tạm biệt",
    "ex_hanzi": "请再说一次。",
    "ex_pinyin": "Qǐng zài shuō yí cì.",
    "ex_vi": "Bạn nói lại một lần nữa nhé."
@@ -80,9 +80,9 @@
   {
    "hanzi": "已经",
    "pinyin": "yǐjīng",
-   "vi": "Đã",
+   "vi": "Đã xong rồi, đã",
    "hanviet": "dĩ kinh",
-   "tip": "Cuối câu hay có 了",
+   "tip": "Hay đi với 了 ở cuối câu",
    "ex_hanzi": "我已经吃饭了。",
    "ex_pinyin": "Wǒ yǐjīng chī fàn le.",
    "ex_vi": "Mình đã ăn cơm rồi."
@@ -90,7 +90,7 @@
   {
    "hanzi": "先",
    "pinyin": "xiān",
-   "vi": "Trước, trước tiên",
+   "vi": "Trước tiên",
    "hanviet": "tiên",
    "tip": "Đứng trước động từ",
    "ex_hanzi": "你先吃，我等他。",
@@ -100,7 +100,7 @@
   {
    "hanzi": "从",
    "pinyin": "cóng",
-   "vi": "Từ",
+   "vi": "Từ đâu, từ lúc nào",
    "hanviet": "tòng",
    "tip": "从…到… = từ… đến…",
    "ex_hanzi": "我从越南来。",
@@ -112,7 +112,7 @@
    "pinyin": "gēn",
    "vi": "Cùng, với",
    "hanviet": "cân",
-   "tip": "跟 + người + 一起 = cùng với ai",
+   "tip": "Đi với 一起: cùng với ai đó",
    "ex_hanzi": "我跟妈妈一起做饭。",
    "ex_pinyin": "Wǒ gēn māma yìqǐ zuò fàn.",
    "ex_vi": "Mình nấu cơm cùng mẹ."
@@ -219,9 +219,9 @@
    "hanzi": "已经",
    "question_vi": "nghĩa là gì?",
    "options": [
-    "Đã",
+    "Đã xong rồi, đã",
     "Lại, nữa",
-    "Từ"
+    "Từ đâu, từ lúc nào"
    ],
    "answer": 0
   },
