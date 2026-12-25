@@ -23,23 +23,24 @@ jobs:
           import asyncio, edge_tts
           V = 'vi-VN-HoaiMyNeural'; Z = 'zh-CN-XiaoxiaoNeural'
           L = {
-           '01': (V, 'Học tiếng Trung, hôm nay nhớ, mai lại quên?'),
-           '02': (V, 'Thử vừa chơi game, vừa học từ vựng xem! Đây là Đấu Trường Hán Tự.'),
-           '03': (V, 'Cách chơi rất dễ. Bước một: chọn cấp độ của bạn, từ HSK một đến HSK chín.'),
-           '04': (V, 'Bước hai: vào Đấu Trường. Nhìn chữ Hán, chọn đúng nghĩa, là tướng của bạn ra chiêu.'),
-           '05': (V, 'Hạ hết lính, phá được trụ địch là thắng!'),
-           '06': (V, 'Muốn đổi không khí thì lật thẻ, hứng mưa chữ, xếp câu, hay leo Tháp Trùm mười tầng.'),
-           '07': (V, 'Rủ bạn bè vào cùng phòng, đấu online từ hai đến năm người.'),
-           '08': (V, 'Chơi xong bạn được gì? Nhớ mặt chữ, nghe phát âm, thuộc pinyin. Từ nào sai, game lưu lại cho bạn ôn.'),
-           '09': (V, 'Mỗi ngày còn có nhiệm vụ, ngọc thưởng, và chuỗi ngày học để giữ thói quen.'),
-           '10': (V, 'Chơi miễn phí ngay trên điện thoại. Bấm vào link, hoặc quét mã này nhé!'),
-           'z1': (Z, '朋友'), 'z2': (Z, '喝茶'), 'z3': (Z, '学习'), 'z4': (Z, '老师'), 'z5': (Z, '喜欢'), 'z6': (Z, '苹果'),
+           'a1': (V, 'Đố bạn, chữ này nghĩa là gì?'),
+           'a2': (V, 'Ba. Hai. Một.'),
+           'a4': (V, 'Bạn bè! Đúng rồi, tung chiêu luôn!'),
+           'b1': (V, 'Đây là Đấu Trường Hán Tự. Học từ vựng, mà vui như chơi game!'),
+           'c1': (V, 'Cách chơi rất dễ. Một: chọn cấp, từ HSK một đến HSK chín.'),
+           'c2': (V, 'Hai: nhìn chữ, chọn đúng nghĩa để tấn công. Đúng ba câu liền, tung đòn đặc biệt!'),
+           'c3': (V, 'Ba: phá trụ địch là thắng!'),
+           'd1': (V, 'Đua sáu mươi giây.'), 'd2': (V, 'Mưa chữ.'), 'd3': (V, 'Lật thẻ.'), 'd4': (V, 'Xếp chữ.'), 'd5': (V, 'Tháp Trùm!'),
+           'e1': (V, 'Càng chơi càng nhiều ngọc, đổi trang phục thật xịn cho nhân vật.'),
+           'f1': (V, 'Rủ bạn bè đấu online, xem ai nhớ nhiều từ hơn!'),
+           'g1': (V, 'Tải miễn phí trên App Store. Quét mã, hoặc bấm vào link là chơi được ngay!'),
+           'z1': (Z, '朋友'), 'z4': (Z, '老师'), 'z5': (Z, '喜欢'), 'z3': (Z, '学习'), 'z6': (Z, '漂亮'), 'z7': (Z, '妈妈'),
           }
           async def main():
               for k, (v, t) in L.items():
                   for n in range(6):
                       try:
-                          await edge_tts.Communicate(t, v, rate='+6%' if v == V else '-10%').save(f'/tmp/g/{k}.mp3'); break
+                          await edge_tts.Communicate(t, v, rate='+9%' if v == V else '-10%').save(f'/tmp/g/{k}.mp3'); break
                       except Exception as e:
                           print(k, e); await asyncio.sleep(3 * (n + 1))
           asyncio.run(main())
