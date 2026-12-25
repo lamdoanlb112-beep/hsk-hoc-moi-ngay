@@ -1,0 +1,53 @@
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+khung 0 / 2287
+khung 600 / 2287
+khung 1200 / 2287
+khung 1800 / 2287
+lỗi trang: []
+XONG (phim bài học): out/HSK1 Bai 34 - Nam tu de hoi.mp4  (76.2s, 31 câu đọc)
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 3): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+khung 0 / 2298
+khung 600 / 2298
+khung 1200 / 2298
+khung 1800 / 2298
+lỗi trang: []
+XONG (phim bài học): out/HSK1 Bai 35 - Rat, that, nhat.mp4  (76.6s, 31 câu đọc)
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 3): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 4): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+XONG: out/HSK1 Bai 36 day du - 12 dong tu moi ngay.mp4  (325.5s, 123 câu đọc)
+XONG: out/Podcast Tap 12 - Di cham mot chut cung khong sao.mp4  (139.1s, 27 câu đọc)
+CÒN LẠI (lượt sau):
