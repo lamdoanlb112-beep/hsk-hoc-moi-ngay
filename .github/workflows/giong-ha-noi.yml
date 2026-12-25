@@ -1,0 +1,52 @@
+name: Thu giong Ha Noi
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/giong-ha-noi.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  giong:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg && pip install vieneu edge-tts faster-whisper soundfile
+      - name: Tao giong
+        run: |
+          mkdir -p /tmp/g
+          cat > /tmp/g.py <<'PY'
+          import time, json, asyncio, subprocess, os
+          from vieneu import Vieneu
+          tts = Vieneu(); R = {}
+          T = {'dai': 'Chào bạn, hôm nay mình cùng học năm từ tiếng Trung thật dễ nhớ nhé. Bạn cứ nghe từ từ, không vội đâu.',
+               'ke': 'Thỏ Bông ơi, mình cùng đi chơi nhé! Hôm nay trời đẹp quá.',
+               'n1': 'Tại sao', 'n2': 'Vô cùng, rất', 'n3': 'Nhiều', 'n4': 'Em gái rất đáng yêu.', 'n5': 'Câu hỏi nhanh! Từ này nghĩa là gì?'}
+          for v in ['Ngọc Linh', 'Quỳnh Anh', 'Ngọc Huyền', 'Đoan Trang', 'Trúc Ly', 'Mai Anh', 'Thiền Tâm Đức', 'Thanh Bình', 'Quốc Tuấn']:
+              for k, t in T.items():
+                  a = time.time(); f = f'/tmp/g/{v.replace(" ", "_")}-{k}.wav'
+                  try: tts.save(tts.infer(t, voice=v), f); R[f] = dict(giong=v, text=t, giay=round(time.time() - a, 1))
+                  except Exception as e: R[f] = dict(loi=str(e)[:200])
+          import edge_tts
+          for k in ('dai', 'ke'):
+              asyncio.run(edge_tts.Communicate(T[k], 'vi-VN-HoaiMyNeural', rate='-7%', pitch='-8Hz').save(f'/tmp/g/cu-{k}.mp3'))
+          from faster_whisper import WhisperModel
+          m = WhisperModel('small', compute_type='int8')
+          for f, r in R.items():
+              if os.path.exists(f): r['nghe'] = ' '.join(s.text for s in m.transcribe(f, language='vi')[0]).strip()
+              print(os.path.basename(f), r, flush=True)
+          json.dump({os.path.basename(k): v for k, v in R.items()}, open('/tmp/g/ket-qua.json', 'w'), ensure_ascii=False, indent=1)
+          PY
+          python /tmp/g.py
+          cd /tmp/g; for f in *.wav; do ffmpeg -v error -y -i "$f" -b:a 128k "${f%.wav}.mp3"; done; rm *.wav; ls -la
+      - name: Luu
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git checkout --orphan giong-ha-noi && git rm -rf -q .
+          mkdir -p giong && cp /tmp/g/* giong/
+          git add giong && git commit -q -m "Mau giong Ha Noi" && git push -f origin giong-ha-noi
