@@ -12,42 +12,42 @@ rc 0
 errors: []
 + /opt/hostedtoolcache/Python/3.12.16/x64/bin/python episodes/tap24_audio.py
 ok
-[0;93m2026-12-25 10:01:51.570777043 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-25 10:37:52.746119211 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 [Hà Nội Đoan Trang] 0.88 lần 5 | Thỏ Bông tinh nghịch. Tập hai mươi bốn: Đôi mắt, đôi tai, cái mũi! | nghe: Thỏ bông tinh nghịch, tập 24, đôi mắt, đôi tai cái mũi.
-[Hà Nội Đoan Trang] narr    1.0s  3.93s  Thỏ Bông tinh nghịch. Tập hai mươi bốn: Đôi mắt, đôi tai, cái mũi!
-[Hà Nội Thiền Tâm Đức] 0.98 lần 1 | Thỏ Bông ơi, mình chơi trò chỉ đúng chỗ nhé! | nghe: Thỏ Bồng ơi, mình chơi trò chỉ đúng chỗ nhé!
-[Hà Nội Thiền Tâm Đức] bear    7.4s  2.58s  Thỏ Bông ơi, mình chơi trò chỉ đúng chỗ nhé!
-[Hà Nội Trúc Ly] 0.91 lần 1 | Hay quá! Các bạn chơi cùng tớ nhé! | nghe: Hãy quát các bạn chơi cùng tôi nhé!
-[Hà Nội Trúc Ly] bunny  12.0s  1.66s  Hay quá! Các bạn chơi cùng tớ nhé!
-[Hà Nội Đoan Trang] 0.94 lần 1 | Đôi mắt ở đâu nhỉ? | nghe: Đôi mắt ở đâu nha?
-[Hà Nội Đoan Trang] narr   16.6s  1.03s  Đôi mắt ở đâu nhỉ?
+[Hà Nội Đoan Trang] narr    1.0s  3.94s  Thỏ Bông tinh nghịch. Tập hai mươi bốn: Đôi mắt, đôi tai, cái mũi!
+[Hà Nội Thiền Tâm Đức] 0.99 lần 1 | Thỏ Bông ơi, mình chơi trò chỉ đúng chỗ nhé! | nghe: Thỏa bông ơi! Mình chơi trò chỉ đúng chỗ nhé!
+[Hà Nội Thiền Tâm Đức] bear    7.4s  2.70s  Thỏ Bông ơi, mình chơi trò chỉ đúng chỗ nhé!
+[Hà Nội Trúc Ly] 0.95 lần 1 | Hay quá! Các bạn chơi cùng tớ nhé! | nghe: Hay quá các bạn chơi cùng tôi nhé!
+[Hà Nội Trúc Ly] bunny  12.0s  1.73s  Hay quá! Các bạn chơi cùng tớ nhé!
+[Hà Nội Đoan Trang] 0.94 lần 1 | Đôi mắt ở đâu nhỉ? | nghe: Đối mắt ở đâu nhỉ?
+[Hà Nội Đoan Trang] narr   16.6s  1.15s  Đôi mắt ở đâu nhỉ?
 [Hà Nội Trúc Ly] 1.00 lần 1 | Đây là đôi mắt! Mắt để nhìn. | nghe: Đây là đôi mắt, mắt để nhìn.
-[Hà Nội Trúc Ly] bunny  21.3s  1.59s  Đây là đôi mắt! Mắt để nhìn.
-[Hà Nội Đoan Trang] 0.94 lần 5 | Đôi tai ở đâu nhỉ? | nghe: Lôi tai ở đâu nhỉ?
-[Hà Nội Đoan Trang] narr   25.5s  1.18s  Đôi tai ở đâu nhỉ?
-[Hà Nội Trúc Ly] 0.92 lần 3 | Đây là đôi tai! Tai để nghe. | nghe: Đây là đôi tay, tay để nghe.
-[Hà Nội Trúc Ly] bunny  30.2s  1.47s  Đây là đôi tai! Tai để nghe.
-[Hà Nội Đoan Trang] 0.91 lần 1 | Cái mũi ở đâu nhỉ? | nghe: Cái muối ở đâu nhỉ?
-[Hà Nội Đoan Trang] narr   34.5s  0.98s  Cái mũi ở đâu nhỉ?
+[Hà Nội Trúc Ly] bunny  21.3s  1.49s  Đây là đôi mắt! Mắt để nhìn.
+[Hà Nội Đoan Trang] 0.94 lần 1 | Đôi tai ở đâu nhỉ? | nghe: Đôi tai ở đâu nha?
+[Hà Nội Đoan Trang] narr   25.5s  1.14s  Đôi tai ở đâu nhỉ?
+[Hà Nội Trúc Ly] 0.93 lần 3 | Đây là đôi tai! Tai để nghe. | nghe: Đây là đôi tai tai đỉnh nghe.
+[Hà Nội Trúc Ly] bunny  30.2s  1.48s  Đây là đôi tai! Tai để nghe.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Cái mũi ở đâu nhỉ? | nghe: Cái mũi ở đâu nhỉ?
+[Hà Nội Đoan Trang] narr   34.5s  0.88s  Cái mũi ở đâu nhỉ?
 [Hà Nội Trúc Ly] 0.96 lần 1 | Đây là cái mũi! Mũi để ngửi hoa thơm. | nghe: Đây là cái mũi, mũi để người hoa thơm.
-[Hà Nội Trúc Ly] bunny  39.1s  1.95s  Đây là cái mũi! Mũi để ngửi hoa thơm.
-[Hà Nội Đoan Trang] 1.00 lần 1 | Cái miệng ở đâu nhỉ? | nghe: Cái miệng ở đâu nhỉ?
-[Hà Nội Đoan Trang] narr   44.0s  0.82s  Cái miệng ở đâu nhỉ?
-[Hà Nội Trúc Ly] 1.00 lần 1 | Đây là cái miệng! Miệng để ăn, nói và cười. | nghe: Đây là cái miệng, miệng để ăn nói và cười.
-[Hà Nội Trúc Ly] bunny  48.6s  2.36s  Đây là cái miệng! Miệng để ăn, nói và cười.
-[Hà Nội Thiền Tâm Đức] 0.95 lần 1 | Tai tớ tròn, tai cậu dài. Ngộ nghĩnh ghê! | nghe: Tài tớ tròn, tai cậu dài, ngộ nghỉnh ghê.
-[Hà Nội Thiền Tâm Đức] bear   54.0s  2.84s  Tai tớ tròn, tai cậu dài. Ngộ nghĩnh ghê!
-[Hà Nội Trúc Ly] 0.93 lần 1 | Ừ, mỗi bạn một vẻ, bạn nào cũng xinh! | nghe: ưu mỗi bạn một vệ, bạn nào cũng xinh.
-[Hà Nội Trúc Ly] bunny  58.3s  1.84s  Ừ, mỗi bạn một vẻ, bạn nào cũng xinh!
-[Hà Nội Đoan Trang] 0.93 lần 1 | Bài học hôm nay: mắt để nhìn, tai để nghe, mũi để ngửi. | nghe: Bài học hôm nay, mất để nhìn, tai để nghe, mỗi để người.
-[Hà Nội Đoan Trang] narr   63.2s  3.71s  Bài học hôm nay: mắt để nhìn, tai để nghe, mũi để ngửi.
-[Hà Nội Đoan Trang] 0.92 lần 1 | Bạn chỉ cái mũi của mình xem nào? | nghe: bạn chỉ kế mũi của mình xem nào.
-[Hà Nội Đoan Trang] narr   68.8s  1.72s  Bạn chỉ cái mũi của mình xem nào?
+[Hà Nội Trúc Ly] bunny  39.1s  2.01s  Đây là cái mũi! Mũi để ngửi hoa thơm.
+[Hà Nội Đoan Trang] 1.00 lần 3 | Cái miệng ở đâu nhỉ? | nghe: Cái miệng ở đâu nhỉ?
+[Hà Nội Đoan Trang] narr   44.0s  0.94s  Cái miệng ở đâu nhỉ?
+[Hà Nội Trúc Ly] 1.00 lần 1 | Đây là cái miệng! Miệng để ăn, nói và cười. | nghe: Đây là cái miệng miệng để ăn nói và cười.
+[Hà Nội Trúc Ly] bunny  48.6s  1.96s  Đây là cái miệng! Miệng để ăn, nói và cười.
+[Hà Nội Thiền Tâm Đức] 0.91 lần 1 | Tai tớ tròn, tai cậu dài. Ngộ nghĩnh ghê! | nghe: Tài tới tròn, tai cầu dài, ngộ nghỉnh ghê.
+[Hà Nội Thiền Tâm Đức] bear   54.0s  2.74s  Tai tớ tròn, tai cậu dài. Ngộ nghĩnh ghê!
+[Hà Nội Trúc Ly] 1.00 lần 1 | Ừ, mỗi bạn một vẻ, bạn nào cũng xinh! | nghe: Ừ, mỗi bạn một vẻ bạn nào cũng xinh.
+[Hà Nội Trúc Ly] bunny  58.3s  1.83s  Ừ, mỗi bạn một vẻ, bạn nào cũng xinh!
+[Hà Nội Đoan Trang] 0.94 lần 1 | Bài học hôm nay: mắt để nhìn, tai để nghe, mũi để ngửi. | nghe: Mà học hôm nay, mắt để nhìn, tai để nghe, mũi để người.
+[Hà Nội Đoan Trang] narr   63.2s  3.22s  Bài học hôm nay: mắt để nhìn, tai để nghe, mũi để ngửi.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Bạn chỉ cái mũi của mình xem nào? | nghe: Bạn chỉ cái mũi của mình xem nào.
+[Hà Nội Đoan Trang] narr   68.8s  1.62s  Bạn chỉ cái mũi của mình xem nào?
 [Hà Nội Đoan Trang] 1.00 lần 1 | Hẹn gặp lại các bạn ở tập sau! | nghe: Hẹn gặp lại các bạn ở tập sau.
-[Hà Nội Đoan Trang] narr   74.1s  1.69s  Hẹn gặp lại các bạn ở tập sau!
+[Hà Nội Đoan Trang] narr   74.1s  1.56s  Hẹn gặp lại các bạn ở tập sau!
 [Hà Nội Trúc Ly] 1.00 lần 1 | Tạm biệt các bạn! | nghe: Tạm biệt các bạn!
-[Hà Nội Trúc Ly] bunny  78.1s  0.69s  Tạm biệt các bạn!
+[Hà Nội Trúc Ly] bunny  78.1s  0.65s  Tạm biệt các bạn!
 + ffmpeg -v error -y -i build/tap24/video.mp4 -i build/tap24/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Tho Bong Tinh Nghich - Tap 24 - Doi mat doi tai cai mui.mp4
 XONG: out/Tho Bong Tinh Nghich - Tap 24 - Doi mat doi tai cai mui.mp4
 + /opt/hostedtoolcache/Python/3.12.16/x64/bin/python render.py episodes/tap25.html video build/tap25/video.mp4
@@ -65,37 +65,37 @@ errors: []
 + /opt/hostedtoolcache/Python/3.12.16/x64/bin/python episodes/tap25_audio.py
 ok
 [Hà Nội Đoan Trang] 0.87 lần 5 | Thỏ Bông tinh nghịch. Tập hai mươi lăm: Không đi theo người lạ! | nghe: Thỏ bông tinh nghịch, tập 25 không đi theo người lạ.
-[Hà Nội Đoan Trang] narr    1.0s  3.26s  Thỏ Bông tinh nghịch. Tập hai mươi lăm: Không đi theo người lạ!
-[Hà Nội Trúc Ly] 0.95 lần 1 | Một mình tớ chơi ở đây. Gấu Mập đi lấy nước rồi. | nghe: Một mình tới chơi ở đây, gấu mặt đi lấy nước rồi.
-[Hà Nội Trúc Ly] bunny   7.1s  2.42s  Một mình tớ chơi ở đây. Gấu Mập đi lấy nước rồi.
-[Hà Nội Đoan Trang] 0.94 lần 1 | Có một chú Cáo lạ đi tới. | nghe: Có một chủ cáo lại đi tới.
-[Hà Nội Đoan Trang] narr   13.0s  1.49s  Có một chú Cáo lạ đi tới.
-[Hà Nội Đoan Trang] 0.92 lần 1 | Chú Cáo nói: chú có kẹo ngon, cháu đi với chú nhé! | nghe: Chù Cao nói, chú có kẹo ngon, cháu đi về chú nhé.
-[Hà Nội Đoan Trang] narr   17.0s  3.14s  Chú Cáo nói: chú có kẹo ngon, cháu đi với chú nhé!
-[Hà Nội Trúc Ly] 0.93 lần 1 | Ơ, kẹo ngon quá. Nhưng tớ không quen chú này. | nghe: Ờ, kẹo ngon quá, nhưng tớ không quên chủ này.
-[Hà Nội Trúc Ly] bunny  22.6s  2.18s  Ơ, kẹo ngon quá. Nhưng tớ không quen chú này.
-[Hà Nội Đoan Trang] 0.96 lần 1 | Thỏ Bông nên làm gì nhỉ? | nghe: Khỏ bông nên làm gì nhỉ?
-[Hà Nội Đoan Trang] narr   27.4s  1.29s  Thỏ Bông nên làm gì nhỉ?
-[Hà Nội Trúc Ly] 0.97 lần 2 | Không ạ! Cháu không đi với người lạ! | nghe: Không ạ! Chàu không đi với người lạ!
-[Hà Nội Trúc Ly] bunny  32.6s  1.81s  Không ạ! Cháu không đi với người lạ!
-[Hà Nội Đoan Trang] 1.00 lần 1 | Giỏi lắm! Nói không thật to, rồi chạy đến chỗ người mình tin. | nghe: Giỏi lắm, nói không thật to, rồi chạy đến chỗ người mình tin.
-[Hà Nội Đoan Trang] narr   37.0s  4.22s  Giỏi lắm! Nói không thật to, rồi chạy đến chỗ người mình tin.
-[Hà Nội Trúc Ly] 0.84 lần 5 | Gấu Mập ơi! Có người lạ rủ tớ đi! | nghe: Gấu móc ơi! Có người lại dù tới đi!
-[Hà Nội Trúc Ly] bunny  42.7s  1.83s  Gấu Mập ơi! Có người lạ rủ tớ đi!
+[Hà Nội Đoan Trang] narr    1.0s  3.42s  Thỏ Bông tinh nghịch. Tập hai mươi lăm: Không đi theo người lạ!
+[Hà Nội Trúc Ly] 0.90 lần 1 | Một mình tớ chơi ở đây. Gấu Mập đi lấy nước rồi. | nghe: Một mình tới trôi ở đây, cấu mập đi lấy nước rồi.
+[Hà Nội Trúc Ly] bunny   7.1s  2.48s  Một mình tớ chơi ở đây. Gấu Mập đi lấy nước rồi.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Có một chú Cáo lạ đi tới. | nghe: Có một chú cáo lạ đi tới.
+[Hà Nội Đoan Trang] narr   13.0s  1.52s  Có một chú Cáo lạ đi tới.
+[Hà Nội Đoan Trang] 0.94 lần 2 | Chú Cáo nói: chú có kẹo ngon, cháu đi với chú nhé! | nghe: Chù cao nói, chù có kẹo ngon, cháu đi với chú nhé.
+[Hà Nội Đoan Trang] narr   17.0s  3.23s  Chú Cáo nói: chú có kẹo ngon, cháu đi với chú nhé!
+[Hà Nội Trúc Ly] 0.93 lần 2 | Ơ, kẹo ngon quá. Nhưng tớ không quen chú này. | nghe: Ờ kẹo ngon quá nhưng tớ không quên chủ này.
+[Hà Nội Trúc Ly] bunny  22.6s  2.23s  Ơ, kẹo ngon quá. Nhưng tớ không quen chú này.
+[Hà Nội Đoan Trang] 0.96 lần 1 | Thỏ Bông nên làm gì nhỉ? | nghe: Thỏ bông nên làm gì nhá?
+[Hà Nội Đoan Trang] narr   27.4s  1.25s  Thỏ Bông nên làm gì nhỉ?
+[Hà Nội Trúc Ly] 0.91 lần 2 | Không ạ! Cháu không đi với người lạ! | nghe: Không ạ, chào không đi với người la.
+[Hà Nội Trúc Ly] bunny  32.6s  1.72s  Không ạ! Cháu không đi với người lạ!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Giỏi lắm! Nói không thật to, rồi chạy đến chỗ người mình tin. | nghe: Giỏi lắm. Nói không thật to rồi chạy đến chỗ người mình tin.
+[Hà Nội Đoan Trang] narr   37.0s  3.61s  Giỏi lắm! Nói không thật to, rồi chạy đến chỗ người mình tin.
+[Hà Nội Trúc Ly] 0.94 lần 3 | Gấu Mập ơi! Có người lạ rủ tớ đi! | nghe: Gấu mập ơi, có người lại dủ tới đi.
+[Hà Nội Trúc Ly] bunny  42.7s  2.01s  Gấu Mập ơi! Có người lạ rủ tớ đi!
 [Hà Nội Thiền Tâm Đức] 0.98 lần 1 | Có tớ đây rồi! Cậu làm đúng lắm! | nghe: Có tới đây rồi, cậu làm đúng lắm.
-[Hà Nội Thiền Tâm Đức] bear   47.2s  2.21s  Có tớ đây rồi! Cậu làm đúng lắm!
-[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Mình cùng về kể cho mẹ nghe nhé! | nghe: Mình cùng về kể cho mẹ nghe nhé.
-[Hà Nội Thiền Tâm Đức] bear   51.4s  1.97s  Mình cùng về kể cho mẹ nghe nhé!
-[Hà Nội Đoan Trang] 0.99 lần 1 | Nhớ ba điều nhé: nói không, chạy đi, kể với người lớn. | nghe: Nhớ ba điều nhé, nó không chạy đi kể với người lớn.
-[Hà Nội Đoan Trang] narr   56.0s  3.43s  Nhớ ba điều nhé: nói không, chạy đi, kể với người lớn.
-[Hà Nội Đoan Trang] 0.98 lần 1 | Bài học hôm nay: không nhận quà, không đi theo người lạ. | nghe: Bài học hôm nay không nhận qua, không đi theo người lạ.
-[Hà Nội Đoan Trang] narr   62.8s  3.14s  Bài học hôm nay: không nhận quà, không đi theo người lạ.
+[Hà Nội Thiền Tâm Đức] bear   47.2s  2.13s  Có tớ đây rồi! Cậu làm đúng lắm!
+[Hà Nội Thiền Tâm Đức] 0.97 lần 1 | Mình cùng về kể cho mẹ nghe nhé! | nghe: Mình cùng về kế cho mẹ nghe nhé.
+[Hà Nội Thiền Tâm Đức] bear   51.4s  1.87s  Mình cùng về kể cho mẹ nghe nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nhớ ba điều nhé: nói không, chạy đi, kể với người lớn. | nghe: Nhớ ba điều nhé! Nói không? Chạy đi, kể với người lớn!
+[Hà Nội Đoan Trang] narr   56.0s  3.44s  Nhớ ba điều nhé: nói không, chạy đi, kể với người lớn.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Bài học hôm nay: không nhận quà, không đi theo người lạ. | nghe: Bài học hôm nay không nhận quà, không đi theo người lạ.
+[Hà Nội Đoan Trang] narr   62.8s  3.09s  Bài học hôm nay: không nhận quà, không đi theo người lạ.
 [Hà Nội Đoan Trang] 0.94 lần 1 | Khi có người lạ rủ đi, bạn sẽ nói gì? | nghe: Khi có người lạ dũ đi, bạn sẽ nói gì?
-[Hà Nội Đoan Trang] narr   68.0s  2.52s  Khi có người lạ rủ đi, bạn sẽ nói gì?
+[Hà Nội Đoan Trang] narr   68.0s  2.40s  Khi có người lạ rủ đi, bạn sẽ nói gì?
 [Hà Nội Đoan Trang] 1.00 lần 1 | Hẹn gặp lại các bạn ở tập sau! | nghe: Hẹn gặp lại các bạn ở tập sau.
-[Hà Nội Đoan Trang] narr   74.0s  1.71s  Hẹn gặp lại các bạn ở tập sau!
-[Hà Nội Trúc Ly] 0.94 lần 1 | Tạm biệt các bạn! | nghe: Cạm biệt các bạn!
-[Hà Nội Trúc Ly] bunny  78.0s  0.69s  Tạm biệt các bạn!
+[Hà Nội Đoan Trang] narr   74.0s  1.74s  Hẹn gặp lại các bạn ở tập sau!
+[Hà Nội Trúc Ly] 1.00 lần 1 | Tạm biệt các bạn! | nghe: Tạm biệt các bạn
+[Hà Nội Trúc Ly] bunny  78.0s  0.68s  Tạm biệt các bạn!
 + ffmpeg -v error -y -i build/tap25/video.mp4 -i build/tap25/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Tho Bong Tinh Nghich - Tap 25 - Khong di theo nguoi la.mp4
 XONG: out/Tho Bong Tinh Nghich - Tap 25 - Khong di theo nguoi la.mp4
 + /opt/hostedtoolcache/Python/3.12.16/x64/bin/python render.py episodes/tap26.html video build/tap26/video.mp4
@@ -113,40 +113,40 @@ rc 0
 errors: []
 + /opt/hostedtoolcache/Python/3.12.16/x64/bin/python episodes/tap26_audio.py
 ok
-[Hà Nội Đoan Trang] 0.82 lần 5 | Thỏ Bông tinh nghịch. Tập hai mươi sáu: Đố bạn quả gì? | nghe: Thỏ bông kinh nghịch tập 26 đối bạn quả gì?
-[Hà Nội Đoan Trang] narr    1.0s  3.05s  Thỏ Bông tinh nghịch. Tập hai mươi sáu: Đố bạn quả gì?
-[Hà Nội Thiền Tâm Đức] 0.93 lần 1 | Tớ có một chiếc hộp bí mật. Đố cậu quả gì nhé! | nghe: tớ có một chiếc hộp bí mật đối cầu quại gì nhé.
-[Hà Nội Thiền Tâm Đức] bear    6.8s  2.99s  Tớ có một chiếc hộp bí mật. Đố cậu quả gì nhé!
-[Hà Nội Trúc Ly] 0.97 lần 1 | Tớ sẵn sàng rồi! Các bạn đoán cùng tớ nhé! | nghe: Tờ sẵn sàng rồi, các bạn đoán cùng tớ nhé!
+[Hà Nội Đoan Trang] 0.82 lần 5 | Thỏ Bông tinh nghịch. Tập hai mươi sáu: Đố bạn quả gì? | nghe: Thỏ bông tinh nịch, tập 26, đố bạn quả gì?
+[Hà Nội Đoan Trang] narr    1.0s  3.39s  Thỏ Bông tinh nghịch. Tập hai mươi sáu: Đố bạn quả gì?
+[Hà Nội Thiền Tâm Đức] 0.92 lần 3 | Tớ có một chiếc hộp bí mật. Đố cậu quả gì nhé! | nghe: tự có một chiếc hộp bí mật đối cầu quả gì nha.
+[Hà Nội Thiền Tâm Đức] bear    6.8s  3.15s  Tớ có một chiếc hộp bí mật. Đố cậu quả gì nhé!
+[Hà Nội Trúc Ly] 0.95 lần 1 | Tớ sẵn sàng rồi! Các bạn đoán cùng tớ nhé! | nghe: Tờ sẵn sàng rồi, các bạn đoán cùng tờ nhé!
 [Hà Nội Trúc Ly] bunny  12.0s  2.16s  Tớ sẵn sàng rồi! Các bạn đoán cùng tớ nhé!
-[Hà Nội Thiền Tâm Đức] 0.95 lần 1 | Quả gì dài dài, vỏ màu vàng, khỉ rất thích ăn? | nghe: Quá gì dài dài, vỏ màu vàng, khi rất thích ăn.
-[Hà Nội Thiền Tâm Đức] bear   17.2s  3.13s  Quả gì dài dài, vỏ màu vàng, khỉ rất thích ăn?
-[Hà Nội Trúc Ly] 1.00 lần 3 | Quả chuối! | nghe: Quả chuối.
-[Hà Nội Trúc Ly] bunny  23.9s  0.66s  Quả chuối!
-[Hà Nội Thiền Tâm Đức] 0.95 lần 1 | Quả gì to tròn, vỏ xanh, bên trong màu đỏ? | nghe: Quá dì to tròn vỏ xanh bên trong màu đỏ.
-[Hà Nội Thiền Tâm Đức] bear   27.8s  2.98s  Quả gì to tròn, vỏ xanh, bên trong màu đỏ?
-[Hà Nội Trúc Ly] 1.00 lần 5 | Quả dưa hấu! | nghe: Quả dưa hấu.
+[Hà Nội Thiền Tâm Đức] 0.95 lần 1 | Quả gì dài dài, vỏ màu vàng, khỉ rất thích ăn? | nghe: Quá gì dài dài, vỏ màu vàng khi rất thích ăn.
+[Hà Nội Thiền Tâm Đức] bear   17.2s  3.10s  Quả gì dài dài, vỏ màu vàng, khỉ rất thích ăn?
+[Hà Nội Trúc Ly] 1.00 lần 1 | Quả chuối! | nghe: Quả chuối!
+[Hà Nội Trúc Ly] bunny  23.9s  0.56s  Quả chuối!
+[Hà Nội Thiền Tâm Đức] 0.95 lần 1 | Quả gì to tròn, vỏ xanh, bên trong màu đỏ? | nghe: Quả dì to tròn, võ xanh bên trong màu đỏ.
+[Hà Nội Thiền Tâm Đức] bear   27.8s  2.85s  Quả gì to tròn, vỏ xanh, bên trong màu đỏ?
+[Hà Nội Trúc Ly] 0.76 lần 5 | Quả dưa hấu! | nghe: Quả sơ hấu
 [Hà Nội Trúc Ly] bunny  34.1s  0.67s  Quả dưa hấu!
-[Hà Nội Thiền Tâm Đức] 0.91 lần 1 | Quả gì tròn tròn, màu cam, có nhiều múi? | nghe: Quá dì tròn tròn màu cam có nhiều muối.
-[Hà Nội Thiền Tâm Đức] bear   37.9s  2.57s  Quả gì tròn tròn, màu cam, có nhiều múi?
-[Hà Nội Trúc Ly] 0.86 lần 5 | Quả cam! | nghe: Quà cam!
-[Hà Nội Trúc Ly] bunny  44.0s  0.48s  Quả cam!
-[Hà Nội Thiền Tâm Đức] 0.88 lần 5 | Quả gì nhỏ xíu, mọc thành chùm, màu tím? | nghe: Quả gì nhỏ xíu, mộc thành trùm màu tiếm.
-[Hà Nội Thiền Tâm Đức] bear   47.8s  2.82s  Quả gì nhỏ xíu, mọc thành chùm, màu tím?
-[Hà Nội Trúc Ly] 0.80 lần 5 | Quả nho! | nghe: Quả nhau!
-[Hà Nội Trúc Ly] bunny  53.9s  0.47s  Quả nho!
-[Hà Nội Đoan Trang] 0.89 lần 5 | Giỏi quá! Chuối, dưa hấu, cam và nho. | nghe: Rồi quá, chuối, dưa hấu, cam và nhò.
-[Hà Nội Đoan Trang] narr   57.7s  2.89s  Giỏi quá! Chuối, dưa hấu, cam và nho.
-[Hà Nội Trúc Ly] 0.94 lần 2 | Ăn trái cây, tớ thấy khoẻ hẳn ra! | nghe: Ăn trái cây, tớ thấy khỏe hẳn ra.
-[Hà Nội Trúc Ly] bunny  62.3s  1.92s  Ăn trái cây, tớ thấy khoẻ hẳn ra!
-[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Nhớ rửa sạch rồi mới ăn nhé! | nghe: Nhớ rửa sạch rồi mới ăn nhé!
-[Hà Nội Thiền Tâm Đức] bear   66.3s  1.89s  Nhớ rửa sạch rồi mới ăn nhé!
-[Hà Nội Đoan Trang] 0.94 lần 1 | Bài học hôm nay: ăn trái cây mỗi ngày cho khoẻ mạnh. | nghe: Mài học hôm nay, ăn trái cây mỗi ngày cho khỏe mạnh.
-[Hà Nội Đoan Trang] narr   70.6s  3.23s  Bài học hôm nay: ăn trái cây mỗi ngày cho khoẻ mạnh.
-[Hà Nội Đoan Trang] 1.00 lần 1 | Bạn thích ăn quả gì nhất? | nghe: bạn thích ăn quả gì nhất?
-[Hà Nội Đoan Trang] narr   75.8s  1.24s  Bạn thích ăn quả gì nhất?
-[Hà Nội Đoan Trang] 1.00 lần 1 | Hẹn gặp lại các bạn ở tập sau! | nghe: Hẹn gặp lại các bạn ở tập sau.
-[Hà Nội Đoan Trang] narr   80.3s  1.73s  Hẹn gặp lại các bạn ở tập sau!
+[Hà Nội Thiền Tâm Đức] 0.93 lần 1 | Quả gì tròn tròn, màu cam, có nhiều múi? | nghe: Quá gì tròn tròn màu cam có nhiều muối.
+[Hà Nội Thiền Tâm Đức] bear   37.9s  2.55s  Quả gì tròn tròn, màu cam, có nhiều múi?
+[Hà Nội Trúc Ly] 0.86 lần 5 | Quả cam! | nghe: Quà cam
+[Hà Nội Trúc Ly] bunny  44.0s  0.44s  Quả cam!
+[Hà Nội Thiền Tâm Đức] 0.88 lần 5 | Quả gì nhỏ xíu, mọc thành chùm, màu tím? | nghe: Quả dì nhỏ xíu, mọc thành trùm, màu tiếm.
+[Hà Nội Thiền Tâm Đức] bear   47.8s  2.73s  Quả gì nhỏ xíu, mọc thành chùm, màu tím?
+[Hà Nội Trúc Ly] 1.00 lần 4 | Quả nho! | nghe: Quả nho!
+[Hà Nội Trúc Ly] bunny  53.9s  0.45s  Quả nho!
+[Hà Nội Đoan Trang] 0.93 lần 2 | Giỏi quá! Chuối, dưa hấu, cam và nho. | nghe: Giỏi quá, chuối, dừa hấu cam vào nhò.
+[Hà Nội Đoan Trang] narr   57.7s  2.95s  Giỏi quá! Chuối, dưa hấu, cam và nho.
+[Hà Nội Trúc Ly] 0.90 lần 3 | Ăn trái cây, tớ thấy khoẻ hẳn ra! | nghe: Ăn trái cây, tờ thấy khỏe hẳn ra.
+[Hà Nội Trúc Ly] bunny  62.3s  1.83s  Ăn trái cây, tớ thấy khoẻ hẳn ra!
+[Hà Nội Thiền Tâm Đức] 0.96 lần 1 | Nhớ rửa sạch rồi mới ăn nhé! | nghe: Nhớ rửa sạch rồi mới ăn nha!
+[Hà Nội Thiền Tâm Đức] bear   66.3s  1.80s  Nhớ rửa sạch rồi mới ăn nhé!
+[Hà Nội Đoan Trang] 0.96 lần 1 | Bài học hôm nay: ăn trái cây mỗi ngày cho khoẻ mạnh. | nghe: Bài học hôm nay, ăn trái cây mỗi ngày cho khỏe mạnh.
+[Hà Nội Đoan Trang] narr   70.6s  2.85s  Bài học hôm nay: ăn trái cây mỗi ngày cho khoẻ mạnh.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Bạn thích ăn quả gì nhất? | nghe: Bạn thích ăn quả gì nhất?
+[Hà Nội Đoan Trang] narr   75.8s  1.20s  Bạn thích ăn quả gì nhất?
+[Hà Nội Đoan Trang] 0.93 lần 1 | Hẹn gặp lại các bạn ở tập sau! | nghe: Hẹn gặp lại các bạn ở tập 6.
+[Hà Nội Đoan Trang] narr   80.3s  2.06s  Hẹn gặp lại các bạn ở tập sau!
 [Hà Nội Trúc Ly] 1.00 lần 1 | Tạm biệt các bạn! | nghe: Tạm biệt các bạn!
 [Hà Nội Trúc Ly] bunny  84.3s  0.72s  Tạm biệt các bạn!
 + ffmpeg -v error -y -i build/tap26/video.mp4 -i build/tap26/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Tho Bong Tinh Nghich - Tap 26 - Do ban qua gi.mp4
