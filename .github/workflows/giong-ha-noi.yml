@@ -31,9 +31,6 @@ jobs:
                   a = time.time(); f = f'/tmp/g/{v.replace(" ", "_")}-{k}.wav'
                   try: tts.save(tts.infer(t, voice=v), f); R[f] = dict(giong=v, text=t, giay=round(time.time() - a, 1))
                   except Exception as e: R[f] = dict(loi=str(e)[:200])
-          import edge_tts
-          for k in ('dai', 'ke'):
-              asyncio.run(edge_tts.Communicate(T[k], 'vi-VN-HoaiMyNeural', rate='-7%', pitch='-8Hz').save(f'/tmp/g/cu-{k}.mp3'))
           from faster_whisper import WhisperModel
           m = WhisperModel('small', compute_type='int8')
           for f, r in R.items():
