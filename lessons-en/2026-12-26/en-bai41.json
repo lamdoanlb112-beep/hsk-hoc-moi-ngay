@@ -1,0 +1,67 @@
+{
+ "lesson": 41,
+ "file": "EN Bai 41 - Di xem phim",
+ "topic_en": "At the movies",
+ "topic_vi": "5 câu khi đi xem phim",
+ "badge": "5 câu · 1 phút",
+ "hook": "Cuối tuần đi xem phim, nói tiếng Anh sao cho xịn? 🍿",
+ "words": [
+  {
+   "en": "What's playing?",
+   "ipa": "/wʌts ˈpleɪɪŋ/",
+   "vi": "Đang chiếu phim gì thế?",
+   "tip": "Playing ở đây là đang chiếu",
+   "ex_en": "What's playing tonight?",
+   "ex_vi": "Tối nay chiếu phim gì thế?",
+   "emoji": "🎬"
+  },
+  {
+   "en": "Two tickets, please",
+   "ipa": "/tuː ˈtɪkɪts pliːz/",
+   "vi": "Cho mình hai vé",
+   "tip": "Số vé + tickets + please là đủ lịch sự",
+   "ex_en": "Two tickets for the 8 o'clock show, please.",
+   "ex_vi": "Cho mình hai vé suất 8 giờ nhé.",
+   "emoji": "🎟️"
+  },
+  {
+   "en": "Is this seat taken?",
+   "ipa": "/ɪz ðɪs siːt ˈteɪkən/",
+   "vi": "Ghế này có ai ngồi chưa?",
+   "tip": "Taken = đã có người ngồi",
+   "ex_en": "Excuse me, is this seat taken?",
+   "ex_vi": "Xin lỗi, ghế này có ai ngồi chưa ạ?",
+   "emoji": "💺"
+  },
+  {
+   "en": "No spoilers!",
+   "ipa": "/noʊ ˈspɔɪlərz/",
+   "vi": "Đừng kể trước nội dung!",
+   "tip": "Spoil = làm hỏng, kể trước là hỏng phim",
+   "ex_en": "I haven't seen it yet. No spoilers!",
+   "ex_vi": "Mình chưa xem đâu. Đừng kể trước nhé!",
+   "emoji": "🤫"
+  },
+  {
+   "en": "It was worth it",
+   "ipa": "/ɪt wʌz wɜːrθ ɪt/",
+   "vi": "Đáng đồng tiền",
+   "tip": "Worth = xứng đáng",
+   "ex_en": "The movie was long, but it was worth it.",
+   "ex_vi": "Phim dài nhưng rất đáng xem.",
+   "emoji": "👍"
+  }
+ ],
+ "quiz": {
+  "en": "Is this seat taken?",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Ghế này có ai ngồi chưa?",
+   "Vé này bao nhiêu tiền?",
+   "Phim này hay không?"
+  ],
+  "answer": 0,
+  "say_vi": "Câu hỏi nhanh! Phim bạn thích nhất là gì? Comment bằng tiếng Anh nhé!"
+ },
+ "caption": "Đi xem phim nói tiếng Anh thế nào? 🍿 #hoctienganh #tienganhgiaotiep #english #shorts"
+}

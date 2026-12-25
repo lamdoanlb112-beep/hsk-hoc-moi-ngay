@@ -1,0 +1,67 @@
+{
+ "lesson": 44,
+ "file": "EN Bai 44 - Noi ve nam moi",
+ "topic_en": "New Year plans",
+ "topic_vi": "5 câu nói về năm mới",
+ "badge": "5 câu · 1 phút",
+ "hook": "Sắp sang năm mới rồi! Kể kế hoạch bằng tiếng Anh thế nào? 🎆",
+ "words": [
+  {
+   "en": "What's your resolution?",
+   "ipa": "/wʌts jʊr ˌrezəˈluːʃən/",
+   "vi": "Quyết tâm năm mới của bạn là gì?",
+   "tip": "Resolution = điều mình quyết tâm làm trong năm mới",
+   "ex_en": "What's your New Year's resolution?",
+   "ex_vi": "Quyết tâm năm mới của bạn là gì?",
+   "emoji": "📝"
+  },
+  {
+   "en": "I want to save more money",
+   "ipa": "/aɪ wɑːnt tə seɪv mɔːr ˈmʌni/",
+   "vi": "Mình muốn tiết kiệm nhiều hơn",
+   "tip": "Save money = tiết kiệm tiền",
+   "ex_en": "Next year, I want to save more money.",
+   "ex_vi": "Năm sau mình muốn tiết kiệm nhiều hơn.",
+   "emoji": "🐷"
+  },
+  {
+   "en": "I'm going to learn English",
+   "ipa": "/aɪm ˈɡoʊɪŋ tə lɜːrn ˈɪŋɡlɪʃ/",
+   "vi": "Mình sẽ học tiếng Anh",
+   "tip": "Be going to = đã có kế hoạch",
+   "ex_en": "I'm going to learn English every day.",
+   "ex_vi": "Mình sẽ học tiếng Anh mỗi ngày.",
+   "emoji": "📚"
+  },
+  {
+   "en": "A fresh start",
+   "ipa": "/ə freʃ stɑːrt/",
+   "vi": "Một khởi đầu mới",
+   "tip": "Fresh = tươi mới",
+   "ex_en": "January is a fresh start.",
+   "ex_vi": "Tháng Một là một khởi đầu mới.",
+   "emoji": "🌱"
+  },
+  {
+   "en": "I can't wait!",
+   "ipa": "/aɪ kænt weɪt/",
+   "vi": "Mình háo hức quá!",
+   "tip": "Không phải là không chờ được, mà là rất mong",
+   "ex_en": "The new year is coming. I can't wait!",
+   "ex_vi": "Năm mới sắp đến rồi. Mình háo hức quá!",
+   "emoji": "🎉"
+  }
+ ],
+ "quiz": {
+  "en": "I can't wait!",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Mình háo hức quá!",
+   "Mình không chờ đâu",
+   "Mình đến muộn rồi"
+  ],
+  "answer": 0,
+  "say_vi": "Câu hỏi nhanh! Năm sau bạn muốn làm gì? Comment bằng tiếng Anh nhé!"
+ },
+ "caption": "Kể kế hoạch năm mới bằng tiếng Anh 🎆 #hoctienganh #newyear #english #shorts"
+}

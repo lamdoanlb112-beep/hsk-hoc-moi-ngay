@@ -1,0 +1,67 @@
+{
+ "lesson": 43,
+ "file": "EN Bai 43 - Cap tu hay nham job va work",
+ "topic_en": "Confusing words",
+ "topic_vi": "5 cặp từ hay nhầm",
+ "badge": "5 cặp từ · 1 phút",
+ "hook": "Job và work khác nhau chỗ nào? Nhiều người vẫn nhầm 😵",
+ "words": [
+  {
+   "en": "Job / Work",
+   "ipa": "/dʒɑːb/ /wɜːrk/",
+   "vi": "Nghề, việc làm / công việc nói chung",
+   "tip": "Job đếm được, work thì không",
+   "ex_en": "I have a new job. I have a lot of work.",
+   "ex_vi": "Mình có việc làm mới. Mình có nhiều việc phải làm.",
+   "emoji": "💼"
+  },
+  {
+   "en": "House / Home",
+   "ipa": "/haʊs/ /hoʊm/",
+   "vi": "Ngôi nhà / tổ ấm",
+   "tip": "House là toà nhà, home là nơi mình thuộc về",
+   "ex_en": "It's a small house, but it's my home.",
+   "ex_vi": "Ngôi nhà nhỏ thôi, nhưng là tổ ấm của mình.",
+   "emoji": "🏡"
+  },
+  {
+   "en": "Speak / Talk",
+   "ipa": "/spiːk/ /tɔːk/",
+   "vi": "Nói (ngôn ngữ) / trò chuyện",
+   "tip": "Speak English, nhưng talk to a friend",
+   "ex_en": "I speak English. Let's talk!",
+   "ex_vi": "Mình nói được tiếng Anh. Trò chuyện đi!",
+   "emoji": "💬"
+  },
+  {
+   "en": "Trip / Travel",
+   "ipa": "/trɪp/ /ˈtrævəl/",
+   "vi": "Chuyến đi / đi du lịch",
+   "tip": "Trip là danh từ, travel thường là động từ",
+   "ex_en": "I love to travel. Have a nice trip!",
+   "ex_vi": "Mình thích đi du lịch. Đi vui nhé!",
+   "emoji": "🧳"
+  },
+  {
+   "en": "Every day / Everyday",
+   "ipa": "/ˈevri deɪ/ /ˈevrideɪ/",
+   "vi": "Mỗi ngày / thường ngày",
+   "tip": "Viết rời: mỗi ngày. Viết liền: thông thường",
+   "ex_en": "I wear my everyday shoes every day.",
+   "ex_vi": "Ngày nào mình cũng đi đôi giày thường ngày.",
+   "emoji": "📅"
+  }
+ ],
+ "quiz": {
+  "en": "House / Home",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Trường học / lớp học",
+   "Phòng / cửa",
+   "Ngôi nhà / tổ ấm"
+  ],
+  "answer": 2,
+  "say_vi": "Câu hỏi nhanh! Bạn hay nhầm cặp nào nhất? Comment cho mình biết nhé!"
+ },
+ "caption": "5 cặp từ tiếng Anh rất hay nhầm 😵 #hoctienganh #tuvungtienganh #english #shorts"
+}
