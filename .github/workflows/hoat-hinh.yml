@@ -40,7 +40,7 @@ jobs:
 
       - name: Cai thu vien Python
         run: |
-          pip install numpy playwright edge-tts gTTS
+          pip install numpy playwright edge-tts gTTS vieneu faster-whisper
           python -m playwright install --with-deps chromium
 
       - name: Dung video
