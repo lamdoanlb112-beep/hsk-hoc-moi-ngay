@@ -1,0 +1,115 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 27 - Nha cua ai day",
+ "html": "tap27.html",
+ "audio": "tap27_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 5.4,
+   "text": "Thỏ Bông tinh nghịch. Tập hai mươi bảy: Nhà của ai đây?"
+  },
+  {
+   "who": "bear",
+   "start": 6.8,
+   "end": 11.2,
+   "text": "Thỏ Bông ơi, đố cậu các bạn ấy sống ở đâu nhé!"
+  },
+  {
+   "who": "bunny",
+   "start": 12.0,
+   "end": 15.2,
+   "text": "Hay quá! Các bạn đoán cùng tớ nhé!"
+  },
+  {
+   "who": "bear",
+   "start": 16.6,
+   "end": 19.2,
+   "text": "Bạn Cá sống ở đâu nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 21.8,
+   "end": 24.3,
+   "text": "Bạn Cá sống ở dưới nước!"
+  },
+  {
+   "who": "bear",
+   "start": 26.1,
+   "end": 28.7,
+   "text": "Bạn Chim sống ở đâu nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 31.3,
+   "end": 33.9,
+   "text": "Bạn Chim sống ở trong tổ!"
+  },
+  {
+   "who": "bear",
+   "start": 35.7,
+   "end": 38.2,
+   "text": "Bạn Ong sống ở đâu nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 40.8,
+   "end": 43.4,
+   "text": "Bạn Ong sống ở tổ ong!"
+  },
+  {
+   "who": "bear",
+   "start": 45.2,
+   "end": 47.7,
+   "text": "Bạn Cún sống ở đâu nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 50.3,
+   "end": 52.9,
+   "text": "Bạn Cún sống ở trong chuồng!"
+  },
+  {
+   "who": "narr",
+   "start": 54.7,
+   "end": 58.8,
+   "text": "Giỏi quá! Bạn nào cũng có một ngôi nhà của mình."
+  },
+  {
+   "who": "bunny",
+   "start": 60.2,
+   "end": 63.1,
+   "text": "Tớ cũng thích về nhà ôm mẹ!"
+  },
+  {
+   "who": "bear",
+   "start": 63.9,
+   "end": 66.7,
+   "text": "Ừ, nhà là nơi ấm áp nhất!"
+  },
+  {
+   "who": "narr",
+   "start": 68.1,
+   "end": 72.3,
+   "text": "Bài học hôm nay: hãy yêu thương ngôi nhà của mình."
+  },
+  {
+   "who": "narr",
+   "start": 73.1,
+   "end": 76.2,
+   "text": "Bạn thích làm gì nhất khi ở nhà?"
+  },
+  {
+   "who": "narr",
+   "start": 78.2,
+   "end": 81.4,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 82.2,
+   "end": 84.2,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}

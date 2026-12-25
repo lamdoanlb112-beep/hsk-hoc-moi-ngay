@@ -1,0 +1,121 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 29 - Cung dem den nam",
+ "html": "tap29.html",
+ "audio": "tap29_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 5.4,
+   "text": "Thỏ Bông tinh nghịch. Tập hai mươi chín: Cùng đếm đến năm!"
+  },
+  {
+   "who": "bear",
+   "start": 6.8,
+   "end": 10.0,
+   "text": "Thỏ Bông ơi, mình cùng tập đếm nhé!"
+  },
+  {
+   "who": "bunny",
+   "start": 10.8,
+   "end": 14.6,
+   "text": "Tớ thích lắm! Các bạn đếm to cùng tớ nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 16.0,
+   "end": 18.6,
+   "text": "Có mấy quả bóng bay nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 21.0,
+   "end": 23.5,
+   "text": "Một! Có một quả bóng bay."
+  },
+  {
+   "who": "narr",
+   "start": 25.3,
+   "end": 27.9,
+   "text": "Có mấy chú vịt con nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 30.3,
+   "end": 33.1,
+   "text": "Một, hai! Có hai chú vịt con."
+  },
+  {
+   "who": "narr",
+   "start": 35.0,
+   "end": 37.2,
+   "text": "Có mấy bông hoa nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 39.6,
+   "end": 42.5,
+   "text": "Một, hai, ba! Có ba bông hoa."
+  },
+  {
+   "who": "narr",
+   "start": 44.3,
+   "end": 46.5,
+   "text": "Có mấy quả táo nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 49.1,
+   "end": 52.3,
+   "text": "Một, hai, ba, bốn! Có bốn quả táo."
+  },
+  {
+   "who": "narr",
+   "start": 54.1,
+   "end": 56.4,
+   "text": "Có mấy ngôi sao nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 59.1,
+   "end": 62.6,
+   "text": "Một, hai, ba, bốn, năm! Có năm ngôi sao."
+  },
+  {
+   "who": "narr",
+   "start": 64.4,
+   "end": 68.2,
+   "text": "Giỏi quá! Đếm lại nào: một, hai, ba, bốn, năm!"
+  },
+  {
+   "who": "bear",
+   "start": 69.8,
+   "end": 73.0,
+   "text": "Bàn tay mình cũng có năm ngón đấy!"
+  },
+  {
+   "who": "narr",
+   "start": 74.4,
+   "end": 77.9,
+   "text": "Bài học hôm nay: đếm từ một đến năm."
+  },
+  {
+   "who": "narr",
+   "start": 78.7,
+   "end": 81.0,
+   "text": "Nhà bạn có mấy người?"
+  },
+  {
+   "who": "narr",
+   "start": 83.2,
+   "end": 86.3,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 87.1,
+   "end": 89.1,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}

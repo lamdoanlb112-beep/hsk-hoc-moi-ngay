@@ -1,0 +1,103 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 28 - Can than do nong",
+ "html": "tap28.html",
+ "audio": "tap28_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 5.4,
+   "text": "Thỏ Bông tinh nghịch. Tập hai mươi tám: Cẩn thận đồ nóng!"
+  },
+  {
+   "who": "bunny",
+   "start": 6.8,
+   "end": 10.6,
+   "text": "Ôi, nồi súp thơm quá! Tớ muốn mở ra xem!"
+  },
+  {
+   "who": "bear",
+   "start": 11.6,
+   "end": 15.1,
+   "text": "Dừng lại, Thỏ Bông ơi! Nồi súp nóng lắm!"
+  },
+  {
+   "who": "bunny",
+   "start": 16.1,
+   "end": 18.7,
+   "text": "Nóng ạ? Sao cậu biết thế?"
+  },
+  {
+   "who": "bear",
+   "start": 19.5,
+   "end": 23.6,
+   "text": "Cậu nhìn xem, có hơi bay lên là đang nóng đấy!"
+  },
+  {
+   "who": "narr",
+   "start": 25.2,
+   "end": 28.1,
+   "text": "Những thứ nào hay bị nóng nhỉ?"
+  },
+  {
+   "who": "narr",
+   "start": 29.6,
+   "end": 33.4,
+   "text": "Nồi súp nóng, ấm nước nóng, và bàn là nóng."
+  },
+  {
+   "who": "bunny",
+   "start": 35.2,
+   "end": 38.1,
+   "text": "Tớ sẽ không chạm tay vào đâu!"
+  },
+  {
+   "who": "bear",
+   "start": 39.1,
+   "end": 43.2,
+   "text": "Đúng rồi! Mình đứng xa ra, rồi gọi người lớn nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 44.6,
+   "end": 49.4,
+   "text": "Nhớ ba điều nhé: không chạm tay, đứng xa ra, gọi người lớn."
+  },
+  {
+   "who": "bear",
+   "start": 51.8,
+   "end": 54.9,
+   "text": "Súp nguội bớt rồi! Mình cùng ăn thôi!"
+  },
+  {
+   "who": "bunny",
+   "start": 55.7,
+   "end": 58.9,
+   "text": "Phù, phù! Thổi một chút, súp ngon quá!"
+  },
+  {
+   "who": "narr",
+   "start": 60.5,
+   "end": 64.6,
+   "text": "Bài học hôm nay: đồ nóng thì không chạm tay vào."
+  },
+  {
+   "who": "narr",
+   "start": 65.4,
+   "end": 68.6,
+   "text": "Ở nhà bạn, đồ nào hay bị nóng?"
+  },
+  {
+   "who": "narr",
+   "start": 70.8,
+   "end": 74.0,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 74.8,
+   "end": 76.8,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}
