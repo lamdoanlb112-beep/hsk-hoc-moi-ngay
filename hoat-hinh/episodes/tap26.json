@@ -1,0 +1,115 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 26 - Do ban qua gi",
+ "html": "tap26.html",
+ "audio": "tap26_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 5.4,
+   "text": "Thỏ Bông tinh nghịch. Tập hai mươi sáu: Đố bạn quả gì?"
+  },
+  {
+   "who": "bear",
+   "start": 6.8,
+   "end": 11.2,
+   "text": "Tớ có một chiếc hộp bí mật. Đố cậu quả gì nhé!"
+  },
+  {
+   "who": "bunny",
+   "start": 12.0,
+   "end": 15.8,
+   "text": "Tớ sẵn sàng rồi! Các bạn đoán cùng tớ nhé!"
+  },
+  {
+   "who": "bear",
+   "start": 17.2,
+   "end": 21.3,
+   "text": "Quả gì dài dài, vỏ màu vàng, khỉ rất thích ăn?"
+  },
+  {
+   "who": "bunny",
+   "start": 23.9,
+   "end": 25.9,
+   "text": "Quả chuối!"
+  },
+  {
+   "who": "bear",
+   "start": 27.8,
+   "end": 31.6,
+   "text": "Quả gì to tròn, vỏ xanh, bên trong màu đỏ?"
+  },
+  {
+   "who": "bunny",
+   "start": 34.1,
+   "end": 36.1,
+   "text": "Quả dưa hấu!"
+  },
+  {
+   "who": "bear",
+   "start": 37.9,
+   "end": 41.4,
+   "text": "Quả gì tròn tròn, màu cam, có nhiều múi?"
+  },
+  {
+   "who": "bunny",
+   "start": 44.0,
+   "end": 46.0,
+   "text": "Quả cam!"
+  },
+  {
+   "who": "bear",
+   "start": 47.8,
+   "end": 51.3,
+   "text": "Quả gì nhỏ xíu, mọc thành chùm, màu tím?"
+  },
+  {
+   "who": "bunny",
+   "start": 53.9,
+   "end": 55.9,
+   "text": "Quả nho!"
+  },
+  {
+   "who": "narr",
+   "start": 57.7,
+   "end": 60.9,
+   "text": "Giỏi quá! Chuối, dưa hấu, cam và nho."
+  },
+  {
+   "who": "bunny",
+   "start": 62.3,
+   "end": 65.5,
+   "text": "Ăn trái cây, tớ thấy khoẻ hẳn ra!"
+  },
+  {
+   "who": "bear",
+   "start": 66.3,
+   "end": 69.2,
+   "text": "Nhớ rửa sạch rồi mới ăn nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 70.6,
+   "end": 75.0,
+   "text": "Bài học hôm nay: ăn trái cây mỗi ngày cho khoẻ mạnh."
+  },
+  {
+   "who": "narr",
+   "start": 75.8,
+   "end": 78.3,
+   "text": "Bạn thích ăn quả gì nhất?"
+  },
+  {
+   "who": "narr",
+   "start": 80.3,
+   "end": 83.5,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 84.3,
+   "end": 86.3,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}

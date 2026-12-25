@@ -1,0 +1,103 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 25 - Khong di theo nguoi la",
+ "html": "tap25.html",
+ "audio": "tap25_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 5.7,
+   "text": "Thỏ Bông tinh nghịch. Tập hai mươi lăm: Không đi theo người lạ!"
+  },
+  {
+   "who": "bunny",
+   "start": 7.1,
+   "end": 11.6,
+   "text": "Một mình tớ chơi ở đây. Gấu Mập đi lấy nước rồi."
+  },
+  {
+   "who": "narr",
+   "start": 13.0,
+   "end": 15.8,
+   "text": "Có một chú Cáo lạ đi tới."
+  },
+  {
+   "who": "narr",
+   "start": 17.0,
+   "end": 21.4,
+   "text": "Chú Cáo nói: chú có kẹo ngon, cháu đi với chú nhé!"
+  },
+  {
+   "who": "bunny",
+   "start": 22.6,
+   "end": 26.4,
+   "text": "Ơ, kẹo ngon quá. Nhưng tớ không quen chú này."
+  },
+  {
+   "who": "narr",
+   "start": 27.4,
+   "end": 30.0,
+   "text": "Thỏ Bông nên làm gì nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 32.6,
+   "end": 35.8,
+   "text": "Không ạ! Cháu không đi với người lạ!"
+  },
+  {
+   "who": "narr",
+   "start": 37.0,
+   "end": 41.7,
+   "text": "Giỏi lắm! Nói không thật to, rồi chạy đến chỗ người mình tin."
+  },
+  {
+   "who": "bunny",
+   "start": 42.7,
+   "end": 46.2,
+   "text": "Gấu Mập ơi! Có người lạ rủ tớ đi!"
+  },
+  {
+   "who": "bear",
+   "start": 47.2,
+   "end": 50.4,
+   "text": "Có tớ đây rồi! Cậu làm đúng lắm!"
+  },
+  {
+   "who": "bear",
+   "start": 51.4,
+   "end": 54.6,
+   "text": "Mình cùng về kể cho mẹ nghe nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 56.0,
+   "end": 60.4,
+   "text": "Nhớ ba điều nhé: nói không, chạy đi, kể với người lớn."
+  },
+  {
+   "who": "narr",
+   "start": 62.8,
+   "end": 67.2,
+   "text": "Bài học hôm nay: không nhận quà, không đi theo người lạ."
+  },
+  {
+   "who": "narr",
+   "start": 68.0,
+   "end": 71.8,
+   "text": "Khi có người lạ rủ đi, bạn sẽ nói gì?"
+  },
+  {
+   "who": "narr",
+   "start": 74.0,
+   "end": 77.2,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 78.0,
+   "end": 80.0,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}

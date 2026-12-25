@@ -1,0 +1,109 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 24 - Doi mat doi tai cai mui",
+ "html": "tap24.html",
+ "audio": "tap24_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 6.0,
+   "text": "Thỏ Bông tinh nghịch. Tập hai mươi bốn: Đôi mắt, đôi tai, cái mũi!"
+  },
+  {
+   "who": "bear",
+   "start": 7.4,
+   "end": 11.2,
+   "text": "Thỏ Bông ơi, mình chơi trò chỉ đúng chỗ nhé!"
+  },
+  {
+   "who": "bunny",
+   "start": 12.0,
+   "end": 15.2,
+   "text": "Hay quá! Các bạn chơi cùng tớ nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 16.6,
+   "end": 18.9,
+   "text": "Đôi mắt ở đâu nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 21.3,
+   "end": 24.1,
+   "text": "Đây là đôi mắt! Mắt để nhìn."
+  },
+  {
+   "who": "narr",
+   "start": 25.5,
+   "end": 27.8,
+   "text": "Đôi tai ở đâu nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 30.2,
+   "end": 33.1,
+   "text": "Đây là đôi tai! Tai để nghe."
+  },
+  {
+   "who": "narr",
+   "start": 34.5,
+   "end": 36.7,
+   "text": "Cái mũi ở đâu nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 39.1,
+   "end": 42.6,
+   "text": "Đây là cái mũi! Mũi để ngửi hoa thơm."
+  },
+  {
+   "who": "narr",
+   "start": 44.0,
+   "end": 46.2,
+   "text": "Cái miệng ở đâu nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 48.6,
+   "end": 52.4,
+   "text": "Đây là cái miệng! Miệng để ăn, nói và cười."
+  },
+  {
+   "who": "bear",
+   "start": 54.0,
+   "end": 57.5,
+   "text": "Tai tớ tròn, tai cậu dài. Ngộ nghĩnh ghê!"
+  },
+  {
+   "who": "bunny",
+   "start": 58.3,
+   "end": 61.8,
+   "text": "Ừ, mỗi bạn một vẻ, bạn nào cũng xinh!"
+  },
+  {
+   "who": "narr",
+   "start": 63.2,
+   "end": 68.0,
+   "text": "Bài học hôm nay: mắt để nhìn, tai để nghe, mũi để ngửi."
+  },
+  {
+   "who": "narr",
+   "start": 68.8,
+   "end": 71.9,
+   "text": "Bạn chỉ cái mũi của mình xem nào?"
+  },
+  {
+   "who": "narr",
+   "start": 74.1,
+   "end": 77.3,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 78.1,
+   "end": 80.1,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}
