@@ -1,0 +1,67 @@
+{
+ "lesson": 48,
+ "file": "EN Bai 48 - Cau noi o cho lam",
+ "topic_en": "At work",
+ "topic_vi": "5 câu nói ở chỗ làm",
+ "badge": "5 câu · 1 phút",
+ "hook": "Mai đi làm rồi! Mang theo 5 câu tiếng Anh này đến công ty nhé 💼",
+ "words": [
+  {
+   "en": "I'm on it",
+   "ipa": "/aɪm ɑːn ɪt/",
+   "vi": "Để mình làm ngay",
+   "tip": "Đáp lại khi được giao việc",
+   "ex_en": "Can you send the file? I'm on it.",
+   "ex_vi": "Bạn gửi file được không? Mình làm ngay.",
+   "emoji": "🏃"
+  },
+  {
+   "en": "Let's call it a day",
+   "ipa": "/lets kɔːl ɪt ə deɪ/",
+   "vi": "Hôm nay làm đến đây thôi",
+   "tip": "Nói khi muốn nghỉ, tan làm",
+   "ex_en": "It's six already. Let's call it a day.",
+   "ex_vi": "Sáu giờ rồi. Nghỉ thôi nào.",
+   "emoji": "🌇"
+  },
+  {
+   "en": "Keep me posted",
+   "ipa": "/kiːp mi ˈpoʊstɪd/",
+   "vi": "Có gì báo mình nhé",
+   "tip": "Nhờ người khác cập nhật tin mới",
+   "ex_en": "Keep me posted on the project.",
+   "ex_vi": "Dự án có gì mới thì báo mình nhé.",
+   "emoji": "📬"
+  },
+  {
+   "en": "I'm swamped",
+   "ipa": "/aɪm swɑːmpt/",
+   "vi": "Mình ngập đầu trong việc",
+   "tip": "Swamp là đầm lầy, tức là việc ngập đầu",
+   "ex_en": "Sorry, I'm swamped today.",
+   "ex_vi": "Xin lỗi, hôm nay mình ngập việc.",
+   "emoji": "😵"
+  },
+  {
+   "en": "I need a day off",
+   "ipa": "/aɪ niːd ə deɪ ɔːf/",
+   "vi": "Mình cần nghỉ một ngày",
+   "tip": "Day off = ngày nghỉ",
+   "ex_en": "I'm tired. I need a day off.",
+   "ex_vi": "Mình mệt rồi. Mình cần nghỉ một ngày.",
+   "emoji": "🏖️"
+  }
+ ],
+ "quiz": {
+  "en": "Let's call it a day",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Gọi điện cả ngày",
+   "Hôm nay làm đến đây thôi",
+   "Một ngày tốt lành"
+  ],
+  "answer": 1,
+  "say_vi": "Câu hỏi nhanh! Bạn làm nghề gì? Comment bằng tiếng Anh nhé!"
+ },
+ "caption": "5 câu tiếng Anh ở chỗ làm 💼 #hoctienganh #tienganhcongso #english #shorts"
+}

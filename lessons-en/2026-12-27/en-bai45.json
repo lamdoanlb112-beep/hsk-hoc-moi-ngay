@@ -1,0 +1,67 @@
+{
+ "lesson": 45,
+ "file": "EN Bai 45 - Thay cho I don't know",
+ "topic_en": "Instead of I don't know",
+ "topic_vi": "5 câu thay cho I don't know",
+ "badge": "5 câu · 1 phút",
+ "hook": "Đừng chỉ nói I don't know nữa! 5 câu này nghe tự nhiên hơn nhiều 🤷",
+ "words": [
+  {
+   "en": "I have no idea",
+   "ipa": "/aɪ hæv noʊ aɪˈdiːə/",
+   "vi": "Mình chịu, không biết gì luôn",
+   "tip": "Mạnh hơn I don't know",
+   "ex_en": "Where is he? I have no idea.",
+   "ex_vi": "Anh ấy đâu? Mình chịu.",
+   "emoji": "🤷"
+  },
+  {
+   "en": "I'm not sure",
+   "ipa": "/aɪm nɑːt ʃʊr/",
+   "vi": "Mình không chắc",
+   "tip": "Lịch sự, dùng được ở chỗ làm",
+   "ex_en": "I'm not sure, but I think it's open.",
+   "ex_vi": "Mình không chắc, nhưng hình như đang mở cửa.",
+   "emoji": "🤔"
+  },
+  {
+   "en": "Let me check",
+   "ipa": "/let mi tʃek/",
+   "vi": "Để mình xem lại đã",
+   "tip": "Không biết nhưng sẽ đi tìm hiểu",
+   "ex_en": "Let me check and get back to you.",
+   "ex_vi": "Để mình xem rồi báo lại bạn nhé.",
+   "emoji": "🔎"
+  },
+  {
+   "en": "Beats me",
+   "ipa": "/biːts mi/",
+   "vi": "Chịu, bó tay",
+   "tip": "Nói thân mật với bạn bè",
+   "ex_en": "Why is he late? Beats me.",
+   "ex_vi": "Sao anh ấy đến muộn? Chịu.",
+   "emoji": "😅"
+  },
+  {
+   "en": "Your guess is as good as mine",
+   "ipa": "/jʊr ɡes ɪz əz ɡʊd əz maɪn/",
+   "vi": "Mình cũng như bạn, chẳng biết",
+   "tip": "Cả hai đều không biết, chỉ đoán thôi",
+   "ex_en": "When will it stop raining? Your guess is as good as mine.",
+   "ex_vi": "Khi nào tạnh mưa? Mình cũng chịu như bạn thôi.",
+   "emoji": "🎲"
+  }
+ ],
+ "quiz": {
+  "en": "Let me check",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Đưa mình tờ séc",
+   "Để mình xem lại đã",
+   "Mình không quan tâm"
+  ],
+  "answer": 1,
+  "say_vi": "Câu hỏi nhanh! Bạn thích câu nào nhất? Comment cho mình biết nhé!"
+ },
+ "caption": "Đừng chỉ nói I don't know nữa 🤷 #hoctienganh #tienganhgiaotiep #english #shorts"
+}

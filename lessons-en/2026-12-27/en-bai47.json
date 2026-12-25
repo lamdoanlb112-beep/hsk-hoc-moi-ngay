@@ -1,0 +1,67 @@
+{
+ "lesson": 47,
+ "file": "EN Bai 47 - Tu hay doc sai phan 3",
+ "topic_en": "Mispronounced words",
+ "topic_vi": "5 từ hay đọc sai (phần 3)",
+ "badge": "5 từ · 1 phút",
+ "hook": "Queue có năm chữ cái mà chỉ đọc đúng một chữ! Bạn đọc đúng chưa? 😳",
+ "words": [
+  {
+   "en": "Queue",
+   "ipa": "/kjuː/",
+   "vi": "Hàng người xếp hàng",
+   "tip": "Đọc y như chữ Q, bốn chữ sau câm",
+   "ex_en": "There's a long queue outside.",
+   "ex_vi": "Bên ngoài xếp hàng dài lắm.",
+   "emoji": "🧍"
+  },
+  {
+   "en": "Iron",
+   "ipa": "/ˈaɪərn/",
+   "vi": "Sắt; bàn là",
+   "tip": "Đọc gần như ai-ần, không đọc ai-rần",
+   "ex_en": "I need to iron my shirt.",
+   "ex_vi": "Mình cần là áo sơ mi.",
+   "emoji": "👔"
+  },
+  {
+   "en": "Answer",
+   "ipa": "/ˈænsər/",
+   "vi": "Câu trả lời",
+   "tip": "Chữ W câm hoàn toàn",
+   "ex_en": "Do you know the answer?",
+   "ex_vi": "Bạn biết câu trả lời không?",
+   "emoji": "🙋"
+  },
+  {
+   "en": "Foreign",
+   "ipa": "/ˈfɔːrən/",
+   "vi": "Thuộc nước ngoài",
+   "tip": "Chữ G câm, đọc phó-rần",
+   "ex_en": "She speaks two foreign languages.",
+   "ex_vi": "Cô ấy nói được hai ngoại ngữ.",
+   "emoji": "🌍"
+  },
+  {
+   "en": "Lettuce",
+   "ipa": "/ˈletɪs/",
+   "vi": "Rau xà lách",
+   "tip": "Đuôi đọc là ít-s, không đọc tu-s",
+   "ex_en": "I'd like more lettuce, please.",
+   "ex_vi": "Cho mình thêm xà lách nhé.",
+   "emoji": "🥬"
+  }
+ ],
+ "quiz": {
+  "en": "Answer",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Câu hỏi",
+   "Bài tập",
+   "Câu trả lời"
+  ],
+  "answer": 2,
+  "say_vi": "Câu hỏi nhanh! Từ nào bạn từng đọc sai? Comment cho mình biết nhé!"
+ },
+ "caption": "Queue đọc thế nào? 5 từ hay đọc sai 😳 #hoctienganh #phatamtienganh #english #shorts"
+}
