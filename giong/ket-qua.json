@@ -1,0 +1,380 @@
+{
+ "Ngọc_Linh-dai.wav": {
+  "giong": "Ngọc Linh",
+  "text": "Chào bạn, hôm nay mình cùng học năm từ tiếng Trung thật dễ nhớ nhé. Bạn cứ nghe từ từ, không vội đâu.",
+  "giay": 4.6,
+  "nghe": "Chào bạn, hôm nay mình cùng học 5 từ tiếng Trung thật dễ nhớ nhé.  Bạn cứ nghe từ từ không vội đầu."
+ },
+ "Ngọc_Linh-ke.wav": {
+  "giong": "Ngọc Linh",
+  "text": "Thỏ Bông ơi, mình cùng đi chơi nhé! Hôm nay trời đẹp quá.",
+  "giay": 2.8,
+  "nghe": "Phạp Bông ơi, mình cũng biết xưa nhé, hôm nay trời đẹp quá!"
+ },
+ "Ngọc_Linh-n1.wav": {
+  "giong": "Ngọc Linh",
+  "text": "Tại sao",
+  "giay": 0.6,
+  "nghe": "Tạm biệt."
+ },
+ "Ngọc_Linh-n2.wav": {
+  "giong": "Ngọc Linh",
+  "text": "Vô cùng, rất",
+  "giay": 0.8,
+  "nghe": "Phó cung sạch"
+ },
+ "Ngọc_Linh-n3.wav": {
+  "giong": "Ngọc Linh",
+  "text": "Nhiều",
+  "giay": 0.5,
+  "nghe": "nhu."
+ },
+ "Ngọc_Linh-n4.wav": {
+  "giong": "Ngọc Linh",
+  "text": "Em gái rất đáng yêu.",
+  "giay": 1.2,
+  "nghe": "em giải rất đáng yêu."
+ },
+ "Ngọc_Linh-n5.wav": {
+  "giong": "Ngọc Linh",
+  "text": "Câu hỏi nhanh! Từ này nghĩa là gì?",
+  "giay": 1.9,
+  "nghe": "Câu khỏi nhanh, từ nay nghĩa là gì?"
+ },
+ "Quỳnh_Anh-dai.wav": {
+  "giong": "Quỳnh Anh",
+  "text": "Chào bạn, hôm nay mình cùng học năm từ tiếng Trung thật dễ nhớ nhé. Bạn cứ nghe từ từ, không vội đâu.",
+  "giay": 5.0,
+  "nghe": "Chào bạn, hôm nay mình cùng học năm từ tiếng Trung thật dễ nhớ nhé.  Bạn cứ nghe từ từ không vội đầu."
+ },
+ "Quỳnh_Anh-ke.wav": {
+  "giong": "Quỳnh Anh",
+  "text": "Thỏ Bông ơi, mình cùng đi chơi nhé! Hôm nay trời đẹp quá.",
+  "giay": 2.9,
+  "nghe": "Thỏ bông ơi, mình cùng đi chơi nhé! Hôm nay chơi đẹp quá!"
+ },
+ "Quỳnh_Anh-n1.wav": {
+  "giong": "Quỳnh Anh",
+  "text": "Tại sao",
+  "giay": 0.9,
+  "nghe": "Tại sao?"
+ },
+ "Quỳnh_Anh-n2.wav": {
+  "giong": "Quỳnh Anh",
+  "text": "Vô cùng, rất",
+  "giay": 1.0,
+  "nghe": "Vô cùng giấc."
+ },
+ "Quỳnh_Anh-n3.wav": {
+  "giong": "Quỳnh Anh",
+  "text": "Nhiều",
+  "giay": 0.6,
+  "nghe": "Nhiều."
+ },
+ "Quỳnh_Anh-n4.wav": {
+  "giong": "Quỳnh Anh",
+  "text": "Em gái rất đáng yêu.",
+  "giay": 1.2,
+  "nghe": "Em gái rất đáng yêu."
+ },
+ "Quỳnh_Anh-n5.wav": {
+  "giong": "Quỳnh Anh",
+  "text": "Câu hỏi nhanh! Từ này nghĩa là gì?",
+  "giay": 2.1,
+  "nghe": "Câu hỏi nhanh, từ nay nghĩa là gì?"
+ },
+ "Ngọc_Huyền-dai.wav": {
+  "giong": "Ngọc Huyền",
+  "text": "Chào bạn, hôm nay mình cùng học năm từ tiếng Trung thật dễ nhớ nhé. Bạn cứ nghe từ từ, không vội đâu.",
+  "giay": 4.5,
+  "nghe": "Chào bạn, hôm nay mình cùng học 5 tử tiếng trung thuật dễ nhớ nhé.  Bạn cứ nghe từ từ không vội đầu."
+ },
+ "Ngọc_Huyền-ke.wav": {
+  "giong": "Ngọc Huyền",
+  "text": "Thỏ Bông ơi, mình cùng đi chơi nhé! Hôm nay trời đẹp quá.",
+  "giay": 2.6,
+  "nghe": "Thỏa bông ơi, mình cùng đi chơi nhé, hôm nay chơi đẹp quá!"
+ },
+ "Ngọc_Huyền-n1.wav": {
+  "giong": "Ngọc Huyền",
+  "text": "Tại sao",
+  "giay": 0.7,
+  "nghe": "Tài sao?"
+ },
+ "Ngọc_Huyền-n2.wav": {
+  "giong": "Ngọc Huyền",
+  "text": "Vô cùng, rất",
+  "giay": 1.0,
+  "nghe": "Vô cùng, sất!"
+ },
+ "Ngọc_Huyền-n3.wav": {
+  "giong": "Ngọc Huyền",
+  "text": "Nhiều",
+  "giay": 0.6,
+  "nghe": "New."
+ },
+ "Ngọc_Huyền-n4.wav": {
+  "giong": "Ngọc Huyền",
+  "text": "Em gái rất đáng yêu.",
+  "giay": 1.2,
+  "nghe": "em gái rất đáng yêu."
+ },
+ "Ngọc_Huyền-n5.wav": {
+  "giong": "Ngọc Huyền",
+  "text": "Câu hỏi nhanh! Từ này nghĩa là gì?",
+  "giay": 2.0,
+  "nghe": "Câu hỏi nhanh, từ nay nghĩa là gì?"
+ },
+ "Đoan_Trang-dai.wav": {
+  "giong": "Đoan Trang",
+  "text": "Chào bạn, hôm nay mình cùng học năm từ tiếng Trung thật dễ nhớ nhé. Bạn cứ nghe từ từ, không vội đâu.",
+  "giay": 4.9,
+  "nghe": "Chào bạn, hôm nay mình cùng học năm từ tiếng Trung thật dễ nhớ nhé.  Bạn cứ nghe từ từ không vội đâu."
+ },
+ "Đoan_Trang-ke.wav": {
+  "giong": "Đoan Trang",
+  "text": "Thỏ Bông ơi, mình cùng đi chơi nhé! Hôm nay trời đẹp quá.",
+  "giay": 3.4,
+  "nghe": "Thỏ Bông ơi, mình cũng đi chơi nhé.  Hôm nay trời đẹp quá."
+ },
+ "Đoan_Trang-n1.wav": {
+  "giong": "Đoan Trang",
+  "text": "Tại sao",
+  "giay": 0.6,
+  "nghe": "Tại sao?"
+ },
+ "Đoan_Trang-n2.wav": {
+  "giong": "Đoan Trang",
+  "text": "Vô cùng, rất",
+  "giay": 1.0,
+  "nghe": "Vô cùng xét!"
+ },
+ "Đoan_Trang-n3.wav": {
+  "giong": "Đoan Trang",
+  "text": "Nhiều",
+  "giay": 0.8,
+  "nghe": "Nhiều."
+ },
+ "Đoan_Trang-n4.wav": {
+  "giong": "Đoan Trang",
+  "text": "Em gái rất đáng yêu.",
+  "giay": 1.2,
+  "nghe": "Em gái rất đáng yêu."
+ },
+ "Đoan_Trang-n5.wav": {
+  "giong": "Đoan Trang",
+  "text": "Câu hỏi nhanh! Từ này nghĩa là gì?",
+  "giay": 1.9,
+  "nghe": "Câu khỏi nhanh, từ nay nghĩa là gì?"
+ },
+ "Trúc_Ly-dai.wav": {
+  "giong": "Trúc Ly",
+  "text": "Chào bạn, hôm nay mình cùng học năm từ tiếng Trung thật dễ nhớ nhé. Bạn cứ nghe từ từ, không vội đâu.",
+  "giay": 4.0,
+  "nghe": "Chào bạn, hôm nay mình cùng học năm từ tiếng Trung thật dễ nhớ nhé, bạn thường nghe từ từ không vội đâu."
+ },
+ "Trúc_Ly-ke.wav": {
+  "giong": "Trúc Ly",
+  "text": "Thỏ Bông ơi, mình cùng đi chơi nhé! Hôm nay trời đẹp quá.",
+  "giay": 2.5,
+  "nghe": "Phở bông ơi! Mình cùng đi chơi nhé! Hôm nay trời đẹp quá!"
+ },
+ "Trúc_Ly-n1.wav": {
+  "giong": "Trúc Ly",
+  "text": "Tại sao",
+  "giay": 0.7,
+  "nghe": "Tại sao?"
+ },
+ "Trúc_Ly-n2.wav": {
+  "giong": "Trúc Ly",
+  "text": "Vô cùng, rất",
+  "giay": 0.8,
+  "nghe": "Vô cùng rất..."
+ },
+ "Trúc_Ly-n3.wav": {
+  "giong": "Trúc Ly",
+  "text": "Nhiều",
+  "giay": 0.5,
+  "nghe": "Nếu"
+ },
+ "Trúc_Ly-n4.wav": {
+  "giong": "Trúc Ly",
+  "text": "Em gái rất đáng yêu.",
+  "giay": 1.1,
+  "nghe": "em gái rất đẳng yêu."
+ },
+ "Trúc_Ly-n5.wav": {
+  "giong": "Trúc Ly",
+  "text": "Câu hỏi nhanh! Từ này nghĩa là gì?",
+  "giay": 1.6,
+  "nghe": "Câu hỏi nhanh, từ nay nghĩa là gì?"
+ },
+ "Mai_Anh-dai.wav": {
+  "giong": "Mai Anh",
+  "text": "Chào bạn, hôm nay mình cùng học năm từ tiếng Trung thật dễ nhớ nhé. Bạn cứ nghe từ từ, không vội đâu.",
+  "giay": 5.1,
+  "nghe": "Chào bạn, hôm nay mình cùng học 5 tử tiếng trung thật dễ nhớ nhé!  Bạn cứ nghe từ từ không vội đâu."
+ },
+ "Mai_Anh-ke.wav": {
+  "giong": "Mai Anh",
+  "text": "Thỏ Bông ơi, mình cùng đi chơi nhé! Hôm nay trời đẹp quá.",
+  "giay": 2.9,
+  "nghe": "Tỏ bông ơi, mình cũng đi chơi nhé! Hôm nay trời đẹp quá!"
+ },
+ "Mai_Anh-n1.wav": {
+  "giong": "Mai Anh",
+  "text": "Tại sao",
+  "giay": 0.7,
+  "nghe": "Tạm biệt."
+ },
+ "Mai_Anh-n2.wav": {
+  "giong": "Mai Anh",
+  "text": "Vô cùng, rất",
+  "giay": 0.9,
+  "nghe": "Phúc cong sếp"
+ },
+ "Mai_Anh-n3.wav": {
+  "giong": "Mai Anh",
+  "text": "Nhiều",
+  "giay": 0.6,
+  "nghe": "Nhiều."
+ },
+ "Mai_Anh-n4.wav": {
+  "giong": "Mai Anh",
+  "text": "Em gái rất đáng yêu.",
+  "giay": 1.3,
+  "nghe": "Em gái rất đáng yêu."
+ },
+ "Mai_Anh-n5.wav": {
+  "giong": "Mai Anh",
+  "text": "Câu hỏi nhanh! Từ này nghĩa là gì?",
+  "giay": 1.9,
+  "nghe": "Câu hỏi nhanh, từ nay nghĩa là gì?"
+ },
+ "Thiền_Tâm_Đức-dai.wav": {
+  "giong": "Thiền Tâm Đức",
+  "text": "Chào bạn, hôm nay mình cùng học năm từ tiếng Trung thật dễ nhớ nhé. Bạn cứ nghe từ từ, không vội đâu.",
+  "giay": 6.2,
+  "nghe": "Chào bạn, hôm nay mình cùng học 5 tự tiến trung thật dễ nhớ nhé, bạn cứ nghe từ từ không vội đâu."
+ },
+ "Thiền_Tâm_Đức-ke.wav": {
+  "giong": "Thiền Tâm Đức",
+  "text": "Thỏ Bông ơi, mình cùng đi chơi nhé! Hôm nay trời đẹp quá.",
+  "giay": 3.6,
+  "nghe": "Thỏ Bông ơi, mình cùng đi chơi nhé. Hôm nay trời đẹp quá."
+ },
+ "Thiền_Tâm_Đức-n1.wav": {
+  "giong": "Thiền Tâm Đức",
+  "text": "Tại sao",
+  "giay": 0.8,
+  "nghe": "Tài xiao!"
+ },
+ "Thiền_Tâm_Đức-n2.wav": {
+  "giong": "Thiền Tâm Đức",
+  "text": "Vô cùng, rất",
+  "giay": 2.4,
+  "nghe": "vô cùng, giấc."
+ },
+ "Thiền_Tâm_Đức-n3.wav": {
+  "giong": "Thiền Tâm Đức",
+  "text": "Nhiều",
+  "giay": 0.7,
+  "nghe": "Nhiều."
+ },
+ "Thiền_Tâm_Đức-n4.wav": {
+  "giong": "Thiền Tâm Đức",
+  "text": "Em gái rất đáng yêu.",
+  "giay": 1.6,
+  "nghe": "Em gái rất đánh yêu."
+ },
+ "Thiền_Tâm_Đức-n5.wav": {
+  "giong": "Thiền Tâm Đức",
+  "text": "Câu hỏi nhanh! Từ này nghĩa là gì?",
+  "giay": 2.3,
+  "nghe": "Câu hỏi nhanh, từ này nghĩ là gì?"
+ },
+ "Thanh_Bình-dai.wav": {
+  "giong": "Thanh Bình",
+  "text": "Chào bạn, hôm nay mình cùng học năm từ tiếng Trung thật dễ nhớ nhé. Bạn cứ nghe từ từ, không vội đâu.",
+  "giay": 4.3,
+  "nghe": "Chào bạn, hôm nay mình cùng học 5 tử tiếng trung thật dễ nhớ nhá, bạn cứ nghe từ từ không vội đâu."
+ },
+ "Thanh_Bình-ke.wav": {
+  "giong": "Thanh Bình",
+  "text": "Thỏ Bông ơi, mình cùng đi chơi nhé! Hôm nay trời đẹp quá.",
+  "giay": 2.5,
+  "nghe": "Học bóng hư, mình cùng đi chơi nhá, hôm nay trời đẹp quá!"
+ },
+ "Thanh_Bình-n1.wav": {
+  "giong": "Thanh Bình",
+  "text": "Tại sao",
+  "giay": 0.6,
+  "nghe": "Tạm biệt."
+ },
+ "Thanh_Bình-n2.wav": {
+  "giong": "Thanh Bình",
+  "text": "Vô cùng, rất",
+  "giay": 0.8,
+  "nghe": ""
+ },
+ "Thanh_Bình-n3.wav": {
+  "giong": "Thanh Bình",
+  "text": "Nhiều",
+  "giay": 0.5,
+  "nghe": "Yo!"
+ },
+ "Thanh_Bình-n4.wav": {
+  "giong": "Thanh Bình",
+  "text": "Em gái rất đáng yêu.",
+  "giay": 1.3,
+  "nghe": "Em gái rất đáng nhiều."
+ },
+ "Thanh_Bình-n5.wav": {
+  "giong": "Thanh Bình",
+  "text": "Câu hỏi nhanh! Từ này nghĩa là gì?",
+  "giay": 1.7,
+  "nghe": "Câu hỏi nhanh, từ nay nghĩa là gì?"
+ },
+ "Quốc_Tuấn-dai.wav": {
+  "giong": "Quốc Tuấn",
+  "text": "Chào bạn, hôm nay mình cùng học năm từ tiếng Trung thật dễ nhớ nhé. Bạn cứ nghe từ từ, không vội đâu.",
+  "giay": 4.4,
+  "nghe": "Chào bạn, hôm nay mình cùng học năm từ tiếng Trung thật dễ nhớ nhé, bạn cứ nghe từ từ không vội đâu."
+ },
+ "Quốc_Tuấn-ke.wav": {
+  "giong": "Quốc Tuấn",
+  "text": "Thỏ Bông ơi, mình cùng đi chơi nhé! Hôm nay trời đẹp quá.",
+  "giay": 2.8,
+  "nghe": "Thỏa bóng ơi! Mình cùng đi chơi nhé! Hôm nay trời đẹp quá!"
+ },
+ "Quốc_Tuấn-n1.wav": {
+  "giong": "Quốc Tuấn",
+  "text": "Tại sao",
+  "giay": 0.7,
+  "nghe": "Đại sâu!"
+ },
+ "Quốc_Tuấn-n2.wav": {
+  "giong": "Quốc Tuấn",
+  "text": "Vô cùng, rất",
+  "giay": 0.8,
+  "nghe": "Vô cùng rất..."
+ },
+ "Quốc_Tuấn-n3.wav": {
+  "giong": "Quốc Tuấn",
+  "text": "Nhiều",
+  "giay": 0.5,
+  "nghe": "Yêu!"
+ },
+ "Quốc_Tuấn-n4.wav": {
+  "giong": "Quốc Tuấn",
+  "text": "Em gái rất đáng yêu.",
+  "giay": 1.2,
+  "nghe": "Em khái rất đáng yêu."
+ },
+ "Quốc_Tuấn-n5.wav": {
+  "giong": "Quốc Tuấn",
+  "text": "Câu hỏi nhanh! Từ này nghĩa là gì?",
+  "giay": 1.6,
+  "nghe": "Câu hỏi nhanh, từ nay nghĩa là gì?"
+ }
+}
