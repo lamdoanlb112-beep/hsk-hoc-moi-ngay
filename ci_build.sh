@@ -19,6 +19,10 @@ for f in $(ls lessons/*/*.json lessons-en/*/*.json 2>/dev/null | sort); do
   name=$(python -c "import json,sys;print(json.load(open(sys.argv[1],encoding='utf-8'))['file'])" "$f")
   if ! printf '%s\n' "$HAVE" | grep -qxF "$(vroot "$f")/$d/$name.mp4"; then TODO="$TODO $f"; fi
 done
+# Dựng lại bài đã có video: ghi đường dẫn bài vào lessons/lam-lai.txt rồi đẩy lên (chỉ có tác dụng ở lượt đẩy có sửa file này)
+if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -qx 'lessons/lam-lai.txt'; then
+  for f in $(grep -v '^#' lessons/lam-lai.txt); do [ -f "$f" ] && case " $TODO " in *" $f "*) ;; *) TODO="$TODO $f" ;; esac; done
+fi
 if [ -n "${INPUT_LESSONS:-}" ]; then TODO=$(ls $INPUT_LESSONS); fi
 echo "Cần dựng:"; for f in $TODO; do echo "  $f"; done
 [ -z "$TODO" ] && { echo "Không có bài mới."; exit 0; }

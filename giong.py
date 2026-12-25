@@ -19,15 +19,48 @@ WARM = 'highpass=f=70,equalizer=f=220:t=q:w=1:g=2.2,equalizer=f=3800:t=q:w=1.1:g
 HN = {'vi': ('Đoan Trang', .92, 0), 'viB': ('Thiền Tâm Đức', 1.0, 0),
       'narr': ('Đoan Trang', .95, 0), 'bear': ('Thiền Tâm Đức', 1.08, -1), 'bunny': ('Trúc Ly', .97, 2.5)}
 _vn = {}
+_SO = dict(zip('một hai ba bốn năm sáu bảy tám chín mười'.split(), '1 2 3 4 5 6 7 8 9 10'.split()))
 def _chuan(s):
     import re, unicodedata
-    return re.sub(r'[^\w ]', ' ', unicodedata.normalize('NFC', s).lower()).split()
+    return [_SO.get(w, w) for w in re.sub(r'[^\w ]', ' ', unicodedata.normalize('NFC', s).lower()).split()]
+
+def _nghe(raw, tu=False):
+    """Tự nghe lại một file, trả về (chữ nghe được, danh sách từ kèm thời gian)."""
+    a = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', raw, '-af', 'adelay=400,apad=pad_dur=0.4', '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], capture_output=True, check=True).stdout, np.float32)
+    S = list(_vn['nghe'].transcribe(a, language='vi', beam_size=3, word_timestamps=tu)[0])
+    return ' '.join(x.text for x in S).strip(), [(w.word, w.start - .4, w.end - .4) for x in S for w in (x.words or [])] if tu else []
+
+def _diem(t, heard):
+    import difflib
+    return difflib.SequenceMatcher(None, ' '.join(_chuan(t)), ' '.join(_chuan(heard))).ratio()
+
+def _tu_ngan(t, voice, out, best):
+    """Từ quá ngắn đọc một mình hay bị méo: cho đọc trong câu "Nghĩa là, …" rồi cắt lấy phần từ đó."""
+    for k in range(5, 9):
+        raw, cut = f'{out}.hn{k}.goc.wav', f'{out}.hn{k}.wav'
+        try:
+            _vn['tts'].save(_vn['tts'].infer(f'Nghĩa là, {t[0].lower() + t[1:]}.', voice=voice, temperature=.7), raw)
+            _, W = _nghe(raw, True)
+            if len(W) < 3 or _chuan(W[1][0]) not in (['là'], ['la'], ['lạ']): continue
+            a, b = W[1][1] + .08, W[2][2]   # chỗ lặng nhất giữa chữ "là" và từ cần lấy
+            x = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', raw, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], capture_output=True, check=True).stdout, np.float32)
+            b = min(b, W[2][1] + .15); n = 320
+            E = [(float(np.sqrt((x[i:i + n] ** 2).mean() + 1e-12)), i / 16000) for i in range(int(max(0, a) * 16000), max(int(a * 16000) + 1, int(b * 16000)), 160)]
+            c = min(E)[1] + .01
+            subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{c:.3f}', '-i', raw, '-af', 'afade=t=in:d=0.015', cut], check=True)
+            heard, _ = _nghe(cut); sc = _diem(t, heard)
+            if sc > best[0]: best = (sc, cut, heard + ' (cắt từ câu)')
+            if sc >= .99: break
+        except Exception as e: print('từ ngắn lỗi:', str(e)[:100], flush=True)
+        finally:
+            if os.path.exists(raw): os.remove(raw)
+    return best
 
 def hanoi(text, kind, out):
     """Đọc bằng giọng Hà Nội. Đọc xong tự nghe lại; câu nào nghe chưa rõ thì đọc lại và lấy lần rõ nhất."""
-    import re, difflib
+    import re
     voice, tempo, semi = HN[kind]
-    t = re.sub(r'[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F\u200D]', '', text).replace('…', ',').replace('...', ',').replace(' / ', ', ').strip(' ,')
+    t = re.sub(r'[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F\u200D]', '', text).replace('…', ',').replace('...', ',').replace(' / ', ', ').replace(' = ', ', ').replace(' + ', ', ').strip(' ,')
     if not t: t = text
     if 'tts' not in _vn:
         from vieneu import Vieneu
@@ -43,22 +76,45 @@ def hanoi(text, kind, out):
         _vn['tts'].save(_vn['tts'].infer(say, voice=voice, temperature=.8 if k < 2 else .6), raw)
         heard, score = '', 1.0
         if _vn['nghe'] is not None:
-            a = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', raw, '-af', 'adelay=400,apad=pad_dur=0.4', '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], capture_output=True, check=True).stdout, np.float32)
-            heard = ' '.join(x.text for x in _vn['nghe'].transcribe(a, language='vi', beam_size=3)[0]).strip()
-            score = difflib.SequenceMatcher(None, ' '.join(_chuan(t)), ' '.join(_chuan(heard))).ratio()
+            heard, _ = _nghe(raw); score = _diem(t, heard)
         if best is None or score > best[0]: best = (score, raw, heard)
         if score >= (.9 if len(_chuan(t)) > 3 else .99): break
+    if best[0] < .9 and len(_chuan(t)) <= 4 and _vn['nghe'] is not None: best = _tu_ngan(t, voice, out, best)
     print(f'[Hà Nội {voice}] {best[0]:.2f} lần {k + 1} | {t} | nghe: {best[2]}', flush=True)
     p = 2 ** (semi / 12)
     af = (f'aresample=48000,asetrate={int(48000 * p)},aresample=48000,atempo={tempo / p:.4f},' if semi else f'atempo={tempo},') + WARM
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', best[1], '-af', af, '-ar', '44100', '-b:a', '160k', out], check=True)
-    for q in range(5):
+    for q in range(9):
         if os.path.exists(f'{out}.hn{q}.wav'): os.remove(f'{out}.hn{q}.wav')
     return 'Hà Nội ' + voice
+
+def _tach(text):
+    """Tách câu tiếng Việt có xen chữ Hán: [('vi', 'Nói thêm:'), ('zh', '还有'), ('vi', 'còn có')]"""
+    import re
+    P = [(('zh' if re.search(r'[\u4e00-\u9fff]', p) else 'vi'), p) for p in re.split(r'([\u4e00-\u9fff]+(?:[，、…？！]+[\u4e00-\u9fff]+)*)', text)]
+    return [(k, p.strip(' =+,.:;…–-()"')) for k, p in P if re.search(r'\w', p)]
+
+def tron(parts, kind, out):
+    """Chữ Hán do giọng Trung đọc, phần tiếng Việt do giọng Hà Nội đọc, ghép lại đều tiếng."""
+    X = []
+    for i, (k, p) in enumerate(parts):
+        f = f'{out}.p{i}.mp3'; speak(p, 'zh' if k == 'zh' else kind, f)
+        x = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout, np.float32).copy(); os.remove(f)
+        on = np.where(np.abs(x) > .02 * np.abs(x).max())[0]; x = x[max(0, on[0] - 900):on[-1] + 2600]
+        n = min(600, len(x) // 4); x[:n] *= np.linspace(0, 1, n); x[-n:] *= np.linspace(1, 0, n)
+        loud = x[np.abs(x) > .05 * np.abs(x).max()]; X.append(x * .16 / np.sqrt((loud ** 2).mean()))
+        X.append(np.zeros(int(.10 * SR), np.float32))
+    y = np.concatenate(X); y *= min(1, .93 / np.abs(y).max())
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-b:a', '160k', out], input=y.astype(np.float32).tobytes(), check=True)
+    print('[ghép Việt–Trung]', ' | '.join(p for _, p in parts), flush=True)
+    return 'ghép'
 
 def speak(text, kind, out):
     if os.environ.get('HSK_FAKE_TTS'):
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'lavfi', '-i', f'sine=f=300:d={max(.5, len(text) * .08):.2f}', out], check=True); return 'fake'
+    if kind in ('vi', 'viB'):
+        parts = _tach(text)
+        if any(k == 'zh' for k, _ in parts) and len(parts) > 1: return tron(parts, kind, out)
     if kind in HN:
         try: return hanoi(text, kind, out)
         except Exception as e: print('GIỌNG HÀ NỘI LỖI, tạm dùng giọng cũ:', str(e)[:200], flush=True)
