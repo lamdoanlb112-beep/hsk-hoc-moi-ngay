@@ -15,7 +15,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: sudo apt-get update && sudo apt-get install -y ffmpeg && pip install vieneu edge-tts faster-whisper soundfile
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg && pip install vieneu faster-whisper soundfile
       - name: Tao giong
         run: |
           mkdir -p /tmp/g
@@ -31,11 +31,16 @@ jobs:
                   a = time.time(); f = f'/tmp/g/{v.replace(" ", "_")}-{k}.wav'
                   try: tts.save(tts.infer(t, voice=v), f); R[f] = dict(giong=v, text=t, giay=round(time.time() - a, 1))
                   except Exception as e: R[f] = dict(loi=str(e)[:200])
-          from faster_whisper import WhisperModel
-          m = WhisperModel('small', compute_type='int8')
-          for f, r in R.items():
-              if os.path.exists(f): r['nghe'] = ' '.join(s.text for s in m.transcribe(f, language='vi')[0]).strip()
-              print(os.path.basename(f), r, flush=True)
+          json.dump({os.path.basename(k): v for k, v in R.items()}, open('/tmp/g/ket-qua.json', 'w'), ensure_ascii=False, indent=1)
+          try:
+              import numpy as np
+              from faster_whisper import WhisperModel
+              m = WhisperModel('small', compute_type='int8')
+              for f, r in R.items():
+                  if not os.path.exists(f): continue
+                  a = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], capture_output=True).stdout, np.float32)
+                  r['nghe'] = ' '.join(x.text for x in m.transcribe(a, language='vi')[0]).strip()
+          except Exception as e: print('kiem tra loi', e)
           json.dump({os.path.basename(k): v for k, v in R.items()}, open('/tmp/g/ket-qua.json', 'w'), ensure_ascii=False, indent=1)
           PY
           python /tmp/g.py
