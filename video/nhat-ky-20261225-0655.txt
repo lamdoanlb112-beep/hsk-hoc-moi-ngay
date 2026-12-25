@@ -1,0 +1,50 @@
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+khung 0 / 2957
+khung 600 / 2957
+khung 1200 / 2957
+khung 1800 / 2957
+khung 2400 / 2957
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 41 - Di xem phim.mp4  (98.6s, 31 câu đọc)
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+khung 0 / 2825
+khung 600 / 2825
+khung 1200 / 2825
+khung 1800 / 2825
+khung 2400 / 2825
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 42 - Cum dong tu voi take.mp4  (94.2s, 31 câu đọc)
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+khung 0 / 3438
+khung 600 / 3438
+khung 1200 / 3438
+khung 1800 / 3438
+khung 2400 / 3438
+khung 3000 / 3438
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 43 - Cap tu hay nham job va work.mp4  (114.6s, 31 câu đọc)
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 3): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+khung 0 / 3068
+khung 600 / 3068
+khung 1200 / 3068
+khung 1800 / 3068
+khung 2400 / 3068
+khung 3000 / 3068
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 44 - Noi ve nam moi.mp4  (102.3s, 31 câu đọc)
+CÒN LẠI (lượt sau):
