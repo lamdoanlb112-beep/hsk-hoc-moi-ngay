@@ -28,6 +28,11 @@ def tts(text, who, out):
         sh('ffmpeg', '-v', 'error', '-y', '-f', 'lavfi', '-i', f'sine=f=300:d={max(.4, len(text) * .065):.2f}', out); return 'fake'
     import time
     v = VOICES[who]
+    try:  # giọng Hà Nội (25/12/2026), bảng giọng ở ../giong.py
+        sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')))
+        import giong
+        return giong.hanoi(text, who, out)
+    except Exception as e: print('GIỌNG HÀ NỘI LỖI, tạm dùng giọng cũ:', str(e)[:200], flush=True)
     for attempt in range(8):  # thử lại nhiều lần để giữ đúng giọng nhân vật
         try:
             import edge_tts
@@ -71,6 +76,11 @@ def build(ep_json):
         engine = tts(ln['text'], ln['who'], f)
         sig = trim_silence(read_audio(f))
         sig = sig / max(1e-6, np.max(np.abs(sig))) * 0.9
+        room = ln['end'] - ln['start'] + .35  # dài hơn phụ đề thì đọc nhanh lên một chút cho vừa
+        if len(sig) / SR > room:
+            k2 = min(1.18, len(sig) / SR / room); f2 = f + '.nhanh.wav'
+            sh('ffmpeg', '-v', 'error', '-y', '-i', f, '-af', f'atempo={k2:.3f}', f2)
+            sig = trim_silence(read_audio(f2)); sig = sig / max(1e-6, np.max(np.abs(sig))) * 0.9
         a = int(ln['start'] * SR); b = min(N, a + len(sig))
         vox[a:b] += sig[:b - a]
         env[max(0, a - int(.15 * SR)):min(N, b + int(.15 * SR))] = 0.28
