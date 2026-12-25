@@ -6,8 +6,10 @@ và lưu vào nhánh **`videos`** (thư mục `video/<ngày>/`, kèm caption đ�
 
 - `build_hsk.py`: dựng video từ file bài học `.json`
 - `curriculum/tien_do.json`: tiến độ (cấp hiện tại, bài tiếp theo, các từ đã dạy)
-- **Giọng đọc nhẹ nhàng (yêu cầu 23/12/2026, áp dụng cho mọi video tiếng Trung và tiếng Anh từ nay về sau):** giọng chậm, trầm, êm. Bảng giọng ở `giong.py` (Trung: Xiaoyi hạ tông, Anh: Ava, Việt: HoaiMy đọc chậm); nhạc nền là đệm êm và piano thưa.
+- **Giọng đọc nhẹ nhàng (yêu cầu 23/12/2026, áp dụng cho mọi video tiếng Trung và tiếng Anh từ nay về sau):** giọng chậm, trầm, êm. Bảng giọng ở `giong.py` (Trung: Xiaoyi hạ tông, Anh: Ava, Việt: Đoan Trang giọng Hà Nội); nhạc nền là đệm êm và piano thưa.
 - **Podcast kiểu "nghe để chữa lành":** hai giọng nhẹ, nghỉ lâu giữa các câu, nền piano chậm và mưa rất nhỏ, hình đêm sao màu dịu. Chọn chủ đề yên bình, lời thoại an ủi, không ồn ào.
+- **Giọng tiếng Việt chuẩn Hà Nội, nhẹ nhàng (yêu cầu 25/12/2026, người dùng chọn giọng số 1 "Đoan Trang"):** dùng VieNeu-TTS qua `giong.hanoi()`. Áp dụng cho bài tiếng Trung, tiếng Anh và Thỏ Bông (dẫn chuyện Đoan Trang, Gấu Mập Thiền Tâm Đức, Thỏ Bông Trúc Ly nâng tông).
+- **Giờ đăng cố định (yêu cầu 25/12/2026, từ 26/12): chỉ 10:00 và 20:30 giờ Việt Nam mỗi ngày.** Không đăng trong khoảng 11:00–20:00. Mỗi kênh mỗi khung 1–2 video: Mê Tiếng Trung 10:00 hai bài ngắn, 20:30 bài dài + podcast (YouTube và Facebook như nhau); tiếng Anh 2 + 2; Thỏ Bông 2 + 1. Máy laptop để giờ GMT+8 nên đặt lịch là 11:00 và 21:30.
 - **Mỗi ngày đăng đủ cả YouTube và Facebook.** Đăng xong thì làm luôn video cho ngày hôm sau.
 - Font Montserrat (OFL) trong `fonts/`.
 - **Bắt buộc dùng nhân vật hoạt hình động vật (yêu cầu 17/12/2026):** mọi video dạy tiếng Trung và tiếng Anh phải có hình động vật hoạt hình (chó – mèo hoặc mèo – chuột), có chuyển cảnh, để thu hút người xem. Bài ngắn (hsk1-*, en-*) dựng bằng `build_anim.py` + `dongvat.py`: Mèo Mướp (mèo cam, nói tiếng Việt) và Chuột Tí (chuột xám, đọc tiếng Trung/Anh) đứng trên sân cỏ dưới bảng bài học, nhép miệng theo giọng đọc, cảnh mới trượt vào. Bài dài (hsklong) và podcast cần làm tiếp bản có nhân vật.
@@ -23,7 +25,7 @@ và lưu vào nhánh **`videos`** (thư mục `video/<ngày>/`, kèm caption đ�
 ## Kênh Thỏ Bông Tinh Nghịch
 - Phim hoạt hình thiếu nhi, nội dung thay đổi linh hoạt (không cố định một dạng).
 - Luôn đặt **"Nội dung dành cho trẻ em"** khi đăng.
-- Đăng **3 video mỗi ngày** (khung giờ VN: khoảng 8:00, 12:00, 18:00).
+- Đăng **3 video mỗi ngày** (2 video lúc 10:00, 1 video lúc 20:30 giờ VN).
 - Lời thoại cách nhau đủ rộng để giọng đọc không chồng lên nhau (ước lượng ~0,28 giây/âm tiết).
 
 ## Video bài học dạng phim hoạt hình (từ 19/12/2026)
