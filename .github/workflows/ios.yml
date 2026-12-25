@@ -45,7 +45,7 @@ jobs:
           TEN: ios (${{ matrix.may }}, ${{ matrix.so }})
         run: |
           sleep $(( ${{ matrix.so }} * 4 ))
-          n=$(curl -sf -H "Authorization: Bearer $GH_TOKEN" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT/jobs" | python3 -c "import json,sys;print(sum(1 for j in json.load(sys.stdin)['jobs'] if (j.get('runner_id') or 0) and j['name']!='$TEN' and any(s['name']=='Cai Capacitor' and s['status']!='queued' and s.get('conclusion')!='skipped' for s in j.get('steps',[])) and j.get('conclusion') in (None,'success')))" || echo 0)
+          n=$(curl -sf -H "Authorization: Bearer $GH_TOKEN" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT/jobs" | python3 -c "import json,sys;print(sum(1 for j in json.load(sys.stdin)['jobs'] if (j.get('runner_id') or 0) and j['name']!='$TEN' and any('actions/checkout' in s['name'] and not s['name'].startswith('Post') and s['status'] in ('in_progress','completed') and s.get('conclusion')!='skipped' for s in j.get('steps',[])) and j.get('conclusion') in (None,'success')))" || echo 0)
           echo "Máy khác đang dựng: $n"
           if [ "$n" != "0" ]; then echo "BO=1" >> "$GITHUB_ENV"; fi
 
@@ -123,4 +123,5 @@ jobs:
 
       - name: Xoa khoa
         if: always()
+        working-directory: /
         run: rm -rf ~/private_keys
