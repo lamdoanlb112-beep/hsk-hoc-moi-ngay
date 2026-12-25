@@ -1,0 +1,73 @@
+{
+ "level": 1,
+ "lesson": 38,
+ "file": "HSK1 Bai 38 - Luong tu",
+ "topic_zh": "一只猫",
+ "topic_vi": "5 lượng từ hay dùng",
+ "badge": "5 từ · 1 phút",
+ "hook": "Tiếng Việt nói một con mèo, một quyển sách. Vậy tiếng Trung nói thế nào?",
+ "words": [
+  {
+   "hanzi": "个",
+   "pinyin": "gè",
+   "vi": "Cái, người",
+   "tip": "Không nhớ lượng từ nào thì dùng 个",
+   "ex_hanzi": "我有两个姐姐。",
+   "ex_pinyin": "Wǒ yǒu liǎng ge jiějie.",
+   "ex_vi": "Mình có hai chị gái.",
+   "emoji": "👭"
+  },
+  {
+   "hanzi": "本",
+   "pinyin": "běn",
+   "vi": "Quyển",
+   "tip": "Dùng cho sách, vở",
+   "ex_hanzi": "我买了三本书。",
+   "ex_pinyin": "Wǒ mǎi le sān běn shū.",
+   "ex_vi": "Mình đã mua ba quyển sách.",
+   "emoji": "📚"
+  },
+  {
+   "hanzi": "只",
+   "pinyin": "zhī",
+   "vi": "Con",
+   "tip": "Dùng cho mèo, chó, chim",
+   "ex_hanzi": "她家有一只小猫。",
+   "ex_pinyin": "Tā jiā yǒu yì zhī xiǎo māo.",
+   "ex_vi": "Nhà cô ấy có một con mèo nhỏ.",
+   "emoji": "🐱"
+  },
+  {
+   "hanzi": "件",
+   "pinyin": "jiàn",
+   "vi": "Chiếc (áo); việc",
+   "tip": "Dùng cho áo và sự việc",
+   "ex_hanzi": "这件衣服很好看。",
+   "ex_pinyin": "Zhè jiàn yīfu hěn hǎokàn.",
+   "ex_vi": "Chiếc áo này rất đẹp.",
+   "emoji": "👕"
+  },
+  {
+   "hanzi": "杯",
+   "pinyin": "bēi",
+   "vi": "Cốc, ly",
+   "tip": "Từ 杯子 bỏ 子 đi là thành lượng từ",
+   "ex_hanzi": "请给我一杯热茶。",
+   "ex_pinyin": "Qǐng gěi wǒ yì bēi rè chá.",
+   "ex_vi": "Cho mình một cốc trà nóng.",
+   "emoji": "🍵"
+  }
+ ],
+ "quiz": {
+  "hanzi": "本",
+  "question_vi": "dùng cho cái gì?",
+  "options": [
+   "Con mèo",
+   "Chiếc áo",
+   "Quyển sách"
+  ],
+  "answer": 2,
+  "say_vi": "Nhà bạn có mấy con mèo? Comment bằng tiếng Trung nhé!"
+ },
+ "caption": "Một con, một quyển, một cốc nói sao bằng tiếng Trung? 🐱 HSK1 Bài 38 #hoctiengtrung #tiengtrung #hsk1"
+}

@@ -1,0 +1,261 @@
+{
+ "level": 1,
+ "lesson": 39,
+ "file": "HSK1 Bai 39 day du - 12 tu noi cau",
+ "topic_zh": "因为我喜欢",
+ "topic_vi": "12 từ giúp nói câu dài hơn",
+ "badge": "12 từ mới · hội thoại · quiz",
+ "hook": "Bạn chỉ nói được câu ngắn thôi? Hôm nay cùng học 12 từ nhỏ xíu, giúp bạn nối thành câu dài và tự nhiên hơn!",
+ "words": [
+  {
+   "hanzi": "因为",
+   "pinyin": "yīnwèi",
+   "vi": "Bởi vì",
+   "hanviet": "nhân vị",
+   "tip": "Hay đi cùng 所以 thành một cặp",
+   "ex_hanzi": "因为下雨，我没去。",
+   "ex_pinyin": "Yīnwèi xiàyǔ, wǒ méi qù.",
+   "ex_vi": "Vì trời mưa nên mình không đi."
+  },
+  {
+   "hanzi": "所以",
+   "pinyin": "suǒyǐ",
+   "vi": "Cho nên",
+   "hanviet": "sở dĩ",
+   "tip": "Đứng đầu vế kết quả",
+   "ex_hanzi": "我很累，所以想休息。",
+   "ex_pinyin": "Wǒ hěn lèi, suǒyǐ xiǎng xiūxi.",
+   "ex_vi": "Mình rất mệt nên muốn nghỉ."
+  },
+  {
+   "hanzi": "但是",
+   "pinyin": "dànshì",
+   "vi": "Nhưng mà",
+   "hanviet": "đãn thị",
+   "tip": "Nói vế sau trái với vế trước",
+   "ex_hanzi": "汉语很难，但是我喜欢。",
+   "ex_pinyin": "Hànyǔ hěn nán, dànshì wǒ xǐhuan.",
+   "ex_vi": "Tiếng Trung khó, nhưng mình thích."
+  },
+  {
+   "hanzi": "还是",
+   "pinyin": "háishi",
+   "vi": "Hay là",
+   "hanviet": "hoàn thị",
+   "tip": "Dùng trong câu hỏi để chọn một trong hai",
+   "ex_hanzi": "你喝茶还是喝咖啡？",
+   "ex_pinyin": "Nǐ hē chá háishi hē kāfēi?",
+   "ex_vi": "Bạn uống trà hay uống cà phê?"
+  },
+  {
+   "hanzi": "还",
+   "pinyin": "hái",
+   "vi": "Vẫn, còn",
+   "hanviet": "hoàn",
+   "tip": "Nói thêm: 还有 = còn có",
+   "ex_hanzi": "他还在睡觉。",
+   "ex_pinyin": "Tā hái zài shuìjiào.",
+   "ex_vi": "Anh ấy vẫn đang ngủ."
+  },
+  {
+   "hanzi": "就",
+   "pinyin": "jiù",
+   "vi": "Thì, ngay",
+   "hanviet": "tựu",
+   "tip": "Nói việc xảy ra sớm hoặc ngay lập tức",
+   "ex_hanzi": "我现在就去。",
+   "ex_pinyin": "Wǒ xiànzài jiù qù.",
+   "ex_vi": "Mình đi ngay bây giờ."
+  },
+  {
+   "hanzi": "再",
+   "pinyin": "zài",
+   "vi": "Lại, nữa",
+   "hanviet": "tái",
+   "tip": "Trong 再见: hẹn gặp lại",
+   "ex_hanzi": "请再说一次。",
+   "ex_pinyin": "Qǐng zài shuō yí cì.",
+   "ex_vi": "Bạn nói lại một lần nữa nhé."
+  },
+  {
+   "hanzi": "已经",
+   "pinyin": "yǐjīng",
+   "vi": "Đã",
+   "hanviet": "dĩ kinh",
+   "tip": "Cuối câu hay có 了",
+   "ex_hanzi": "我已经吃饭了。",
+   "ex_pinyin": "Wǒ yǐjīng chī fàn le.",
+   "ex_vi": "Mình đã ăn cơm rồi."
+  },
+  {
+   "hanzi": "先",
+   "pinyin": "xiān",
+   "vi": "Trước, trước tiên",
+   "hanviet": "tiên",
+   "tip": "Đứng trước động từ",
+   "ex_hanzi": "你先吃，我等他。",
+   "ex_pinyin": "Nǐ xiān chī, wǒ děng tā.",
+   "ex_vi": "Bạn ăn trước đi, mình đợi anh ấy."
+  },
+  {
+   "hanzi": "从",
+   "pinyin": "cóng",
+   "vi": "Từ",
+   "hanviet": "tòng",
+   "tip": "从…到… = từ… đến…",
+   "ex_hanzi": "我从越南来。",
+   "ex_pinyin": "Wǒ cóng Yuènán lái.",
+   "ex_vi": "Mình đến từ Việt Nam."
+  },
+  {
+   "hanzi": "跟",
+   "pinyin": "gēn",
+   "vi": "Cùng, với",
+   "hanviet": "cân",
+   "tip": "跟 + người + 一起 = cùng với ai",
+   "ex_hanzi": "我跟妈妈一起做饭。",
+   "ex_pinyin": "Wǒ gēn māma yìqǐ zuò fàn.",
+   "ex_vi": "Mình nấu cơm cùng mẹ."
+  },
+  {
+   "hanzi": "用",
+   "pinyin": "yòng",
+   "vi": "Dùng, bằng",
+   "hanviet": "dụng",
+   "tip": "Dùng cái gì để làm việc gì",
+   "ex_hanzi": "我用手机学汉语。",
+   "ex_pinyin": "Wǒ yòng shǒujī xué Hànyǔ.",
+   "ex_vi": "Mình học tiếng Trung bằng điện thoại."
+  }
+ ],
+ "dialogue_title_zh": "你为什么学汉语？",
+ "dialogue_title_vi": "Vì sao bạn học tiếng Trung?",
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "你还在学习吗？",
+   "pinyin": "Nǐ hái zài xuéxí ma?",
+   "vi": "Bạn vẫn đang học à?"
+  },
+  {
+   "who": "B",
+   "zh": "对，我在用手机学汉语。",
+   "pinyin": "Duì, wǒ zài yòng shǒujī xué Hànyǔ.",
+   "vi": "Ừ, mình đang học tiếng Trung bằng điện thoại."
+  },
+  {
+   "who": "A",
+   "zh": "你为什么学汉语？",
+   "pinyin": "Nǐ wèishénme xué Hànyǔ?",
+   "vi": "Sao bạn học tiếng Trung?"
+  },
+  {
+   "who": "B",
+   "zh": "因为我喜欢看中国电影。",
+   "pinyin": "Yīnwèi wǒ xǐhuan kàn Zhōngguó diànyǐng.",
+   "vi": "Vì mình thích xem phim Trung Quốc."
+  },
+  {
+   "who": "A",
+   "zh": "汉语难不难？",
+   "pinyin": "Hànyǔ nán bu nán?",
+   "vi": "Tiếng Trung có khó không?"
+  },
+  {
+   "who": "B",
+   "zh": "有点儿难，但是很有意思。",
+   "pinyin": "Yǒudiǎnr nán, dànshì hěn yǒu yìsi.",
+   "vi": "Hơi khó, nhưng rất thú vị."
+  },
+  {
+   "who": "A",
+   "zh": "你每天学多长时间？",
+   "pinyin": "Nǐ měitiān xué duō cháng shíjiān?",
+   "vi": "Mỗi ngày bạn học bao lâu?"
+  },
+  {
+   "who": "B",
+   "zh": "从八点到九点。",
+   "pinyin": "Cóng bā diǎn dào jiǔ diǎn.",
+   "vi": "Từ tám giờ đến chín giờ."
+  },
+  {
+   "who": "A",
+   "zh": "现在已经九点半了！",
+   "pinyin": "Xiànzài yǐjīng jiǔ diǎn bàn le!",
+   "vi": "Bây giờ đã chín rưỡi rồi!"
+  },
+  {
+   "who": "B",
+   "zh": "真的吗？我饿了。",
+   "pinyin": "Zhēnde ma? Wǒ è le.",
+   "vi": "Thật à? Mình đói rồi."
+  },
+  {
+   "who": "A",
+   "zh": "先吃饭吧。你想吃面条还是米饭？",
+   "pinyin": "Xiān chī fàn ba. Nǐ xiǎng chī miàntiáo háishi mǐfàn?",
+   "vi": "Ăn trước đã. Bạn muốn ăn mì hay ăn cơm?"
+  },
+  {
+   "who": "B",
+   "zh": "面条！我跟你一起去。",
+   "pinyin": "Miàntiáo! Wǒ gēn nǐ yìqǐ qù.",
+   "vi": "Mì! Mình đi cùng bạn."
+  }
+ ],
+ "quiz": [
+  {
+   "hanzi": "但是",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Cho nên",
+    "Nhưng mà",
+    "Bởi vì"
+   ],
+   "answer": 1
+  },
+  {
+   "hanzi": "已经",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Đã",
+    "Lại, nữa",
+    "Từ"
+   ],
+   "answer": 0
+  },
+  {
+   "hanzi": "还是",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Vẫn, còn",
+    "Trước tiên",
+    "Hay là"
+   ],
+   "answer": 2
+  },
+  {
+   "hanzi": "用",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Dùng, bằng",
+    "Cùng, với",
+    "Thì, ngay"
+   ],
+   "answer": 0
+  },
+  {
+   "hanzi": "所以",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Nhưng mà",
+    "Cho nên",
+    "Hay là"
+   ],
+   "answer": 1
+  }
+ ],
+ "outro_question_vi": "Vì sao bạn học tiếng Trung? Comment bằng tiếng Trung nhé: 因为……",
+ "caption": "12 từ nối giúp nói câu tiếng Trung dài hơn 🔗 HSK1 Bài 39 đầy đủ #hoctiengtrung #tiengtrung #hsk1"
+}

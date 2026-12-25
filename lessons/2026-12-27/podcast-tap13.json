@@ -1,0 +1,163 @@
+{
+ "type": "podcast",
+ "episode": 13,
+ "level": "HSK 2–3",
+ "file": "Podcast Tap 13 - Nho nha thi goi cho me",
+ "title_zh": "想家的时候",
+ "title_pinyin": "Xiǎng jiā de shíhou",
+ "title_vi": "Nhớ nhà thì gọi cho mẹ nhé",
+ "intro_vi": "",
+ "lines": [
+  {
+   "who": "A",
+   "zh": "外面下雨了。",
+   "pinyin": "Wàimiàn xiàyǔ le.",
+   "vi": "Ngoài trời mưa rồi."
+  },
+  {
+   "who": "B",
+   "zh": "嗯，听，雨的声音真好听。",
+   "pinyin": "Ń, tīng, yǔ de shēngyīn zhēn hǎotīng.",
+   "vi": "Ừ, nghe kìa, tiếng mưa thật êm tai."
+  },
+  {
+   "who": "A",
+   "zh": "下雨的时候，我最想家。",
+   "pinyin": "Xiàyǔ de shíhou, wǒ zuì xiǎng jiā.",
+   "vi": "Những lúc trời mưa, mình nhớ nhà nhất."
+  },
+  {
+   "who": "B",
+   "zh": "你想家里的什么？",
+   "pinyin": "Nǐ xiǎng jiā li de shénme?",
+   "vi": "Cậu nhớ điều gì ở nhà?"
+  },
+  {
+   "who": "A",
+   "zh": "想妈妈做的汤。",
+   "pinyin": "Xiǎng māma zuò de tāng.",
+   "vi": "Nhớ món canh mẹ nấu."
+  },
+  {
+   "who": "A",
+   "zh": "还有，她叫我起床的声音。",
+   "pinyin": "Hái yǒu, tā jiào wǒ qǐchuáng de shēngyīn.",
+   "vi": "Và cả tiếng mẹ gọi mình dậy nữa."
+  },
+  {
+   "who": "B",
+   "zh": "以前觉得很吵，对不对？",
+   "pinyin": "Yǐqián juéde hěn chǎo, duì bu duì?",
+   "vi": "Hồi trước thấy ồn lắm, đúng không?"
+  },
+  {
+   "who": "A",
+   "zh": "对，现在很想再听一次。",
+   "pinyin": "Duì, xiànzài hěn xiǎng zài tīng yí cì.",
+   "vi": "Ừ, bây giờ lại rất muốn nghe thêm một lần."
+  },
+  {
+   "who": "B",
+   "zh": "那，给妈妈打个电话吧。",
+   "pinyin": "Nà, gěi māma dǎ ge diànhuà ba.",
+   "vi": "Vậy thì gọi điện cho mẹ đi."
+  },
+  {
+   "who": "A",
+   "zh": "我怕她听出来我不开心。",
+   "pinyin": "Wǒ pà tā tīng chūlái wǒ bù kāixīn.",
+   "vi": "Mình sợ mẹ nghe ra là mình không vui."
+  },
+  {
+   "who": "B",
+   "zh": "没关系，在妈妈面前，可以哭。",
+   "pinyin": "Méi guānxi, zài māma miànqián, kěyǐ kū.",
+   "vi": "Không sao, trước mặt mẹ thì được khóc mà."
+  },
+  {
+   "who": "B",
+   "zh": "她一定也在想你。",
+   "pinyin": "Tā yídìng yě zài xiǎng nǐ.",
+   "vi": "Chắc chắn mẹ cũng đang nhớ cậu."
+  },
+  {
+   "who": "A",
+   "zh": "昨天她问我，吃饭了没有。",
+   "pinyin": "Zuótiān tā wèn wǒ, chī fàn le méiyǒu.",
+   "vi": "Hôm qua mẹ hỏi mình ăn cơm chưa."
+  },
+  {
+   "who": "B",
+   "zh": "那就是，妈妈说的我爱你。",
+   "pinyin": "Nà jiù shì, māma shuō de wǒ ài nǐ.",
+   "vi": "Đó chính là câu mẹ yêu con của mẹ đấy."
+  },
+  {
+   "who": "A",
+   "zh": "听你这样说，我想哭，也想笑。",
+   "pinyin": "Tīng nǐ zhèyàng shuō, wǒ xiǎng kū, yě xiǎng xiào.",
+   "vi": "Nghe cậu nói vậy, mình vừa muốn khóc vừa muốn cười."
+  },
+  {
+   "who": "B",
+   "zh": "先喝点儿热水，慢慢来。",
+   "pinyin": "Xiān hē diǎnr rè shuǐ, mànmàn lái.",
+   "vi": "Uống chút nước ấm đã, cứ từ từ thôi."
+  },
+  {
+   "who": "A",
+   "zh": "好。等一会儿，我就打电话。",
+   "pinyin": "Hǎo. Děng yíhuìr, wǒ jiù dǎ diànhuà.",
+   "vi": "Ừ. Lát nữa mình sẽ gọi."
+  },
+  {
+   "who": "B",
+   "zh": "告诉她，你今天吃得很好。",
+   "pinyin": "Gàosu tā, nǐ jīntiān chī de hěn hǎo.",
+   "vi": "Kể với mẹ là hôm nay cậu ăn rất ngon nhé."
+  },
+  {
+   "who": "A",
+   "zh": "雨小了，我心里也不冷了。",
+   "pinyin": "Yǔ xiǎo le, wǒ xīnli yě bù lěng le.",
+   "vi": "Mưa nhỏ rồi, lòng mình cũng hết lạnh."
+  },
+  {
+   "who": "B",
+   "zh": "晚安。家，一直在那儿等你。",
+   "pinyin": "Wǎn'ān. Jiā, yìzhí zài nàr děng nǐ.",
+   "vi": "Ngủ ngon nhé. Nhà vẫn luôn ở đó đợi cậu."
+  }
+ ],
+ "vocab": [
+  {
+   "hanzi": "想家",
+   "pinyin": "xiǎng jiā",
+   "vi": "Nhớ nhà"
+  },
+  {
+   "hanzi": "声音",
+   "pinyin": "shēngyīn",
+   "vi": "Âm thanh, giọng"
+  },
+  {
+   "hanzi": "以前",
+   "pinyin": "yǐqián",
+   "vi": "Trước đây"
+  },
+  {
+   "hanzi": "一定",
+   "pinyin": "yídìng",
+   "vi": "Nhất định"
+  },
+  {
+   "hanzi": "一直",
+   "pinyin": "yìzhí",
+   "vi": "Luôn luôn"
+  }
+ ],
+ "question_zh": "你想家的时候，做什么？",
+ "outro_question_vi": "Khi nhớ nhà, bạn thường làm gì?",
+ "outro_vi": "",
+ "caption": "Nhớ nhà thì gọi cho mẹ nhé 🌧️ Podcast tiếng Trung nghe để chữa lành, tập 13 #hoctiengtrung #tiengtrung #podcast #chualanh"
+}

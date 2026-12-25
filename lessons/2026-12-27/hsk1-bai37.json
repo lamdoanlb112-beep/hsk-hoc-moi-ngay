@@ -1,0 +1,73 @@
+{
+ "level": 1,
+ "lesson": 37,
+ "file": "HSK1 Bai 37 - Tren duoi giua",
+ "topic_zh": "猫在桌子下面",
+ "topic_vi": "Trên, dưới, ở giữa",
+ "badge": "5 từ · 1 phút",
+ "hook": "Con mèo ở trên bàn hay dưới bàn? Học 5 từ này là chỉ đúng chỗ ngay!",
+ "words": [
+  {
+   "hanzi": "上面",
+   "pinyin": "shàngmiàn",
+   "vi": "Phía trên",
+   "tip": "上 là trên, 面 là phía",
+   "ex_hanzi": "手机在桌子上面。",
+   "ex_pinyin": "Shǒujī zài zhuōzi shàngmiàn.",
+   "ex_vi": "Điện thoại ở trên bàn.",
+   "emoji": "⬆️"
+  },
+  {
+   "hanzi": "下面",
+   "pinyin": "xiàmiàn",
+   "vi": "Phía dưới",
+   "tip": "Đồ vật nói trước, 下面 nói sau",
+   "ex_hanzi": "猫在椅子下面。",
+   "ex_pinyin": "Māo zài yǐzi xiàmiàn.",
+   "ex_vi": "Con mèo ở dưới ghế.",
+   "emoji": "⬇️"
+  },
+  {
+   "hanzi": "中间",
+   "pinyin": "zhōngjiān",
+   "vi": "Ở giữa",
+   "tip": "Hán Việt: trung gian",
+   "ex_hanzi": "我坐在他们中间。",
+   "ex_pinyin": "Wǒ zuò zài tāmen zhōngjiān.",
+   "ex_vi": "Mình ngồi ở giữa họ.",
+   "emoji": "🎯"
+  },
+  {
+   "hanzi": "对面",
+   "pinyin": "duìmiàn",
+   "vi": "Đối diện",
+   "tip": "Hán Việt: đối diện, y như tiếng Việt",
+   "ex_hanzi": "书店在学校对面。",
+   "ex_pinyin": "Shūdiàn zài xuéxiào duìmiàn.",
+   "ex_vi": "Hiệu sách ở đối diện trường học.",
+   "emoji": "↔️"
+  },
+  {
+   "hanzi": "附近",
+   "pinyin": "fùjìn",
+   "vi": "Gần đây",
+   "tip": "Hán Việt: phụ cận",
+   "ex_hanzi": "附近有饭店吗？",
+   "ex_pinyin": "Fùjìn yǒu fàndiàn ma?",
+   "ex_vi": "Gần đây có quán ăn không?",
+   "emoji": "📍"
+  }
+ ],
+ "quiz": {
+  "hanzi": "下面",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Phía trên",
+   "Phía dưới",
+   "Ở giữa"
+  ],
+  "answer": 1,
+  "say_vi": "Đối diện nhà bạn có gì? Comment cho mình biết nhé!"
+ },
+ "caption": "Trên, dưới, giữa, đối diện: chỉ đúng chỗ bằng tiếng Trung 📍 HSK1 Bài 37 #hoctiengtrung #tiengtrung #hsk1"
+}
