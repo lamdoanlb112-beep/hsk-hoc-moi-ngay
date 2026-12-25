@@ -1,152 +1,112 @@
-+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python render.py episodes/tap21.html video build/tap21/video.mp4
-frame 0 / 2496
-frame 300 / 2496
-frame 600 / 2496
-frame 900 / 2496
-frame 1200 / 2496
-frame 1500 / 2496
-frame 1800 / 2496
-frame 2100 / 2496
-frame 2400 / 2496
++ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python render.py episodes/tap24.html video build/tap24/video.mp4
+frame 0 / 2517
+frame 300 / 2517
+frame 600 / 2517
+frame 900 / 2517
+frame 1200 / 2517
+frame 1500 / 2517
+frame 1800 / 2517
+frame 2100 / 2517
+frame 2400 / 2517
 rc 0
 errors: []
-+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python episodes/tap21_audio.py
++ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python episodes/tap24_audio.py
 ok
-[edge-tts vi-VN-HoaiMyNeural] narr    1.0s  4.87s  Thỏ Bông tinh nghịch. Tập hai mươi mốt: Cái nào to, cái nào nhỏ?
+[edge-tts vi-VN-HoaiMyNeural] narr    1.0s  5.19s  Thỏ Bông tinh nghịch. Tập hai mươi bốn: Đôi mắt, đôi tai, cái mũi!  <-- DÀI HƠN PHỤ ĐỀ
+[edge-tts vi-VN-NamMinhNeural] bear    7.4s  2.62s  Thỏ Bông ơi, mình chơi trò chỉ đúng chỗ nhé!
+[edge-tts vi-VN-HoaiMyNeural] bunny  12.0s  2.64s  Hay quá! Các bạn chơi cùng tớ nhé!
+[edge-tts vi-VN-HoaiMyNeural] narr   16.6s  1.26s  Đôi mắt ở đâu nhỉ?
+[edge-tts vi-VN-HoaiMyNeural] bunny  21.3s  2.48s  Đây là đôi mắt! Mắt để nhìn.
+[edge-tts vi-VN-HoaiMyNeural] narr   25.5s  1.25s  Đôi tai ở đâu nhỉ?
 edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-edge-tts lỗi (lần 3): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-NamMinhNeural] bear    7.4s  2.85s  Thỏ Bông ơi, mình cùng chơi trò to và nhỏ nhé!
-edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-edge-tts lỗi (lần 3): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-HoaiMyNeural] bunny  12.3s  1.99s  Hay quá! Bắt đầu thôi!
-[edge-tts vi-VN-HoaiMyNeural] narr   15.8s  3.42s  Đây là hai quả táo. Quả nào to nhỉ?
-edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-HoaiMyNeural] bunny  21.9s  1.15s  Quả bên trái to hơn!
-[edge-tts vi-VN-HoaiMyNeural] narr   25.1s  3.54s  Đúng rồi! Một quả to, một quả nhỏ.  <-- DÀI HƠN PHỤ ĐỀ
-[edge-tts vi-VN-HoaiMyNeural] narr   29.7s  3.58s  Còn đây là hai cái cây. Cây nào cao nhỉ?
-edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-NamMinhNeural] bear   36.1s  2.17s  Cây bên phải cao, cao tới tận mây!
-[edge-tts vi-VN-HoaiMyNeural] narr   40.3s  3.30s  Giỏi quá! Một cây cao, một cây thấp.  <-- DÀI HƠN PHỤ ĐỀ
-edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-HoaiMyNeural] narr   44.9s  2.56s  Bây giờ, ai to, ai nhỏ nào?
-[edge-tts vi-VN-NamMinhNeural] bear   50.1s  2.50s  Tớ to! Tớ là Gấu Mập!
-[edge-tts vi-VN-HoaiMyNeural] bunny  53.5s  2.77s  Tớ nhỏ! Nhưng tớ nhảy cao lắm nhé!
-edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-NamMinhNeural] bear   58.3s  2.36s  To hay nhỏ, chúng mình vẫn là bạn thân!
-edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-HoaiMyNeural] narr   63.2s  3.36s  Bài học hôm nay: mỗi người một khác, ai cũng đáng yêu.
-[edge-tts vi-VN-HoaiMyNeural] narr   68.4s  2.24s  Trong nhà bạn, cái gì to nhất nhỉ?
-[edge-tts vi-VN-HoaiMyNeural] narr   73.4s  1.91s  Hẹn gặp lại các bạn ở tập sau!
-[edge-tts vi-VN-HoaiMyNeural] bunny  77.4s  0.89s  Tạm biệt các bạn!
-+ ffmpeg -v error -y -i build/tap21/video.mp4 -i build/tap21/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Tho Bong Tinh Nghich - Tap 21 - To va nho.mp4
-XONG: out/Tho Bong Tinh Nghich - Tap 21 - To va nho.mp4
-+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python render.py episodes/tap22.html video build/tap22/video.mp4
-frame 0 / 2418
-frame 300 / 2418
-frame 600 / 2418
-frame 900 / 2418
-frame 1200 / 2418
-frame 1500 / 2418
-frame 1800 / 2418
-frame 2100 / 2418
-frame 2400 / 2418
+[edge-tts vi-VN-HoaiMyNeural] bunny  30.2s  2.59s  Đây là đôi tai! Tai để nghe.
+[edge-tts vi-VN-HoaiMyNeural] narr   34.5s  1.28s  Cái mũi ở đâu nhỉ?
+[edge-tts vi-VN-HoaiMyNeural] bunny  39.1s  3.09s  Đây là cái mũi! Mũi để ngửi hoa thơm.
+[edge-tts vi-VN-HoaiMyNeural] narr   44.0s  1.28s  Cái miệng ở đâu nhỉ?
+[edge-tts vi-VN-HoaiMyNeural] bunny  48.6s  3.67s  Đây là cái miệng! Miệng để ăn, nói và cười.
+[edge-tts vi-VN-NamMinhNeural] bear   54.0s  3.94s  Tai tớ tròn, tai cậu dài. Ngộ nghĩnh ghê!  <-- DÀI HƠN PHỤ ĐỀ
+[edge-tts vi-VN-HoaiMyNeural] bunny  58.3s  2.53s  Ừ, mỗi bạn một vẻ, bạn nào cũng xinh!
+[edge-tts vi-VN-HoaiMyNeural] narr   63.2s  4.12s  Bài học hôm nay: mắt để nhìn, tai để nghe, mũi để ngửi.
+[edge-tts vi-VN-HoaiMyNeural] narr   68.8s  2.05s  Bạn chỉ cái mũi của mình xem nào?
+[edge-tts vi-VN-HoaiMyNeural] narr   74.1s  1.91s  Hẹn gặp lại các bạn ở tập sau!
+[edge-tts vi-VN-HoaiMyNeural] bunny  78.1s  0.89s  Tạm biệt các bạn!
++ ffmpeg -v error -y -i build/tap24/video.mp4 -i build/tap24/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Tho Bong Tinh Nghich - Tap 24 - Doi mat doi tai cai mui.mp4
+XONG: out/Tho Bong Tinh Nghich - Tap 24 - Doi mat doi tai cai mui.mp4
++ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python render.py episodes/tap25.html video build/tap25/video.mp4
+frame 0 / 2514
+frame 300 / 2514
+frame 600 / 2514
+frame 900 / 2514
+frame 1200 / 2514
+frame 1500 / 2514
+frame 1800 / 2514
+frame 2100 / 2514
+frame 2400 / 2514
 rc 0
 errors: []
-+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python episodes/tap22_audio.py
++ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python episodes/tap25_audio.py
 ok
+[edge-tts vi-VN-HoaiMyNeural] narr    1.0s  4.31s  Thỏ Bông tinh nghịch. Tập hai mươi lăm: Không đi theo người lạ!
+[edge-tts vi-VN-HoaiMyNeural] bunny   7.1s  3.55s  Một mình tớ chơi ở đây. Gấu Mập đi lấy nước rồi.
+[edge-tts vi-VN-HoaiMyNeural] narr   13.0s  1.73s  Có một chú Cáo lạ đi tới.
+[edge-tts vi-VN-HoaiMyNeural] narr   17.0s  3.48s  Chú Cáo nói: chú có kẹo ngon, cháu đi với chú nhé!
+[edge-tts vi-VN-HoaiMyNeural] bunny  22.6s  3.42s  Ơ, kẹo ngon quá. Nhưng tớ không quen chú này.
+[edge-tts vi-VN-HoaiMyNeural] narr   27.4s  1.44s  Thỏ Bông nên làm gì nhỉ?
+[edge-tts vi-VN-HoaiMyNeural] bunny  32.6s  2.65s  Không ạ! Cháu không đi với người lạ!
 edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-HoaiMyNeural] narr    1.0s  4.10s  Thỏ Bông tinh nghịch. Tập hai mươi hai: Chờ đến lượt mình!
-[edge-tts vi-VN-HoaiMyNeural] narr    6.8s  2.76s  Hôm nay, công viên có một chiếc cầu trượt mới.
-[edge-tts vi-VN-HoaiMyNeural] bunny  11.4s  2.76s  Oa, cầu trượt! Tớ muốn chơi trước!
-edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-NamMinhNeural] bear   15.1s  2.24s  Thỏ Bông ơi, tớ đang xếp hàng mà.
-edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-HoaiMyNeural] bunny  19.1s  1.49s  Nhưng tớ muốn chơi ngay cơ!
-[edge-tts vi-VN-HoaiMyNeural] narr   22.6s  3.10s  Nếu ai cũng chen lên, các bạn sẽ dễ bị ngã đấy.
-[edge-tts vi-VN-NamMinhNeural] bear   27.8s  3.92s  Mình xếp hàng nhé! Tớ trước, rồi đến lượt cậu.  <-- DÀI HƠN PHỤ ĐỀ
-[edge-tts vi-VN-HoaiMyNeural] bunny  32.4s  3.22s  Ừ, tớ sẽ chờ. Xin lỗi Gấu Mập nhé!
-edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-NamMinhNeural] bear   37.1s  2.32s  Tớ trượt đây! Vui quá!  <-- DÀI HƠN PHỤ ĐỀ
-edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-edge-tts lỗi (lần 3): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-NamMinhNeural] bear   42.0s  1.70s  Đến lượt cậu rồi, Thỏ Bông!
-[edge-tts vi-VN-HoaiMyNeural] bunny  45.5s  3.37s  Yeah! Cảm ơn cậu! Tớ trượt đây!  <-- DÀI HƠN PHỤ ĐỀ
-edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-HoaiMyNeural] narr   51.2s  2.97s  Trong lúc chờ, mình có thể đếm từ một đến năm.
+[edge-tts vi-VN-HoaiMyNeural] narr   37.0s  4.59s  Giỏi lắm! Nói không thật to, rồi chạy đến chỗ người mình tin.
+[edge-tts vi-VN-HoaiMyNeural] bunny  42.7s  2.89s  Gấu Mập ơi! Có người lạ rủ tớ đi!
+[edge-tts vi-VN-NamMinhNeural] bear   47.2s  2.88s  Có tớ đây rồi! Cậu làm đúng lắm!
+[edge-tts vi-VN-NamMinhNeural] bear   51.4s  1.80s  Mình cùng về kể cho mẹ nghe nhé!
+[edge-tts vi-VN-HoaiMyNeural] narr   56.0s  4.03s  Nhớ ba điều nhé: nói không, chạy đi, kể với người lớn.
+[edge-tts vi-VN-HoaiMyNeural] narr   62.8s  3.46s  Bài học hôm nay: không nhận quà, không đi theo người lạ.
 edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
 edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
 edge-tts lỗi (lần 3): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-edge-tts lỗi (lần 4): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-edge-tts lỗi (lần 5): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-edge-tts lỗi (lần 6): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-edge-tts lỗi (lần 7): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-HoaiMyNeural] narr   55.9s  2.66s  Một, hai, ba, bốn, năm!  <-- DÀI HƠN PHỤ ĐỀ
-edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-HoaiMyNeural] narr   60.0s  3.81s  Bài học hôm nay: xếp hàng và chờ đến lượt, ai cũng được chơi.
-edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-HoaiMyNeural] narr   65.8s  1.91s  Bạn thích chơi trò gì ở công viên?
-[edge-tts vi-VN-HoaiMyNeural] narr   70.8s  1.91s  Hẹn gặp lại các bạn ở tập sau!
-[edge-tts vi-VN-HoaiMyNeural] bunny  74.8s  0.89s  Tạm biệt các bạn!
-+ ffmpeg -v error -y -i build/tap22/video.mp4 -i build/tap22/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Tho Bong Tinh Nghich - Tap 22 - Cho den luot minh.mp4
-XONG: out/Tho Bong Tinh Nghich - Tap 22 - Cho den luot minh.mp4
-+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python render.py episodes/tap23.html video build/tap23/video.mp4
-frame 0 / 2421
-frame 300 / 2421
-frame 600 / 2421
-frame 900 / 2421
-frame 1200 / 2421
-frame 1500 / 2421
-frame 1800 / 2421
-frame 2100 / 2421
-frame 2400 / 2421
+[edge-tts vi-VN-HoaiMyNeural] narr   68.0s  2.64s  Khi có người lạ rủ đi, bạn sẽ nói gì?
+[edge-tts vi-VN-HoaiMyNeural] narr   74.0s  1.91s  Hẹn gặp lại các bạn ở tập sau!
+[edge-tts vi-VN-HoaiMyNeural] bunny  78.0s  0.89s  Tạm biệt các bạn!
++ ffmpeg -v error -y -i build/tap25/video.mp4 -i build/tap25/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Tho Bong Tinh Nghich - Tap 25 - Khong di theo nguoi la.mp4
+XONG: out/Tho Bong Tinh Nghich - Tap 25 - Khong di theo nguoi la.mp4
++ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python render.py episodes/tap26.html video build/tap26/video.mp4
+frame 0 / 2703
+frame 300 / 2703
+frame 600 / 2703
+frame 900 / 2703
+frame 1200 / 2703
+frame 1500 / 2703
+frame 1800 / 2703
+frame 2100 / 2703
+frame 2400 / 2703
+frame 2700 / 2703
 rc 0
 errors: []
-+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python episodes/tap23_audio.py
++ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python episodes/tap26_audio.py
 ok
 edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-edge-tts lỗi (lần 3): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-HoaiMyNeural] narr    1.0s  4.26s  Thỏ Bông tinh nghịch. Tập hai mươi ba: Bỏ rác vào thùng nhé!
-[edge-tts vi-VN-HoaiMyNeural] bunny   7.1s  3.63s  Chuối ngon quá! Ăn xong rồi, vứt vỏ ở đây thôi!
+[edge-tts vi-VN-HoaiMyNeural] narr    1.0s  4.15s  Thỏ Bông tinh nghịch. Tập hai mươi sáu: Đố bạn quả gì?
+[edge-tts vi-VN-NamMinhNeural] bear    6.8s  3.78s  Tớ có một chiếc hộp bí mật. Đố cậu quả gì nhé!
+[edge-tts vi-VN-HoaiMyNeural] bunny  12.0s  3.15s  Tớ sẵn sàng rồi! Các bạn đoán cùng tớ nhé!
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+[edge-tts vi-VN-NamMinhNeural] bear   17.2s  3.22s  Quả gì dài dài, vỏ màu vàng, khỉ rất thích ăn?
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+[edge-tts vi-VN-HoaiMyNeural] bunny  23.9s  0.49s  Quả chuối!
+[edge-tts vi-VN-NamMinhNeural] bear   27.8s  3.15s  Quả gì to tròn, vỏ xanh, bên trong màu đỏ?
+[edge-tts vi-VN-HoaiMyNeural] bunny  34.1s  0.71s  Quả dưa hấu!
+[edge-tts vi-VN-NamMinhNeural] bear   37.9s  2.94s  Quả gì tròn tròn, màu cam, có nhiều múi?
 edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
 edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-edge-tts lỗi (lần 3): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-edge-tts lỗi (lần 4): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-edge-tts lỗi (lần 5): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-NamMinhNeural] bear   12.2s  1.81s  La la la, trời đẹp quá!
-[edge-tts vi-VN-NamMinhNeural] bear   15.6s  3.65s  Ối! Trơn quá! Tớ ngã rồi!  <-- DÀI HƠN PHỤ ĐỀ
-[edge-tts vi-VN-HoaiMyNeural] bunny  19.2s  3.53s  Ôi, tại tớ vứt vỏ chuối. Tớ xin lỗi cậu!
+[edge-tts vi-VN-HoaiMyNeural] bunny  44.0s  0.47s  Quả cam!
 edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-NamMinhNeural] bear   23.8s  3.16s  Tớ không sao. Mình cùng nhặt rác nhé!  <-- DÀI HƠN PHỤ ĐỀ
-[edge-tts vi-VN-HoaiMyNeural] narr   27.9s  2.91s  Thùng màu xanh lá là để vỏ trái cây và lá cây.
+[edge-tts vi-VN-NamMinhNeural] bear   47.8s  2.96s  Quả gì nhỏ xíu, mọc thành chùm, màu tím?
 edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-edge-tts lỗi (lần 3): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-HoaiMyNeural] bunny  33.2s  1.42s  Vỏ chuối vào thùng xanh lá!
-edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-HoaiMyNeural] narr   37.5s  3.08s  Thùng màu vàng là để chai và giấy, để dùng lại.
-[edge-tts vi-VN-NamMinhNeural] bear   42.4s  1.46s  Cái chai vào thùng màu vàng!
-[edge-tts vi-VN-HoaiMyNeural] bunny  46.8s  1.65s  Tờ giấy cũng vào thùng màu vàng!
-[edge-tts vi-VN-HoaiMyNeural] narr   51.5s  3.42s  Sạch quá rồi! Hoa và bươm bướm cũng vui.  <-- DÀI HƠN PHỤ ĐỀ
-[edge-tts vi-VN-HoaiMyNeural] narr   55.9s  3.08s  Nhớ nhé: nhặt rác xong, mình rửa tay thật sạch.
-edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-HoaiMyNeural] narr   60.7s  3.64s  Bài học hôm nay: bỏ rác đúng chỗ, cho công viên sạch đẹp.
-edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, r
-[edge-tts vi-VN-HoaiMyNeural] narr   66.3s  1.67s  Nhà bạn có thùng rác màu gì?
-[edge-tts vi-VN-HoaiMyNeural] narr   70.9s  1.91s  Hẹn gặp lại các bạn ở tập sau!
-[edge-tts vi-VN-HoaiMyNeural] bunny  74.9s  0.89s  Tạm biệt các bạn!
-+ ffmpeg -v error -y -i build/tap23/video.mp4 -i build/tap23/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Tho Bong Tinh Nghich - Tap 23 - Bo rac vao thung.mp4
-XONG: out/Tho Bong Tinh Nghich - Tap 23 - Bo rac vao thung.mp4
+[edge-tts vi-VN-HoaiMyNeural] bunny  53.9s  0.49s  Quả nho!
+[edge-tts vi-VN-HoaiMyNeural] narr   57.7s  3.82s  Giỏi quá! Chuối, dưa hấu, cam và nho.  <-- DÀI HƠN PHỤ ĐỀ
+[edge-tts vi-VN-HoaiMyNeural] bunny  62.3s  2.10s  Ăn trái cây, tớ thấy khoẻ hẳn ra!
+[edge-tts vi-VN-NamMinhNeural] bear   66.3s  1.70s  Nhớ rửa sạch rồi mới ăn nhé!
+[edge-tts vi-VN-HoaiMyNeural] narr   70.6s  3.11s  Bài học hôm nay: ăn trái cây mỗi ngày cho khoẻ mạnh.
+[edge-tts vi-VN-HoaiMyNeural] narr   75.8s  1.44s  Bạn thích ăn quả gì nhất?
+[edge-tts vi-VN-HoaiMyNeural] narr   80.3s  1.91s  Hẹn gặp lại các bạn ở tập sau!
+[edge-tts vi-VN-HoaiMyNeural] bunny  84.3s  0.89s  Tạm biệt các bạn!
++ ffmpeg -v error -y -i build/tap26/video.mp4 -i build/tap26/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Tho Bong Tinh Nghich - Tap 26 - Do ban qua gi.mp4
+XONG: out/Tho Bong Tinh Nghich - Tap 26 - Do ban qua gi.mp4
