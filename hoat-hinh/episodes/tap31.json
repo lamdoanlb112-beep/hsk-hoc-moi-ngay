@@ -1,0 +1,97 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 31 - Hoi truoc khi muon do",
+ "html": "tap31.html",
+ "audio": "tap31_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 5.7,
+   "text": "Thỏ Bông tinh nghịch. Tập ba mươi mốt: Hỏi trước khi mượn đồ!"
+  },
+  {
+   "who": "bunny",
+   "start": 7.1,
+   "end": 10.9,
+   "text": "Ồ, quả bóng đẹp quá! Tớ lấy chơi luôn nhé!"
+  },
+  {
+   "who": "bear",
+   "start": 11.9,
+   "end": 15.1,
+   "text": "Ơ, quả bóng của tớ đâu mất rồi?"
+  },
+  {
+   "who": "narr",
+   "start": 16.7,
+   "end": 20.5,
+   "text": "Gấu Mập buồn quá. Thỏ Bông quên làm gì nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 22.3,
+   "end": 26.4,
+   "text": "Tớ quên chưa hỏi bạn! Tớ xin lỗi Gấu Mập nhé!"
+  },
+  {
+   "who": "bear",
+   "start": 27.3,
+   "end": 31.1,
+   "text": "Không sao đâu! Lần sau cậu hỏi tớ trước nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 32.4,
+   "end": 37.8,
+   "text": "Nhớ ba điều nhé: hỏi bạn trước, chờ bạn đồng ý, chơi xong trả lại."
+  },
+  {
+   "who": "bunny",
+   "start": 40.4,
+   "end": 44.2,
+   "text": "Gấu Mập ơi, cho tớ mượn quả bóng được không?"
+  },
+  {
+   "who": "bear",
+   "start": 45.2,
+   "end": 47.7,
+   "text": "Được chứ! Mình cùng chơi nhé!"
+  },
+  {
+   "who": "bunny",
+   "start": 50.1,
+   "end": 53.6,
+   "text": "Tớ trả bóng cho cậu này. Cảm ơn cậu!"
+  },
+  {
+   "who": "bear",
+   "start": 54.8,
+   "end": 58.3,
+   "text": "Cậu ngoan quá! Lần sau tớ lại cho mượn!"
+  },
+  {
+   "who": "narr",
+   "start": 59.7,
+   "end": 63.8,
+   "text": "Bài học hôm nay: muốn mượn đồ thì phải hỏi trước."
+  },
+  {
+   "who": "narr",
+   "start": 64.6,
+   "end": 68.4,
+   "text": "Khi mượn đồ chơi của bạn, mình nói gì nhỉ?"
+  },
+  {
+   "who": "narr",
+   "start": 70.8,
+   "end": 74.0,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 74.8,
+   "end": 76.8,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}

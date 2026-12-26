@@ -1,0 +1,97 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 32 - Ban ngay va ban dem",
+ "html": "tap32.html",
+ "audio": "tap32_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 5.7,
+   "text": "Thỏ Bông tinh nghịch. Tập ba mươi hai: Ban ngày và ban đêm!"
+  },
+  {
+   "who": "bear",
+   "start": 7.1,
+   "end": 10.9,
+   "text": "Thỏ Bông ơi, nhìn lên trời xem có gì nào?"
+  },
+  {
+   "who": "bunny",
+   "start": 12.7,
+   "end": 16.2,
+   "text": "Có ông mặt trời! Bây giờ là ban ngày!"
+  },
+  {
+   "who": "narr",
+   "start": 18.0,
+   "end": 22.8,
+   "text": "Ban ngày, trời sáng. Mình ăn sáng, đi học và chơi cùng bạn."
+  },
+  {
+   "who": "narr",
+   "start": 24.9,
+   "end": 28.1,
+   "text": "Ô, ông mặt trời đi đâu mất rồi?"
+  },
+  {
+   "who": "bunny",
+   "start": 30.5,
+   "end": 34.3,
+   "text": "Có trăng và sao kìa! Bây giờ là ban đêm!"
+  },
+  {
+   "who": "narr",
+   "start": 36.1,
+   "end": 40.6,
+   "text": "Ban đêm, trời tối. Mình tắm, nghe kể chuyện rồi đi ngủ."
+  },
+  {
+   "who": "bear",
+   "start": 42.8,
+   "end": 46.5,
+   "text": "Đố bạn: đi học là ban ngày hay ban đêm?"
+  },
+  {
+   "who": "bunny",
+   "start": 49.0,
+   "end": 52.1,
+   "text": "Ban ngày! Trời sáng mình mới đi học."
+  },
+  {
+   "who": "bear",
+   "start": 53.9,
+   "end": 57.7,
+   "text": "Đố bạn: đi ngủ là ban ngày hay ban đêm?"
+  },
+  {
+   "who": "bunny",
+   "start": 60.1,
+   "end": 63.3,
+   "text": "Ban đêm! Trời tối thì mình đi ngủ."
+  },
+  {
+   "who": "narr",
+   "start": 65.1,
+   "end": 69.5,
+   "text": "Bài học hôm nay: ban ngày vui chơi, ban đêm ngủ ngoan."
+  },
+  {
+   "who": "narr",
+   "start": 70.3,
+   "end": 74.1,
+   "text": "Bây giờ chỗ bạn là ban ngày hay ban đêm?"
+  },
+  {
+   "who": "narr",
+   "start": 76.5,
+   "end": 79.7,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 80.5,
+   "end": 82.5,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}

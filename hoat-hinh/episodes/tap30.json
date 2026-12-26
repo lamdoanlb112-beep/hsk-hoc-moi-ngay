@@ -1,0 +1,109 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 30 - Nhanh va cham",
+ "html": "tap30.html",
+ "audio": "tap30_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 4.8,
+   "text": "Thỏ Bông tinh nghịch. Tập ba mươi: Nhanh và chậm!"
+  },
+  {
+   "who": "bear",
+   "start": 6.2,
+   "end": 10.6,
+   "text": "Thỏ Bông ơi, bạn nào đi nhanh, bạn nào đi chậm nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 11.4,
+   "end": 15.2,
+   "text": "Để tớ xem nào! Các bạn đoán cùng tớ nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 16.6,
+   "end": 19.5,
+   "text": "Bạn Rùa đi nhanh hay đi chậm?"
+  },
+  {
+   "who": "bunny",
+   "start": 21.9,
+   "end": 24.4,
+   "text": "Chậm! Bạn Rùa đi chậm lắm."
+  },
+  {
+   "who": "narr",
+   "start": 26.6,
+   "end": 29.5,
+   "text": "Ô tô chạy nhanh hay chạy chậm?"
+  },
+  {
+   "who": "bunny",
+   "start": 31.9,
+   "end": 34.5,
+   "text": "Nhanh! Ô tô chạy rất nhanh."
+  },
+  {
+   "who": "narr",
+   "start": 36.7,
+   "end": 39.9,
+   "text": "Bạn Ốc Sên bò nhanh hay bò chậm?"
+  },
+  {
+   "who": "bunny",
+   "start": 42.3,
+   "end": 45.8,
+   "text": "Chậm! Bạn Ốc Sên bò chậm ơi là chậm."
+  },
+  {
+   "who": "narr",
+   "start": 47.9,
+   "end": 50.8,
+   "text": "Máy bay bay nhanh hay bay chậm?"
+  },
+  {
+   "who": "bunny",
+   "start": 53.2,
+   "end": 55.8,
+   "text": "Nhanh! Máy bay bay nhanh nhất."
+  },
+  {
+   "who": "bear",
+   "start": 58.0,
+   "end": 61.2,
+   "text": "Mình thử nhé! Vẫy tay thật chậm nào!"
+  },
+  {
+   "who": "bunny",
+   "start": 63.6,
+   "end": 66.4,
+   "text": "Bây giờ vẫy tay thật nhanh nào!"
+  },
+  {
+   "who": "narr",
+   "start": 69.0,
+   "end": 74.4,
+   "text": "Bài học hôm nay: ăn cơm thì từ từ, sang đường thì không chạy nhanh."
+  },
+  {
+   "who": "narr",
+   "start": 75.2,
+   "end": 78.1,
+   "text": "Bạn thích đi nhanh hay đi chậm?"
+  },
+  {
+   "who": "narr",
+   "start": 80.2,
+   "end": 83.4,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 84.2,
+   "end": 86.2,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}
