@@ -1,0 +1,97 @@
+[0;93m2026-12-26 14:10:12.393148255 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.97 lần 1 | Bài 49. Đang nói chuyện mà phải đi, bạn chỉ biết nói bye? Thử 5 câu lịch sự này nhé | nghe: Bài 49, đang nói chuyện mà phải đi, bạn chỉ biết nói bài, thử 5 câu lịch sự này nhé.
+[Hà Nội Đoan Trang] 1.00 lần 2 | Mình phải đi rồi | nghe: Mình phải đi rồi!
+[Hà Nội Đoan Trang] 1.00 lần 2 | Muộn rồi. Mình phải đi đây. | nghe: Muộn rồi, mình phải đi đây.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Gặp lại nói chuyện vui quá | nghe: Gặp lại nói chuyện vui quá!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Gặp lại bạn nói chuyện vui quá. | nghe: Gặp lại bạn nói chuyện vui quá!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Thôi, không làm phiền bạn nữa | nghe: Thôi, không làm phiền bạn nữa.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nghe bạn có vẻ bận. Thôi mình không làm phiền nữa. | nghe: Nghe bạn có vẻ bận, thôi mình không làm phiền nữa.
+[Hà Nội Đoan Trang] 0.90 lần 2 | Giữ liên lạc nhé | nghe: Dữ liên lạc nhé!
+[Hà Nội Đoan Trang] 0.95 lần 1 | Số của mình đây. Giữ liên lạc nhé. | nghe: Số của mình đây, dữ liên lạc nhé.
+[Hà Nội Đoan Trang] 0.90 lần 3 | Giữ gìn sức khoẻ nhé | nghe: Giữ gìn sức khỏe nhé!
+[Hà Nội Đoan Trang] 0.94 lần 1 | Giữ gìn sức khoẻ nhé. Tuần sau gặp. | nghe: Giữ gìn sức khỏe nhé! Tuần sau gặp!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Đố vui! Câu này nghĩa là gì? | nghe: Đố vui, câu này nghĩa là gì?
+[Hà Nội Đoan Trang] 0.93 lần 1 | Đáp án là B: Giữ liên lạc nhé! | nghe: Đáp án là b, dữ lên lạc nhé.
+[Hà Nội Đoan Trang] 0.96 lần 1 | Câu hỏi nhanh! Bạn hay chào tạm biệt bằng câu nào? Comment cho mình biết nhé! | nghe: Câu hỏi nhanh! Bạn hay chào tạm biệt bằng câu nào? Cóu men cho mình biết nhé!
+[Hà Nội Đoan Trang] 0.94 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhự đăng ký kênh để học mỗi ngày nhá!
+khung 0 / 2866
+khung 600 / 2866
+khung 1200 / 2866
+khung 1800 / 2866
+khung 2400 / 2866
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 49 - Ket thuc cuoc noi chuyen.mp4  (95.5s, 31 câu đọc)
+[0;93m2026-12-26 14:13:52.951425433 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.93 lần 1 | Bài 50. Look for, look after, look up, Look nào là tìm, look nào là chăm sóc? | nghe: Bài 50, look for, look after, look up, lúc nào là tìm, lúc nào là chăm sóc.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Tìm kiếm | nghe: Tìm kiếm.
+[Hà Nội Đoan Trang] 0.91 lần 1 | Mình đang tìm chìa khoá. | nghe: Mình đang tìm chìa khóa.
+[Hà Nội Đoan Trang] 0.81 lần 5 | Chăm sóc, trông nom | nghe: Chăm sóc trong đồng. (cắt từ câu)
+[Hà Nội Đoan Trang] 0.97 lần 1 | Bạn trông mèo giúp mình được không? | nghe: Bạn trong mèo giúp mình được không?
+[Hà Nội Đoan Trang] 1.00 lần 2 | Mong chờ | nghe: Mong chờ.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình rất mong được gặp bạn. | nghe: Mình rất mong được gặp bạn.
+[Hà Nội Đoan Trang] 0.57 lần 5 | Tra cứu | nghe: Chá cứu! (cắt từ câu)
+[Hà Nội Đoan Trang] 0.97 lần 2 | Bạn tra từ này trong từ điển đi. | nghe: Bạn tra từ này trong từ biển đi.
+[Hà Nội Đoan Trang] 0.75 lần 5 | Cẩn thận! | nghe: Cần thật!
+[Hà Nội Đoan Trang] 0.83 lần 5 | Cẩn thận! Có xe kìa. | nghe: Cần thật, có xe kia.
+[Hà Nội Đoan Trang] 0.96 lần 1 | Đố vui! Câu này nghĩa là gì? | nghe: Đồ vui, câu này nghĩa là gì?
+[Hà Nội Đoan Trang] 0.92 lần 3 | Đáp án là C: Chăm sóc, trông nom! | nghe: Đáp án là C, chăm sóc trông nông.
+[Hà Nội Đoan Trang] 0.92 lần 1 | Câu hỏi nhanh! Bạn đang mong chờ điều gì? Comment bằng look forward to nhé! | nghe: Cấu hỏi nhanh, bạn đang mong chờ điều gì, comment bằng lúc forward thôi nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhớ đăng ký kênh để học mỗi ngày nhé!
+khung 0 / 2480
+khung 600 / 2480
+khung 1200 / 2480
+khung 1800 / 2480
+khung 2400 / 2480
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 50 - Cum dong tu voi look.mp4  (82.7s, 31 câu đọc)
+[0;93m2026-12-26 14:20:38.345604498 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.90 lần 1 | Bài 51. Island đọc là ít-lần hay ai-lần? 5 từ này rất nhiều người đọc sai! | nghe: Vài 51, Island độc là ít lần hay Island, 5 tử này rất nhiều người đọc sai.
+[Hà Nội Đoan Trang] 1.00 lần 5 | Hòn đảo | nghe: Hòn đảo.
+[Hà Nội Đoan Trang] 0.92 lần 1 | Phú Quốc là một hòn đảo đẹp. | nghe: Phú Quốc là một hòn đạo đếp.
+[Hà Nội Đoan Trang] 0.91 lần 5 | Hoá đơn, biên lai | nghe: Hoá đơn, biên like. (cắt từ câu)
+[Hà Nội Đoan Trang] 0.92 lần 1 | Cho mình xin hoá đơn nhé. | nghe: Cho mình xin hỏa đơn nhé!
+[Hà Nội Đoan Trang] 1.00 lần 3 | Lâu đài | nghe: Lâu đài
+[Hà Nội Đoan Trang] 1.00 lần 1 | Bọn mình đã thăm một lâu đài cổ. | nghe: Bọn mình đã thăm một lâu đài cổ.
+[Hà Nội Đoan Trang] 0.83 lần 5 | Cơ bắp | nghe: Cơ bóp (cắt từ câu)
+[Hà Nội Đoan Trang] 0.91 lần 2 | Tập gym xong mình đau hết cơ. | nghe: Tập diêm xong mình đau hết cơ.
+[Hà Nội Đoan Trang] 1.00 lần 5 | Cá hồi | nghe: Cá hồi! (cắt từ câu)
+[Hà Nội Đoan Trang] 1.00 lần 1 | Cho mình món cá hồi nướng. | nghe: Cho mình món cá hồi nướng.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Đố vui! Câu này nghĩa là gì? | nghe: Đố vui, câu này nghĩa là gì?
+[Hà Nội Đoan Trang] 0.83 lần 5 | Đáp án là B: Hoá đơn, biên lai! | nghe: Đắp án là bê hóa đơn, biên like.
+[Hà Nội Đoan Trang] 0.94 lần 1 | Câu hỏi nhanh! Từ nào bạn từng đọc sai? Comment cho mình biết nhé! | nghe: Câu hỏi nhanh, từ nào bạn từng đọc sai, cố mê cho mình biết nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhớ đăng ký kênh để học mỗi ngày nhé!
+khung 0 / 2456
+khung 600 / 2456
+khung 1200 / 2456
+khung 1800 / 2456
+khung 2400 / 2456
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 51 - Tu hay doc sai phan 4.mp4  (81.9s, 31 câu đọc)
+[0;93m2026-12-26 14:26:53.023009995 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.96 lần 1 | Bài 52. Thức khuya, ngủ nướng, trằn trọc nói tiếng Anh thế nào? Nghe xong rồi đi ngủ nhé | nghe: Bài 52, thức khuya ngủ nướng, chẳng trọc nói tiếng anh thế nào. Nghe xong rồi đi ngủ nhé.
+[Hà Nội Đoan Trang] 0.95 lần 5 | Thức khuya | nghe: Tức khuya! (cắt từ câu)
+[Hà Nội Đoan Trang] 0.96 lần 3 | Tối nay đừng thức khuya nhé. | nghe: Tối nay đừng thức khuya nha!
+[Hà Nội Đoan Trang] 1.00 lần 2 | Ngủ thiếp đi | nghe: Ngủ thiếp đi.
+[Hà Nội Đoan Trang] 0.94 lần 1 | Mình ngủ quên trên ghế sofa. | nghe: Mình ngủ quên trên gề sofa.
+[Hà Nội Đoan Trang] 1.00 lần 2 | Ngủ nướng | nghe: Ngủ nướng
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình thích ngủ nướng vào Chủ nhật. | nghe: Mình thích ngủ nướng vào chủ nhật.
+[Hà Nội Đoan Trang] 0.44 lần 5 | Trằn trọc | nghe: Chân chọc!
+[Hà Nội Đoan Trang] 0.76 lần 5 | Mình trằn trọc cả đêm. | nghe: Mình chăn chọc cả đêm.
+[Hà Nội Đoan Trang] 1.00 lần 5 | Cú đêm | nghe: Cú đêm! (cắt từ câu)
+[Hà Nội Đoan Trang] 0.94 lần 1 | Anh mình là cú đêm. | nghe: Anh mình là cũ đêm
+[Hà Nội Đoan Trang] 0.94 lần 1 | Đố vui! Câu này nghĩa là gì? | nghe: Đầu vui, câu này nghĩa là gì?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Đáp án là A: Ngủ nướng! | nghe: Đáp án là A ngủ nướng.
+[Hà Nội Đoan Trang] 0.94 lần 1 | Câu hỏi nhanh! Bạn là cú đêm hay hay dậy sớm? Comment cho mình biết nhé! | nghe: Câu hỏi nhanh, bạn là cứu đêm hay hay dậy sớm? Cóu men cho mình biết nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhớ đăng ký kênh để học mỗi ngày nhé!
+khung 0 / 2478
+khung 600 / 2478
+khung 1200 / 2478
+khung 1800 / 2478
+khung 2400 / 2478
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 52 - Noi ve giac ngu.mp4  (82.6s, 31 câu đọc)
+CÒN LẠI (lượt sau):
