@@ -1,2 +1,4 @@
-# Bai can dung lai (lan 2)
-lessons/2026-12-27/hsklong-hsk1-bai39.json
+lessons/2026-12-28/hsk1-bai40.json
+lessons/2026-12-28/hsk1-bai41.json
+lessons/2026-12-28/hsklong-hsk1-bai42.json
+lessons/2026-12-28/podcast-tap14.json
