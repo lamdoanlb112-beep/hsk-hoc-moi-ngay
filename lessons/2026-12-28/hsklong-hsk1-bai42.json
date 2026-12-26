@@ -10,7 +10,7 @@
   {
    "hanzi": "火车",
    "pinyin": "huǒchē",
-   "vi": "Tàu hoả",
+   "vi": "Tàu hoả, xe lửa",
    "hanviet": "hoả xa",
    "tip": "火 là lửa, 车 là xe",
    "ex_hanzi": "我坐火车去北京。",
@@ -30,7 +30,7 @@
   {
    "hanzi": "票",
    "pinyin": "piào",
-   "vi": "Vé",
+   "vi": "Tấm vé",
    "hanviet": "phiếu",
    "tip": "Vé tàu là 火车票, vé phim là 电影票",
    "ex_hanzi": "我买了两张票。",
@@ -110,9 +110,9 @@
   {
    "hanzi": "慢",
    "pinyin": "màn",
-   "vi": "Chậm",
+   "vi": "Chậm rãi",
    "hanviet": "mạn",
-   "tip": "Trái nghĩa với 快",
+   "tip": "Ngược lại với 快 là nhanh",
    "ex_hanzi": "请慢一点儿走。",
    "ex_pinyin": "Qǐng màn yìdiǎnr zǒu.",
    "ex_vi": "Bạn đi chậm một chút nhé."
@@ -209,7 +209,7 @@
    "hanzi": "地铁",
    "question_vi": "nghĩa là gì?",
    "options": [
-    "Tàu hoả",
+    "Tàu hoả, xe lửa",
     "Tàu điện ngầm",
     "Xe buýt"
    ],
@@ -239,7 +239,7 @@
    "hanzi": "慢",
    "question_vi": "nghĩa là gì?",
    "options": [
-    "Chậm",
+    "Chậm rãi",
     "Nhanh",
     "Cao"
    ],
