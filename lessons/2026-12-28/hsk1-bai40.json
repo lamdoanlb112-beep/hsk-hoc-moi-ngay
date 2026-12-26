@@ -1,0 +1,73 @@
+{
+ "level": 1,
+ "lesson": 40,
+ "file": "HSK1 Bai 40 - Do dung hoc tap",
+ "topic_zh": "我的书包",
+ "topic_vi": "Đồ dùng học tập",
+ "badge": "5 từ · 1 phút",
+ "hook": "Mở cặp sách của bạn ra xem nào! Bạn gọi tên được mấy món bằng tiếng Trung?",
+ "words": [
+  {
+   "hanzi": "书包",
+   "pinyin": "shūbāo",
+   "vi": "Cặp sách, ba lô",
+   "tip": "书 là sách, 包 là túi",
+   "ex_hanzi": "我的书包很大。",
+   "ex_pinyin": "Wǒ de shūbāo hěn dà.",
+   "ex_vi": "Cặp sách của mình rất to.",
+   "emoji": "🎒"
+  },
+  {
+   "hanzi": "笔",
+   "pinyin": "bǐ",
+   "vi": "Bút",
+   "tip": "Trên là bộ trúc, dưới là lông: cây bút lông",
+   "ex_hanzi": "你有笔吗？",
+   "ex_pinyin": "Nǐ yǒu bǐ ma?",
+   "ex_vi": "Bạn có bút không?",
+   "emoji": "🖊️"
+  },
+  {
+   "hanzi": "本子",
+   "pinyin": "běnzi",
+   "vi": "Quyển vở",
+   "tip": "本 là quyển, thêm 子 thành quyển vở",
+   "ex_hanzi": "这是我的本子。",
+   "ex_pinyin": "Zhè shì wǒ de běnzi.",
+   "ex_vi": "Đây là vở của mình.",
+   "emoji": "📓"
+  },
+  {
+   "hanzi": "电脑",
+   "pinyin": "diànnǎo",
+   "vi": "Máy tính",
+   "tip": "Bộ não chạy điện, chính là máy tính",
+   "ex_hanzi": "他在用电脑学习。",
+   "ex_pinyin": "Tā zài yòng diànnǎo xuéxí.",
+   "ex_vi": "Anh ấy đang học bằng máy tính.",
+   "emoji": "💻"
+  },
+  {
+   "hanzi": "纸",
+   "pinyin": "zhǐ",
+   "vi": "Giấy",
+   "tip": "Hán Việt: chỉ. Đếm giấy dùng 张",
+   "ex_hanzi": "请给我一张纸。",
+   "ex_pinyin": "Qǐng gěi wǒ yì zhāng zhǐ.",
+   "ex_vi": "Cho mình một tờ giấy nhé.",
+   "emoji": "📄"
+  }
+ ],
+ "quiz": {
+  "hanzi": "笔",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Giấy",
+   "Bút",
+   "Quyển vở"
+  ],
+  "answer": 1,
+  "say_vi": "Trong cặp của bạn có gì? Comment bằng tiếng Trung nhé!"
+ },
+ "caption": "Trong cặp có gì? 5 đồ dùng học tập bằng tiếng Trung 🎒 HSK1 Bài 40 #hoctiengtrung #tiengtrung #hsk1"
+}

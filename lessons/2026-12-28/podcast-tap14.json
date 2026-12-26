@@ -1,0 +1,163 @@
+{
+ "type": "podcast",
+ "episode": 14,
+ "level": "HSK 2–3",
+ "file": "Podcast Tap 14 - Mot minh cung an that ngon nhe",
+ "title_zh": "一个人，也要好好吃饭",
+ "title_pinyin": "Yí ge rén, yě yào hǎohāo chī fàn",
+ "title_vi": "Một mình cũng ăn thật ngon nhé",
+ "intro_vi": "",
+ "lines": [
+  {
+   "who": "A",
+   "zh": "你在做什么？好香啊。",
+   "pinyin": "Nǐ zài zuò shénme? Hǎo xiāng a.",
+   "vi": "Cậu đang làm gì thế? Thơm quá."
+  },
+  {
+   "who": "B",
+   "zh": "我在煮面，放了一个鸡蛋。",
+   "pinyin": "Wǒ zài zhǔ miàn, fàng le yí ge jīdàn.",
+   "vi": "Mình đang nấu mì, có thả một quả trứng."
+  },
+  {
+   "who": "A",
+   "zh": "只有你一个人吃吗？",
+   "pinyin": "Zhǐyǒu nǐ yí ge rén chī ma?",
+   "vi": "Chỉ có một mình cậu ăn thôi à?"
+  },
+  {
+   "who": "B",
+   "zh": "对，今天晚上我一个人。",
+   "pinyin": "Duì, jīntiān wǎnshang wǒ yí ge rén.",
+   "vi": "Ừ, tối nay mình ở một mình."
+  },
+  {
+   "who": "A",
+   "zh": "我一个人的时候，不想做饭。",
+   "pinyin": "Wǒ yí ge rén de shíhou, bù xiǎng zuò fàn.",
+   "vi": "Những lúc một mình, mình chẳng muốn nấu cơm."
+  },
+  {
+   "who": "A",
+   "zh": "吃一点儿面包，就睡了。",
+   "pinyin": "Chī yìdiǎnr miànbāo, jiù shuì le.",
+   "vi": "Ăn tạm chút bánh mì rồi đi ngủ."
+  },
+  {
+   "who": "B",
+   "zh": "我以前也这样。",
+   "pinyin": "Wǒ yǐqián yě zhèyàng.",
+   "vi": "Trước đây mình cũng vậy."
+  },
+  {
+   "who": "A",
+   "zh": "后来呢？",
+   "pinyin": "Hòulái ne?",
+   "vi": "Rồi sau đó thì sao?"
+  },
+  {
+   "who": "B",
+   "zh": "有一天，我买了一个漂亮的碗。",
+   "pinyin": "Yǒu yì tiān, wǒ mǎi le yí ge piàoliang de wǎn.",
+   "vi": "Một hôm, mình mua một chiếc bát thật xinh."
+  },
+  {
+   "who": "B",
+   "zh": "我告诉自己，这是给我的。",
+   "pinyin": "Wǒ gàosu zìjǐ, zhè shì gěi wǒ de.",
+   "vi": "Mình tự nhủ, cái này là dành cho mình."
+  },
+  {
+   "who": "A",
+   "zh": "听起来很温暖。",
+   "pinyin": "Tīng qǐlái hěn wēnnuǎn.",
+   "vi": "Nghe ấm lòng thật đấy."
+  },
+  {
+   "who": "B",
+   "zh": "一个人吃饭，不是没有人爱。",
+   "pinyin": "Yí ge rén chī fàn, bú shì méiyǒu rén ài.",
+   "vi": "Ăn một mình không có nghĩa là không ai thương."
+  },
+  {
+   "who": "B",
+   "zh": "是我在照顾我自己。",
+   "pinyin": "Shì wǒ zài zhàogù wǒ zìjǐ.",
+   "vi": "Mà là mình đang chăm sóc chính mình."
+  },
+  {
+   "who": "A",
+   "zh": "那，今天我也煮一碗面。",
+   "pinyin": "Nà, jīntiān wǒ yě zhǔ yì wǎn miàn.",
+   "vi": "Vậy hôm nay mình cũng nấu một bát mì."
+  },
+  {
+   "who": "B",
+   "zh": "好，记得放鸡蛋。",
+   "pinyin": "Hǎo, jìde fàng jīdàn.",
+   "vi": "Ừ, nhớ thả trứng vào nhé."
+  },
+  {
+   "who": "A",
+   "zh": "水开了，家里有声音了。",
+   "pinyin": "Shuǐ kāi le, jiā li yǒu shēngyīn le.",
+   "vi": "Nước sôi rồi, trong nhà có tiếng động rồi."
+  },
+  {
+   "who": "B",
+   "zh": "慢慢吃，我在电话里陪你。",
+   "pinyin": "Mànmàn chī, wǒ zài diànhuà li péi nǐ.",
+   "vi": "Cứ ăn từ từ, mình ở đầu dây với cậu."
+  },
+  {
+   "who": "A",
+   "zh": "真好吃。我的心也暖了。",
+   "pinyin": "Zhēn hǎochī. Wǒ de xīn yě nuǎn le.",
+   "vi": "Ngon thật. Lòng mình cũng ấm lên rồi."
+  },
+  {
+   "who": "B",
+   "zh": "吃饱了，就早点儿睡吧。",
+   "pinyin": "Chī bǎo le, jiù zǎo diǎnr shuì ba.",
+   "vi": "Ăn no rồi thì ngủ sớm nhé."
+  },
+  {
+   "who": "A",
+   "zh": "晚安。明天，我还要好好吃饭。",
+   "pinyin": "Wǎn'ān. Míngtiān, wǒ hái yào hǎohāo chī fàn.",
+   "vi": "Ngủ ngon nhé. Ngày mai mình vẫn sẽ ăn uống tử tế."
+  }
+ ],
+ "vocab": [
+  {
+   "hanzi": "煮",
+   "pinyin": "zhǔ",
+   "vi": "Nấu, luộc"
+  },
+  {
+   "hanzi": "碗",
+   "pinyin": "wǎn",
+   "vi": "Cái bát"
+  },
+  {
+   "hanzi": "自己",
+   "pinyin": "zìjǐ",
+   "vi": "Bản thân"
+  },
+  {
+   "hanzi": "照顾",
+   "pinyin": "zhàogù",
+   "vi": "Chăm sóc"
+  },
+  {
+   "hanzi": "陪",
+   "pinyin": "péi",
+   "vi": "Ở bên, đi cùng"
+  }
+ ],
+ "question_zh": "一个人的时候，你吃什么？",
+ "outro_question_vi": "Khi ở một mình, bạn thường ăn gì?",
+ "outro_vi": "",
+ "caption": "Một mình cũng ăn thật ngon nhé 🍜 Podcast tiếng Trung nghe để chữa lành, tập 14 #hoctiengtrung #tiengtrung #podcast #chualanh"
+}

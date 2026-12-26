@@ -1,0 +1,73 @@
+{
+ "level": 1,
+ "lesson": 41,
+ "file": "HSK1 Bai 41 - Vao ra len xuong",
+ "topic_zh": "请进！",
+ "topic_vi": "Vào, ra, lên xe, xuống xe",
+ "badge": "5 từ · 1 phút",
+ "hook": "Có người gõ cửa, bạn nói mời vào bằng tiếng Trung thế nào?",
+ "words": [
+  {
+   "hanzi": "进",
+   "pinyin": "jìn",
+   "vi": "Vào",
+   "tip": "Mời khách vào nhà thì nói 请进",
+   "ex_hanzi": "请进，请坐！",
+   "ex_pinyin": "Qǐng jìn, qǐng zuò!",
+   "ex_vi": "Mời vào, mời ngồi!",
+   "emoji": "🚪"
+  },
+  {
+   "hanzi": "出",
+   "pinyin": "chū",
+   "vi": "Ra",
+   "tip": "Trông như hai ngọn núi chồng lên nhau",
+   "ex_hanzi": "他出门了。",
+   "ex_pinyin": "Tā chū mén le.",
+   "ex_vi": "Anh ấy ra khỏi nhà rồi.",
+   "emoji": "🚶"
+  },
+  {
+   "hanzi": "上车",
+   "pinyin": "shàng chē",
+   "vi": "Lên xe",
+   "tip": "上 là lên, 车 là xe",
+   "ex_hanzi": "快上车吧！",
+   "ex_pinyin": "Kuài shàng chē ba!",
+   "ex_vi": "Mau lên xe đi!",
+   "emoji": "🚌"
+  },
+  {
+   "hanzi": "下车",
+   "pinyin": "xià chē",
+   "vi": "Xuống xe",
+   "tip": "Ngược lại với 上车",
+   "ex_hanzi": "我在前面下车。",
+   "ex_pinyin": "Wǒ zài qiánmiàn xià chē.",
+   "ex_vi": "Mình xuống xe ở phía trước.",
+   "emoji": "🚏"
+  },
+  {
+   "hanzi": "站",
+   "pinyin": "zhàn",
+   "vi": "Đứng; bến, ga",
+   "tip": "火车站 là ga tàu hoả",
+   "ex_hanzi": "我在车站等你。",
+   "ex_pinyin": "Wǒ zài chēzhàn děng nǐ.",
+   "ex_vi": "Mình đợi bạn ở bến xe.",
+   "emoji": "🧍"
+  }
+ ],
+ "quiz": {
+  "hanzi": "下车",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Xuống xe",
+   "Lên xe",
+   "Ra ngoài"
+  ],
+  "answer": 0,
+  "say_vi": "Bạn đi làm, đi học bằng gì? Comment cho mình biết nhé!"
+ },
+ "caption": "Mời vào, lên xe, xuống xe nói sao bằng tiếng Trung? 🚌 HSK1 Bài 41 #hoctiengtrung #tiengtrung #hsk1"
+}
