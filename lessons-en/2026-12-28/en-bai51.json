@@ -1,0 +1,67 @@
+{
+ "lesson": 51,
+ "file": "EN Bai 51 - Tu hay doc sai phan 4",
+ "topic_en": "Mispronounced words",
+ "topic_vi": "5 từ hay đọc sai (phần 4)",
+ "badge": "5 từ · 1 phút",
+ "hook": "Island đọc là ít-lần hay ai-lần? 5 từ này rất nhiều người đọc sai! 🏝️",
+ "words": [
+  {
+   "en": "Island",
+   "ipa": "/ˈaɪlənd/",
+   "vi": "Hòn đảo",
+   "tip": "Chữ S câm, đọc ai-lần",
+   "ex_en": "Phu Quoc is a beautiful island.",
+   "ex_vi": "Phú Quốc là một hòn đảo đẹp.",
+   "emoji": "🏝️"
+  },
+  {
+   "en": "Receipt",
+   "ipa": "/rɪˈsiːt/",
+   "vi": "Hoá đơn, biên lai",
+   "tip": "Chữ P câm, đọc ri-sít",
+   "ex_en": "Can I have the receipt, please?",
+   "ex_vi": "Cho mình xin hoá đơn nhé.",
+   "emoji": "🧾"
+  },
+  {
+   "en": "Castle",
+   "ipa": "/ˈkæsl/",
+   "vi": "Lâu đài",
+   "tip": "Chữ T câm, đọc ca-sồ",
+   "ex_en": "We visited an old castle.",
+   "ex_vi": "Bọn mình đã thăm một lâu đài cổ.",
+   "emoji": "🏰"
+  },
+  {
+   "en": "Muscle",
+   "ipa": "/ˈmʌsl/",
+   "vi": "Cơ bắp",
+   "tip": "Chữ C câm, đọc má-sồ",
+   "ex_en": "My muscles hurt after the gym.",
+   "ex_vi": "Tập gym xong mình đau hết cơ.",
+   "emoji": "💪"
+  },
+  {
+   "en": "Salmon",
+   "ipa": "/ˈsæmən/",
+   "vi": "Cá hồi",
+   "tip": "Chữ L câm, đọc sá-mần",
+   "ex_en": "I'd like the grilled salmon.",
+   "ex_vi": "Cho mình món cá hồi nướng.",
+   "emoji": "🐟"
+  }
+ ],
+ "quiz": {
+  "en": "Receipt",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Công thức nấu ăn",
+   "Hoá đơn, biên lai",
+   "Hòn đảo"
+  ],
+  "answer": 1,
+  "say_vi": "Câu hỏi nhanh! Từ nào bạn từng đọc sai? Comment cho mình biết nhé!"
+ },
+ "caption": "Island đọc thế nào? 5 từ có chữ câm 🏝️ #hoctienganh #phatamtienganh #english #shorts"
+}

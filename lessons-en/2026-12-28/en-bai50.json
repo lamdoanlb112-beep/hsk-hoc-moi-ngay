@@ -1,0 +1,67 @@
+{
+ "lesson": 50,
+ "file": "EN Bai 50 - Cum dong tu voi look",
+ "topic_en": "Phrasal verbs with LOOK",
+ "topic_vi": "5 cụm động từ với LOOK",
+ "badge": "5 cụm từ · 1 phút",
+ "hook": "Look for, look after, look up... Look nào là tìm, look nào là chăm sóc? 👀",
+ "words": [
+  {
+   "en": "Look for",
+   "ipa": "/lʊk fɔːr/",
+   "vi": "Tìm kiếm",
+   "tip": "Đang tìm, chưa thấy. Thấy rồi là find",
+   "ex_en": "I'm looking for my keys.",
+   "ex_vi": "Mình đang tìm chìa khoá.",
+   "emoji": "🔑"
+  },
+  {
+   "en": "Look after",
+   "ipa": "/lʊk ˈæftər/",
+   "vi": "Chăm sóc, trông nom",
+   "tip": "Giống nghĩa take care of",
+   "ex_en": "Can you look after my cat?",
+   "ex_vi": "Bạn trông mèo giúp mình được không?",
+   "emoji": "🐱"
+  },
+  {
+   "en": "Look forward to",
+   "ipa": "/lʊk ˈfɔːrwərd tu/",
+   "vi": "Mong chờ",
+   "tip": "Sau to là danh từ hoặc động từ thêm ing",
+   "ex_en": "I look forward to meeting you.",
+   "ex_vi": "Mình rất mong được gặp bạn.",
+   "emoji": "🤩"
+  },
+  {
+   "en": "Look up",
+   "ipa": "/lʊk ʌp/",
+   "vi": "Tra cứu",
+   "tip": "Tra từ điển, tra trên mạng",
+   "ex_en": "Look up this word in the dictionary.",
+   "ex_vi": "Bạn tra từ này trong từ điển đi.",
+   "emoji": "📖"
+  },
+  {
+   "en": "Look out",
+   "ipa": "/lʊk aʊt/",
+   "vi": "Cẩn thận!",
+   "tip": "Hô lên khi có nguy hiểm",
+   "ex_en": "Look out! There's a car.",
+   "ex_vi": "Cẩn thận! Có xe kìa.",
+   "emoji": "⚠️"
+  }
+ ],
+ "quiz": {
+  "en": "Look after",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Tra cứu",
+   "Mong chờ",
+   "Chăm sóc, trông nom"
+  ],
+  "answer": 2,
+  "say_vi": "Câu hỏi nhanh! Bạn đang mong chờ điều gì? Comment bằng look forward to nhé!"
+ },
+ "caption": "5 cụm động từ với LOOK dùng hằng ngày 👀 #hoctienganh #phrasalverbs #english #shorts"
+}

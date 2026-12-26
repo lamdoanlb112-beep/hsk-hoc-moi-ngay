@@ -1,0 +1,67 @@
+{
+ "lesson": 49,
+ "file": "EN Bai 49 - Ket thuc cuoc noi chuyen",
+ "topic_en": "Ending a conversation",
+ "topic_vi": "5 câu khi muốn dừng cuộc nói chuyện",
+ "badge": "5 câu · 1 phút",
+ "hook": "Đang nói chuyện mà phải đi, bạn chỉ biết nói bye? Thử 5 câu lịch sự này nhé 👋",
+ "words": [
+  {
+   "en": "I should get going",
+   "ipa": "/aɪ ʃʊd ɡet ˈɡoʊɪŋ/",
+   "vi": "Mình phải đi rồi",
+   "tip": "Nhẹ nhàng hơn I have to go",
+   "ex_en": "It's late. I should get going.",
+   "ex_vi": "Muộn rồi. Mình phải đi đây.",
+   "emoji": "🚶"
+  },
+  {
+   "en": "It was great catching up",
+   "ipa": "/ɪt wəz ɡreɪt ˈkætʃɪŋ ʌp/",
+   "vi": "Gặp lại nói chuyện vui quá",
+   "tip": "Nói với người lâu rồi mới gặp",
+   "ex_en": "It was great catching up with you.",
+   "ex_vi": "Gặp lại bạn nói chuyện vui quá.",
+   "emoji": "☕"
+  },
+  {
+   "en": "I'll let you go",
+   "ipa": "/aɪl let ju ɡoʊ/",
+   "vi": "Thôi, không làm phiền bạn nữa",
+   "tip": "Hay dùng khi muốn dừng cuộc gọi",
+   "ex_en": "You sound busy. I'll let you go.",
+   "ex_vi": "Nghe bạn có vẻ bận. Thôi mình không làm phiền nữa.",
+   "emoji": "📞"
+  },
+  {
+   "en": "Let's keep in touch",
+   "ipa": "/lets kiːp ɪn tʌtʃ/",
+   "vi": "Giữ liên lạc nhé",
+   "tip": "Nói khi chia tay bạn mới quen",
+   "ex_en": "Here's my number. Let's keep in touch.",
+   "ex_vi": "Số của mình đây. Giữ liên lạc nhé.",
+   "emoji": "📱"
+  },
+  {
+   "en": "Take care",
+   "ipa": "/teɪk ker/",
+   "vi": "Giữ gìn sức khoẻ nhé",
+   "tip": "Ấm áp hơn bye, ai cũng dùng được",
+   "ex_en": "Take care. See you next week.",
+   "ex_vi": "Giữ gìn sức khoẻ nhé. Tuần sau gặp.",
+   "emoji": "🤗"
+  }
+ ],
+ "quiz": {
+  "en": "Let's keep in touch",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Đừng chạm vào",
+   "Giữ liên lạc nhé",
+   "Mình phải đi rồi"
+  ],
+  "answer": 1,
+  "say_vi": "Câu hỏi nhanh! Bạn hay chào tạm biệt bằng câu nào? Comment cho mình biết nhé!"
+ },
+ "caption": "5 câu tạm biệt lịch sự hơn bye 👋 #hoctienganh #tienganhgiaotiep #english #shorts"
+}
