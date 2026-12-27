@@ -1,0 +1,68 @@
+{
+ "level": 1,
+ "lesson": 49,
+ "file": "HSK1 Bai 49 - Bon mua",
+ "topic_zh": "春夏秋冬",
+ "topic_vi": "Bốn mùa trong năm",
+ "badge": "5 từ · 1 phút",
+ "hook": "Mùa đông 冬 và phía đông 东 đọc giống hệt nhau! Phân biệt thế nào? Xem nhé!",
+ "words": [
+  {
+   "hanzi": "春天",
+   "pinyin": "chūntiān",
+   "vi": "Mùa xuân",
+   "tip": "Tết Trung Quốc gọi là 春节 = Tết mùa xuân",
+   "ex_hanzi": "春天花很多。",
+   "ex_pinyin": "Chūntiān huā hěn duō.",
+   "ex_vi": "Mùa xuân có nhiều hoa."
+  },
+  {
+   "hanzi": "夏天",
+   "pinyin": "xiàtiān",
+   "vi": "Mùa hè",
+   "tip": "Hán Việt: hạ, như 'mùa hạ'",
+   "ex_hanzi": "夏天很热。",
+   "ex_pinyin": "Xiàtiān hěn rè.",
+   "ex_vi": "Mùa hè rất nóng."
+  },
+  {
+   "hanzi": "秋天",
+   "pinyin": "qiūtiān",
+   "vi": "Mùa thu",
+   "tip": "Hán Việt: thu. Trung thu là 中秋",
+   "ex_hanzi": "我喜欢秋天。",
+   "ex_pinyin": "Wǒ xǐhuan qiūtiān.",
+   "ex_vi": "Mình thích mùa thu."
+  },
+  {
+   "hanzi": "冬天",
+   "pinyin": "dōngtiān",
+   "vi": "Mùa đông",
+   "tip": "Đừng nhầm với 东 (phía đông): 冬 có hai chấm băng ở dưới",
+   "ex_hanzi": "冬天要穿很多衣服。",
+   "ex_pinyin": "Dōngtiān yào chuān hěn duō yīfu.",
+   "ex_vi": "Mùa đông phải mặc nhiều áo."
+  },
+  {
+   "hanzi": "季节",
+   "pinyin": "jìjié",
+   "vi": "Mùa",
+   "tip": "Hán Việt: quý tiết. 一年有四个季节",
+   "ex_hanzi": "你最喜欢哪个季节？",
+   "ex_pinyin": "Nǐ zuì xǐhuan nǎge jìjié?",
+   "ex_vi": "Bạn thích mùa nào nhất?"
+  }
+ ],
+ "quiz": {
+  "hanzi": "秋天",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Mùa xuân",
+   "Mùa thu",
+   "Mùa đông"
+  ],
+  "answer": 1,
+  "say_vi": "Bạn thích mùa nào nhất? Comment nhé!"
+ },
+ "caption": "Xuân hạ thu đông tiếng Trung 🌸☀️🍂❄️ HSK1 Bài 49 #hoctiengtrung #tiengtrung #hsk1"
+}

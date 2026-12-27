@@ -1,0 +1,68 @@
+{
+ "level": 1,
+ "lesson": 50,
+ "file": "HSK1 Bai 50 - Chuc mung nam moi",
+ "topic_zh": "新年快乐",
+ "topic_vi": "Chúc mừng năm mới",
+ "badge": "5 từ · 1 phút",
+ "hook": "Ngày mai là năm mới rồi! Học ngay 5 từ để chúc bạn bè người Trung nhé!",
+ "words": [
+  {
+   "hanzi": "新年",
+   "pinyin": "xīnnián",
+   "vi": "Năm mới",
+   "tip": "新 mới + 年 năm. Hán Việt: tân niên",
+   "ex_hanzi": "新年快乐！",
+   "ex_pinyin": "Xīnnián kuàilè!",
+   "ex_vi": "Chúc mừng năm mới!"
+  },
+  {
+   "hanzi": "快乐",
+   "pinyin": "kuàilè",
+   "vi": "Vui vẻ",
+   "tip": "Hán Việt: khoái lạc. Sinh nhật cũng nói 生日快乐",
+   "ex_hanzi": "祝你生日快乐！",
+   "ex_pinyin": "Zhù nǐ shēngrì kuàilè!",
+   "ex_vi": "Chúc bạn sinh nhật vui vẻ!"
+  },
+  {
+   "hanzi": "祝",
+   "pinyin": "zhù",
+   "vi": "Chúc",
+   "tip": "祝 + người + điều muốn chúc",
+   "ex_hanzi": "祝你新年快乐！",
+   "ex_pinyin": "Zhù nǐ xīnnián kuàilè!",
+   "ex_vi": "Chúc bạn năm mới vui vẻ!"
+  },
+  {
+   "hanzi": "健康",
+   "pinyin": "jiànkāng",
+   "vi": "Khỏe mạnh",
+   "tip": "Hán Việt: kiện khang. Lời chúc ông bà thích nhất",
+   "ex_hanzi": "祝爷爷身体健康！",
+   "ex_pinyin": "Zhù yéye shēntǐ jiànkāng!",
+   "ex_vi": "Chúc ông mạnh khỏe!"
+  },
+  {
+   "hanzi": "希望",
+   "pinyin": "xīwàng",
+   "vi": "Hy vọng",
+   "tip": "Hán Việt: hy vọng – y hệt tiếng Việt!",
+   "ex_hanzi": "希望明年更好。",
+   "ex_pinyin": "Xīwàng míngnián gèng hǎo.",
+   "ex_vi": "Hy vọng sang năm tốt hơn."
+  }
+ ],
+ "quiz": {
+  "hanzi": "祝",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Chúc",
+   "Hy vọng",
+   "Vui vẻ"
+  ],
+  "answer": 0,
+  "say_vi": "Bạn muốn chúc ai đầu tiên? Comment lời chúc tiếng Trung nhé!"
+ },
+ "caption": "5 từ để chúc mừng năm mới bằng tiếng Trung 🎉 HSK1 Bài 50 #hoctiengtrung #tiengtrung #hsk1 #namoi"
+}

@@ -1,0 +1,163 @@
+{
+ "type": "podcast",
+ "episode": 17,
+ "level": "HSK 2–3",
+ "file": "Podcast Tap 17 - Dieu uoc dem giao thua",
+ "title_zh": "新年愿望",
+ "title_pinyin": "Xīnnián yuànwàng",
+ "title_vi": "Điều ước đêm giao thừa",
+ "intro_vi": "",
+ "lines": [
+  {
+   "who": "A",
+   "zh": "还有十分钟就是新年了！",
+   "pinyin": "Hái yǒu shí fēnzhōng jiù shì xīnnián le!",
+   "vi": "Còn mười phút nữa là năm mới rồi!"
+  },
+  {
+   "who": "B",
+   "zh": "你有新年愿望吗？",
+   "pinyin": "Nǐ yǒu xīnnián yuànwàng ma?",
+   "vi": "Cậu có điều ước năm mới không?"
+  },
+  {
+   "who": "A",
+   "zh": "有啊，我想每天早睡早起。",
+   "pinyin": "Yǒu a, wǒ xiǎng měitiān zǎo shuì zǎo qǐ.",
+   "vi": "Có chứ, mình muốn ngày nào cũng ngủ sớm dậy sớm."
+  },
+  {
+   "who": "B",
+   "zh": "这个愿望你去年也说过。",
+   "pinyin": "Zhège yuànwàng nǐ qùnián yě shuōguo.",
+   "vi": "Điều ước này năm ngoái cậu cũng nói rồi."
+  },
+  {
+   "who": "A",
+   "zh": "哈哈，你记得这么清楚！",
+   "pinyin": "Hāha, nǐ jìde zhème qīngchu!",
+   "vi": "Haha, cậu nhớ rõ thế!"
+  },
+  {
+   "who": "B",
+   "zh": "当然。那今年换一个吧。",
+   "pinyin": "Dāngrán. Nà jīnnián huàn yí ge ba.",
+   "vi": "Tất nhiên. Vậy năm nay đổi cái khác đi."
+  },
+  {
+   "who": "A",
+   "zh": "好，我想学会游泳。",
+   "pinyin": "Hǎo, wǒ xiǎng xuéhuì yóuyǒng.",
+   "vi": "Được, mình muốn học được bơi."
+  },
+  {
+   "who": "B",
+   "zh": "不错！我陪你去。",
+   "pinyin": "Búcuò! Wǒ péi nǐ qù.",
+   "vi": "Hay đấy! Mình đi cùng cậu."
+  },
+  {
+   "who": "A",
+   "zh": "那你的愿望呢？",
+   "pinyin": "Nà nǐ de yuànwàng ne?",
+   "vi": "Còn điều ước của cậu thì sao?"
+  },
+  {
+   "who": "B",
+   "zh": "我想多看一些书。",
+   "pinyin": "Wǒ xiǎng duō kàn yìxiē shū.",
+   "vi": "Mình muốn đọc nhiều sách hơn."
+  },
+  {
+   "who": "A",
+   "zh": "一年看多少本？",
+   "pinyin": "Yì nián kàn duōshao běn?",
+   "vi": "Một năm đọc bao nhiêu cuốn?"
+  },
+  {
+   "who": "B",
+   "zh": "十二本，一个月一本。",
+   "pinyin": "Shí'èr běn, yí ge yuè yì běn.",
+   "vi": "Mười hai cuốn, mỗi tháng một cuốn."
+  },
+  {
+   "who": "A",
+   "zh": "听起来不难。",
+   "pinyin": "Tīng qǐlái bù nán.",
+   "vi": "Nghe có vẻ không khó."
+  },
+  {
+   "who": "B",
+   "zh": "小的愿望更容易实现。",
+   "pinyin": "Xiǎo de yuànwàng gèng róngyì shíxiàn.",
+   "vi": "Điều ước nhỏ thì dễ thành hiện thực hơn."
+  },
+  {
+   "who": "A",
+   "zh": "那我再加一个小愿望。",
+   "pinyin": "Nà wǒ zài jiā yí ge xiǎo yuànwàng.",
+   "vi": "Vậy mình thêm một điều ước nhỏ nữa."
+  },
+  {
+   "who": "B",
+   "zh": "什么？",
+   "pinyin": "Shénme?",
+   "vi": "Gì thế?"
+  },
+  {
+   "who": "A",
+   "zh": "明年也跟你一起跨年。",
+   "pinyin": "Míngnián yě gēn nǐ yìqǐ kuànián.",
+   "vi": "Năm sau cũng đón giao thừa cùng cậu."
+  },
+  {
+   "who": "B",
+   "zh": "这个愿望，我一定帮你实现。",
+   "pinyin": "Zhège yuànwàng, wǒ yídìng bāng nǐ shíxiàn.",
+   "vi": "Điều ước này, mình nhất định giúp cậu thực hiện."
+  },
+  {
+   "who": "A",
+   "zh": "快看，开始数了！",
+   "pinyin": "Kuài kàn, kāishǐ shǔ le!",
+   "vi": "Nhìn kìa, bắt đầu đếm rồi!"
+  },
+  {
+   "who": "B",
+   "zh": "五、四、三、二、一，新年快乐！",
+   "pinyin": "Wǔ, sì, sān, èr, yī, xīnnián kuàilè!",
+   "vi": "Năm, bốn, ba, hai, một, chúc mừng năm mới!"
+  }
+ ],
+ "vocab": [
+  {
+   "hanzi": "愿望",
+   "pinyin": "yuànwàng",
+   "vi": "Điều ước, mong ước"
+  },
+  {
+   "hanzi": "去年",
+   "pinyin": "qùnián",
+   "vi": "Năm ngoái"
+  },
+  {
+   "hanzi": "清楚",
+   "pinyin": "qīngchu",
+   "vi": "Rõ ràng"
+  },
+  {
+   "hanzi": "实现",
+   "pinyin": "shíxiàn",
+   "vi": "Thành hiện thực"
+  },
+  {
+   "hanzi": "记得",
+   "pinyin": "jìde",
+   "vi": "Nhớ"
+  }
+ ],
+ "question_zh": "你的新年愿望是什么？",
+ "outro_question_vi": "Điều ước năm mới của bạn là gì?",
+ "outro_vi": "",
+ "caption": "Điều ước đêm giao thừa ✨ Podcast tiếng Trung nghe để chữa lành, tập 17 #hoctiengtrung #tiengtrung #podcast #namoi"
+}

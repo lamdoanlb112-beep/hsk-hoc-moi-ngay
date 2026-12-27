@@ -1,0 +1,261 @@
+{
+ "level": 1,
+ "lesson": 51,
+ "file": "HSK1 Bai 51 day du - Tiec dem giao thua",
+ "topic_zh": "跨年晚会",
+ "topic_vi": "Tiệc đêm giao thừa",
+ "badge": "12 từ mới · hội thoại · quiz",
+ "hook": "Đêm giao thừa, người Trung đếm ngược thế nào? Học 12 từ để đón năm mới cùng mình nhé!",
+ "words": [
+  {
+   "hanzi": "晚会",
+   "pinyin": "wǎnhuì",
+   "vi": "Buổi tiệc tối",
+   "hanviet": "vãn hội",
+   "tip": "晚 tối + 会 hội = dạ hội",
+   "ex_hanzi": "今天晚上有晚会。",
+   "ex_pinyin": "Jīntiān wǎnshang yǒu wǎnhuì.",
+   "ex_vi": "Tối nay có tiệc."
+  },
+  {
+   "hanzi": "跨年",
+   "pinyin": "kuànián",
+   "vi": "Đón giao thừa",
+   "hanviet": "khóa niên",
+   "tip": "跨 là bước qua: bước qua năm cũ",
+   "ex_hanzi": "你在哪儿跨年？",
+   "ex_pinyin": "Nǐ zài nǎr kuànián?",
+   "ex_vi": "Bạn đón giao thừa ở đâu?"
+  },
+  {
+   "hanzi": "跳舞",
+   "pinyin": "tiàowǔ",
+   "vi": "Nhảy múa",
+   "hanviet": "khiêu vũ",
+   "tip": "Hán Việt: khiêu vũ – y như tiếng Việt",
+   "ex_hanzi": "我们一起跳舞吧！",
+   "ex_pinyin": "Wǒmen yìqǐ tiàowǔ ba!",
+   "ex_vi": "Mình cùng nhảy nhé!"
+  },
+  {
+   "hanzi": "节目",
+   "pinyin": "jiémù",
+   "vi": "Tiết mục",
+   "hanviet": "tiết mục",
+   "tip": "Giống hệt tiếng Việt: tiết mục",
+   "ex_hanzi": "这个节目很好看。",
+   "ex_pinyin": "Zhège jiémù hěn hǎokàn.",
+   "ex_vi": "Tiết mục này hay quá."
+  },
+  {
+   "hanzi": "开始",
+   "pinyin": "kāishǐ",
+   "vi": "Bắt đầu",
+   "hanviet": "khai thủy",
+   "tip": "Khai là mở, thủy là ban đầu",
+   "ex_hanzi": "晚会八点开始。",
+   "ex_pinyin": "Wǎnhuì bā diǎn kāishǐ.",
+   "ex_vi": "Tiệc bắt đầu lúc tám giờ."
+  },
+  {
+   "hanzi": "结束",
+   "pinyin": "jiéshù",
+   "vi": "Kết thúc",
+   "hanviet": "kết thúc",
+   "tip": "Hán Việt y hệt: kết thúc",
+   "ex_hanzi": "今年快结束了。",
+   "ex_pinyin": "Jīnnián kuài jiéshù le.",
+   "ex_vi": "Năm nay sắp kết thúc rồi."
+  },
+  {
+   "hanzi": "欢迎",
+   "pinyin": "huānyíng",
+   "vi": "Chào mừng",
+   "hanviet": "hoan nghênh",
+   "tip": "Hán Việt: hoan nghênh",
+   "ex_hanzi": "欢迎你来！",
+   "ex_pinyin": "Huānyíng nǐ lái!",
+   "ex_vi": "Chào mừng bạn đến!"
+  },
+  {
+   "hanzi": "蛋糕",
+   "pinyin": "dàngāo",
+   "vi": "Bánh kem",
+   "hanviet": "đản cao",
+   "tip": "蛋 trứng + 糕 bánh = bánh làm từ trứng",
+   "ex_hanzi": "这个蛋糕真好吃。",
+   "ex_pinyin": "Zhège dàngāo zhēn hǎochī.",
+   "ex_vi": "Cái bánh này ngon thật."
+  },
+  {
+   "hanzi": "啤酒",
+   "pinyin": "píjiǔ",
+   "vi": "Bia",
+   "hanviet": "bì tửu",
+   "tip": "啤 đọc 'pí' gần giống 'bia'",
+   "ex_hanzi": "来两瓶啤酒！",
+   "ex_pinyin": "Lái liǎng píng píjiǔ!",
+   "ex_vi": "Cho hai chai bia!"
+  },
+  {
+   "hanzi": "烟花",
+   "pinyin": "yānhuā",
+   "vi": "Pháo hoa",
+   "hanviet": "yên hoa",
+   "tip": "烟 khói + 花 hoa = bông hoa khói trên trời",
+   "ex_hanzi": "你看，烟花！",
+   "ex_pinyin": "Nǐ kàn, yānhuā!",
+   "ex_vi": "Nhìn kìa, pháo hoa!"
+  },
+  {
+   "hanzi": "大声",
+   "pinyin": "dàshēng",
+   "vi": "To tiếng",
+   "hanviet": "đại thanh",
+   "tip": "大 to + 声 tiếng",
+   "ex_hanzi": "请大声一点儿。",
+   "ex_pinyin": "Qǐng dàshēng yìdiǎnr.",
+   "ex_vi": "Nói to lên một chút nhé."
+  },
+  {
+   "hanzi": "数",
+   "pinyin": "shǔ",
+   "vi": "Đếm",
+   "hanviet": "số",
+   "tip": "Làm động từ đọc shǔ, còn 'con số' đọc shù",
+   "ex_hanzi": "我们一起数：十、九、八……",
+   "ex_pinyin": "Wǒmen yìqǐ shǔ: shí, jiǔ, bā……",
+   "ex_vi": "Mình cùng đếm: mười, chín, tám…"
+  }
+ ],
+ "dialogue_title_zh": "一起跨年",
+ "dialogue_title_vi": "Cùng nhau đón giao thừa",
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "欢迎欢迎！快进来！",
+   "pinyin": "Huānyíng huānyíng! Kuài jìnlái!",
+   "vi": "Chào mừng chào mừng! Vào nhanh đi!"
+  },
+  {
+   "who": "B",
+   "zh": "晚会开始了吗？",
+   "pinyin": "Wǎnhuì kāishǐ le ma?",
+   "vi": "Tiệc bắt đầu chưa?"
+  },
+  {
+   "who": "A",
+   "zh": "刚开始。你看，大家在跳舞。",
+   "pinyin": "Gāng kāishǐ. Nǐ kàn, dàjiā zài tiàowǔ.",
+   "vi": "Vừa bắt đầu. Nhìn kìa, mọi người đang nhảy."
+  },
+  {
+   "who": "B",
+   "zh": "我不会跳舞，我吃蛋糕吧。",
+   "pinyin": "Wǒ bú huì tiàowǔ, wǒ chī dàngāo ba.",
+   "vi": "Mình không biết nhảy, mình ăn bánh vậy."
+  },
+  {
+   "who": "A",
+   "zh": "喝啤酒吗？",
+   "pinyin": "Hē píjiǔ ma?",
+   "vi": "Uống bia không?"
+  },
+  {
+   "who": "B",
+   "zh": "我喝一点儿。下一个节目是什么？",
+   "pinyin": "Wǒ hē yìdiǎnr. Xià yí ge jiémù shì shénme?",
+   "vi": "Mình uống chút thôi. Tiết mục tiếp theo là gì?"
+  },
+  {
+   "who": "A",
+   "zh": "唱歌！你也来唱吧！",
+   "pinyin": "Chànggē! Nǐ yě lái chàng ba!",
+   "vi": "Hát! Bạn cũng hát đi!"
+  },
+  {
+   "who": "B",
+   "zh": "不不不，我唱得不好。",
+   "pinyin": "Bù bù bù, wǒ chàng de bù hǎo.",
+   "vi": "Không không, mình hát dở lắm."
+  },
+  {
+   "who": "A",
+   "zh": "快十二点了！今年要结束了。",
+   "pinyin": "Kuài shí'èr diǎn le! Jīnnián yào jiéshù le.",
+   "vi": "Sắp mười hai giờ rồi! Năm nay sắp kết thúc rồi."
+  },
+  {
+   "who": "B",
+   "zh": "我们一起大声数吧！",
+   "pinyin": "Wǒmen yìqǐ dàshēng shǔ ba!",
+   "vi": "Mình cùng đếm thật to nhé!"
+  },
+  {
+   "who": "A",
+   "zh": "三、二、一！新年快乐！",
+   "pinyin": "Sān, èr, yī! Xīnnián kuàilè!",
+   "vi": "Ba, hai, một! Chúc mừng năm mới!"
+  },
+  {
+   "who": "B",
+   "zh": "你看，烟花！真漂亮！",
+   "pinyin": "Nǐ kàn, yānhuā! Zhēn piàoliang!",
+   "vi": "Nhìn kìa, pháo hoa! Đẹp quá!"
+  }
+ ],
+ "quiz": [
+  {
+   "hanzi": "跳舞",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Ca hát",
+    "Nhảy múa",
+    "Đếm"
+   ],
+   "answer": 1
+  },
+  {
+   "hanzi": "结束",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Kết thúc",
+    "Bắt đầu",
+    "Chào mừng"
+   ],
+   "answer": 0
+  },
+  {
+   "hanzi": "烟花",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Bánh kem",
+    "Bia",
+    "Pháo hoa"
+   ],
+   "answer": 2
+  },
+  {
+   "hanzi": "欢迎",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Tiết mục",
+    "Chào mừng",
+    "To tiếng"
+   ],
+   "answer": 1
+  },
+  {
+   "hanzi": "蛋糕",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Bánh kem",
+    "Trứng gà",
+    "Bánh mì"
+   ],
+   "answer": 0
+  }
+ ],
+ "outro_question_vi": "Đêm nay bạn đón giao thừa ở đâu, với ai? Comment nhé!",
+ "caption": "12 từ cho đêm giao thừa 🎆 HSK1 Bài 51 đầy đủ #hoctiengtrung #tiengtrung #hsk1 #giaothua"
+}
