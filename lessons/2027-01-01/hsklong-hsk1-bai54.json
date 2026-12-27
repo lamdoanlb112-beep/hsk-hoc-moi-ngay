@@ -1,0 +1,261 @@
+{
+ "level": 1,
+ "lesson": 54,
+ "file": "HSK1 Bai 54 day du - Ru ban choi the thao",
+ "topic_zh": "一起去运动",
+ "topic_vi": "Rủ bạn chơi thể thao đầu năm",
+ "badge": "12 từ mới · hội thoại · quiz",
+ "hook": "Thắng là 赢, thua là 输 – mà 输 đọc giống hệt chữ 'sách'! Năm mới mình học 12 từ thể thao nhé.",
+ "words": [
+  {
+   "hanzi": "游泳",
+   "pinyin": "yóuyǒng",
+   "vi": "Bơi",
+   "hanviet": "du vịnh",
+   "tip": "Cả hai chữ đều có bộ thủy (nước)",
+   "ex_hanzi": "你会游泳吗？",
+   "ex_pinyin": "Nǐ huì yóuyǒng ma?",
+   "ex_vi": "Bạn biết bơi không?"
+  },
+  {
+   "hanzi": "爬山",
+   "pinyin": "páshān",
+   "vi": "Leo núi",
+   "hanviet": "bà sơn",
+   "tip": "爬 trèo + 山 núi",
+   "ex_hanzi": "周末我们去爬山吧。",
+   "ex_pinyin": "Zhōumò wǒmen qù páshān ba.",
+   "ex_vi": "Cuối tuần mình đi leo núi nhé."
+  },
+  {
+   "hanzi": "足球",
+   "pinyin": "zúqiú",
+   "vi": "Bóng đá",
+   "hanviet": "túc cầu",
+   "tip": "足 là chân: bóng chơi bằng chân",
+   "ex_hanzi": "他喜欢看足球。",
+   "ex_pinyin": "Tā xǐhuan kàn zúqiú.",
+   "ex_vi": "Anh ấy thích xem bóng đá."
+  },
+  {
+   "hanzi": "篮球",
+   "pinyin": "lánqiú",
+   "vi": "Bóng rổ",
+   "hanviet": "lam cầu",
+   "tip": "篮 là cái rổ",
+   "ex_hanzi": "我们去打篮球吧。",
+   "ex_pinyin": "Wǒmen qù dǎ lánqiú ba.",
+   "ex_vi": "Mình đi chơi bóng rổ nhé."
+  },
+  {
+   "hanzi": "踢",
+   "pinyin": "tī",
+   "vi": "Đá",
+   "hanviet": "thích",
+   "tip": "Bóng đá dùng 踢, bóng rổ dùng 打",
+   "ex_hanzi": "我们踢足球吧。",
+   "ex_pinyin": "Wǒmen tī zúqiú ba.",
+   "ex_vi": "Mình đá bóng nhé."
+  },
+  {
+   "hanzi": "比赛",
+   "pinyin": "bǐsài",
+   "vi": "Trận đấu",
+   "hanviet": "tỉ tái",
+   "tip": "比 so + 赛 thi = so tài",
+   "ex_hanzi": "今天晚上有足球比赛。",
+   "ex_pinyin": "Jīntiān wǎnshang yǒu zúqiú bǐsài.",
+   "ex_vi": "Tối nay có trận bóng đá."
+  },
+  {
+   "hanzi": "赢",
+   "pinyin": "yíng",
+   "vi": "Thắng",
+   "hanviet": "doanh",
+   "tip": "Chữ nhiều nét nhất bài – thắng đâu có dễ!",
+   "ex_hanzi": "我们赢了！",
+   "ex_pinyin": "Wǒmen yíng le!",
+   "ex_vi": "Chúng ta thắng rồi!"
+  },
+  {
+   "hanzi": "输",
+   "pinyin": "shū",
+   "vi": "Thua",
+   "hanviet": "thâu",
+   "tip": "Đọc giống 书 (sách)",
+   "ex_hanzi": "没关系，输了也很开心。",
+   "ex_pinyin": "Méi guānxi, shū le yě hěn kāixīn.",
+   "ex_vi": "Không sao, thua cũng vui."
+  },
+  {
+   "hanzi": "锻炼",
+   "pinyin": "duànliàn",
+   "vi": "Tập thể dục",
+   "hanviet": "đoán luyện",
+   "tip": "Như rèn sắt: rèn luyện cơ thể",
+   "ex_hanzi": "我每天锻炼身体。",
+   "ex_pinyin": "Wǒ měitiān duànliàn shēntǐ.",
+   "ex_vi": "Mỗi ngày mình tập thể dục."
+  },
+  {
+   "hanzi": "球队",
+   "pinyin": "qiúduì",
+   "vi": "Đội bóng",
+   "hanviet": "cầu đội",
+   "tip": "球 bóng + 队 đội",
+   "ex_hanzi": "你喜欢哪个球队？",
+   "ex_pinyin": "Nǐ xǐhuan nǎge qiúduì?",
+   "ex_vi": "Bạn thích đội bóng nào?"
+  },
+  {
+   "hanzi": "一共",
+   "pinyin": "yígòng",
+   "vi": "Tổng cộng",
+   "hanviet": "nhất cộng",
+   "tip": "Hay dùng khi tính tiền: 一共多少钱?",
+   "ex_hanzi": "我们一共五个人。",
+   "ex_pinyin": "Wǒmen yígòng wǔ ge rén.",
+   "ex_vi": "Bọn mình tổng cộng năm người."
+  },
+  {
+   "hanzi": "出汗",
+   "pinyin": "chūhàn",
+   "vi": "Đổ mồ hôi",
+   "hanviet": "xuất hãn",
+   "tip": "Hán Việt: xuất hãn – ra mồ hôi",
+   "ex_hanzi": "跑步以后我出了很多汗。",
+   "ex_pinyin": "Pǎobù yǐhòu wǒ chū le hěn duō hàn.",
+   "ex_vi": "Chạy bộ xong mình đổ nhiều mồ hôi."
+  }
+ ],
+ "dialogue_title_zh": "新年第一场比赛",
+ "dialogue_title_vi": "Trận đấu đầu tiên của năm",
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "新年第一天，我们去锻炼吧！",
+   "pinyin": "Xīnnián dì yī tiān, wǒmen qù duànliàn ba!",
+   "vi": "Ngày đầu năm mới, mình đi tập thể dục đi!"
+  },
+  {
+   "who": "B",
+   "zh": "好啊！去游泳还是爬山？",
+   "pinyin": "Hǎo a! Qù yóuyǒng háishi páshān?",
+   "vi": "Được! Đi bơi hay leo núi?"
+  },
+  {
+   "who": "A",
+   "zh": "太冷了，不游泳。我们去踢足球吧。",
+   "pinyin": "Tài lěng le, bù yóuyǒng. Wǒmen qù tī zúqiú ba.",
+   "vi": "Lạnh quá, không bơi đâu. Mình đi đá bóng đi."
+  },
+  {
+   "who": "B",
+   "zh": "一共几个人？",
+   "pinyin": "Yígòng jǐ ge rén?",
+   "vi": "Tổng cộng mấy người?"
+  },
+  {
+   "who": "A",
+   "zh": "十个人，两个球队。",
+   "pinyin": "Shí ge rén, liǎng ge qiúduì.",
+   "vi": "Mười người, hai đội."
+  },
+  {
+   "who": "B",
+   "zh": "那我们来一场比赛！",
+   "pinyin": "Nà wǒmen lái yì chǎng bǐsài!",
+   "vi": "Vậy làm một trận đấu đi!"
+  },
+  {
+   "who": "A",
+   "zh": "好累啊，我出了很多汗。",
+   "pinyin": "Hǎo lèi a, wǒ chū le hěn duō hàn.",
+   "vi": "Mệt quá, mình đổ nhiều mồ hôi."
+  },
+  {
+   "who": "B",
+   "zh": "我们赢了吗？",
+   "pinyin": "Wǒmen yíng le ma?",
+   "vi": "Bọn mình thắng chưa?"
+  },
+  {
+   "who": "A",
+   "zh": "没有，我们输了。",
+   "pinyin": "Méiyǒu, wǒmen shū le.",
+   "vi": "Chưa, bọn mình thua rồi."
+  },
+  {
+   "who": "B",
+   "zh": "没关系，下午去打篮球吧！",
+   "pinyin": "Méi guānxi, xiàwǔ qù dǎ lánqiú ba!",
+   "vi": "Không sao, chiều đi chơi bóng rổ nhé!"
+  },
+  {
+   "who": "A",
+   "zh": "你不累吗？",
+   "pinyin": "Nǐ bú lèi ma?",
+   "vi": "Bạn không mệt à?"
+  },
+  {
+   "who": "B",
+   "zh": "新年要多锻炼！",
+   "pinyin": "Xīnnián yào duō duànliàn!",
+   "vi": "Năm mới phải tập nhiều chứ!"
+  }
+ ],
+ "quiz": [
+  {
+   "hanzi": "爬山",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Bơi",
+    "Leo núi",
+    "Chạy bộ"
+   ],
+   "answer": 1
+  },
+  {
+   "hanzi": "赢",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Thắng",
+    "Thua",
+    "Đá"
+   ],
+   "answer": 0
+  },
+  {
+   "hanzi": "输",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Sách",
+    "Thắng",
+    "Thua"
+   ],
+   "answer": 2
+  },
+  {
+   "hanzi": "锻炼",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Tập thể dục",
+    "Trận đấu",
+    "Đội bóng"
+   ],
+   "answer": 0
+  },
+  {
+   "hanzi": "篮球",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Bóng đá",
+    "Bóng rổ",
+    "Bóng bàn"
+   ],
+   "answer": 1
+  }
+ ],
+ "outro_question_vi": "Năm mới bạn muốn chơi môn thể thao nào? Comment nhé!",
+ "caption": "12 từ thể thao cho năm mới khỏe mạnh ⚽🏀 HSK1 Bài 54 đầy đủ #hoctiengtrung #tiengtrung #hsk1"
+}

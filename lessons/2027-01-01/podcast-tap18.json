@@ -1,0 +1,163 @@
+{
+ "type": "podcast",
+ "episode": 18,
+ "level": "HSK 2–3",
+ "file": "Podcast Tap 18 - Ngay dau nam ngu nuong",
+ "title_zh": "新年第一天睡懒觉",
+ "title_pinyin": "Xīnnián dì yī tiān shuì lǎnjiào",
+ "title_vi": "Ngày đầu năm ngủ nướng",
+ "intro_vi": "",
+ "lines": [
+  {
+   "who": "A",
+   "zh": "喂？你起床了吗？",
+   "pinyin": "Wéi? Nǐ qǐchuáng le ma?",
+   "vi": "Alo? Cậu dậy chưa?"
+  },
+  {
+   "who": "B",
+   "zh": "嗯……几点了？",
+   "pinyin": "Ng…… Jǐ diǎn le?",
+   "vi": "Ừm… mấy giờ rồi?"
+  },
+  {
+   "who": "A",
+   "zh": "中午十二点了！",
+   "pinyin": "Zhōngwǔ shí'èr diǎn le!",
+   "vi": "Mười hai giờ trưa rồi!"
+  },
+  {
+   "who": "B",
+   "zh": "啊？我睡了十个小时？",
+   "pinyin": "Á? Wǒ shuì le shí ge xiǎoshí?",
+   "vi": "Hả? Mình ngủ mười tiếng à?"
+  },
+  {
+   "who": "A",
+   "zh": "新年第一天，你就睡懒觉。",
+   "pinyin": "Xīnnián dì yī tiān, nǐ jiù shuì lǎnjiào.",
+   "vi": "Ngày đầu năm mới mà cậu đã ngủ nướng."
+  },
+  {
+   "who": "B",
+   "zh": "昨天跨年，两点才睡。",
+   "pinyin": "Zuótiān kuànián, liǎng diǎn cái shuì.",
+   "vi": "Hôm qua đón giao thừa, hai giờ mới ngủ."
+  },
+  {
+   "who": "A",
+   "zh": "你不是说新年要早起吗？",
+   "pinyin": "Nǐ bú shì shuō xīnnián yào zǎo qǐ ma?",
+   "vi": "Chẳng phải cậu bảo năm mới phải dậy sớm sao?"
+  },
+  {
+   "who": "B",
+   "zh": "那是从明天开始。",
+   "pinyin": "Nà shì cóng míngtiān kāishǐ.",
+   "vi": "Cái đó bắt đầu từ ngày mai."
+  },
+  {
+   "who": "A",
+   "zh": "哈哈，每个人都这么说。",
+   "pinyin": "Hāha, měi ge rén dōu zhème shuō.",
+   "vi": "Haha, ai cũng nói thế."
+  },
+  {
+   "who": "B",
+   "zh": "今天是假期，让我休息一下嘛。",
+   "pinyin": "Jīntiān shì jiàqī, ràng wǒ xiūxi yíxià ma.",
+   "vi": "Hôm nay là ngày nghỉ, cho mình nghỉ một chút mà."
+  },
+  {
+   "who": "A",
+   "zh": "好吧。你饿不饿？",
+   "pinyin": "Hǎo ba. Nǐ è bu è?",
+   "vi": "Thôi được. Cậu đói không?"
+  },
+  {
+   "who": "B",
+   "zh": "饿死了！",
+   "pinyin": "È sǐ le!",
+   "vi": "Đói muốn xỉu!"
+  },
+  {
+   "who": "A",
+   "zh": "我做了饺子，你过来吃吧。",
+   "pinyin": "Wǒ zuò le jiǎozi, nǐ guòlái chī ba.",
+   "vi": "Mình làm sủi cảo rồi, cậu qua ăn đi."
+  },
+  {
+   "who": "B",
+   "zh": "真的吗？你太好了！",
+   "pinyin": "Zhēn de ma? Nǐ tài hǎo le!",
+   "vi": "Thật à? Cậu tốt quá!"
+  },
+  {
+   "who": "A",
+   "zh": "不过你要先洗脸刷牙。",
+   "pinyin": "Búguò nǐ yào xiān xǐ liǎn shuā yá.",
+   "vi": "Nhưng cậu phải rửa mặt đánh răng trước đã."
+  },
+  {
+   "who": "B",
+   "zh": "知道了，知道了。",
+   "pinyin": "Zhīdào le, zhīdào le.",
+   "vi": "Biết rồi, biết rồi."
+  },
+  {
+   "who": "A",
+   "zh": "二十分钟以后见。",
+   "pinyin": "Èrshí fēnzhōng yǐhòu jiàn.",
+   "vi": "Hai mươi phút nữa gặp nhé."
+  },
+  {
+   "who": "B",
+   "zh": "三十分钟，好不好？",
+   "pinyin": "Sānshí fēnzhōng, hǎo bu hǎo?",
+   "vi": "Ba mươi phút được không?"
+  },
+  {
+   "who": "A",
+   "zh": "再晚饺子就凉了！",
+   "pinyin": "Zài wǎn jiǎozi jiù liáng le!",
+   "vi": "Muộn nữa là sủi cảo nguội đấy!"
+  },
+  {
+   "who": "B",
+   "zh": "我马上来！",
+   "pinyin": "Wǒ mǎshàng lái!",
+   "vi": "Mình tới ngay!"
+  }
+ ],
+ "vocab": [
+  {
+   "hanzi": "睡懒觉",
+   "pinyin": "shuì lǎnjiào",
+   "vi": "Ngủ nướng"
+  },
+  {
+   "hanzi": "假期",
+   "pinyin": "jiàqī",
+   "vi": "Kỳ nghỉ"
+  },
+  {
+   "hanzi": "饺子",
+   "pinyin": "jiǎozi",
+   "vi": "Sủi cảo"
+  },
+  {
+   "hanzi": "刷牙",
+   "pinyin": "shuā yá",
+   "vi": "Đánh răng"
+  },
+  {
+   "hanzi": "马上",
+   "pinyin": "mǎshàng",
+   "vi": "Ngay lập tức"
+  }
+ ],
+ "question_zh": "新年第一天，你几点起床？",
+ "outro_question_vi": "Ngày đầu năm mới, bạn dậy lúc mấy giờ?",
+ "outro_vi": "",
+ "caption": "Ngày đầu năm ngủ nướng 😴 Podcast tiếng Trung nghe để chữa lành, tập 18 #hoctiengtrung #tiengtrung #podcast"
+}

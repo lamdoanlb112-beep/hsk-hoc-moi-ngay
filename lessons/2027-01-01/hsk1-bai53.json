@@ -1,0 +1,68 @@
+{
+ "level": 1,
+ "lesson": 53,
+ "file": "HSK1 Bai 53 - Tra tien quet ma",
+ "topic_zh": "扫码付钱",
+ "topic_vi": "Trả tiền: tiền mặt hay quét mã?",
+ "badge": "5 từ · 1 phút",
+ "hook": "Ở Trung Quốc, mua bó rau cũng quét mã! Vậy trả tiền nói thế nào?",
+ "words": [
+  {
+   "hanzi": "银行",
+   "pinyin": "yínháng",
+   "vi": "Ngân hàng",
+   "tip": "Hán Việt: ngân hàng – y hệt tiếng Việt!",
+   "ex_hanzi": "银行几点开门？",
+   "ex_pinyin": "Yínháng jǐ diǎn kāimén?",
+   "ex_vi": "Ngân hàng mấy giờ mở cửa?"
+  },
+  {
+   "hanzi": "卡",
+   "pinyin": "kǎ",
+   "vi": "Thẻ",
+   "tip": "Đọc 'kǎ' giống 'card' trong tiếng Anh",
+   "ex_hanzi": "可以刷卡吗？",
+   "ex_pinyin": "Kěyǐ shuā kǎ ma?",
+   "ex_vi": "Quẹt thẻ được không?"
+  },
+  {
+   "hanzi": "元",
+   "pinyin": "yuán",
+   "vi": "Đồng (tệ)",
+   "tip": "Viết là 元, nói chuyện hằng ngày là 块",
+   "ex_hanzi": "一共五十元。",
+   "ex_pinyin": "Yígòng wǔshí yuán.",
+   "ex_vi": "Tổng cộng năm mươi tệ."
+  },
+  {
+   "hanzi": "现金",
+   "pinyin": "xiànjīn",
+   "vi": "Tiền mặt",
+   "tip": "Hán Việt: hiện kim. Ở Trung Quốc giờ ít ai dùng!",
+   "ex_hanzi": "我没有现金。",
+   "ex_pinyin": "Wǒ méiyǒu xiànjīn.",
+   "ex_vi": "Mình không có tiền mặt."
+  },
+  {
+   "hanzi": "扫码",
+   "pinyin": "sǎomǎ",
+   "vi": "Quét mã",
+   "tip": "扫 quét + 码 mã",
+   "ex_hanzi": "我扫码付钱。",
+   "ex_pinyin": "Wǒ sǎomǎ fù qián.",
+   "ex_vi": "Mình quét mã trả tiền."
+  }
+ ],
+ "quiz": {
+  "hanzi": "现金",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Thẻ",
+   "Quét mã",
+   "Tiền mặt"
+  ],
+  "answer": 2,
+  "say_vi": "Bạn hay trả tiền mặt hay quét mã? Comment nhé!"
+ },
+ "caption": "Trả tiền ở Trung Quốc: tiền mặt hay quét mã? 📱 HSK1 Bài 53 #hoctiengtrung #tiengtrung #hsk1"
+}

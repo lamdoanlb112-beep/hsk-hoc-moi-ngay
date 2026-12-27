@@ -1,0 +1,68 @@
+{
+ "level": 1,
+ "lesson": 52,
+ "file": "HSK1 Bai 52 - Quan vay giay mu",
+ "topic_zh": "裤子和鞋",
+ "topic_vi": "Quần, váy, giày, mũ",
+ "badge": "5 từ · 1 phút",
+ "hook": "裙子 đọc gần giống 'quần' nhưng lại là… cái váy! Bẫy ngọt cho người Việt đây!",
+ "words": [
+  {
+   "hanzi": "裤子",
+   "pinyin": "kùzi",
+   "vi": "Cái quần",
+   "tip": "Bộ 衤(áo) bên trái – đồ để mặc",
+   "ex_hanzi": "这条裤子很好看。",
+   "ex_pinyin": "Zhè tiáo kùzi hěn hǎokàn.",
+   "ex_vi": "Cái quần này đẹp quá."
+  },
+  {
+   "hanzi": "裙子",
+   "pinyin": "qúnzi",
+   "vi": "Cái váy",
+   "tip": "Đọc gần giống 'quần' nhưng lại là váy!",
+   "ex_hanzi": "她穿红裙子。",
+   "ex_pinyin": "Tā chuān hóng qúnzi.",
+   "ex_vi": "Cô ấy mặc váy đỏ."
+  },
+  {
+   "hanzi": "鞋",
+   "pinyin": "xié",
+   "vi": "Giày",
+   "tip": "Bộ 革 (da) bên trái: giày làm bằng da",
+   "ex_hanzi": "我的鞋太小了。",
+   "ex_pinyin": "Wǒ de xié tài xiǎo le.",
+   "ex_vi": "Giày của mình chật quá."
+  },
+  {
+   "hanzi": "帽子",
+   "pinyin": "màozi",
+   "vi": "Cái mũ",
+   "tip": "Hán Việt: mạo. Đội mũ dùng động từ 戴 dài",
+   "ex_hanzi": "冬天要戴帽子。",
+   "ex_pinyin": "Dōngtiān yào dài màozi.",
+   "ex_vi": "Mùa đông phải đội mũ."
+  },
+  {
+   "hanzi": "试",
+   "pinyin": "shì",
+   "vi": "Thử",
+   "tip": "Đi mua đồ hỏi: 我可以试试吗?",
+   "ex_hanzi": "我可以试试吗？",
+   "ex_pinyin": "Wǒ kěyǐ shìshi ma?",
+   "ex_vi": "Mình mặc thử được không?"
+  }
+ ],
+ "quiz": {
+  "hanzi": "裙子",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Cái quần",
+   "Cái váy",
+   "Cái mũ"
+  ],
+  "answer": 1,
+  "say_vi": "Bạn có bị nhầm không? Comment đáp án nhé!"
+ },
+ "caption": "裙子 không phải là quần đâu nha! 👗 HSK1 Bài 52 #hoctiengtrung #tiengtrung #hsk1"
+}
