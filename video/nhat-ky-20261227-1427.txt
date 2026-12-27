@@ -1,0 +1,452 @@
+[0;93m2026-12-27 12:42:08.629614049 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.95 lần 1 | HSK 1, bài 49. Mùa đông, và phía đông, đọc giống hệt nhau! Phân biệt thế nào? Xem nhé! | nghe: HXK1-49, mùa đông và phía đông đọc giống hệt nhau, phân biệt thế nào, xem nhé!
+[Hà Nội Đoan Trang] 0.94 lần 2 | HSK 1, bài 49. Mùa đông, và phía đông, đọc giống hệt nhau! Phân biệt thế nào? Xem nhé! | nghe: HTC1-749, mùa đông và phía đông đọc giống hệt nhau. Phân biệt thế nào? Xem nhé!
+[Hà Nội Đoan Trang] 0.94 lần 1 | HSK 1, bài 49. Mùa đông, và phía đông, đọc giống hệt nhau! Phân biệt thế nào? Xem nhé! | nghe: HTS-K1-749 mùa đông và phía đông đọc giống hệt nhau, phân biệt thế nào? Xém nhé!
+[Hà Nội Đoan Trang] 0.94 lần 2 | HSK 1, bài 49. Mùa đông, và phía đông, đọc giống hệt nhau! Phân biệt thế nào? Xem nhé! | nghe: HXK1-749, mùa đông và phía đông, đọc giống hệt nhau, phân biệt thế nào, xem nha.
+[Hà Nội Đoan Trang] 0.86 lần 5 | HSK 1, bài 49. Mùa đông | nghe: HSK1-49, mùa đông
+[Hà Nội Đoan Trang] 1.00 lần 1 | và phía đông | nghe: và phía Đông.
+[Hà Nội Đoan Trang] 0.97 lần 1 | đọc giống hệt nhau! Phân biệt thế nào? Xem nhé! | nghe: Đọc giống hiệt nhau, phân biệt thế nào, xem nha.
+[ghép Việt–Trung] HSK 1, bài 49. Mùa đông | 冬 | và phía đông | 东 | đọc giống hệt nhau! Phân biệt thế nào? Xem nhé!
+[Hà Nội Đoan Trang] 1.00 lần 3 | Mùa xuân | nghe: mùa xuân
+[Hà Nội Đoan Trang] 0.93 lần 1 | Mùa xuân có nhiều hoa. | nghe: Mồ xuân có nhiều hoa
+[Hà Nội Đoan Trang] 1.00 lần 2 | Mùa hè | nghe: Mùa hè!
+[Hà Nội Đoan Trang] 0.93 lần 2 | Mùa hè rất nóng. | nghe: Mùa hề rất nóng.
+[Hà Nội Đoan Trang] 1.00 lần 3 | Mùa thu | nghe: Mùa Thu
+[Hà Nội Đoan Trang] 0.94 lần 1 | Mình thích mùa thu. | nghe: Mình thích mùa thô.
+[Hà Nội Đoan Trang] 1.00 lần 2 | Mùa đông | nghe: Mùa Đông
+[Hà Nội Đoan Trang] 0.94 lần 1 | Mùa đông phải mặc nhiều áo. | nghe: Mổ đông phải mặc nhiều áo.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mùa | nghe: Mùa.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Bạn thích mùa nào nhất? | nghe: bạn thích mùa nào nhất?
+[Hà Nội Đoan Trang] 0.96 lần 2 | Đố vui! Chữ này nghĩa là gì? | nghe: Đồ vui! Chữ này nghĩa là gì?
+[Hà Nội Đoan Trang] 0.89 lần 5 | Đáp án là B: Mùa thu! | nghe: Đá bản là B mùa thu.
+[Hà Nội Đoan Trang] 0.97 lần 1 | Bạn thích mùa nào nhất? Comment nhé! | nghe: Vạn thích mùa nào nhất, comment nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhớ đăng ký kênh để học mỗi ngày nhé!
+khung 0 / 2243
+khung 600 / 2243
+khung 1200 / 2243
+khung 1800 / 2243
+lỗi trang: []
+XONG (phim bài học): out/HSK1 Bai 49 - Bon mua.mp4  (74.8s, 31 câu đọc)
+[0;93m2026-12-27 12:46:47.408655306 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.94 lần 1 | HSK 1, bài 50. Ngày mai là năm mới rồi! Học ngay 5 từ để chúc bạn bè người Trung nhé! | nghe: HSK1-750 ngày mai là năm mới rồi. Học ngay năm từ để chúc bạn bè người chung nhé!
+[Hà Nội Đoan Trang] 1.00 lần 5 | Năm mới | nghe: Năm mới (cắt từ câu)
+[Hà Nội Đoan Trang] 1.00 lần 1 | Chúc mừng năm mới! | nghe: Chúc mừng năm mới!
+[Hà Nội Đoan Trang] 1.00 lần 3 | Vui vẻ | nghe: Vui vẻ!
+[Hà Nội Đoan Trang] 0.96 lần 1 | Chúc bạn sinh nhật vui vẻ! | nghe: Chúc bạn sinh nhập vui vẻ.
+[Hà Nội Đoan Trang] 1.00 lần 5 | Chúc | nghe: Chúc!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Chúc bạn năm mới vui vẻ! | nghe: Chúc bạn năm mới vui vẻ!
+[Hà Nội Đoan Trang] 0.71 lần 5 | Khỏe mạnh | nghe: Khỏe mai!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Chúc ông mạnh khỏe! | nghe: Chúc ông mạnh khỏe
+[Hà Nội Đoan Trang] 0.86 lần 5 | Hy vọng | nghe: Hi vọng.
+[Hà Nội Đoan Trang] 0.91 lần 2 | Hy vọng sang năm tốt hơn. | nghe: Hy vọng rằng năm tốt hơn.
+[Hà Nội Đoan Trang] 0.96 lần 1 | Đố vui! Chữ này nghĩa là gì? | nghe: Lố vui. Chữ này nghĩa là gì?
+[Hà Nội Đoan Trang] 0.81 lần 5 | Đáp án là A: Chúc! | nghe: Đá bản là A chút.
+[Hà Nội Đoan Trang] 0.97 lần 1 | Bạn muốn chúc ai đầu tiên? Comment lời chúc tiếng Trung nhé! | nghe: Bạn muốn chúc ai đầu tiên, comment lời chúc tiếng chung nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhớ đăng ký kênh để học mỗi ngày nhé!
+khung 0 / 2164
+khung 600 / 2164
+khung 1200 / 2164
+khung 1800 / 2164
+lỗi trang: []
+XONG (phim bài học): out/HSK1 Bai 50 - Chuc mung nam moi.mp4  (72.1s, 31 câu đọc)
+[0;93m2026-12-27 12:52:31.311140092 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.93 lần 1 | HSK 1, bài 51: Tiệc đêm giao thừa. Đêm giao thừa, người Trung đếm ngược thế nào? Học 12 từ để đón năm mới cùng mình nhé! | nghe: HXK1-751, tiệp đêm giao thừa, đêm giao thừa, người chung đếm ngược thế nào, học 12 tử để đón năm mới cùng mình nhé.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Hôm nay chúng ta học 12 từ mới, một đoạn hội thoại và làm quiz cuối bài. Bắt đầu nhé! | nghe: Hôm nay chúng ta học 12 từ mới, một đoạn hội thoại và làm quiz cuối bài. Bắt đầu nhé!
+[Hà Nội Đoan Trang] 0.92 lần 5 | Buổi tiệc tối | nghe: Buổi tiếc tối.
+[Hà Nội Đoan Trang] 1.00 lần 1 | tối, hội, dạ hội. | nghe: Tối hội, dạ hội.
+[Hà Nội Đoan Trang] 1.00 lần 3 | tối, hội, dạ hội. | nghe: Tối hội, dạ hội.
+[Hà Nội Đoan Trang] 1.00 lần 5 | tối, hội, dạ hội. | nghe: Tối hội, dạ hội.
+[đọc liền câu] tối, hội = dạ hội.
+[ghép Việt–Trung] 晚 | tối | 会 | hội = dạ hội
+[Hà Nội Đoan Trang] 1.00 lần 1 | Tối nay có tiệc. | nghe: Tối nay có tiệc.
+[Hà Nội Đoan Trang] 0.92 lần 5 | Đón giao thừa | nghe: Đón giao thưa.
+[Hà Nội Đoan Trang] 0.92 lần 1 | là bước qua: bước qua năm cũ | nghe: là bước qua, bước qua nằm cũ.
+[ghép Việt–Trung] 跨 | là bước qua: bước qua năm cũ
+[Hà Nội Đoan Trang] 0.95 lần 1 | Bạn đón giao thừa ở đâu? | nghe: Bạn đón giao thừa đâu?
+[Hà Nội Đoan Trang] 1.00 lần 5 | Nhảy múa | nghe: Nhảy múa (cắt từ câu)
+[Hà Nội Đoan Trang] 0.96 lần 1 | Hán Việt: khiêu vũ – y như tiếng Việt | nghe: Hán Việt, hiệu vũ, y như tiếng Việt.
+[Hà Nội Đoan Trang] 0.94 lần 1 | Mình cùng nhảy nhé! | nghe: Mình cùng nhạy nhé.
+[Hà Nội Đoan Trang] 0.88 lần 5 | Tiết mục | nghe: Tiếp mục!
+[Hà Nội Đoan Trang] 0.97 lần 2 | Giống hệt tiếng Việt: tiết mục | nghe: Giống hệt tiếng Việt, tiếp mục.
+[Hà Nội Đoan Trang] 0.92 lần 1 | Tiết mục này hay quá. | nghe: Kết mục này hay quá!
+[Hà Nội Đoan Trang] 1.00 lần 5 | Bắt đầu | nghe: Bắt đầu! (cắt từ câu)
+[Hà Nội Đoan Trang] 1.00 lần 2 | Khai là mở, thủy là ban đầu | nghe: Khai là mở, thủy là ban đầu.
+[Hà Nội Đoan Trang] 0.95 lần 1 | Tiệc bắt đầu lúc tám giờ. | nghe: Tiếc bắt đầu lúc 8 giờ.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Kết thúc | nghe: Kết thúc
+[Hà Nội Đoan Trang] 0.91 lần 1 | Hán Việt y hệt: kết thúc | nghe: Hàn việt y hệp. Kết thúc.
+[Hà Nội Đoan Trang] 0.91 lần 2 | Năm nay sắp kết thúc rồi. | nghe: Làm nay sắp kết thúc rồi.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Chào mừng | nghe: Chào mừng!
+[Hà Nội Đoan Trang] 0.90 lần 2 | Hán Việt: hoan nghênh | nghe: Hán Việt hoàn nghinh
+[Hà Nội Đoan Trang] 1.00 lần 1 | Chào mừng bạn đến! | nghe: Chào mừng bạn đến!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Bánh kem | nghe: Bánh kem!
+[Hà Nội Đoan Trang] 0.86 lần 5 | trứng, bánh, bánh làm từ trứng. | nghe: Chứng, bánh, bánh làm từ chứng.
+[Hà Nội Đoan Trang] 0.86 lần 5 | trứng, bánh, bánh làm từ trứng. | nghe: Chứng, bánh, bánh làm từ chứng.
+[đọc liền câu] trứng, bánh = bánh làm từ trứng.
+[ghép Việt–Trung] 蛋 | trứng | 糕 | bánh = bánh làm từ trứng
+[Hà Nội Đoan Trang] 1.00 lần 1 | Cái bánh này ngon thật. | nghe: Cái bánh này ngon thật.
+[Hà Nội Đoan Trang] 1.00 lần 4 | Bia | nghe: Bia!
+[Hà Nội Đoan Trang] 0.90 lần 1 | đọc 'pí' gần giống 'bia' | nghe: Đọc tý gần giống bia.
+[ghép Việt–Trung] 啤 | đọc 'pí' gần giống 'bia'
+[Hà Nội Đoan Trang] 1.00 lần 3 | Cho hai chai bia! | nghe: Cho 2 chai bia.
+[Hà Nội Đoan Trang] 0.93 lần 5 | Pháo hoa | nghe: Phá hoa
+[Hà Nội Đoan Trang] 1.00 lần 1 | khói, hoa, bông hoa khói trên trời. | nghe: Khói, hoa, bông hoa khói trên trời.
+[đọc liền câu] khói, hoa = bông hoa khói trên trời.
+[ghép Việt–Trung] 烟 | khói | 花 | hoa = bông hoa khói trên trời
+[Hà Nội Đoan Trang] 0.91 lần 1 | Nhìn kìa, pháo hoa! | nghe: Nhìn kìa phó hoa
+[Hà Nội Đoan Trang] 1.00 lần 5 | To tiếng | nghe: To tiếng (cắt từ câu)
+[Hà Nội Đoan Trang] 0.88 lần 5 | to, tiếng. | nghe: Tỏ tiếng (cắt từ câu)
+[Hà Nội Đoan Trang] 0.80 lần 5 | to, tiếng. | nghe: 8 tiếng
+[Hà Nội Đoan Trang] 0.80 lần 5 | to, tiếng. | nghe: 8 tiếng (cắt từ câu)
+[Hà Nội Đoan Trang] 0.80 lần 5 | to, tiếng. | nghe: 4 tiếng (cắt từ câu)
+[Hà Nội Đoan Trang] 0.67 lần 5 | to | nghe: Toll!
+[Hà Nội Đoan Trang] 1.00 lần 2 | tiếng | nghe: Tiếng!
+[ghép Việt–Trung] 大 | to | 声 | tiếng
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nói to lên một chút nhé. | nghe: Nói to lên một chút nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Đếm | nghe: Đếm
+[Hà Nội Đoan Trang] 0.92 lần 3 | Làm động từ đọc shǔ, còn 'con số' đọc shù | nghe: Làm động từ đọc su còn con số đọc su.
+[Hà Nội Đoan Trang] 0.95 lần 1 | Mình cùng đếm: mười, chín, tám | nghe: Mình cùng đếm 19-8.
+[Hà Nội Đoan Trang] 0.99 lần 1 | Bây giờ cùng nghe một đoạn hội thoại dùng các từ vừa học nhé! | nghe: Bây giờ cùng nghe một đạn hội thoại dùng các từ vừa học nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Chào mừng chào mừng! Vào nhanh đi! | nghe: Chào mừng chào mừng. Vào nhanh đi.
+[Hà Nội Thiền Tâm Đức] 0.94 lần 1 | Tiệc bắt đầu chưa? | nghe: Tiếc bắt đầu chưa?
+[Hà Nội Đoan Trang] 0.97 lần 1 | Vừa bắt đầu. Nhìn kìa, mọi người đang nhảy. | nghe: Vừa bắt đầu, nhìn kia, mọi người đang nhảy.
+[Hà Nội Thiền Tâm Đức] 0.97 lần 1 | Mình không biết nhảy, mình ăn bánh vậy. | nghe: Mình không biết nhảy, mình ăn bánh vầy.
+[Hà Nội Đoan Trang] 1.00 lần 4 | Uống bia không? | nghe: Uống bia không
+[Hà Nội Thiền Tâm Đức] 0.98 lần 1 | Mình uống chút thôi. Tiết mục tiếp theo là gì? | nghe: Mình uống chút thôi. Tiếp mục tiếp theo là gì?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Hát! Bạn cũng hát đi! | nghe: Hát, bạn cũng hát đi.
+[Hà Nội Thiền Tâm Đức] 0.96 lần 1 | Không không, mình hát dở lắm. | nghe: Không không, mình hát dỡ lắm.
+[Hà Nội Đoan Trang] 0.91 lần 1 | Sắp mười hai giờ rồi! Năm nay sắp kết thúc rồi. | nghe: Sắp người 2 giờ rồi, năm nay sắp kết thúc rồi.
+[Hà Nội Thiền Tâm Đức] 0.90 lần 1 | Mình cùng đếm thật to nhé! | nghe: Mình cùng đứng thật to nhé.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Ba, hai, một! Chúc mừng năm mới! | nghe: 3-2-1, chúc mừng năm mới!
+[Hà Nội Thiền Tâm Đức] 0.96 lần 1 | Nhìn kìa, pháo hoa! Đẹp quá! | nghe: Nhìn kìa pháu hoa đẹp quá!
+[Hà Nội Đoan Trang] 0.91 lần 1 | Ôn tập nhanh. Đọc to theo mình nhé! | nghe: Cuốn tập nhanh, độc to theo mình nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Câu 1, nghĩa là gì? | nghe: Câu 1 nghĩa là gì?
+[đọc liền câu] Câu 1, nghĩa là gì?
+[ghép Việt–Trung] Câu 1 | 跳舞 | nghĩa là gì?
+[Hà Nội Đoan Trang] 0.94 lần 2 | Đáp án là Nhảy múa. | nghe: Đáp án là nhầy múa.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Câu 2, nghĩa là gì? | nghe: Câu 2, nghĩa là gì?
+[đọc liền câu] Câu 2, nghĩa là gì?
+[ghép Việt–Trung] Câu 2 | 结束 | nghĩa là gì?
+[Hà Nội Đoan Trang] 0.92 lần 2 | Đáp án là Kết thúc. | nghe: Đáp ảnh là kết thúc.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Câu 3, nghĩa là gì? | nghe: Câu 3 nghĩa là gì?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Câu 3, nghĩa là gì? | nghe: Câu 3 nghĩa là gì?
+[đọc liền câu] Câu 3, nghĩa là gì?
+[ghép Việt–Trung] Câu 3 | 烟花 | nghĩa là gì?
+[Hà Nội Đoan Trang] 0.86 lần 5 | Đáp án là Pháo hoa. | nghe: Đấp Ấn là phá hoa.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Câu 4, nghĩa là gì? | nghe: Câu 4, nghĩa là gì?
+[đọc liền câu] Câu 4, nghĩa là gì?
+[ghép Việt–Trung] Câu 4 | 欢迎 | nghĩa là gì?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Đáp án là Chào mừng. | nghe: Đáp án là chào mừng.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Câu 5, nghĩa là gì? | nghe: Câu 5, nghĩa là gì?
+[đọc liền câu] Câu 5, nghĩa là gì?
+[ghép Việt–Trung] Câu 5 | 蛋糕 | nghĩa là gì?
+[Hà Nội Đoan Trang] 0.92 lần 1 | Đáp án là Bánh kem. | nghe: Đáp ảnh là bánh kem.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Bài học hôm nay đến đây là hết. Bạn nhớ được bao nhiêu từ? Comment cho mình biết và đăng ký kênh để học bài tiếp theo nhé! | nghe: Bài học hôm nay đến đây là hết. Bạn nhớ được bao nhiêu từ comment cho mình biết và đăng ký kênh để học bài tiếp theo nhé.
+XONG: out/HSK1 Bai 51 day du - Tiec dem giao thua.mp4  (333.5s, 123 câu đọc)
+XONG: out/Podcast Tap 17 - Dieu uoc dem giao thua.mp4  (137.3s, 27 câu đọc)
+[0;93m2026-12-27 13:13:00.844706400 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.94 lần 3 | HSK 1, bài 52, đọc gần giống 'quần' nhưng lại là, cái váy! Bẫy ngọt cho người Việt đây! | nghe: HXK1-752, đọc gần giống quần những lại là cái váy, bẫy ngọt cho người Việt đây.
+[Hà Nội Đoan Trang] 0.92 lần 1 | HSK 1, bài 52, đọc gần giống 'quần' nhưng lại là, cái váy! Bẫy ngọt cho người Việt đây! | nghe: hát SK-1-352 đọc kần giống quần như lại là cái váy bẫy ngọt cho người Việt đây.
+[đọc liền câu] HSK 1, bài 52, đọc gần giống 'quần' nhưng lại là… cái váy! Bẫy ngọt cho người Việt đây!
+[ghép Việt–Trung] HSK 1, bài 52 | 裙子 | đọc gần giống 'quần' nhưng lại là… cái váy! Bẫy ngọt cho người Việt đây!
+[Hà Nội Đoan Trang] 1.00 lần 5 | Cái quần | nghe: Cái quần
+[Hà Nội Đoan Trang] 1.00 lần 1 | Cái quần này đẹp quá. | nghe: Cái quần này đẹp quá.
+[Hà Nội Đoan Trang] 0.71 lần 5 | Cái váy | nghe: Cái vai?
+[Hà Nội Đoan Trang] 0.94 lần 2 | Cô ấy mặc váy đỏ. | nghe: Cô ấy mặc vấy đỏ.
+[Hà Nội Đoan Trang] 0.33 lần 5 | Giày | nghe: Xin chào. (cắt từ câu)
+[Hà Nội Đoan Trang] 0.95 lần 1 | Giày của mình chật quá. | nghe: Giây của mình chật quá!
+[Hà Nội Đoan Trang] 1.00 lần 2 | Cái mũ | nghe: Cái mũ
+[Hà Nội Đoan Trang] 0.93 lần 1 | Mùa đông phải đội mũ. | nghe: Mùa đông phải đuổi mũ.
+[Hà Nội Đoan Trang] 0.67 lần 5 | Thử | nghe: Thu
+[Hà Nội Đoan Trang] 1.00 lần 2 | Mình mặc thử được không? | nghe: Mình mặc thử được không?
+[Hà Nội Đoan Trang] 0.92 lần 1 | Đố vui! Chữ này nghĩa là gì? | nghe: Nó vui. Chữ này nghĩa là gì?
+[Hà Nội Đoan Trang] 0.87 lần 5 | Đáp án là B: Cái váy! | nghe: Đập Ấn là bê cái váy.
+[Hà Nội Đoan Trang] 0.95 lần 1 | Bạn có bị nhầm không? Comment đáp án nhé! | nghe: Vạn có bị nhầm không? Comment đắp án nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhớ đăng ký kênh để học mỗi ngày nhé!
+khung 0 / 2190
+khung 600 / 2190
+khung 1200 / 2190
+khung 1800 / 2190
+lỗi trang: []
+XONG (phim bài học): out/HSK1 Bai 52 - Quan vay giay mu.mp4  (73.0s, 31 câu đọc)
+[0;93m2026-12-27 13:19:58.551962741 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.94 lần 1 | HSK 1, bài 53. Ở Trung Quốc, mua bó rau cũng quét mã! Vậy trả tiền nói thế nào? | nghe: HSK1-753 ở Trung Quốc, mùa bó rau cũng quét mã, vậy trả tiền nói thế nào.
+[Hà Nội Đoan Trang] 1.00 lần 2 | Ngân hàng | nghe: Ngân hàng
+[Hà Nội Đoan Trang] 1.00 lần 1 | Ngân hàng mấy giờ mở cửa? | nghe: Ngân hàng mấy giờ mở cửa.
+[Hà Nội Đoan Trang] 0.57 lần 5 | Thẻ | nghe: Thầy (cắt từ câu)
+[Hà Nội Đoan Trang] 0.95 lần 3 | Quẹt thẻ được không? | nghe: Quẹt thể được không?
+[Hà Nội Đoan Trang] 1.00 lần 2 | Đồng (tệ) | nghe: Đồng tệ
+[Hà Nội Đoan Trang] 0.82 lần 5 | Tổng cộng năm mươi tệ. | nghe: Tổng cộng 50 tệ
+[Hà Nội Đoan Trang] 1.00 lần 5 | Tiền mặt | nghe: tiền mặt (cắt từ câu)
+[Hà Nội Đoan Trang] 0.95 lần 1 | Mình không có tiền mặt. | nghe: Mình không có tiên mặt.
+[Hà Nội Đoan Trang] 1.00 lần 5 | Quét mã | nghe: Quét mã. (cắt từ câu)
+[Hà Nội Đoan Trang] 1.00 lần 2 | Mình quét mã trả tiền. | nghe: Mình quét mã trả tiền.
+[Hà Nội Đoan Trang] 0.96 lần 2 | Đố vui! Chữ này nghĩa là gì? | nghe: Đồ vui. Chữ này nghĩa là gì?
+[Hà Nội Đoan Trang] 0.93 lần 4 | Đáp án là C: Tiền mặt! | nghe: Đáp án là xe tiền mặt.
+[Hà Nội Đoan Trang] 0.88 lần 5 | Bạn hay trả tiền mặt hay quét mã? Comment nhé! | nghe: Bạn ngay trả tiền mặt thay quyết mà, comment nha!
+[Hà Nội Đoan Trang] 0.99 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhớ đăng ký kênh để học mỗi này nhé.
+khung 0 / 2181
+khung 600 / 2181
+khung 1200 / 2181
+khung 1800 / 2181
+lỗi trang: []
+XONG (phim bài học): out/HSK1 Bai 53 - Tra tien quet ma.mp4  (72.7s, 31 câu đọc)
+[0;93m2026-12-27 13:26:46.015433389 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.94 lần 1 | HSK 1, bài 54: Rủ bạn chơi thể thao đầu năm. Thắng là, thua là, mà, đọc giống hệt chữ 'sách'! Năm mới mình học 12 từ thể thao nhé. | nghe: Hát SK-1-754, dụ bạn chơi thể thao đầu năm, thắng là, thua là, mà đọc giống hệt chữ xách, năm mới mình học 12 từ thể thao nhé.
+[Hà Nội Đoan Trang] 0.92 lần 1 | HSK 1, bài 54: Rủ bạn chơi thể thao đầu năm. Thắng là, thua là, mà, đọc giống hệt chữ 'sách'! Năm mới mình học 12 từ thể thao nhé. | nghe: HSK1-754, dụ bạn chơi thể thao đầu năm, thắng là thô là, mà đọc giống hệ trữ sách, năm mới mình học 12 từ thể thao nhé.
+[Hà Nội Đoan Trang] 0.93 lần 1 | HSK 1, bài 54: Rủ bạn chơi thể thao đầu năm. Thắng là, thua là, mà, đọc giống hệt chữ 'sách'! Năm mới mình học 12 từ thể thao nhé. | nghe: HK1-754, dụ bạn chơi thể thao đầu năm. Thắng là thua là mà đọc giống hệ trữ sách. Năm mới mình học 12 từ thể thao nhé.
+[Hà Nội Đoan Trang] 0.92 lần 1 | HSK 1, bài 54: Rủ bạn chơi thể thao đầu năm. Thắng là, thua là, mà, đọc giống hệt chữ 'sách'! Năm mới mình học 12 từ thể thao nhé. | nghe: HXK1-754, dụ bạn chơi thể thao đầu năm, thắng là thua là mà đọc giống hệ trữ xách, năm mới mình học 12 từ thể thao nhé.
+[Hà Nội Đoan Trang] 0.89 lần 5 | HSK 1, bài 54: Rủ bạn chơi thể thao đầu năm. Thắng là | nghe: HSK1-754, dù bạn chơi thể thao đầu năm, thắng là...
+[Hà Nội Đoan Trang] 1.00 lần 4 | thua là | nghe: thua là
+[Hà Nội Đoan Trang] 1.00 lần 4 | mà | nghe: Mà!
+[Hà Nội Đoan Trang] 0.92 lần 1 | đọc giống hệt chữ 'sách'! Năm mới mình học 12 từ thể thao nhé | nghe: Đọc giống hiệt trữ xách năm mới mình học 12 từ thể thao nhá.
+[ghép Việt–Trung] HSK 1, bài 54: Rủ bạn chơi thể thao đầu năm. Thắng là | 赢 | thua là | 输 | mà | 输 | đọc giống hệt chữ 'sách'! Năm mới mình học 12 từ thể thao nhé
+[Hà Nội Đoan Trang] 0.99 lần 1 | Hôm nay chúng ta học 12 từ mới, một đoạn hội thoại và làm quiz cuối bài. Bắt đầu nhé! | nghe: Hôm nay chúng ta học 12 từ mới, một đoạn hội thoại và làm quiz cuối bài. Bắt đầu nhá!
+[Hà Nội Đoan Trang] 1.00 lần 2 | Bơi | nghe: Bơi!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Cả hai chữ đều có bộ thủy (nước) | nghe: Cả hai chữ đều có bộ thủy, nước.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Bạn biết bơi không? | nghe: Bạn biết bơi không?
+[Hà Nội Đoan Trang] 0.86 lần 5 | Leo núi | nghe: Lèo núi
+[Hà Nội Đoan Trang] 0.75 lần 5 | trèo, núi. | nghe: Chèo! Núi!
+[Hà Nội Đoan Trang] 0.67 lần 5 | trèo, núi. | nghe: À, chèo núi. (cắt từ câu)
+[Hà Nội Đoan Trang] 0.62 lần 5 | trèo, núi. | nghe: Chào Núi!
+[Hà Nội Đoan Trang] 1.00 lần 5 | trèo, núi. | nghe: Trèo núi (cắt từ câu)
+[Hà Nội Đoan Trang] 0.25 lần 5 | trèo | nghe: Chào!
+[Hà Nội Đoan Trang] 1.00 lần 1 | núi | nghe: Núi?
+[ghép Việt–Trung] 爬 | trèo | 山 | núi
+[Hà Nội Đoan Trang] 0.95 lần 1 | Cuối tuần mình đi leo núi nhé. | nghe: Cối tuần mình đi leo nụi nhé!
+[Hà Nội Đoan Trang] 1.00 lần 2 | Bóng đá | nghe: Bóng đá
+[Hà Nội Đoan Trang] 0.96 lần 1 | là chân: bóng chơi bằng chân | nghe: Gà chân, bóng chơi bằng chân.
+[ghép Việt–Trung] 足 | là chân: bóng chơi bằng chân
+[Hà Nội Đoan Trang] 1.00 lần 1 | Anh ấy thích xem bóng đá. | nghe: Anh ấy thích xem bóng đá
+[Hà Nội Đoan Trang] 1.00 lần 5 | Bóng rổ | nghe: Bóng rổ (cắt từ câu)
+[Hà Nội Đoan Trang] 0.78 lần 5 | là cái rổ | nghe: Là cái dồ.
+[ghép Việt–Trung] 篮 | là cái rổ
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình đi chơi bóng rổ nhé. | nghe: Mình đi chơi bóng rổ nhé!
+[Hà Nội Đoan Trang] 1.00 lần 5 | Đá | nghe: Đá!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Bóng đá dùng, bóng rổ dùng. | nghe: Bóng đá dùng, bóng rổ dùng.
+[đọc liền câu] Bóng đá dùng, bóng rổ dùng.
+[ghép Việt–Trung] Bóng đá dùng | 踢 | bóng rổ dùng | 打
+[Hà Nội Đoan Trang] 0.94 lần 5 | Mình đá bóng nhé. | nghe: Mình đã bóng nhé (cắt từ câu)
+[Hà Nội Đoan Trang] 1.00 lần 5 | Trận đấu | nghe: Trận đấu (cắt từ câu)
+[Hà Nội Đoan Trang] 0.72 lần 5 | so, thi, so tài. | nghe: So he so die
+[Hà Nội Đoan Trang] 0.64 lần 5 | so, thi, so tài. | nghe: Sao thì, sau đại. (cắt từ câu)
+[Hà Nội Đoan Trang] 0.69 lần 5 | so, thi, so tài. | nghe: SO PIS SO DAI
+[Hà Nội Đoan Trang] 0.75 lần 5 | so, thi, so tài. | nghe: Sol-T Sol-T (cắt từ câu)
+[Hà Nội Đoan Trang] 1.00 lần 3 | so | nghe: So.
+[Hà Nội Đoan Trang] 0.76 lần 5 | thi, so tài | nghe: Thi xói tài!
+[ghép Việt–Trung] 比 | so | 赛 | thi = so tài
+[Hà Nội Đoan Trang] 1.00 lần 1 | Tối nay có trận bóng đá. | nghe: Tối nay có trận bóng đá.
+[Hà Nội Đoan Trang] 0.67 lần 5 | Thắng | nghe: Tổng
+[Hà Nội Đoan Trang] 0.97 lần 1 | Chữ nhiều nét nhất bài – thắng đâu có dễ! | nghe: Chữ nhiều nét nhất bài, thắng đâu có dĩ.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Chúng ta thắng rồi! | nghe: Chúng ta thắng rồi!
+[Hà Nội Đoan Trang] 1.00 lần 4 | Thua | nghe: Thua
+[Hà Nội Đoan Trang] 1.00 lần 1 | Đọc giống, sách. | nghe: Đọc giống sách.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Đọc giống, sách. | nghe: Đọc giống sách
+[đọc liền câu] Đọc giống, sách.
+[ghép Việt–Trung] Đọc giống | 书 | sách
+[Hà Nội Đoan Trang] 1.00 lần 1 | Không sao, thua cũng vui. | nghe: Không sao, thua cũng vui.
+[Hà Nội Đoan Trang] 1.00 lần 4 | Tập thể dục | nghe: Tập thể dục!
+[Hà Nội Đoan Trang] 0.93 lần 1 | Như rèn sắt: rèn luyện cơ thể | nghe: Như dèn sắt, dèn luyện cơ thể.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mỗi ngày mình tập thể dục. | nghe: Mỗi ngày mình tập thể dục
+[Hà Nội Đoan Trang] 1.00 lần 2 | Đội bóng | nghe: Đội Bóng
+[Hà Nội Đoan Trang] 1.00 lần 5 | bóng, đội. | nghe: Bóng đội
+[đọc liền câu] bóng, đội.
+[ghép Việt–Trung] 球 | bóng | 队 | đội
+[Hà Nội Đoan Trang] 0.95 lần 1 | Bạn thích đội bóng nào? | nghe: Vạn thích đội bóng nào?
+[Hà Nội Đoan Trang] 0.78 lần 5 | Tổng cộng | nghe: Đồng cộng.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Hay dùng khi tính tiền | nghe: Hay dùng khi tính tiền.
+[ghép Việt–Trung] Hay dùng khi tính tiền | 一共多少钱
+[Hà Nội Đoan Trang] 1.00 lần 1 | Bọn mình tổng cộng năm người. | nghe: Bọn mình tổng cộng 5 người.
+[Hà Nội Đoan Trang] 1.00 lần 5 | Đổ mồ hôi | nghe: đổ mồ hôi (cắt từ câu)
+[Hà Nội Đoan Trang] 0.93 lần 1 | Hán Việt: xuất hãn – ra mồ hôi | nghe: Khánh Việt xuất hãn ra mồ hồi.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Chạy bộ xong mình đổ nhiều mồ hôi. | nghe: Chạy bộ xong mình đổ nhiều mồ hôi.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Bây giờ cùng nghe một đoạn hội thoại dùng các từ vừa học nhé! | nghe: Bây giờ cùng nghe một đoạn hội thoại dùng các từ vừa học nhé.
+[Hà Nội Đoan Trang] 0.97 lần 1 | Ngày đầu năm mới, mình đi tập thể dục đi! | nghe: Ngay đầu năm mới mình đi tập thể dục đi.
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Được! Đi bơi hay leo núi? | nghe: Được. Đi bơi hay leo núi.
+[Hà Nội Đoan Trang] 0.98 lần 1 | Lạnh quá, không bơi đâu. Mình đi đá bóng đi. | nghe: Lạnh quá. Không bơi đâu. Mình đi đà bóng đi.
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Tổng cộng mấy người? | nghe: Tổng cộng mấy người.
+[Hà Nội Đoan Trang] 1.00 lần 2 | Mười người, hai đội. | nghe: 10 người, 2 đội
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Vậy làm một trận đấu đi! | nghe: Vậy làm một trận đấu đi.
+[Hà Nội Đoan Trang] 0.95 lần 3 | Mệt quá, mình đổ nhiều mồ hôi. | nghe: Mệt quá, mình đổ nhiều mùa hôi.
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Bọn mình thắng chưa? | nghe: Bọn mình thắng chưa?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Chưa, bọn mình thua rồi. | nghe: Chưa, bọn mình thua rồi.
+[Hà Nội Thiền Tâm Đức] 0.93 lần 2 | Không sao, chiều đi chơi bóng rổ nhé! | nghe: Không sao, chịu đi chơi bóng rộ nhé!
+[Hà Nội Đoan Trang] 1.00 lần 3 | Bạn không mệt à? | nghe: Bạn không mệt à?
+[Hà Nội Thiền Tâm Đức] 0.92 lần 2 | Năm mới phải tập nhiều chứ! | nghe: Nằm mới phải tập nhiều chứ
+[Hà Nội Đoan Trang] 0.94 lần 2 | Ôn tập nhanh. Đọc to theo mình nhé! | nghe: Uống tập nhanh, đọc to theo mình nhé!
+[Hà Nội Đoan Trang] 0.91 lần 2 | Câu 1, nghĩa là gì? | nghe: Có một nghĩa là gì?
+[đọc liền câu] Câu 1, nghĩa là gì?
+[ghép Việt–Trung] Câu 1 | 爬山 | nghĩa là gì?
+[Hà Nội Đoan Trang] 0.94 lần 3 | Đáp án là Leo núi. | nghe: Đập án là leo núi.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Câu 2, nghĩa là gì? | nghe: Câu 2, nghĩa là gì?
+[đọc liền câu] Câu 2, nghĩa là gì?
+[ghép Việt–Trung] Câu 2 | 赢 | nghĩa là gì?
+[Hà Nội Đoan Trang] 0.93 lần 5 | Đáp án là Thắng. | nghe: Đáp án là thẳng. (cắt từ câu)
+[Hà Nội Đoan Trang] 1.00 lần 1 | Câu 3, nghĩa là gì? | nghe: Câu 3, nghĩa là gì?
+[đọc liền câu] Câu 3, nghĩa là gì?
+[ghép Việt–Trung] Câu 3 | 输 | nghĩa là gì?
+[Hà Nội Đoan Trang] 0.97 lần 2 | Đáp án là Thua. | nghe: Đáp hán là thua.
+[Hà Nội Đoan Trang] 0.91 lần 1 | Câu 4, nghĩa là gì? | nghe: Cô 4, nghĩa là gì?
+[đọc liền câu] Câu 4, nghĩa là gì?
+[ghép Việt–Trung] Câu 4 | 锻炼 | nghĩa là gì?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Đáp án là Tập thể dục. | nghe: Đáp án là tập thể dục.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Câu 5, nghĩa là gì? | nghe: Câu 5, nghĩa là gì?
+[đọc liền câu] Câu 5, nghĩa là gì?
+[ghép Việt–Trung] Câu 5 | 篮球 | nghĩa là gì?
+[Hà Nội Đoan Trang] 0.94 lần 5 | Đáp án là Bóng rổ. | nghe: Đáp án là bóng dổ.
+[Hà Nội Đoan Trang] 0.99 lần 1 | Bài học hôm nay đến đây là hết. Bạn nhớ được bao nhiêu từ? Comment cho mình biết và đăng ký kênh để học bài tiếp theo nhé! | nghe: Bài học hôm nay đến đây là hết. Bạn nhớ được bao nhiêu tử?  Comment cho mình biết và đăng ký kênh để học bài tiếp theo nhé!
+XONG: out/HSK1 Bai 54 day du - Ru ban choi the thao.mp4  (330.1s, 123 câu đọc)
+XONG: out/Podcast Tap 18 - Ngay dau nam ngu nuong.mp4  (137.7s, 27 câu đọc)
+[0;93m2026-12-27 13:58:55.010026301 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.95 lần 1 | HSK 1, bài 55. Người Trung bảo 'ăn giấm' là đang ghen đấy! Hôm nay mình học vị chua, vị ngọt nhé. | nghe: HXK1-755, người Trung Bảo ăn giấm là đang ghen đấy. Hôm nay mình học vị chua, vị ngọt nhé!
+[Hà Nội Đoan Trang] 1.00 lần 2 | Quả chuối | nghe: Quả chuối.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mỗi ngày mình ăn một quả chuối. | nghe: Mỗi ngày mình ăn 1 quả chuối.
+[Hà Nội Đoan Trang] 0.62 lần 5 | Dưa hấu | nghe: Dự hầu
+[Hà Nội Đoan Trang] 0.94 lần 1 | Mùa hè ăn dưa hấu là nhất. | nghe: Mùa hè ăn dưa hố là nhất!
+[Hà Nội Đoan Trang] 1.00 lần 3 | Quả nho | nghe: Quả nho!
+[Hà Nội Đoan Trang] 0.95 lần 1 | Chỗ nho này ngọt lắm. | nghe: Chỗ nhò này ngọt lắm.
+[Hà Nội Đoan Trang] 1.00 lần 2 | Ngọt | nghe: Ngọt
+[Hà Nội Đoan Trang] 0.94 lần 1 | Quả dưa hấu này ngọt quá! | nghe: Quả dưa hố này ngọt quá!
+[Hà Nội Đoan Trang] 1.00 lần 2 | Chua | nghe: Chua?
+[Hà Nội Đoan Trang] 0.85 lần 5 | Nho hơi chua. | nghe: Nhiều hơi chua.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Đố vui! Chữ này nghĩa là gì? | nghe: Đố vui. Chữ này nghĩa là gì?
+[Hà Nội Đoan Trang] 0.91 lần 2 | Đáp án là B: Ngọt! | nghe: Đắp án là bê, ngọt.
+[Hà Nội Đoan Trang] 0.91 lần 2 | Bạn thích trái cây ngọt hay chua? Comment nhé! | nghe: Bạn thích chảy cây ngọt hay chua, comment nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhớ đăng ký kênh để học mỗi ngày nhé!
+khung 0 / 2260
+khung 600 / 2260
+khung 1200 / 2260
+khung 1800 / 2260
+lỗi trang: []
+XONG (phim bài học): out/HSK1 Bai 55 - Trai cay ngot chua.mp4  (75.3s, 31 câu đọc)
+[0;93m2026-12-27 14:04:48.405429052 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.93 lần 1 | HSK 1, bài 56, là 'giản đơn' – người Trung nói ngược với người Việt! Còn từ nào ngược nữa? | nghe: HK1-756 là giản đơn người chung nói ngược với người Việt, còn từ nào ngược nữa?
+[Hà Nội Đoan Trang] 0.93 lần 1 | HSK 1, bài 56, là 'giản đơn' – người Trung nói ngược với người Việt! Còn từ nào ngược nữa? | nghe: HTS-K1 756 là giản đơn, người chung nói ngược với người Việt còn từ nào ngược nữa.
+[Hà Nội Đoan Trang] 0.91 lần 1 | HSK 1, bài 56, là 'giản đơn' – người Trung nói ngược với người Việt! Còn từ nào ngược nữa? | nghe: H.S.K1-756 là giảm đơn người chung nói ngược với người Việt, còn từ nào ngược nữa?
+[đọc liền câu] HSK 1, bài 56, là 'giản đơn' – người Trung nói ngược với người Việt! Còn từ nào ngược nữa?
+[ghép Việt–Trung] HSK 1, bài 56 | 简单 | là 'giản đơn' – người Trung nói ngược với người Việt! Còn từ nào ngược nữa?
+[Hà Nội Đoan Trang] 1.00 lần 3 | Khó | nghe: Khó?
+[Hà Nội Đoan Trang] 0.88 lần 5 | Tiếng Trung có khó không? | nghe: Tiếng chung có khỏ không?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Đơn giản | nghe: Đơn giản
+[Hà Nội Đoan Trang] 1.00 lần 1 | Câu này đơn giản lắm. | nghe: Câu này đơn giản lắm.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Quan trọng | nghe: Quan trọng!
+[Hà Nội Đoan Trang] 0.93 lần 1 | Sức khỏe là quan trọng nhất. | nghe: Sức khỏe là quan chọng nhất.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nổi tiếng | nghe: Nổi tiếng
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nhà hàng này rất nổi tiếng. | nghe: Nhà hàng này rất nổi tiếng.
+[Hà Nội Đoan Trang] 1.00 lần 2 | Đặc biệt, cực kỳ | nghe: Đặc biệt cực kỳ
+[Hà Nội Đoan Trang] 1.00 lần 1 | Hôm nay lạnh cực kỳ. | nghe: Hôm nay lạnh cực kỳ.
+[Hà Nội Đoan Trang] 0.92 lần 1 | Đố vui! Chữ này nghĩa là gì? | nghe: Lỗ vui, chữ này nghĩa là gì?
+[Hà Nội Đoan Trang] 0.93 lần 1 | Đáp án là B: Đơn giản! | nghe: Đắp án là bê, đơn giản.
+[Hà Nội Đoan Trang] 0.96 lần 2 | Bạn thấy tiếng Trung khó hay đơn giản? Comment nhé! | nghe: Bạn thấy tiếng chung khó hay đơn giản?  Comment nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhớ đăng ký kênh để học mỗi ngày nhé!
+khung 0 / 2270
+khung 600 / 2270
+khung 1200 / 2270
+khung 1800 / 2270
+lỗi trang: []
+XONG (phim bài học): out/HSK1 Bai 56 - Kho de quan trong.mp4  (75.7s, 31 câu đọc)
+[0;93m2026-12-27 14:08:22.426220167 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.94 lần 1 | HSK 1, bài 57: Đi cắt tóc đầu năm. 'Soái ca' trong tiếng Trung là chữ gì? Và vì sao ai đi cắt tóc cũng có lúc hối hận? Học ngay 12 từ nhé! | nghe: H.S.K.1-757 đi cắt tốc đầu năm, xoài ca trong tiếng Trung là chữ gì, và vì sao ai đi cắt tốc cũng có lúc hối hận. Học ngay 12 từ nhé.
+[Hà Nội Đoan Trang] 0.99 lần 1 | Hôm nay chúng ta học 12 từ mới, một đoạn hội thoại và làm quiz cuối bài. Bắt đầu nhé! | nghe: Hôm nay chúng ta học 12 từ mới, một đoạn hội thoại và làm quiz cuối bài. Bắt đầu nhá!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Tiệm cắt tóc | nghe: Tiệm cắt tóc
+[Hà Nội Đoan Trang] 0.92 lần 5 | sửa, tóc, tiệm. | nghe: Sựa tóc tiệm.
+[đọc liền câu] sửa, tóc, tiệm.
+[ghép Việt–Trung] 理 | sửa | 发 | tóc | 店 | tiệm
+[Hà Nội Đoan Trang] 0.93 lần 1 | Gần đây có tiệm cắt tóc không? | nghe: Gần đây có tiệm cáp tóc không?
+[Hà Nội Đoan Trang] 0.40 lần 5 | Tóc | nghe: Đó!
+[Hà Nội Đoan Trang] 1.00 lần 1 | trong, đọc nhẹ. | nghe: Trong đọc nhẹ.
+[Hà Nội Đoan Trang] 1.00 lần 5 | trong, đọc nhẹ. | nghe: trong đọc nhẹ.
+[Hà Nội Đoan Trang] 1.00 lần 2 | trong, đọc nhẹ. | nghe: trong đọc nhẹ.
+[Hà Nội Đoan Trang] 1.00 lần 1 | trong, đọc nhẹ. | nghe: Trong đọc nhẹ.
+[Hà Nội Đoan Trang] 0.60 lần 5 | trong | nghe: Thông! (cắt từ câu)
+[Hà Nội Đoan Trang] 1.00 lần 4 | đọc nhẹ | nghe: Đọc nhẹ.
+[ghép Việt–Trung] 发 | trong | 头发 | đọc nhẹ
+[Hà Nội Đoan Trang] 0.90 lần 1 | Tóc mình dài quá rồi. | nghe: Tốc bình dài quá rồi!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Cắt (bằng kéo) | nghe: Cắt bằng kéo.
+[Hà Nội Đoan Trang] 0.94 lần 1 | Bên dưới có chữ, con dao. | nghe: Bên dưới có chữ, con giao.
+[đọc liền câu] Bên dưới có chữ, con dao.
+[ghép Việt–Trung] Bên dưới có chữ | 刀 | con dao
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình muốn cắt tóc. | nghe: Mình muốn cắt tóc.
+[Hà Nội Đoan Trang] 1.00 lần 5 | Ngắn | nghe: ngắn (cắt từ câu)
+[Hà Nội Đoan Trang] 1.00 lần 2 | Ngược với, dài. | nghe: Ngược với dài
+[Hà Nội Đoan Trang] 1.00 lần 5 | Ngược với, dài. | nghe: Ngược với dài (cắt từ câu)
+[đọc liền câu] Ngược với, dài.
+[ghép Việt–Trung] Ngược với | 长 | dài
+[Hà Nội Đoan Trang] 0.94 lần 3 | Đừng cắt ngắn quá. | nghe: Đừng cắt ngắm quá!
+[Hà Nội Đoan Trang] 1.00 lần 2 | Cái gương | nghe: Cái gương
+[Hà Nội Đoan Trang] 0.95 lần 1 | Hán Việt: kính, như 'gương kính' | nghe: Hãnh việt, kính như gương kính.
+[Hà Nội Đoan Trang] 0.88 lần 5 | Bạn soi gương xem. | nghe: Bạn xói gương xem.
+[Hà Nội Đoan Trang] 0.83 lần 5 | Kiểu, dáng vẻ | nghe: kiểu ráng vệ.
+[Hà Nội Đoan Trang] 0.89 lần 5 | Hỏi kiểu tóc | nghe: Ản hỏi kiểu tóc (cắt từ câu)
+[ghép Việt–Trung] Hỏi kiểu tóc | 你想要什么样子的
+[Hà Nội Đoan Trang] 1.00 lần 1 | Bạn muốn kiểu nào? | nghe: Bạn muốn kiểu nào?
+[Hà Nội Đoan Trang] 1.00 lần 3 | Đẹp trai, ngầu | nghe: Đẹp trai ngầu
+[Hà Nội Đoan Trang] 0.94 lần 2 | Hán Việt: soái – 'soái ca' chính là đây! | nghe: Hán Việt, xoái, xoái ca chính là đây.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Hôm nay bạn đẹp trai thật! | nghe: Hôm nay bạn đẹp trai thật.
+[Hà Nội Đoan Trang] 0.33 lần 5 | Trẻ | nghe: Tìm. (cắt từ câu)
+[Hà Nội Đoan Trang] 0.86 lần 5 | tuổi, nhẹ: tuổi còn nhẹ, trẻ. | nghe: Tuổi, nhẹ, tuổi con nhẹ xe.
+[đọc liền câu] tuổi, nhẹ: tuổi còn nhẹ = trẻ.
+[ghép Việt–Trung] 年 | tuổi | 轻 | nhẹ: tuổi còn nhẹ = trẻ
+[Hà Nội Đoan Trang] 1.00 lần 2 | Trông bạn trẻ lắm. | nghe: Trông bạn trẻ lắm
+[Hà Nội Đoan Trang] 1.00 lần 3 | Hài lòng | nghe: Hài lòng
+[Hà Nội Đoan Trang] 0.90 lần 2 | Hán Việt: mãn ý – vừa ý | nghe: Hắn Việt, mặn ý, vừa ý.
+[Hà Nội Đoan Trang] 1.00 lần 2 | Bạn hài lòng không? | nghe: Bạn hài lòng không?
+[Hà Nội Đoan Trang] 0.86 lần 5 | Hối hận | nghe: Hồi hận
+[Hà Nội Đoan Trang] 0.97 lần 1 | Hán Việt: hậu hối – hối hận về sau | nghe: Hàn Việt, hậu hối hối hận về sau.
+[Hà Nội Đoan Trang] 0.94 lần 3 | Mình hơi hối hận. | nghe: Mình hơi hối hẳn.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Khá tốt | nghe: Khá tốt!
+[Hà Nội Đoan Trang] 0.91 lần 1 | không, sai, không tệ đâu. | nghe: Không sai, không tệ độc.
+[Hà Nội Đoan Trang] 1.00 lần 1 | không, sai, không tệ đâu. | nghe: Không, sai không tệ đâu.
+[đọc liền câu] không, sai = không tệ đâu.
+[ghép Việt–Trung] 不 | không | 错 | sai = không tệ đâu
+[Hà Nội Đoan Trang] 1.00 lần 1 | Kiểu này được đấy! | nghe: Kiểu này được đấy!
+[Hà Nội Đoan Trang] 0.90 lần 2 | Hơi (không vừa ý) | nghe: Thôi không vừa ý.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Hay đi với điều không vui | nghe: Hay đi với điều không vui.
+[ghép Việt–Trung] Hay đi với điều không vui | 有点儿贵 | 有点儿短
+[Hà Nội Đoan Trang] 1.00 lần 2 | Hơi ngắn. | nghe: hơi ngắn
+[Hà Nội Đoan Trang] 0.98 lần 1 | Bây giờ cùng nghe một đoạn hội thoại dùng các từ vừa học nhé! | nghe: Bây giờ cùng nghe một đoạn hội thoại dùng các từ vừa học nhá.
+[Hà Nội Đoan Trang] 0.97 lần 1 | Xin chào quý khách! Bạn muốn cắt tóc à? | nghe: Xin chào quý khách, bạn muốn cắt tốc à?
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Đúng, năm mới muốn đổi kiểu. | nghe: Đúng. Năm mới muốn đổi kiểu.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Bạn muốn kiểu thế nào? | nghe: Bạn muốn kiểu thế nào?
+[Hà Nội Thiền Tâm Đức] 0.83 lần 5 | Ngắn hơn chút, ngầu hơn chút. | nghe: Ngãn hương chúc, ngầu hương chúc.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Không vấn đề, cứ giao cho tôi. | nghe: Không vấn đề cứ giao cho tôi.
+[Hà Nội Đoan Trang] 0.91 lần 1 | Xong rồi! Bạn soi gương xem. | nghe: Xong rồi, bạn xoay gương xem.
+[Hà Nội Thiền Tâm Đức] 0.96 lần 1 | Á, có phải hơi ngắn quá không? | nghe: À, có phải hơi ngắn quá không?
+[Hà Nội Đoan Trang] 0.90 lần 1 | Không ngắn đâu, trông rất trẻ, rất ngầu! | nghe: Không nắn đâu, chung rất trẻ, rất ngầu.
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Mình hơi hối hận rồi | nghe: Mình hơi hối hận rồi.
+[Hà Nội Đoan Trang] 0.95 lần 1 | Đừng hối hận, tóc sẽ mọc lại mà. | nghe: Đừng hối hận. Phóc sẽ mọc lại mà.
+[Hà Nội Thiền Tâm Đức] 0.97 lần 1 | Thôi được, trông cũng không tệ. | nghe: Thôi được, trong cũng không tệ.
+[Hà Nội Đoan Trang] 0.90 lần 2 | Bạn hài lòng là được! | nghe: bạn hãy lòng là được
+[Hà Nội Đoan Trang] 0.94 lần 1 | Ôn tập nhanh. Đọc to theo mình nhé! | nghe: Uống tập nhanh, đọc to theo mình nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Câu 1, nghĩa là gì? | nghe: Câu 1, nghĩa là gì?
+[đọc liền câu] Câu 1, nghĩa là gì?
+[ghép Việt–Trung] Câu 1 | 剪 | nghĩa là gì?
+[Hà Nội Đoan Trang] 0.89 lần 5 | Đáp án là Cắt. | nghe: Đáp ảnh là cắt (cắt từ câu)
+[Hà Nội Đoan Trang] 1.00 lần 1 | Câu 2, nghĩa là gì? | nghe: Câu hai, nghĩa là gì?
+[đọc liền câu] Câu 2, nghĩa là gì?
+[ghép Việt–Trung] Câu 2 | 短 | nghĩa là gì?
+[Hà Nội Đoan Trang] 1.00 lần 3 | Đáp án là Ngắn. | nghe: Đáp án là ngắn.
+[Hà Nội Đoan Trang] 0.94 lần 1 | Câu 3, nghĩa là gì? | nghe: Cậu ba, nghĩa là gì?
+[đọc liền câu] Câu 3, nghĩa là gì?
+[ghép Việt–Trung] Câu 3 | 帅 | nghĩa là gì?
+[Hà Nội Đoan Trang] 0.94 lần 2 | Đáp án là Đẹp trai. | nghe: Đập án là đẹp trai.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Câu 4, nghĩa là gì? | nghe: Câu 4 nghĩa là gì?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Câu 4, nghĩa là gì? | nghe: Câu 4, nghĩa là gì?
+[đọc liền câu] Câu 4, nghĩa là gì?
+[ghép Việt–Trung] Câu 4 | 后悔 | nghĩa là gì?
+[Hà Nội Đoan Trang] 0.94 lần 1 | Đáp án là Hối hận. | nghe: Đáp án là hổi hận.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Câu 5, nghĩa là gì? | nghe: Câu 5, nghĩa là gì?
+[đọc liền câu] Câu 5, nghĩa là gì?
+[ghép Việt–Trung] Câu 5 | 满意 | nghĩa là gì?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Đáp án là Hài lòng. | nghe: Đáp án là Hài Lòng.
+[Hà Nội Đoan Trang] 0.92 lần 1 | Bài học hôm nay đến đây là hết. Bạn nhớ được bao nhiêu từ? Comment cho mình biết và đăng ký kênh để học bài tiếp theo nhé! | nghe: Vậy học hôm nay đến tên là hết. Bạn nhớ được bao nhiêu từ?  Cổng men cho mình biết và đăng ký kênh để học bài tiếp theo nhé!
+XONG: out/HSK1 Bai 57 day du - Di cat toc.mp4  (323.2s, 123 câu đọc)
+CÒN LẠI (lượt sau): lessons/2027-01-02/podcast-tap19.json lessons/2027-01-03/hsk1-bai58.json lessons/2027-01-03/hsk1-bai59.json lessons/2027-01-03/hsklong-hsk1-bai60.json lessons/2027-01-03/podcast-tap20.json
