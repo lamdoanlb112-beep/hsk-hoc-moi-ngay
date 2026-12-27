@@ -1,0 +1,151 @@
+[0;93m2026-12-27 11:55:26.503517295 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.87 lần 5 | HSK 1, bài 46. 100.000 tiếng Trung không nói là 'một trăm nghìn' đâu! Vậy nói sao? Xem hết là biết! | nghe: HXK1-46, 100.000 tiếng trung không nói là 100.000 đâu. Vậy nói sao? Xem hết là biết.
+[Hà Nội Đoan Trang] 0.75 lần 5 | Số không (0) | nghe: Số không không?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Phòng mình là phòng 302. | nghe: Phòng mình là phòng 302.
+[Hà Nội Đoan Trang] 0.77 lần 5 | Hai (trước lượng từ) | nghe: 2. Chức lượng từ
+[Hà Nội Đoan Trang] 1.00 lần 2 | Hai quả táo | nghe: 2 quả táo
+[Hà Nội Đoan Trang] 0.50 lần 5 | Trăm | nghe: Tiếm!
+[Hà Nội Đoan Trang] 0.78 lần 5 | Một trăm tệ | nghe: Một chăm tệ
+[Hà Nội Đoan Trang] 1.00 lần 5 | Nghìn | nghe: Nghìn (cắt từ câu)
+[Hà Nội Đoan Trang] 0.79 lần 5 | Ba nghìn người | nghe: Băng nhìn người. (cắt từ câu)
+[Hà Nội Đoan Trang] 0.64 lần 5 | Vạn (mười nghìn) | nghe: Vạn 10.000 (cắt từ câu)
+[Hà Nội Đoan Trang] 1.00 lần 5 | Mười nghìn tệ | nghe: 10 nghìn tệ. (cắt từ câu)
+[Hà Nội Đoan Trang] 0.96 lần 1 | Đố vui! Chữ này nghĩa là gì? | nghe: Đồ vui, chữ này nghĩa là gì?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Đáp án là C: 10.000! | nghe: Đáp án là C 10.000
+[Hà Nội Đoan Trang] 0.91 lần 1 | Câu hỏi nhanh! Một vạn bằng bao nhiêu? Comment đáp án nhé! | nghe: Câu hỏi nhanh, một vạn bằng bao nhiêu?  Cố mên đáp ắn nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhớ đăng ký kênh để học mỗi ngày nhé!
+khung 0 / 2140
+khung 600 / 2140
+khung 1200 / 2140
+khung 1800 / 2140
+lỗi trang: []
+XONG (phim bài học): out/HSK1 Bai 46 - So lon tram nghin van.mp4  (71.3s, 31 câu đọc)
+[0;93m2026-12-27 12:06:50.171069377 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.91 lần 1 | HSK 1, bài 47. Ông nội, bà nội tiếng Trung gọi thế nào? Nghe dễ thương lắm! | nghe: HTS-K1-Mai 47, hông nội và nội tiếng Trung gọi thế nào, nghe dậy thương lắm.
+[Hà Nội Đoan Trang] 1.00 lần 3 | Ông nội | nghe: Ông Nội
+[Hà Nội Đoan Trang] 0.91 lần 4 | Ông nội mình tám mươi tuổi rồi. | nghe: Ông nội mình tám với tuổi rồi.
+[Hà Nội Đoan Trang] 1.00 lần 3 | Bà nội | nghe: Bà Nội
+[Hà Nội Đoan Trang] 1.00 lần 1 | Món bà nấu ngon lắm. | nghe: Món bà nấu ngon lắm!
+[Hà Nội Đoan Trang] 1.00 lần 4 | Con trai | nghe: Con trai!
+[Hà Nội Đoan Trang] 1.00 lần 2 | Anh ấy có một cậu con trai. | nghe: Anh ấy có một cậu con trai.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Con gái | nghe: Con gái.
+[Hà Nội Đoan Trang] 0.96 lần 1 | Con gái chị ấy rất đáng yêu. | nghe: Con gái chị ấy rất đắng yêu.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mọi người | nghe: Mọi người!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Chào mọi người! | nghe: Chào mọi người!
+[Hà Nội Đoan Trang] 0.92 lần 2 | Đố vui! Chữ này nghĩa là gì? | nghe: Lô vui. Chữ này nghĩa là gì?
+[Hà Nội Đoan Trang] 0.97 lần 2 | Đáp án là B: Con gái! | nghe: Đáp án là bê, con gái.
+[Hà Nội Đoan Trang] 0.94 lần 2 | Nhà bạn có mấy người? Comment kể mình nghe nhé! | nghe: Nha các bạn có mấy người, comment kể mình nghe nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhớ đăng ký kênh để học mỗi ngày nhé!
+khung 0 / 2155
+khung 600 / 2155
+khung 1200 / 2155
+khung 1800 / 2155
+lỗi trang: []
+XONG (phim bài học): out/HSK1 Bai 47 - Ong ba va con cai.mp4  (71.9s, 31 câu đọc)
+[0;93m2026-12-27 12:10:15.097963073 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.93 lần 1 | HSK 1, bài 48: Đi xe buýt đi làm. Xe buýt, xe đạp, 'vừa nãy', 'đôi khi', 12 từ này bạn dùng mỗi sáng đấy! Mình học nhé. | nghe: HSK1-748 đi xe bit đi làm, xe bit xe đạp, vừa nãy đôi khi 12 từ này bạn dùng mỗi sáng đấy. Mình học nha.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Hôm nay chúng ta học 12 từ mới, một đoạn hội thoại và làm quiz cuối bài. Bắt đầu nhé! | nghe: Hôm nay chúng ta học 12 từ mới, một đoạn hội thoại và làm quiz cuối bài. Bắt đầu nhé!
+[Hà Nội Đoan Trang] 0.71 lần 5 | Xe buýt | nghe: Xe buổi.
+[Hà Nội Đoan Trang] 0.75 lần 5 | Nói ngắn là, gōngjiāo. | nghe: Nói ngắm là, gông GEO. (cắt từ câu)
+[Hà Nội Đoan Trang] 0.78 lần 5 | Nói ngắn là, gōngjiāo. | nghe: Nói ngắn là gông tiêu. (cắt từ câu)
+[Hà Nội Đoan Trang] 0.80 lần 5 | Nói ngắn là, gōngjiāo. | nghe: Nói ngắn là gông xeo.
+[Hà Nội Đoan Trang] 0.78 lần 5 | Nói ngắn là, gōngjiāo. | nghe: Nói ngắn là gong ghiô (cắt từ câu)
+[Hà Nội Đoan Trang] 1.00 lần 4 | Nói ngắn là | nghe: Nói ngắn là...
+[Hà Nội Đoan Trang] 0.40 lần 5 | gōngjiāo | nghe: Gông đi auch! (cắt từ câu)
+[ghép Việt–Trung] Nói ngắn là | 公交 | gōngjiāo
+[Hà Nội Đoan Trang] 0.93 lần 1 | Mình đi xe buýt đi làm. | nghe: Mình đi xe bít đi làm.
+[Hà Nội Đoan Trang] 0.77 lần 5 | Xe đạp | nghe: Xay đạp! (cắt từ câu)
+[Hà Nội Đoan Trang] 0.94 lần 1 | Tự mình đi, xe đạp | nghe: Tự mình đi, xe đạc.
+[Hà Nội Đoan Trang] 0.96 lần 1 | Mình muốn mua một chiếc xe đạp. | nghe: Mình muốn mua một chiếc xe đạt.
+[Hà Nội Đoan Trang] 0.94 lần 3 | Đi (xe đạp, xe máy) | nghe: Đi xe đập xe máy.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Xe ngồi dạng chân thì dùng, ô tô thì dùng. | nghe: Xe ngồi dạng chân thì dùng, ô tô thì dùng.
+[đọc liền câu] Xe ngồi dạng chân thì dùng, ô tô thì dùng.
+[ghép Việt–Trung] Xe ngồi dạng chân thì dùng | 骑 | ô tô thì dùng | 坐
+[Hà Nội Đoan Trang] 0.95 lần 1 | Mình đạp xe đến trường. | nghe: Mình đập xe đến trường.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Phút (khoảng thời gian) | nghe: Phút khoảng thời gian
+[Hà Nội Đoan Trang] 0.97 lần 1 | Ba giờ năm phút là, mất năm phút là. | nghe: 3 giờ 5 phút là, mặt 5 phút là.
+[đọc liền câu] Ba giờ năm phút là, mất năm phút là.
+[ghép Việt–Trung] Ba giờ năm phút là | 三点五分 | mất năm phút là | 五分钟
+[Hà Nội Đoan Trang] 1.00 lần 1 | Đi bộ mười phút là tới. | nghe: Đi bộ 10 phút là tới.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Vừa nãy | nghe: Vừa nãy.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Chuyện vừa xảy ra cách đây ít phút | nghe: Chuyện vừa xảy ra cách đây ít phút.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Xe vừa đi mất rồi. | nghe: Xe vừa đi mất rồi.
+[Hà Nội Đoan Trang] 1.00 lần 3 | Tiện lợi | nghe: Tiện lợi.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Hán Việt là 'phương tiện' nhưng nghĩa là tiện lợi | nghe: Hán việt là phương tiện nhưng nghĩa là tiện lợi.
+[Hà Nội Đoan Trang] 0.96 lần 1 | Đi tàu điện ngầm rất tiện. | nghe: Li tàu điện ngầm rất tiện.
+[Hà Nội Đoan Trang] 1.00 lần 5 | Thường thường | nghe: thường thường (cắt từ câu)
+[Hà Nội Đoan Trang] 1.00 lần 1 | Hỏi phim hay không, đáp, cũng thường thôi. | nghe: Hỏi phim hay không? Đáp cũng thường thôi!
+[đọc liền câu] Hỏi phim hay không, đáp, cũng thường thôi.
+[ghép Việt–Trung] Hỏi phim hay không, đáp | 一般 | cũng thường thôi
+[Hà Nội Đoan Trang] 0.91 lần 1 | Mình thường bảy giờ ra khỏi nhà. | nghe: Mình thường 7 dô ra khỏi nhà.
+[Hà Nội Đoan Trang] 1.00 lần 3 | Đôi khi, có lúc | nghe: Đôi khi có lúc.
+[Hà Nội Đoan Trang] 1.00 lần 1 | có những lúc | nghe: Có những lúc
+[ghép Việt–Trung] 有 | 时候 | có những lúc
+[Hà Nội Đoan Trang] 0.95 lần 4 | Đôi khi mình đạp xe. | nghe: Đôi khi mình đập xe.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Lúc nào cũng | nghe: Lúc nào cũng.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mạnh hơn, gần như luôn luôn. | nghe: Mạnh hơn, gần như luôn luôn.
+[đọc liền câu] Mạnh hơn, gần như luôn luôn.
+[ghép Việt–Trung] Mạnh hơn | 一般 | gần như luôn luôn
+[Hà Nội Đoan Trang] 1.00 lần 1 | Anh ấy lúc nào cũng đến muộn. | nghe: Anh ấy lúc nào cũng đến muộn.
+[Hà Nội Đoan Trang] 1.00 lần 2 | Hơn (so sánh) | nghe: Hơn so sánh
+[Hà Nội Đoan Trang] 1.00 lần 2 | A, B, tính từ, A hơn B. | nghe: a b tính từ a hơn b
+[Hà Nội Đoan Trang] 0.92 lần 1 | A, B, tính từ, A hơn B. | nghe: AD tính từ A hơn B
+[Hà Nội Đoan Trang] 0.95 lần 1 | A, B, tính từ, A hơn B. | nghe: À, B, tính từ A hơn B.
+[đọc liền câu] A, B + tính từ = A hơn B.
+[ghép Việt–Trung] A | 比 | B + tính từ = A hơn B
+[Hà Nội Đoan Trang] 0.95 lần 5 | Tàu điện ngầm nhanh hơn xe buýt. | nghe: Tàu điện ngầm nhanh hơn xe bít.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Khoảng, gần như | nghe: Khoảng gần như...
+[Hà Nội Đoan Trang] 0.95 lần 1 | Câu cửa miệng của người Trung, là được! | nghe: câu cửa miệng của người chung là được.
+[đọc liền câu] Câu cửa miệng của người Trung, là được!
+[ghép Việt–Trung] Câu cửa miệng của người Trung | 差不多 | là được!
+[Hà Nội Đoan Trang] 1.00 lần 2 | Khoảng hai mươi phút. | nghe: Khoảng hai mươi phút.
+[Hà Nội Đoan Trang] 0.88 lần 5 | Ra khỏi nhà | nghe: Em, ra khỏi nhà (cắt từ câu)
+[Hà Nội Đoan Trang] 0.83 lần 5 | ra, cửa. | nghe: xa cửa (cắt từ câu)
+[Hà Nội Đoan Trang] 0.62 lần 5 | ra, cửa. | nghe: Giá cửa
+[Hà Nội Đoan Trang] 0.83 lần 5 | ra, cửa. | nghe: Xa cửa (cắt từ câu)
+[Hà Nội Đoan Trang] 0.62 lần 5 | ra, cửa. | nghe: Giá cửa
+[Hà Nội Đoan Trang] 0.40 lần 5 | ra | nghe: Sao?
+[Hà Nội Đoan Trang] 0.67 lần 5 | cửa | nghe: Của.
+[ghép Việt–Trung] 出 | ra | 门 | cửa
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mấy giờ bạn ra khỏi nhà? | nghe: Mấy giờ bạn ra khỏi nhà?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Bây giờ cùng nghe một đoạn hội thoại dùng các từ vừa học nhé! | nghe: Bây giờ cùng nghe một đoạn hội thoại dùng các từ vừa học nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mỗi ngày bạn đi làm bằng gì? | nghe: Mỗi ngày bạn đi làm bằng gì?
+[Hà Nội Thiền Tâm Đức] 1.00 lần 3 | Mình thường đi xe buýt. | nghe: Mình thường đi xe buýt.
+[Hà Nội Đoan Trang] 1.00 lần 2 | Mất bao lâu? | nghe: Mất bao lâu?
+[Hà Nội Thiền Tâm Đức] 0.88 lần 5 | Khoảng ba mươi phút. Còn bạn? | nghe: khoảng 30 phút còn bạn.
+[Hà Nội Đoan Trang] 0.89 lần 5 | Mình đạp xe, mười lăm phút là tới. | nghe: Mình đạp xe 15 phút là tới.
+[Hà Nội Thiền Tâm Đức] 0.91 lần 1 | Đạp xe nhanh hơn đi xe buýt! | nghe: Đập xe nhanh hơn đi xe bit.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Đúng vậy, lại còn tiện nữa. | nghe: Đúng vậy, lại còn tiện nữa.
+[Hà Nội Thiền Tâm Đức] 0.95 lần 1 | Nhưng mình lúc nào cũng dậy muộn. | nghe: nhưng mình lúc nào cũng dậy mùn.
+[Hà Nội Đoan Trang] 0.91 lần 1 | Bạn mấy giờ ra khỏi nhà? | nghe: Bạn bây giờ ra khỏi nhà.
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Tám giờ. Vừa nãy mình lại lỡ xe nữa. | nghe: 8 giờ vừa nãy mình lại lỡ xe nữa.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mai ra khỏi nhà sớm một chút nhé! | nghe: Mai ra khỏi nhà sớm một chút nhé!
+[Hà Nội Thiền Tâm Đức] 0.94 lần 1 | Ừ, thỉnh thoảng mình cũng sẽ đạp xe! | nghe: Ừ, thính thoảng mình cũng sẽ đập xe.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Ôn tập nhanh. Đọc to theo mình nhé! | nghe: Ôn tập nhanh, đọc to theo mình nhé!
+[Hà Nội Đoan Trang] 0.86 lần 5 | Câu 1, nghĩa là gì? | nghe: Công 1 nghĩa là gì?
+[đọc liền câu] Câu 1, nghĩa là gì?
+[ghép Việt–Trung] Câu 1 | 自行车 | nghĩa là gì?
+[Hà Nội Đoan Trang] 0.94 lần 2 | Đáp án là Xe đạp. | nghe: Đáp ám là xe đạp.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Câu 2, nghĩa là gì? | nghe: Câu 2, nghĩa là gì?
+[đọc liền câu] Câu 2, nghĩa là gì?
+[ghép Việt–Trung] Câu 2 | 刚才 | nghĩa là gì?
+[Hà Nội Đoan Trang] 0.94 lần 1 | Đáp án là Vừa nãy. | nghe: Đáp ám là vừa nãy.
+[Hà Nội Đoan Trang] 0.91 lần 1 | Câu 3, nghĩa là gì? | nghe: Cô Ba, nghĩa là gì?
+[đọc liền câu] Câu 3, nghĩa là gì?
+[ghép Việt–Trung] Câu 3 | 方便 | nghĩa là gì?
+[Hà Nội Đoan Trang] 0.94 lần 3 | Đáp án là Tiện lợi. | nghe: Đáp ám là tiện lợi.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Câu 4, nghĩa là gì? | nghe: Câu 4, nghĩa là gì?
+[đọc liền câu] Câu 4, nghĩa là gì?
+[ghép Việt–Trung] Câu 4 | 总是 | nghĩa là gì?
+[Hà Nội Đoan Trang] 0.93 lần 1 | Đáp án là Lúc nào cũng. | nghe: Đáp ảnh là lúc nào cũng.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Câu 5, nghĩa là gì? | nghe: Câu 5. Nghĩa là gì?
+[đọc liền câu] Câu 5, nghĩa là gì?
+[ghép Việt–Trung] Câu 5 | 差不多 | nghĩa là gì?
+[Hà Nội Đoan Trang] 1.00 lần 3 | Đáp án là Khoảng, gần như. | nghe: Đáp án là khoảng, gần như...
+[Hà Nội Đoan Trang] 1.00 lần 1 | Bài học hôm nay đến đây là hết. Bạn nhớ được bao nhiêu từ? Comment cho mình biết và đăng ký kênh để học bài tiếp theo nhé! | nghe: Bài học hôm nay đến đây là hết.  Bạn nhớ được bao nhiêu từ.  Comment cho mình biết và đăng ký kênh để học bài tiếp theo nhé.
+XONG: out/HSK1 Bai 48 day du - Di xe buyt di lam.mp4  (340.3s, 123 câu đọc)
+XONG: out/Podcast Tap 16 - Nua dem khong ngu duoc.mp4  (137.1s, 27 câu đọc)
+CÒN LẠI (lượt sau):
