@@ -1,0 +1,68 @@
+{
+ "level": 1,
+ "lesson": 55,
+ "file": "HSK1 Bai 55 - Trai cay ngot chua",
+ "topic_zh": "又甜又酸",
+ "topic_vi": "Trái cây: ngọt hay chua?",
+ "badge": "5 từ · 1 phút",
+ "hook": "Người Trung bảo 'ăn giấm' là đang ghen đấy! Hôm nay mình học vị chua, vị ngọt nhé.",
+ "words": [
+  {
+   "hanzi": "香蕉",
+   "pinyin": "xiāngjiāo",
+   "vi": "Quả chuối",
+   "tip": "香 thơm + 蕉 chuối: chuối thơm",
+   "ex_hanzi": "我每天吃一个香蕉。",
+   "ex_pinyin": "Wǒ měitiān chī yí ge xiāngjiāo.",
+   "ex_vi": "Mỗi ngày mình ăn một quả chuối."
+  },
+  {
+   "hanzi": "西瓜",
+   "pinyin": "xīguā",
+   "vi": "Dưa hấu",
+   "tip": "Dưa đến từ phương Tây (西)",
+   "ex_hanzi": "夏天吃西瓜最好了。",
+   "ex_pinyin": "Xiàtiān chī xīguā zuì hǎo le.",
+   "ex_vi": "Mùa hè ăn dưa hấu là nhất."
+  },
+  {
+   "hanzi": "葡萄",
+   "pinyin": "pútao",
+   "vi": "Quả nho",
+   "tip": "Hai chữ đều có bộ thảo 艹 – là cây quả",
+   "ex_hanzi": "这些葡萄很甜。",
+   "ex_pinyin": "Zhèxiē pútao hěn tián.",
+   "ex_vi": "Chỗ nho này ngọt lắm."
+  },
+  {
+   "hanzi": "甜",
+   "pinyin": "tián",
+   "vi": "Ngọt",
+   "tip": "Có chữ 舌 (lưỡi): lưỡi thấy ngọt",
+   "ex_hanzi": "这个西瓜真甜！",
+   "ex_pinyin": "Zhège xīguā zhēn tián!",
+   "ex_vi": "Quả dưa hấu này ngọt quá!"
+  },
+  {
+   "hanzi": "酸",
+   "pinyin": "suān",
+   "vi": "Chua",
+   "tip": "Hán Việt: toan. 吃醋 (ăn giấm) nghĩa là ghen!",
+   "ex_hanzi": "葡萄有点儿酸。",
+   "ex_pinyin": "Pútao yǒudiǎnr suān.",
+   "ex_vi": "Nho hơi chua."
+  }
+ ],
+ "quiz": {
+  "hanzi": "甜",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Chua",
+   "Ngọt",
+   "Cay"
+  ],
+  "answer": 1,
+  "say_vi": "Bạn thích trái cây ngọt hay chua? Comment nhé!"
+ },
+ "caption": "Ngọt hay chua? 5 từ trái cây tiếng Trung 🍌🍉🍇 HSK1 Bài 55 #hoctiengtrung #tiengtrung #hsk1"
+}

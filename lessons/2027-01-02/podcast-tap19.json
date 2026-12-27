@@ -1,0 +1,163 @@
+{
+ "type": "podcast",
+ "episode": 19,
+ "level": "HSK 2–3",
+ "file": "Podcast Tap 19 - Lan dau nuoi meo",
+ "title_zh": "第一次养猫",
+ "title_pinyin": "Dì yī cì yǎng māo",
+ "title_vi": "Lần đầu nuôi mèo",
+ "intro_vi": "",
+ "lines": [
+  {
+   "who": "A",
+   "zh": "你看！这是我的新朋友。",
+   "pinyin": "Nǐ kàn! Zhè shì wǒ de xīn péngyou.",
+   "vi": "Cậu xem! Đây là bạn mới của mình."
+  },
+  {
+   "who": "B",
+   "zh": "哇，一只小猫！好可爱！",
+   "pinyin": "Wa, yì zhī xiǎo māo! Hǎo kě'ài!",
+   "vi": "Oa, một chú mèo con! Dễ thương quá!"
+  },
+  {
+   "who": "A",
+   "zh": "我昨天在楼下看见它，它自己在叫。",
+   "pinyin": "Wǒ zuótiān zài lóu xià kànjiàn tā, tā zìjǐ zài jiào.",
+   "vi": "Hôm qua mình thấy nó dưới tầng, nó kêu một mình."
+  },
+  {
+   "who": "B",
+   "zh": "所以你就带它回家了？",
+   "pinyin": "Suǒyǐ nǐ jiù dài tā huí jiā le?",
+   "vi": "Thế là cậu mang nó về nhà?"
+  },
+  {
+   "who": "A",
+   "zh": "对。可是我从来没养过猫。",
+   "pinyin": "Duì. Kěshì wǒ cónglái méi yǎngguo māo.",
+   "vi": "Ừ. Nhưng mình chưa nuôi mèo bao giờ."
+  },
+  {
+   "who": "B",
+   "zh": "它叫什么名字？",
+   "pinyin": "Tā jiào shénme míngzi?",
+   "vi": "Nó tên gì?"
+  },
+  {
+   "who": "A",
+   "zh": "还没有名字。你帮我想一个吧。",
+   "pinyin": "Hái méiyǒu míngzi. Nǐ bāng wǒ xiǎng yí ge ba.",
+   "vi": "Chưa có tên. Cậu nghĩ giúp mình một cái đi."
+  },
+  {
+   "who": "B",
+   "zh": "它是白色的，就叫雪球吧。",
+   "pinyin": "Tā shì báisè de, jiù jiào Xuěqiú ba.",
+   "vi": "Nó màu trắng, gọi là Cục Tuyết đi."
+  },
+  {
+   "who": "A",
+   "zh": "雪球！好听！",
+   "pinyin": "Xuěqiú! Hǎotīng!",
+   "vi": "Cục Tuyết! Hay quá!"
+  },
+  {
+   "who": "B",
+   "zh": "它吃东西了吗？",
+   "pinyin": "Tā chī dōngxi le ma?",
+   "vi": "Nó ăn gì chưa?"
+  },
+  {
+   "who": "A",
+   "zh": "吃了一点儿，可是它晚上一直叫。",
+   "pinyin": "Chī le yìdiǎnr, kěshì tā wǎnshang yìzhí jiào.",
+   "vi": "Ăn chút rồi, nhưng buổi tối nó kêu suốt."
+  },
+  {
+   "who": "B",
+   "zh": "它可能害怕。新地方，它还不习惯。",
+   "pinyin": "Tā kěnéng hàipà. Xīn dìfang, tā hái bù xíguàn.",
+   "vi": "Có lẽ nó sợ. Chỗ mới, nó chưa quen."
+  },
+  {
+   "who": "A",
+   "zh": "那我应该怎么办？",
+   "pinyin": "Nà wǒ yīnggāi zěnme bàn?",
+   "vi": "Vậy mình nên làm sao?"
+  },
+  {
+   "who": "B",
+   "zh": "多陪陪它，跟它说说话。",
+   "pinyin": "Duō péipei tā, gēn tā shuōshuo huà.",
+   "vi": "Ở bên nó nhiều, nói chuyện với nó."
+  },
+  {
+   "who": "A",
+   "zh": "它听得懂吗？",
+   "pinyin": "Tā tīng de dǒng ma?",
+   "vi": "Nó nghe hiểu không?"
+  },
+  {
+   "who": "B",
+   "zh": "听不懂，可是它知道你在。",
+   "pinyin": "Tīng bu dǒng, kěshì tā zhīdào nǐ zài.",
+   "vi": "Không hiểu đâu, nhưng nó biết cậu ở đó."
+  },
+  {
+   "who": "A",
+   "zh": "刚才它在我腿上睡着了。",
+   "pinyin": "Gāngcái tā zài wǒ tuǐ shang shuìzháo le.",
+   "vi": "Vừa nãy nó ngủ trên đùi mình."
+  },
+  {
+   "who": "B",
+   "zh": "你看，它已经开始喜欢你了。",
+   "pinyin": "Nǐ kàn, tā yǐjīng kāishǐ xǐhuan nǐ le.",
+   "vi": "Cậu thấy chưa, nó bắt đầu thích cậu rồi."
+  },
+  {
+   "who": "A",
+   "zh": "雪球，欢迎回家。",
+   "pinyin": "Xuěqiú, huānyíng huí jiā.",
+   "vi": "Cục Tuyết ơi, chào mừng về nhà."
+  },
+  {
+   "who": "B",
+   "zh": "它说：喵！",
+   "pinyin": "Tā shuō: miāo!",
+   "vi": "Nó nói: meo!"
+  }
+ ],
+ "vocab": [
+  {
+   "hanzi": "养",
+   "pinyin": "yǎng",
+   "vi": "Nuôi"
+  },
+  {
+   "hanzi": "从来",
+   "pinyin": "cónglái",
+   "vi": "Từ trước đến nay"
+  },
+  {
+   "hanzi": "害怕",
+   "pinyin": "hàipà",
+   "vi": "Sợ hãi"
+  },
+  {
+   "hanzi": "习惯",
+   "pinyin": "xíguàn",
+   "vi": "Quen, thói quen"
+  },
+  {
+   "hanzi": "听得懂",
+   "pinyin": "tīng de dǒng",
+   "vi": "Nghe hiểu"
+  }
+ ],
+ "question_zh": "你养过小动物吗？",
+ "outro_question_vi": "Bạn đã từng nuôi thú cưng chưa? Tên nó là gì?",
+ "outro_vi": "",
+ "caption": "Lần đầu nuôi mèo 🐱 Podcast tiếng Trung nghe để chữa lành, tập 19 #hoctiengtrung #tiengtrung #podcast"
+}

@@ -1,0 +1,260 @@
+{
+ "level": 1,
+ "lesson": 57,
+ "file": "HSK1 Bai 57 day du - Di cat toc",
+ "topic_zh": "去理发店",
+ "topic_vi": "Đi cắt tóc đầu năm",
+ "badge": "12 từ mới · hội thoại · quiz",
+ "hook": "'Soái ca' trong tiếng Trung là chữ gì? Và vì sao ai đi cắt tóc cũng có lúc hối hận? Học ngay 12 từ nhé!",
+ "words": [
+  {
+   "hanzi": "理发店",
+   "pinyin": "lǐfàdiàn",
+   "vi": "Tiệm cắt tóc",
+   "hanviet": "lý phát điếm",
+   "tip": "理 sửa + 发 tóc + 店 tiệm",
+   "ex_hanzi": "附近有理发店吗？",
+   "ex_pinyin": "Fùjìn yǒu lǐfàdiàn ma?",
+   "ex_vi": "Gần đây có tiệm cắt tóc không?"
+  },
+  {
+   "hanzi": "头发",
+   "pinyin": "tóufa",
+   "vi": "Tóc",
+   "hanviet": "đầu phát",
+   "tip": "发 trong 头发 đọc nhẹ",
+   "ex_hanzi": "我的头发太长了。",
+   "ex_pinyin": "Wǒ de tóufa tài cháng le.",
+   "ex_vi": "Tóc mình dài quá rồi."
+  },
+  {
+   "hanzi": "剪",
+   "pinyin": "jiǎn",
+   "vi": "Cắt (bằng kéo)",
+   "hanviet": "tiễn",
+   "tip": "Bên dưới có chữ 刀 (con dao)",
+   "ex_hanzi": "我想剪头发。",
+   "ex_pinyin": "Wǒ xiǎng jiǎn tóufa.",
+   "ex_vi": "Mình muốn cắt tóc."
+  },
+  {
+   "hanzi": "短",
+   "pinyin": "duǎn",
+   "vi": "Ngắn",
+   "hanviet": "đoản",
+   "tip": "Ngược với 长 (dài)",
+   "ex_hanzi": "别剪太短。",
+   "ex_pinyin": "Bié jiǎn tài duǎn.",
+   "ex_vi": "Đừng cắt ngắn quá."
+  },
+  {
+   "hanzi": "镜子",
+   "pinyin": "jìngzi",
+   "vi": "Cái gương",
+   "hanviet": "kính tử",
+   "tip": "Hán Việt: kính, như 'gương kính'",
+   "ex_hanzi": "你看看镜子。",
+   "ex_pinyin": "Nǐ kànkan jìngzi.",
+   "ex_vi": "Bạn soi gương xem."
+  },
+  {
+   "hanzi": "样子",
+   "pinyin": "yàngzi",
+   "vi": "Kiểu, dáng vẻ",
+   "hanviet": "dạng tử",
+   "tip": "Hỏi kiểu tóc: 你想要什么样子的?",
+   "ex_hanzi": "你想要什么样子的？",
+   "ex_pinyin": "Nǐ xiǎng yào shénme yàngzi de?",
+   "ex_vi": "Bạn muốn kiểu nào?"
+  },
+  {
+   "hanzi": "帅",
+   "pinyin": "shuài",
+   "vi": "Đẹp trai, ngầu",
+   "hanviet": "soái",
+   "tip": "Hán Việt: soái – 'soái ca' chính là đây!",
+   "ex_hanzi": "你今天真帅！",
+   "ex_pinyin": "Nǐ jīntiān zhēn shuài!",
+   "ex_vi": "Hôm nay bạn đẹp trai thật!"
+  },
+  {
+   "hanzi": "年轻",
+   "pinyin": "niánqīng",
+   "vi": "Trẻ",
+   "hanviet": "niên khinh",
+   "tip": "年 tuổi + 轻 nhẹ: tuổi còn nhẹ = trẻ",
+   "ex_hanzi": "你看起来很年轻。",
+   "ex_pinyin": "Nǐ kàn qǐlái hěn niánqīng.",
+   "ex_vi": "Trông bạn trẻ lắm."
+  },
+  {
+   "hanzi": "满意",
+   "pinyin": "mǎnyì",
+   "vi": "Hài lòng",
+   "hanviet": "mãn ý",
+   "tip": "Hán Việt: mãn ý – vừa ý",
+   "ex_hanzi": "你满意吗？",
+   "ex_pinyin": "Nǐ mǎnyì ma?",
+   "ex_vi": "Bạn hài lòng không?"
+  },
+  {
+   "hanzi": "后悔",
+   "pinyin": "hòuhuǐ",
+   "vi": "Hối hận",
+   "hanviet": "hậu hối",
+   "tip": "Hán Việt: hậu hối – hối hận về sau",
+   "ex_hanzi": "我有点儿后悔。",
+   "ex_pinyin": "Wǒ yǒudiǎnr hòuhuǐ.",
+   "ex_vi": "Mình hơi hối hận."
+  },
+  {
+   "hanzi": "不错",
+   "pinyin": "búcuò",
+   "vi": "Khá tốt",
+   "hanviet": "bất thác",
+   "tip": "不 không + 错 sai = không tệ đâu",
+   "ex_hanzi": "这个样子不错！",
+   "ex_pinyin": "Zhège yàngzi búcuò!",
+   "ex_vi": "Kiểu này được đấy!"
+  },
+  {
+   "hanzi": "有点儿",
+   "pinyin": "yǒudiǎnr",
+   "vi": "Hơi (không vừa ý)",
+   "tip": "Hay đi với điều không vui: 有点儿贵, 有点儿短",
+   "ex_hanzi": "有点儿短。",
+   "ex_pinyin": "Yǒudiǎnr duǎn.",
+   "ex_vi": "Hơi ngắn."
+  }
+ ],
+ "dialogue_title_zh": "在理发店",
+ "dialogue_title_vi": "Ở tiệm cắt tóc",
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "欢迎光临！你想剪头发吗？",
+   "pinyin": "Huānyíng guānglín! Nǐ xiǎng jiǎn tóufa ma?",
+   "vi": "Xin chào quý khách! Bạn muốn cắt tóc à?"
+  },
+  {
+   "who": "B",
+   "zh": "对，新年想换个样子。",
+   "pinyin": "Duì, xīnnián xiǎng huàn ge yàngzi.",
+   "vi": "Đúng, năm mới muốn đổi kiểu."
+  },
+  {
+   "who": "A",
+   "zh": "你想要什么样子的？",
+   "pinyin": "Nǐ xiǎng yào shénme yàngzi de?",
+   "vi": "Bạn muốn kiểu thế nào?"
+  },
+  {
+   "who": "B",
+   "zh": "短一点儿，帅一点儿。",
+   "pinyin": "Duǎn yìdiǎnr, shuài yìdiǎnr.",
+   "vi": "Ngắn hơn chút, ngầu hơn chút."
+  },
+  {
+   "who": "A",
+   "zh": "没问题，交给我吧。",
+   "pinyin": "Méi wèntí, jiāo gěi wǒ ba.",
+   "vi": "Không vấn đề, cứ giao cho tôi."
+  },
+  {
+   "who": "A",
+   "zh": "好了！你看看镜子。",
+   "pinyin": "Hǎo le! Nǐ kànkan jìngzi.",
+   "vi": "Xong rồi! Bạn soi gương xem."
+  },
+  {
+   "who": "B",
+   "zh": "啊……是不是有点儿太短了？",
+   "pinyin": "À…… shì bu shì yǒudiǎnr tài duǎn le?",
+   "vi": "Á… có phải hơi ngắn quá không?"
+  },
+  {
+   "who": "A",
+   "zh": "不短不短，很年轻，很帅！",
+   "pinyin": "Bù duǎn bù duǎn, hěn niánqīng, hěn shuài!",
+   "vi": "Không ngắn đâu, trông rất trẻ, rất ngầu!"
+  },
+  {
+   "who": "B",
+   "zh": "我有点儿后悔了……",
+   "pinyin": "Wǒ yǒudiǎnr hòuhuǐ le……",
+   "vi": "Mình hơi hối hận rồi…"
+  },
+  {
+   "who": "A",
+   "zh": "别后悔，头发会长的。",
+   "pinyin": "Bié hòuhuǐ, tóufa huì zhǎng de.",
+   "vi": "Đừng hối hận, tóc sẽ mọc lại mà."
+  },
+  {
+   "who": "B",
+   "zh": "好吧，看起来也不错。",
+   "pinyin": "Hǎo ba, kàn qǐlái yě búcuò.",
+   "vi": "Thôi được, trông cũng không tệ."
+  },
+  {
+   "who": "A",
+   "zh": "你满意就好！",
+   "pinyin": "Nǐ mǎnyì jiù hǎo!",
+   "vi": "Bạn hài lòng là được!"
+  }
+ ],
+ "quiz": [
+  {
+   "hanzi": "剪",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Cắt",
+    "Gội",
+    "Soi"
+   ],
+   "answer": 0
+  },
+  {
+   "hanzi": "短",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Dài",
+    "Ngắn",
+    "Trẻ"
+   ],
+   "answer": 1
+  },
+  {
+   "hanzi": "帅",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Xinh gái",
+    "Già",
+    "Đẹp trai"
+   ],
+   "answer": 2
+  },
+  {
+   "hanzi": "后悔",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Hối hận",
+    "Hài lòng",
+    "Hồi hộp"
+   ],
+   "answer": 0
+  },
+  {
+   "hanzi": "满意",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Khó chịu",
+    "Hài lòng",
+    "Không tệ"
+   ],
+   "answer": 1
+  }
+ ],
+ "outro_question_vi": "Bạn đã từng cắt tóc xong rồi hối hận chưa? Kể mình nghe với!",
+ "caption": "Đi cắt tóc đầu năm – 12 từ cần biết ✂️ HSK1 Bài 57 đầy đủ #hoctiengtrung #tiengtrung #hsk1"
+}

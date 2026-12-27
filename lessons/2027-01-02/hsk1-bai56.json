@@ -1,0 +1,68 @@
+{
+ "level": 1,
+ "lesson": 56,
+ "file": "HSK1 Bai 56 - Kho de quan trong",
+ "topic_zh": "难不难？",
+ "topic_vi": "Khó, đơn giản, quan trọng",
+ "badge": "5 từ · 1 phút",
+ "hook": "简单 là 'giản đơn' – người Trung nói ngược với người Việt! Còn từ nào ngược nữa?",
+ "words": [
+  {
+   "hanzi": "难",
+   "pinyin": "nán",
+   "vi": "Khó",
+   "tip": "Hán Việt: nan, như 'nan giải'",
+   "ex_hanzi": "汉语难不难？",
+   "ex_pinyin": "Hànyǔ nán bu nán?",
+   "ex_vi": "Tiếng Trung có khó không?"
+  },
+  {
+   "hanzi": "简单",
+   "pinyin": "jiǎndān",
+   "vi": "Đơn giản",
+   "tip": "Hán Việt: giản đơn – đảo lại là 'đơn giản'!",
+   "ex_hanzi": "这个题很简单。",
+   "ex_pinyin": "Zhège tí hěn jiǎndān.",
+   "ex_vi": "Câu này đơn giản lắm."
+  },
+  {
+   "hanzi": "重要",
+   "pinyin": "zhòngyào",
+   "vi": "Quan trọng",
+   "tip": "Hán Việt: trọng yếu",
+   "ex_hanzi": "身体最重要。",
+   "ex_pinyin": "Shēntǐ zuì zhòngyào.",
+   "ex_vi": "Sức khỏe là quan trọng nhất."
+  },
+  {
+   "hanzi": "有名",
+   "pinyin": "yǒumíng",
+   "vi": "Nổi tiếng",
+   "tip": "有 có + 名 tên: có tên tuổi",
+   "ex_hanzi": "这家饭店很有名。",
+   "ex_pinyin": "Zhè jiā fàndiàn hěn yǒumíng.",
+   "ex_vi": "Nhà hàng này rất nổi tiếng."
+  },
+  {
+   "hanzi": "特别",
+   "pinyin": "tèbié",
+   "vi": "Đặc biệt, cực kỳ",
+   "tip": "Đặt trước tính từ nghĩa là rất rất",
+   "ex_hanzi": "今天特别冷。",
+   "ex_pinyin": "Jīntiān tèbié lěng.",
+   "ex_vi": "Hôm nay lạnh cực kỳ."
+  }
+ ],
+ "quiz": {
+  "hanzi": "简单",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Khó",
+   "Đơn giản",
+   "Quan trọng"
+  ],
+  "answer": 1,
+  "say_vi": "Bạn thấy tiếng Trung khó hay đơn giản? Comment nhé!"
+ },
+ "caption": "Từ tiếng Trung nói ngược với tiếng Việt 🔄 HSK1 Bài 56 #hoctiengtrung #tiengtrung #hsk1"
+}
