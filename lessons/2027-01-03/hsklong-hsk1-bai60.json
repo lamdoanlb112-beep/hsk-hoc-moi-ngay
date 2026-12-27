@@ -1,0 +1,259 @@
+{
+ "level": 1,
+ "lesson": 60,
+ "file": "HSK1 Bai 60 day du - Hen ho lan dau",
+ "topic_zh": "第一次约会",
+ "topic_vi": "Buổi hẹn hò đầu tiên",
+ "badge": "12 từ mới · hội thoại · quiz",
+ "hook": "'Khẩn trương' trong tiếng Trung lại không có nghĩa là nhanh lên! Vậy là gì? Học 12 từ hẹn hò nhé.",
+ "words": [
+  {
+   "hanzi": "约会",
+   "pinyin": "yuēhuì",
+   "vi": "Hẹn hò",
+   "hanviet": "ước hội",
+   "tip": "约 hẹn + 会 gặp",
+   "ex_hanzi": "明天我有约会。",
+   "ex_pinyin": "Míngtiān wǒ yǒu yuēhuì.",
+   "ex_vi": "Mai mình có hẹn."
+  },
+  {
+   "hanzi": "紧张",
+   "pinyin": "jǐnzhāng",
+   "vi": "Hồi hộp, căng thẳng",
+   "hanviet": "khẩn trương",
+   "tip": "Hán Việt: khẩn trương – nhưng nghĩa là hồi hộp!",
+   "ex_hanzi": "别紧张。",
+   "ex_pinyin": "Bié jǐnzhāng.",
+   "ex_vi": "Đừng hồi hộp."
+  },
+  {
+   "hanzi": "害羞",
+   "pinyin": "hàixiū",
+   "vi": "Ngại ngùng",
+   "hanviet": "hại tu",
+   "tip": "Mặt đỏ lên là 害羞 rồi đó",
+   "ex_hanzi": "她有点儿害羞。",
+   "ex_pinyin": "Tā yǒudiǎnr hàixiū.",
+   "ex_vi": "Cô ấy hơi ngại."
+  },
+  {
+   "hanzi": "聊天",
+   "pinyin": "liáotiān",
+   "vi": "Trò chuyện",
+   "hanviet": "liêu thiên",
+   "tip": "Nói chuyện trên trời dưới đất (天 là trời)",
+   "ex_hanzi": "我们聊聊天吧。",
+   "ex_pinyin": "Wǒmen liáoliao tiān ba.",
+   "ex_vi": "Mình trò chuyện chút nhé."
+  },
+  {
+   "hanzi": "咖啡馆",
+   "pinyin": "kāfēiguǎn",
+   "vi": "Quán cà phê",
+   "tip": "咖啡 bạn học rồi + 馆 quán",
+   "ex_hanzi": "我们在咖啡馆见吧。",
+   "ex_pinyin": "Wǒmen zài kāfēiguǎn jiàn ba.",
+   "ex_vi": "Mình gặp ở quán cà phê nhé."
+  },
+  {
+   "hanzi": "微信",
+   "pinyin": "wēixìn",
+   "vi": "WeChat",
+   "hanviet": "vi tín",
+   "tip": "Ứng dụng nhắn tin số một Trung Quốc",
+   "ex_hanzi": "加个微信吧！",
+   "ex_pinyin": "Jiā ge wēixìn ba!",
+   "ex_vi": "Kết bạn WeChat nhé!"
+  },
+  {
+   "hanzi": "加",
+   "pinyin": "jiā",
+   "vi": "Thêm, kết bạn",
+   "hanviet": "gia",
+   "tip": "Hán Việt: gia, như 'gia tăng'",
+   "ex_hanzi": "我可以加你吗？",
+   "ex_pinyin": "Wǒ kěyǐ jiā nǐ ma?",
+   "ex_vi": "Mình kết bạn với bạn được không?"
+  },
+  {
+   "hanzi": "有意思",
+   "pinyin": "yǒu yìsi",
+   "vi": "Thú vị",
+   "tip": "Ngược lại là 没意思 = chán",
+   "ex_hanzi": "你很有意思。",
+   "ex_pinyin": "Nǐ hěn yǒu yìsi.",
+   "ex_vi": "Bạn thú vị thật."
+  },
+  {
+   "hanzi": "告诉",
+   "pinyin": "gàosu",
+   "vi": "Nói cho biết",
+   "hanviet": "cáo tố",
+   "tip": "告诉 + người + chuyện",
+   "ex_hanzi": "我告诉你一个秘密。",
+   "ex_pinyin": "Wǒ gàosu nǐ yí ge mìmì.",
+   "ex_vi": "Mình nói bạn nghe một bí mật."
+  },
+  {
+   "hanzi": "秘密",
+   "pinyin": "mìmì",
+   "vi": "Bí mật",
+   "hanviet": "bí mật",
+   "tip": "Hán Việt y hệt: bí mật!",
+   "ex_hanzi": "这是我们的秘密。",
+   "ex_pinyin": "Zhè shì wǒmen de mìmì.",
+   "ex_vi": "Đây là bí mật của chúng mình."
+  },
+  {
+   "hanzi": "其实",
+   "pinyin": "qíshí",
+   "vi": "Thật ra",
+   "hanviet": "kỳ thực",
+   "tip": "Hán Việt: kỳ thực",
+   "ex_hanzi": "其实我也很紧张。",
+   "ex_pinyin": "Qíshí wǒ yě hěn jǐnzhāng.",
+   "ex_vi": "Thật ra mình cũng hồi hộp lắm."
+  },
+  {
+   "hanzi": "感觉",
+   "pinyin": "gǎnjué",
+   "vi": "Cảm thấy",
+   "hanviet": "cảm giác",
+   "tip": "Y hệt tiếng Việt: cảm giác",
+   "ex_hanzi": "我感觉很开心。",
+   "ex_pinyin": "Wǒ gǎnjué hěn kāixīn.",
+   "ex_vi": "Mình cảm thấy rất vui."
+  }
+ ],
+ "dialogue_title_zh": "第一次约会",
+ "dialogue_title_vi": "Lần đầu hẹn hò",
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "你好！等很久了吗？",
+   "pinyin": "Nǐ hǎo! Děng hěn jiǔ le ma?",
+   "vi": "Chào bạn! Đợi lâu chưa?"
+  },
+  {
+   "who": "B",
+   "zh": "没有，我也刚到。",
+   "pinyin": "Méiyǒu, wǒ yě gāng dào.",
+   "vi": "Chưa, mình cũng vừa tới."
+  },
+  {
+   "who": "A",
+   "zh": "这个咖啡馆很漂亮。",
+   "pinyin": "Zhège kāfēiguǎn hěn piàoliang.",
+   "vi": "Quán cà phê này đẹp thật."
+  },
+  {
+   "who": "B",
+   "zh": "是啊。你好像有点儿紧张？",
+   "pinyin": "Shì a. Nǐ hǎoxiàng yǒudiǎnr jǐnzhāng?",
+   "vi": "Ừ. Hình như bạn hơi hồi hộp?"
+  },
+  {
+   "who": "A",
+   "zh": "其实……这是我第一次约会。",
+   "pinyin": "Qíshí…… zhè shì wǒ dì yī cì yuēhuì.",
+   "vi": "Thật ra… đây là lần đầu mình hẹn hò."
+  },
+  {
+   "who": "B",
+   "zh": "我告诉你一个秘密，我也是。",
+   "pinyin": "Wǒ gàosu nǐ yí ge mìmì, wǒ yě shì.",
+   "vi": "Mình nói bạn nghe một bí mật, mình cũng vậy."
+  },
+  {
+   "who": "A",
+   "zh": "真的吗？哈哈，那我不紧张了。",
+   "pinyin": "Zhēn de ma? Hāha, nà wǒ bù jǐnzhāng le.",
+   "vi": "Thật hả? Haha, vậy mình hết hồi hộp rồi."
+  },
+  {
+   "who": "B",
+   "zh": "你别害羞，我们聊聊天吧。",
+   "pinyin": "Nǐ bié hàixiū, wǒmen liáoliao tiān ba.",
+   "vi": "Bạn đừng ngại, mình trò chuyện chút đi."
+  },
+  {
+   "who": "A",
+   "zh": "跟你聊天很有意思。",
+   "pinyin": "Gēn nǐ liáotiān hěn yǒu yìsi.",
+   "vi": "Trò chuyện với bạn thú vị thật."
+  },
+  {
+   "who": "B",
+   "zh": "我感觉也很好。",
+   "pinyin": "Wǒ gǎnjué yě hěn hǎo.",
+   "vi": "Mình cũng thấy rất vui."
+  },
+  {
+   "who": "A",
+   "zh": "我可以加你微信吗？",
+   "pinyin": "Wǒ kěyǐ jiā nǐ wēixìn ma?",
+   "vi": "Mình kết bạn WeChat với bạn được không?"
+  },
+  {
+   "who": "B",
+   "zh": "当然可以！下次见！",
+   "pinyin": "Dāngrán kěyǐ! Xià cì jiàn!",
+   "vi": "Tất nhiên rồi! Hẹn lần sau nhé!"
+  }
+ ],
+ "quiz": [
+  {
+   "hanzi": "约会",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Hẹn hò",
+    "Họp",
+    "Đi làm"
+   ],
+   "answer": 0
+  },
+  {
+   "hanzi": "紧张",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Nhanh lên",
+    "Hồi hộp",
+    "Vui vẻ"
+   ],
+   "answer": 1
+  },
+  {
+   "hanzi": "其实",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Bí mật",
+    "Cảm thấy",
+    "Thật ra"
+   ],
+   "answer": 2
+  },
+  {
+   "hanzi": "秘密",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Bí mật",
+    "Thú vị",
+    "Ngại ngùng"
+   ],
+   "answer": 0
+  },
+  {
+   "hanzi": "聊天",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Nhắn tin",
+    "Trò chuyện",
+    "Uống cà phê"
+   ],
+   "answer": 1
+  }
+ ],
+ "outro_question_vi": "Lần hẹn đầu tiên của bạn có hồi hộp không? Kể mình nghe với!",
+ "caption": "12 từ cho buổi hẹn hò đầu tiên 💕 HSK1 Bài 60 đầy đủ #hoctiengtrung #tiengtrung #hsk1"
+}

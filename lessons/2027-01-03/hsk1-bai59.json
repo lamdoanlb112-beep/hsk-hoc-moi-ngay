@@ -1,0 +1,68 @@
+{
+ "level": 1,
+ "lesson": 59,
+ "file": "HSK1 Bai 59 - No khat buon ngu",
+ "topic_zh": "饱了，困了",
+ "topic_vi": "No, khát, buồn ngủ, đau",
+ "badge": "5 từ · 1 phút",
+ "hook": "Nghỉ lễ ăn uống xong, câu bạn hay nói nhất là gì? 5 chữ này nói hết cảm giác của bạn!",
+ "words": [
+  {
+   "hanzi": "饱",
+   "pinyin": "bǎo",
+   "vi": "No",
+   "tip": "Bộ 饣(ăn) bên trái. Ăn xong nói 我吃饱了",
+   "ex_hanzi": "我吃饱了。",
+   "ex_pinyin": "Wǒ chī bǎo le.",
+   "ex_vi": "Mình no rồi."
+  },
+  {
+   "hanzi": "渴",
+   "pinyin": "kě",
+   "vi": "Khát",
+   "tip": "Bộ 氵(nước): khát thì cần nước",
+   "ex_hanzi": "我渴了，想喝水。",
+   "ex_pinyin": "Wǒ kě le, xiǎng hē shuǐ.",
+   "ex_vi": "Mình khát rồi, muốn uống nước."
+  },
+  {
+   "hanzi": "困",
+   "pinyin": "kùn",
+   "vi": "Buồn ngủ",
+   "tip": "Cây 木 bị nhốt trong ô vuông – rũ ra buồn ngủ",
+   "ex_hanzi": "我好困啊。",
+   "ex_pinyin": "Wǒ hǎo kùn a.",
+   "ex_vi": "Mình buồn ngủ quá."
+  },
+  {
+   "hanzi": "疼",
+   "pinyin": "téng",
+   "vi": "Đau",
+   "tip": "Bộ 疒 (bệnh) bao bên ngoài",
+   "ex_hanzi": "我头疼。",
+   "ex_pinyin": "Wǒ tóu téng.",
+   "ex_vi": "Mình đau đầu."
+  },
+  {
+   "hanzi": "胖",
+   "pinyin": "pàng",
+   "vi": "Béo, mập",
+   "tip": "Ngược với 瘦 (gầy)",
+   "ex_hanzi": "假期吃太多，我胖了。",
+   "ex_pinyin": "Jiàqī chī tài duō, wǒ pàng le.",
+   "ex_vi": "Kỳ nghỉ ăn nhiều quá, mình béo lên rồi."
+  }
+ ],
+ "quiz": {
+  "hanzi": "困",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Khát",
+   "Buồn ngủ",
+   "No"
+  ],
+  "answer": 1,
+  "say_vi": "Giờ bạn đang no, khát hay buồn ngủ? Comment nhé!"
+ },
+ "caption": "No, khát, buồn ngủ tiếng Trung nói sao? 😴 HSK1 Bài 59 #hoctiengtrung #tiengtrung #hsk1"
+}

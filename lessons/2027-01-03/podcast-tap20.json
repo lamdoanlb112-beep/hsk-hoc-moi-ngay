@@ -1,0 +1,163 @@
+{
+ "type": "podcast",
+ "episode": 20,
+ "level": "HSK 2–3",
+ "file": "Podcast Tap 20 - Toi Chu nhat khong muon di lam",
+ "title_zh": "星期天晚上不想上班",
+ "title_pinyin": "Xīngqītiān wǎnshang bù xiǎng shàngbān",
+ "title_vi": "Tối Chủ nhật không muốn đi làm",
+ "intro_vi": "",
+ "lines": [
+  {
+   "who": "A",
+   "zh": "唉，明天又要上班了。",
+   "pinyin": "Ài, míngtiān yòu yào shàngbān le.",
+   "vi": "Haiz, mai lại phải đi làm rồi."
+  },
+  {
+   "who": "B",
+   "zh": "假期过得太快了。",
+   "pinyin": "Jiàqī guò de tài kuài le.",
+   "vi": "Kỳ nghỉ trôi qua nhanh quá."
+  },
+  {
+   "who": "A",
+   "zh": "我感觉才休息了一天。",
+   "pinyin": "Wǒ gǎnjué cái xiūxi le yì tiān.",
+   "vi": "Mình cảm giác mới nghỉ được một ngày."
+  },
+  {
+   "who": "B",
+   "zh": "其实我们休息了三天。",
+   "pinyin": "Qíshí wǒmen xiūxi le sān tiān.",
+   "vi": "Thật ra mình nghỉ ba ngày rồi đấy."
+  },
+  {
+   "who": "A",
+   "zh": "为什么星期天晚上总是这么难过？",
+   "pinyin": "Wèishénme xīngqītiān wǎnshang zǒngshì zhème nánguò?",
+   "vi": "Sao tối Chủ nhật lúc nào cũng buồn thế nhỉ?"
+  },
+  {
+   "who": "B",
+   "zh": "因为你在想明天，不在想今天。",
+   "pinyin": "Yīnwèi nǐ zài xiǎng míngtiān, bú zài xiǎng jīntiān.",
+   "vi": "Vì cậu đang nghĩ về ngày mai, chứ không nghĩ về hôm nay."
+  },
+  {
+   "who": "A",
+   "zh": "今天还有什么？",
+   "pinyin": "Jīntiān hái yǒu shénme?",
+   "vi": "Hôm nay còn gì nữa đâu?"
+  },
+  {
+   "who": "B",
+   "zh": "还有三个小时啊。",
+   "pinyin": "Hái yǒu sān ge xiǎoshí a.",
+   "vi": "Còn ba tiếng nữa mà."
+  },
+  {
+   "who": "A",
+   "zh": "三个小时能做什么？",
+   "pinyin": "Sān ge xiǎoshí néng zuò shénme?",
+   "vi": "Ba tiếng thì làm được gì?"
+  },
+  {
+   "who": "B",
+   "zh": "能看一部电影，洗个热水澡，早点儿睡觉。",
+   "pinyin": "Néng kàn yí bù diànyǐng, xǐ ge rè shuǐ zǎo, zǎo diǎnr shuìjiào.",
+   "vi": "Xem được một bộ phim, tắm nước nóng, rồi ngủ sớm."
+  },
+  {
+   "who": "A",
+   "zh": "听起来不错。",
+   "pinyin": "Tīng qǐlái búcuò.",
+   "vi": "Nghe cũng được đấy."
+  },
+  {
+   "who": "B",
+   "zh": "还可以准备一下明天的衣服。",
+   "pinyin": "Hái kěyǐ zhǔnbèi yíxià míngtiān de yīfu.",
+   "vi": "Còn có thể chuẩn bị quần áo cho ngày mai."
+  },
+  {
+   "who": "A",
+   "zh": "这样明天早上就不着急了。",
+   "pinyin": "Zhèyàng míngtiān zǎoshang jiù bù zháojí le.",
+   "vi": "Như vậy sáng mai đỡ vội."
+  },
+  {
+   "who": "B",
+   "zh": "对。明天的事，明天再说。",
+   "pinyin": "Duì. Míngtiān de shì, míngtiān zài shuō.",
+   "vi": "Đúng. Chuyện ngày mai, để mai tính."
+  },
+  {
+   "who": "A",
+   "zh": "那我们周末再见？",
+   "pinyin": "Nà wǒmen zhōumò zài jiàn?",
+   "vi": "Vậy cuối tuần gặp lại nhé?"
+  },
+  {
+   "who": "B",
+   "zh": "好。这个星期，我们都加油。",
+   "pinyin": "Hǎo. Zhège xīngqī, wǒmen dōu jiāyóu.",
+   "vi": "Ừ. Tuần này, cả hai cùng cố lên."
+  },
+  {
+   "who": "A",
+   "zh": "我给自己定一个小目标。",
+   "pinyin": "Wǒ gěi zìjǐ dìng yí ge xiǎo mùbiāo.",
+   "vi": "Mình đặt cho mình một mục tiêu nhỏ."
+  },
+  {
+   "who": "B",
+   "zh": "什么目标？",
+   "pinyin": "Shénme mùbiāo?",
+   "vi": "Mục tiêu gì?"
+  },
+  {
+   "who": "A",
+   "zh": "每天下班以后，对自己说：辛苦了。",
+   "pinyin": "Měitiān xiàbān yǐhòu, duì zìjǐ shuō: xīnkǔ le.",
+   "vi": "Mỗi ngày tan làm, tự nói với mình: vất vả rồi."
+  },
+  {
+   "who": "B",
+   "zh": "这个目标很好。晚安！",
+   "pinyin": "Zhège mùbiāo hěn hǎo. Wǎn'ān!",
+   "vi": "Mục tiêu hay đấy. Ngủ ngon nhé!"
+  }
+ ],
+ "vocab": [
+  {
+   "hanzi": "才",
+   "pinyin": "cái",
+   "vi": "Mới (chỉ mới)"
+  },
+  {
+   "hanzi": "着急",
+   "pinyin": "zháojí",
+   "vi": "Vội, sốt ruột"
+  },
+  {
+   "hanzi": "目标",
+   "pinyin": "mùbiāo",
+   "vi": "Mục tiêu"
+  },
+  {
+   "hanzi": "再说",
+   "pinyin": "zài shuō",
+   "vi": "Để sau hãy tính"
+  },
+  {
+   "hanzi": "听起来",
+   "pinyin": "tīng qǐlái",
+   "vi": "Nghe có vẻ"
+  }
+ ],
+ "question_zh": "星期天晚上，你一般做什么？",
+ "outro_question_vi": "Tối Chủ nhật bạn thường làm gì?",
+ "outro_vi": "",
+ "caption": "Tối Chủ nhật không muốn đi làm 🌙 Podcast tiếng Trung nghe để chữa lành, tập 20 #hoctiengtrung #tiengtrung #podcast #chualanh"
+}

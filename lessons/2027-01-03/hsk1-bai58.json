@@ -1,0 +1,68 @@
+{
+ "level": 1,
+ "lesson": 58,
+ "file": "HSK1 Bai 58 - Con vat nong trai",
+ "topic_zh": "马牛羊",
+ "topic_vi": "Con vật ở nông trại",
+ "badge": "5 từ · 1 phút",
+ "hook": "Khen ai giỏi quá, người Trung lại bảo… 'bạn bò quá'! Tại sao vậy?",
+ "words": [
+  {
+   "hanzi": "马",
+   "pinyin": "mǎ",
+   "vi": "Con ngựa",
+   "tip": "Hán Việt: mã. 妈 (mẹ) có chữ 马 bên phải nên đọc giống!",
+   "ex_hanzi": "这匹马跑得很快。",
+   "ex_pinyin": "Zhè pǐ mǎ pǎo de hěn kuài.",
+   "ex_vi": "Con ngựa này chạy rất nhanh."
+  },
+  {
+   "hanzi": "牛",
+   "pinyin": "niú",
+   "vi": "Con bò, con trâu",
+   "tip": "Khen ai giỏi, người Trung nói: 你真牛!",
+   "ex_hanzi": "你真牛！",
+   "ex_pinyin": "Nǐ zhēn niú!",
+   "ex_vi": "Bạn đỉnh thật!"
+  },
+  {
+   "hanzi": "羊",
+   "pinyin": "yáng",
+   "vi": "Con dê, con cừu",
+   "tip": "Hán Việt: dương. Nhìn như mặt dê có sừng",
+   "ex_hanzi": "山上有很多羊。",
+   "ex_pinyin": "Shān shang yǒu hěn duō yáng.",
+   "ex_vi": "Trên núi có nhiều dê."
+  },
+  {
+   "hanzi": "猪",
+   "pinyin": "zhū",
+   "vi": "Con lợn",
+   "tip": "Gọi bạn thân là 小猪 – yêu chứ không phải chê!",
+   "ex_hanzi": "你是小猪吗？",
+   "ex_pinyin": "Nǐ shì xiǎo zhū ma?",
+   "ex_vi": "Bạn là heo con à?"
+  },
+  {
+   "hanzi": "鸡",
+   "pinyin": "jī",
+   "vi": "Con gà",
+   "tip": "鸡蛋 là trứng gà – bạn học rồi đó!",
+   "ex_hanzi": "我家有三只鸡。",
+   "ex_pinyin": "Wǒ jiā yǒu sān zhī jī.",
+   "ex_vi": "Nhà mình có ba con gà."
+  }
+ ],
+ "quiz": {
+  "hanzi": "牛",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Con ngựa",
+   "Con bò",
+   "Con lợn"
+  ],
+  "answer": 1,
+  "say_vi": "Bạn tuổi con gì? Comment nhé!"
+ },
+ "caption": "Khen ai giỏi lại bảo 'bò quá'? 🐮 HSK1 Bài 58 #hoctiengtrung #tiengtrung #hsk1"
+}
