@@ -1,3 +1,4 @@
 Sửa file này (thêm 1 dòng) rồi push để GitHub chạy tiếp các bài chưa dựng.
 Dung bai tieng Anh 16-12
 Dung bai tieng Anh 5-8
+Chay tiep 27/12 22:30 - bai 58-60, podcast 20
