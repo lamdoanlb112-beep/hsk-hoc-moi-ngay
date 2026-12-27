@@ -1,0 +1,138 @@
+XONG: out/Podcast Tap 19 - Lan dau nuoi meo.mp4  (144.5s, 27 câu đọc)
+[0;93m2026-12-27 14:33:00.174544171 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.90 lần 4 | HSK 1, bài 58. Khen ai giỏi quá, người Trung lại bảo, 'bạn bò quá'! Tại sao vậy? | nghe: Hs K1-78, khên ai giỏi quá, người chung lại bảo bạn bò quá, tại sao vậy?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Con ngựa | nghe: Con ngựa
+[Hà Nội Đoan Trang] 1.00 lần 1 | Con ngựa này chạy rất nhanh. | nghe: Con ngựa này chạy rất nhanh.
+[Hà Nội Đoan Trang] 0.87 lần 5 | Con bò, con trâu | nghe: Con bò, con châu.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Bạn đỉnh thật! | nghe: bạn đỉnh thật
+[Hà Nội Đoan Trang] 0.89 lần 5 | Con dê, con cừu | nghe: Con dê, con củ. (cắt từ câu)
+[Hà Nội Đoan Trang] 1.00 lần 1 | Trên núi có nhiều dê. | nghe: Trên núi có nhiều dê.
+[Hà Nội Đoan Trang] 1.00 lần 5 | Con lợn | nghe: Con lợn (cắt từ câu)
+[Hà Nội Đoan Trang] 0.94 lần 1 | Bạn là heo con à? | nghe: Bạn là Hèo Con à?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Con gà | nghe: Con gà
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nhà mình có ba con gà. | nghe: Nhà mình có 3 con gà.
+[Hà Nội Đoan Trang] 0.94 lần 1 | Đố vui! Chữ này nghĩa là gì? | nghe: Đấu vui, chữ này nghĩa là gì?
+[Hà Nội Đoan Trang] 1.00 lần 2 | Đáp án là B: Con bò! | nghe: Đáp án là B con bò.
+[Hà Nội Đoan Trang] 0.91 lần 1 | Bạn tuổi con gì? Comment nhé! | nghe: Bạn tối con gì? Comment nhá!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhớ đăng ký kênh để học mỗi ngày nhé!
+khung 0 / 2175
+khung 600 / 2175
+khung 1200 / 2175
+khung 1800 / 2175
+lỗi trang: []
+XONG (phim bài học): out/HSK1 Bai 58 - Con vat nong trai.mp4  (72.5s, 31 câu đọc)
+[0;93m2026-12-27 14:36:37.239925529 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.91 lần 1 | HSK 1, bài 59. Nghỉ lễ ăn uống xong, câu bạn hay nói nhất là gì? 5 chữ này nói hết cảm giác của bạn! | nghe: H.F.K1-59, nhỉ lễ ăn uống xong, cô bạn hay nói nhất là gì?  Nằm chữ này nói hết cảm giác của bạn.
+[Hà Nội Đoan Trang] 0.80 lần 5 | No | nghe: Nào!
+[Hà Nội Đoan Trang] 0.91 lần 5 | Mình no rồi. | nghe: Mình ná rồi.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Khát | nghe: Khát?
+[Hà Nội Đoan Trang] 0.93 lần 1 | Mình khát rồi, muốn uống nước. | nghe: Mình khắp rồi, muốn uống nước.
+[Hà Nội Đoan Trang] 0.88 lần 5 | Buồn ngủ | nghe: Buồn ngũ (cắt từ câu)
+[Hà Nội Đoan Trang] 1.00 lần 2 | Mình buồn ngủ quá. | nghe: Mình buồn ngủ quá!
+[Hà Nội Đoan Trang] 1.00 lần 2 | Đau | nghe: Đau.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình đau đầu. | nghe: Mình đau đầu.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Béo, mập | nghe: Béo Mập
+[Hà Nội Đoan Trang] 0.92 lần 3 | Kỳ nghỉ ăn nhiều quá, mình béo lên rồi. | nghe: Kì nghỉ ăn nhiều quá, mình đèo lên rồi.
+[Hà Nội Đoan Trang] 0.96 lần 1 | Đố vui! Chữ này nghĩa là gì? | nghe: Đồ vui. Chữ này nghĩa là gì?
+[Hà Nội Đoan Trang] 0.93 lần 1 | Đáp án là B: Buồn ngủ! | nghe: Đá Phán là B, buồn ngủ.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Giờ bạn đang no, khát hay buồn ngủ? Comment nhé! | nghe: Giờ bạn đang no khát hay buồn ngủ, comment nhé!
+[Hà Nội Đoan Trang] 0.97 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhớ đăng ký kênh để học mỗi ngày nhá!
+khung 0 / 2183
+khung 600 / 2183
+khung 1200 / 2183
+khung 1800 / 2183
+lỗi trang: []
+XONG (phim bài học): out/HSK1 Bai 59 - No khat buon ngu.mp4  (72.8s, 31 câu đọc)
+[0;93m2026-12-27 14:39:46.699851068 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.95 lần 1 | HSK 1, bài 60: Buổi hẹn hò đầu tiên. 'Khẩn trương' trong tiếng Trung lại không có nghĩa là nhanh lên! Vậy là gì? Học 12 từ hẹn hò nhé. | nghe: HXK1-760 buổi hẹn hò đầu tiên. Khẩn trương trong tiếng chung lại không có nghĩa là nhanh lên. Vậy là gì? Học 12 từ hẹn hò nhé.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Hôm nay chúng ta học 12 từ mới, một đoạn hội thoại và làm quiz cuối bài. Bắt đầu nhé! | nghe: Hôm nay chúng ta học 12 từ mới, một đoạn hội thoại và làm quiz cuối bài. Bắt đầu nhé!
+[Hà Nội Đoan Trang] 1.00 lần 5 | Hẹn hò | nghe: Hẹn hò! (cắt từ câu)
+[Hà Nội Đoan Trang] 1.00 lần 1 | hẹn, gặp. | nghe: Hẹn gặp.
+[đọc liền câu] hẹn, gặp.
+[ghép Việt–Trung] 约 | hẹn | 会 | gặp
+[Hà Nội Đoan Trang] 0.97 lần 5 | Mai mình có hẹn. | nghe: Mai mình có hẹ! (cắt từ câu)
+[Hà Nội Đoan Trang] 1.00 lần 1 | Hồi hộp, căng thẳng | nghe: Hồi hộp căng thẳng!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Hán Việt: khẩn trương – nhưng nghĩa là hồi hộp! | nghe: Hán Việt khẩn trương nhưng nghĩa là hồi hộp.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Đừng hồi hộp. | nghe: Đừng hồi hộp!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Ngại ngùng | nghe: Ngại ngùng
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mặt đỏ lên là, rồi đó. | nghe: Mặt đỏ lên là, rồi đó.
+[đọc liền câu] Mặt đỏ lên là, rồi đó.
+[ghép Việt–Trung] Mặt đỏ lên là | 害羞 | rồi đó
+[Hà Nội Đoan Trang] 1.00 lần 1 | Cô ấy hơi ngại. | nghe: Cô ấy hơi ngại.
+[Hà Nội Đoan Trang] 0.70 lần 5 | Trò chuyện | nghe: Dạo chuyện
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nói chuyện trên trời dưới đất, là trời. | nghe: Nói chuyện trên trời dưới đất là trời.
+[đọc liền câu] Nói chuyện trên trời dưới đất, là trời.
+[ghép Việt–Trung] Nói chuyện trên trời dưới đất | 天 | là trời
+[Hà Nội Đoan Trang] 0.92 lần 3 | Mình trò chuyện chút nhé. | nghe: Mình trò chuyện trút nhé.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Quán cà phê | nghe: Quán cà phê
+[Hà Nội Đoan Trang] 1.00 lần 1 | bạn học rồi, quán. | nghe: Bạn học rồi, quán!
+[đọc liền câu] bạn học rồi, quán.
+[ghép Việt–Trung] 咖啡 | bạn học rồi | 馆 | quán
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình gặp ở quán cà phê nhé. | nghe: Mình gặp ở quán cà phê nhé!
+[Hà Nội Đoan Trang] 0.86 lần 5 | WeChat | nghe: À, WeChat? (cắt từ câu)
+[Hà Nội Đoan Trang] 0.99 lần 2 | Ứng dụng nhắn tin số một Trung Quốc | nghe: Tứng dụng nhắn tin số 1 Trung Quốc.
+[Hà Nội Đoan Trang] 0.79 lần 5 | Kết bạn WeChat nhé! | nghe: Kết bạn quỳ chát nhé!
+[Hà Nội Đoan Trang] 0.96 lần 5 | Thêm, kết bạn | nghe: Thêm kết bạng
+[Hà Nội Đoan Trang] 0.88 lần 5 | Hán Việt: gia, như 'gia tăng' | nghe: Hán việc, gia nhiều gia tăng.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình kết bạn với bạn được không? | nghe: Mình kết bạn với bạn được không?
+[Hà Nội Đoan Trang] 1.00 lần 2 | Thú vị | nghe: Thú vị
+[Hà Nội Đoan Trang] 1.00 lần 1 | Ngược lại là, chán. | nghe: Ngược lại là chán.
+[Hà Nội Đoan Trang] 0.94 lần 1 | Ngược lại là, chán. | nghe: Ngược lại là chắn.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Ngược lại là, chán. | nghe: Ngược lại là chán.
+[đọc liền câu] Ngược lại là, chán.
+[ghép Việt–Trung] Ngược lại là | 没意思 | chán
+[Hà Nội Đoan Trang] 0.93 lần 1 | Bạn thú vị thật. | nghe: Bản thú vị thật.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nói cho biết | nghe: Nói cho biết.
+[Hà Nội Đoan Trang] 1.00 lần 2 | người, chuyện | nghe: Người chuyện
+[ghép Việt–Trung] 告诉 | người + chuyện
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình nói bạn nghe một bí mật. | nghe: Mình nói bạn nghe một bí mật.
+[Hà Nội Đoan Trang] 1.00 lần 4 | Bí mật | nghe: Bí mật
+[Hà Nội Đoan Trang] 0.98 lần 1 | Hán Việt y hệt: bí mật! | nghe: Hán Việt y hệ bí mật
+[Hà Nội Đoan Trang] 0.98 lần 1 | Đây là bí mật của chúng mình. | nghe: Đây là bín mật của chúng mình.
+[Hà Nội Đoan Trang] 1.00 lần 5 | Thật ra | nghe: Thật ra! (cắt từ câu)
+[Hà Nội Đoan Trang] 0.90 lần 3 | Hán Việt: kỳ thực | nghe: Hắn Việt, kỳ thự.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Thật ra mình cũng hồi hộp lắm. | nghe: Thật ra mình cũng hồi hộp lắm
+[Hà Nội Đoan Trang] 1.00 lần 5 | Cảm thấy | nghe: Cảm thấy! (cắt từ câu)
+[Hà Nội Đoan Trang] 0.98 lần 4 | Y hệt tiếng Việt: cảm giác | nghe: Y Hệ tiếng Việt, Cảm giác!
+[Hà Nội Đoan Trang] 0.95 lần 1 | Mình cảm thấy rất vui. | nghe: Bình cảm thấy rất vui.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Bây giờ cùng nghe một đoạn hội thoại dùng các từ vừa học nhé! | nghe: Bây giờ cùng nghe một đoạn hội thoại dùng các từ vừa học nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Chào bạn! Đợi lâu chưa? | nghe: Chào bạn, đợi lâu chưa?
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Chưa, mình cũng vừa tới. | nghe: Chưa, mình cũng vừa tới.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Quán cà phê này đẹp thật. | nghe: Quán cà phê này đẹp thật.
+[Hà Nội Thiền Tâm Đức] 0.98 lần 1 | Ừ. Hình như bạn hơi hồi hộp? | nghe: Ừ, thình như bạn hơi hồi hộp.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Thật ra, đây là lần đầu mình hẹn hò. | nghe: Thật ra, đây là lần đầu mình hẹn hò.
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Mình nói bạn nghe một bí mật, mình cũng vậy. | nghe: Mình nói bạn nghe một bí mật, mình cũng vậy.
+[Hà Nội Đoan Trang] 0.99 lần 3 | Thật hả? Haha, vậy mình hết hồi hộp rồi. | nghe: Thật hả? Ha ha! Vậy mình hết hồi hộp rồi!
+[Hà Nội Thiền Tâm Đức] 0.92 lần 1 | Bạn đừng ngại, mình trò chuyện chút đi. | nghe: Bạn đừng ngại mình cho chuyện chút đi.
+[Hà Nội Đoan Trang] 0.97 lần 1 | Trò chuyện với bạn thú vị thật. | nghe: trò chuyện với bản thú vị thật.
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Mình cũng thấy rất vui. | nghe: Mình cũng thấy rất vui.
+[Hà Nội Đoan Trang] 0.97 lần 3 | Mình kết bạn WeChat với bạn được không? | nghe: Mình kết bản WeChat với bạn được không?
+[Hà Nội Thiền Tâm Đức] 0.93 lần 1 | Tất nhiên rồi! Hẹn lần sau nhé! | nghe: Tức nhiên rồi, hẹn lần sau nhé!
+[Hà Nội Đoan Trang] 0.91 lần 1 | Ôn tập nhanh. Đọc to theo mình nhé! | nghe: Uống tập nhanh, đọc to theo mình nha.
+[Hà Nội Đoan Trang] 0.94 lần 2 | Câu 1, nghĩa là gì? | nghe: Cậu 1, nghĩa là gì?
+[đọc liền câu] Câu 1, nghĩa là gì?
+[ghép Việt–Trung] Câu 1 | 约会 | nghĩa là gì?
+[Hà Nội Đoan Trang] 0.94 lần 4 | Đáp án là Hẹn hò. | nghe: Đắp án là hẹn hò.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Câu 2, nghĩa là gì? | nghe: Câu 2, nghĩa là gì?
+[đọc liền câu] Câu 2, nghĩa là gì?
+[ghép Việt–Trung] Câu 2 | 紧张 | nghĩa là gì?
+[Hà Nội Đoan Trang] 0.94 lần 1 | Đáp án là Hồi hộp. | nghe: Đắp án là hồi hộp.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Câu 3, nghĩa là gì? | nghe: Câu 3, nghĩa là gì?
+[đọc liền câu] Câu 3, nghĩa là gì?
+[ghép Việt–Trung] Câu 3 | 其实 | nghĩa là gì?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Đáp án là Thật ra. | nghe: Đáp án là thật ra.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Câu 4, nghĩa là gì? | nghe: Câu 4, nghĩa là gì?
+[đọc liền câu] Câu 4, nghĩa là gì?
+[ghép Việt–Trung] Câu 4 | 秘密 | nghĩa là gì?
+[Hà Nội Đoan Trang] 0.91 lần 2 | Đáp án là Bí mật. | nghe: Đáp hàn là bí mật.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Câu 5, nghĩa là gì? | nghe: Câu 5, nghĩa là gì?
+[đọc liền câu] Câu 5, nghĩa là gì?
+[ghép Việt–Trung] Câu 5 | 聊天 | nghĩa là gì?
+[Hà Nội Đoan Trang] 0.93 lần 1 | Đáp án là Trò chuyện. | nghe: Đáp án lại trò chuyện.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Bài học hôm nay đến đây là hết. Bạn nhớ được bao nhiêu từ? Comment cho mình biết và đăng ký kênh để học bài tiếp theo nhé! | nghe: Bài học hôm nay đến đây là hết. Bạn nhớ được bao nhiêu từ comment cho mình biết và đăng ký kênh để học bài tiếp theo nhé.
+XONG: out/HSK1 Bai 60 day du - Hen ho lan dau.mp4  (327.9s, 123 câu đọc)
+XONG: out/Podcast Tap 20 - Toi Chu nhat khong muon di lam.mp4  (141.8s, 27 câu đọc)
+CÒN LẠI (lượt sau):
