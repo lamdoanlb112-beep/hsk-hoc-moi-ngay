@@ -1,143 +1,29 @@
-+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python render.py episodes/tap33.html video build/tap33/video.mp4
-frame 0 / 2772
-frame 300 / 2772
-frame 600 / 2772
-frame 900 / 2772
-frame 1200 / 2772
-frame 1500 / 2772
-frame 1800 / 2772
-frame 2100 / 2772
-frame 2400 / 2772
-frame 2700 / 2772
++ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python render.py episodes/meo01.html video build/meo01/video.mp4
+frame 0 / 705
+frame 300 / 705
+frame 600 / 705
 rc 0
 errors: []
-+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python episodes/tap33_audio.py
++ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python episodes/meo01_audio.py
 ok
-[0;93m2026-12-27 08:43:22.770543959 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-27 16:35:52.860052508 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[Hà Nội Đoan Trang] 0.91 lần 2 | Thỏ Bông tinh nghịch. Tập ba mươi ba: Cái này để làm gì? | nghe: Thỏ bông tinh nịch, tập 33, cái này để làm gì?
-[Hà Nội Đoan Trang] narr    1.0s  3.19s  Thỏ Bông tinh nghịch. Tập ba mươi ba: Cái này để làm gì?
-[Hà Nội Thiền Tâm Đức] 0.96 lần 1 | Thỏ Bông ơi, tớ có nhiều đồ lắm! Cậu đoán xem để làm gì nhé! | nghe: Thỏ Bông ơi, tớ có nhiều đồ lắm, cầu đoán xem để làm gì nha.
-[Hà Nội Thiền Tâm Đức] bear    7.1s  3.80s  Thỏ Bông ơi, tớ có nhiều đồ lắm! Cậu đoán xem để làm gì nhé!
-[Hà Nội Trúc Ly] 0.95 lần 1 | Được! Các bạn đoán cùng tớ nào! | nghe: Được! Các bạn đoán cùng tôi nào!
-[Hà Nội Trúc Ly] bunny  13.3s  1.71s  Được! Các bạn đoán cùng tớ nào!
-[Hà Nội Đoan Trang] 1.00 lần 1 | Đây là cái ô. Cái ô để làm gì nhỉ? | nghe: Đây là cái ô. Cái ô để làm gì nhỉ?
-[Hà Nội Đoan Trang] narr   17.6s  2.71s  Đây là cái ô. Cái ô để làm gì nhỉ?
-[Hà Nội Trúc Ly] 0.94 lần 1 | Để che mưa! Có ô thì không bị ướt. | nghe: Để chè mưa, có ồ thì không bị ướt.
-[Hà Nội Trúc Ly] bunny  23.8s  1.76s  Để che mưa! Có ô thì không bị ướt.
-[Hà Nội Đoan Trang] 0.92 lần 3 | Đây là cái thìa. Cái thìa để làm gì nhỉ? | nghe: Đây là cái thia. Cái thia để làm gì nha?
-[Hà Nội Đoan Trang] narr   29.4s  2.62s  Đây là cái thìa. Cái thìa để làm gì nhỉ?
-[Hà Nội Trúc Ly] 1.00 lần 1 | Để xúc cơm! Tớ tự xúc cơm ăn được rồi. | nghe: Để xúc cơm, tớ tự xúc cơm ăn được rồi.
-[Hà Nội Trúc Ly] bunny  35.6s  2.18s  Để xúc cơm! Tớ tự xúc cơm ăn được rồi.
-[Hà Nội Đoan Trang] 1.00 lần 1 | Đây là đôi giày. Đôi giày để làm gì nhỉ? | nghe: Đây là đôi giày, đôi giày để làm gì nhỉ?
-[Hà Nội Đoan Trang] narr   41.6s  2.45s  Đây là đôi giày. Đôi giày để làm gì nhỉ?
-[Hà Nội Trúc Ly] 0.91 lần 2 | Để đi ra ngoài! Mang giày thì chân không đau. | nghe: Để đi ra ngoài, mang giấy thị trân không đau.
-[Hà Nội Trúc Ly] bunny  47.8s  2.21s  Để đi ra ngoài! Mang giày thì chân không đau.
-[Hà Nội Đoan Trang] 0.95 lần 1 | Đây là quyển sách. Quyển sách để làm gì nhỉ? | nghe: Đây là quyền sách, quyền sách để làm gì nhỉ?
-[Hà Nội Đoan Trang] narr   53.8s  2.61s  Đây là quyển sách. Quyển sách để làm gì nhỉ?
-[Hà Nội Trúc Ly] 0.97 lần 1 | Để đọc! Đọc sách thì biết nhiều điều hay. | nghe: Để đọc, đọc xách thì biết nhiều điều hay.
-[Hà Nội Trúc Ly] bunny  60.0s  2.14s  Để đọc! Đọc sách thì biết nhiều điều hay.
-[Hà Nội Thiền Tâm Đức] 0.92 lần 1 | Thỏ Bông giỏi quá! Mình cất đồ vào chỗ cũ nhé! | nghe: Thỏ bông dõi quá. Mình cất đồ vào chỗ cũ nha.
-[Hà Nội Thiền Tâm Đức] bear   65.7s  3.05s  Thỏ Bông giỏi quá! Mình cất đồ vào chỗ cũ nhé!
-[Hà Nội Đoan Trang] 1.00 lần 1 | Bài học hôm nay: dùng đồ đúng việc, dùng xong nhớ cất gọn. | nghe: Bài học hôm nay dùng đồ đúng việc, dùng xong nhớ cất gọn.
-[Hà Nội Đoan Trang] narr   71.2s  3.41s  Bài học hôm nay: dùng đồ đúng việc, dùng xong nhớ cất gọn.
-[Hà Nội Đoan Trang] 0.92 lần 4 | Ở nhà bạn, cái cốc để làm gì nhỉ? | nghe: Ở nhà bạn, kế cốc để làm gì nhỉ?
-[Hà Nội Đoan Trang] narr   76.8s  2.30s  Ở nhà bạn, cái cốc để làm gì nhỉ?
-[Hà Nội Đoan Trang] 1.00 lần 1 | Hẹn gặp lại các bạn ở tập sau! | nghe: Hẹn gặp lại các bạn ở tập sau.
-[Hà Nội Đoan Trang] narr   82.7s  1.71s  Hẹn gặp lại các bạn ở tập sau!
-[Hà Nội Trúc Ly] 1.00 lần 1 | Tạm biệt các bạn! | nghe: Tạm biệt các bạn
-[Hà Nội Trúc Ly] bunny  86.6s  0.66s  Tạm biệt các bạn!
-+ ffmpeg -v error -y -i build/tap33/video.mp4 -i build/tap33/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Tho Bong Tinh Nghich - Tap 33 - Cai nay de lam gi.mp4
-XONG: out/Tho Bong Tinh Nghich - Tap 33 - Cai nay de lam gi.mp4
-+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python render.py episodes/tap34.html video build/tap34/video.mp4
-frame 0 / 2412
-frame 300 / 2412
-frame 600 / 2412
-frame 900 / 2412
-frame 1200 / 2412
-frame 1500 / 2412
-frame 1800 / 2412
-frame 2100 / 2412
-frame 2400 / 2412
-rc 0
-errors: []
-+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python episodes/tap34_audio.py
-ok
-[Hà Nội Đoan Trang] 0.90 lần 3 | Thỏ Bông tinh nghịch. Tập ba mươi tư: Khi bị lạc thì làm gì? | nghe: Thỏ bông tinh nhịch, tập 34 khi bị lạc thì làm gì?
-[Hà Nội Đoan Trang] narr    1.0s  3.28s  Thỏ Bông tinh nghịch. Tập ba mươi tư: Khi bị lạc thì làm gì?
-[Hà Nội Trúc Ly] 0.98 lần 3 | Hôm nay tớ đi chợ với mẹ! Vui quá! | nghe: Hôm nay tới đi chợ với mẹ. Vui quá!
-[Hà Nội Trúc Ly] bunny   7.4s  1.96s  Hôm nay tớ đi chợ với mẹ! Vui quá!
-[Hà Nội Trúc Ly] 0.94 lần 1 | Ơ, mẹ đâu rồi? Tớ không nhìn thấy mẹ! | nghe: Ờ, mẹ đâu rồi? Từ không nhìn thấy mẹ.
-[Hà Nội Trúc Ly] bunny  12.5s  1.97s  Ơ, mẹ đâu rồi? Tớ không nhìn thấy mẹ!
-[Hà Nội Đoan Trang] 0.94 lần 1 | Thỏ Bông bị lạc rồi. Bạn ấy nên làm gì nhỉ? | nghe: Thỏ bông bị lạc rồi. Bạn đến nên làm gì nhỉ?
-[Hà Nội Đoan Trang] narr   17.8s  2.82s  Thỏ Bông bị lạc rồi. Bạn ấy nên làm gì nhỉ?
-[Hà Nội Thiền Tâm Đức] 0.93 lần 1 | Đừng khóc nhé! Tớ là chú bảo vệ Gấu Mập đây! | nghe: Đừng khóc nha, tới lại chú bảo vệ gấu mập đây.
-[Hà Nội Thiền Tâm Đức] bear   23.9s  3.00s  Đừng khóc nhé! Tớ là chú bảo vệ Gấu Mập đây!
-[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Khi bị lạc, cháu nhớ ba điều này nhé! | nghe: Khi bị lạc, cháu nhớ 3 điều này nhé.
-[Hà Nội Thiền Tâm Đức] bear   29.2s  2.30s  Khi bị lạc, cháu nhớ ba điều này nhé!
-[Hà Nội Đoan Trang] 1.00 lần 1 | Đứng yên một chỗ. Tìm cô chú bảo vệ. Nói tên của mẹ. | nghe: Đứng yên một chỗ, tìm cô chú bảo vệ, nói tên của mẹ.
-[Hà Nội Đoan Trang] narr   33.3s  3.57s  Đứng yên một chỗ. Tìm cô chú bảo vệ. Nói tên của mẹ.
-[Hà Nội Trúc Ly] 0.89 lần 5 | Cháu đứng yên rồi ạ! Mẹ cháu tên là Hoa! | nghe: Chào đứng yên rồi ạ! Mẹ chào tên là Hoa!
-[Hà Nội Trúc Ly] bunny  40.9s  2.08s  Cháu đứng yên rồi ạ! Mẹ cháu tên là Hoa!
-[Hà Nội Thiền Tâm Đức] 0.93 lần 3 | Giỏi lắm! Để chú gọi mẹ cho cháu nhé! | nghe: Või lắm, để chú gọi mẹ cho cháu nhé.
-[Hà Nội Thiền Tâm Đức] bear   46.1s  2.69s  Giỏi lắm! Để chú gọi mẹ cho cháu nhé!
-[Hà Nội Trúc Ly] 0.96 lần 1 | A, mẹ đến rồi! Cháu cảm ơn chú! | nghe: À, mẹ đến rồi. Cháu cảm ơn chú.
-[Hà Nội Trúc Ly] bunny  52.2s  1.80s  A, mẹ đến rồi! Cháu cảm ơn chú!
-[Hà Nội Đoan Trang] 1.00 lần 1 | Bài học hôm nay: bị lạc thì đứng yên và tìm cô chú bảo vệ. | nghe: Bài học hôm nay, bị lạc thì đứng yên và tìm cô chú bảo vệ.
-[Hà Nội Đoan Trang] narr   57.5s  3.60s  Bài học hôm nay: bị lạc thì đứng yên và tìm cô chú bảo vệ.
-[Hà Nội Đoan Trang] 1.00 lần 1 | Bạn có nhớ tên của mẹ không? Nói to lên nào! | nghe: Bạn có nhớ tên của mẹ không? Nói to lên nào!
-[Hà Nội Đoan Trang] narr   63.7s  3.01s  Bạn có nhớ tên của mẹ không? Nói to lên nào!
-[Hà Nội Đoan Trang] 1.00 lần 1 | Hẹn gặp lại các bạn ở tập sau! | nghe: Hẹn gặp lại các bạn ở tập sau.
-[Hà Nội Đoan Trang] narr   70.6s  1.67s  Hẹn gặp lại các bạn ở tập sau!
-[Hà Nội Trúc Ly] 1.00 lần 1 | Tạm biệt các bạn! | nghe: Tạm biệt các bạn!
-[Hà Nội Trúc Ly] bunny  74.6s  0.68s  Tạm biệt các bạn!
-+ ffmpeg -v error -y -i build/tap34/video.mp4 -i build/tap34/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Tho Bong Tinh Nghich - Tap 34 - Khi bi lac.mp4
-XONG: out/Tho Bong Tinh Nghich - Tap 34 - Khi bi lac.mp4
-+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python render.py episodes/tap35.html video build/tap35/video.mp4
-frame 0 / 2556
-frame 300 / 2556
-frame 600 / 2556
-frame 900 / 2556
-frame 1200 / 2556
-frame 1500 / 2556
-frame 1800 / 2556
-frame 2100 / 2556
-frame 2400 / 2556
-rc 0
-errors: []
-+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python episodes/tap35_audio.py
-ok
-[Hà Nội Đoan Trang] 0.86 lần 5 | Thỏ Bông tinh nghịch. Tập ba mươi lăm: Quả bóng ở đâu? | nghe: Thỏ Bông Tinh Nghịt, tập 35, quả bóng ở đâu?
-[Hà Nội Đoan Trang] narr    1.0s  3.22s  Thỏ Bông tinh nghịch. Tập ba mươi lăm: Quả bóng ở đâu?
-[Hà Nội Thiền Tâm Đức] 0.93 lần 1 | Thỏ Bông ơi, mình chơi trốn tìm với quả bóng nhé! | nghe: Thỏ bông ơi, mình chơi trốn tiệm với quả bông nha.
-[Hà Nội Thiền Tâm Đức] bear    6.8s  2.97s  Thỏ Bông ơi, mình chơi trốn tìm với quả bóng nhé!
-[Hà Nội Trúc Ly] 1.00 lần 1 | Hay quá! Các bạn tìm bóng cùng tớ nhé! | nghe: Hay quá, các bạn tìm bóng cùng tớ nhé!
-[Hà Nội Trúc Ly] bunny  11.7s  2.00s  Hay quá! Các bạn tìm bóng cùng tớ nhé!
-[Hà Nội Đoan Trang] 1.00 lần 4 | Quả bóng ở đâu nhỉ? | nghe: Quả bóng ở đâu nhỉ?
-[Hà Nội Đoan Trang] narr   16.6s  0.98s  Quả bóng ở đâu nhỉ?
-[Hà Nội Trúc Ly] 0.98 lần 1 | Ở trên! Quả bóng ở trên cái hộp! | nghe: Ở trên, quảm bóng ở trên cái hộp.
-[Hà Nội Trúc Ly] bunny  21.1s  1.79s  Ở trên! Quả bóng ở trên cái hộp!
-[Hà Nội Đoan Trang] 1.00 lần 1 | Bây giờ quả bóng ở đâu? | nghe: Bây giờ quả bóng ở đâu?
-[Hà Nội Đoan Trang] narr   26.4s  1.32s  Bây giờ quả bóng ở đâu?
-[Hà Nội Trúc Ly] 1.00 lần 1 | Ở dưới! Quả bóng ở dưới cái bàn! | nghe: Ở dưới, quả bóng ở dưới cái bàn.
-[Hà Nội Trúc Ly] bunny  31.2s  1.89s  Ở dưới! Quả bóng ở dưới cái bàn!
-[Hà Nội Đoan Trang] 0.92 lần 2 | Ơ, quả bóng trốn mất rồi! Bóng ở đâu nhỉ? | nghe: Ờ, quả bông trốn mất rồi, bóng ở đâu nha?
-[Hà Nội Đoan Trang] narr   36.6s  2.61s  Ơ, quả bóng trốn mất rồi! Bóng ở đâu nhỉ?
-[Hà Nội Trúc Ly] 1.00 lần 1 | Ở trong! Quả bóng ở trong cái hộp! | nghe: Ở trong, quả bóng ở trong cái hộp.
-[Hà Nội Trúc Ly] bunny  42.8s  1.72s  Ở trong! Quả bóng ở trong cái hộp!
-[Hà Nội Đoan Trang] 1.00 lần 1 | Lần cuối nhé! Quả bóng ở đâu? | nghe: Lần cuối nhé, quả bóng ở đâu?
-[Hà Nội Đoan Trang] narr   48.2s  1.77s  Lần cuối nhé! Quả bóng ở đâu?
-[Hà Nội Trúc Ly] 1.00 lần 1 | Ở bên cạnh! Quả bóng ở bên cạnh Gấu Mập! | nghe: Ở bên cạnh, quả bóng ở bên cạnh gấu mập.
-[Hà Nội Trúc Ly] bunny  53.2s  2.09s  Ở bên cạnh! Quả bóng ở bên cạnh Gấu Mập!
-[Hà Nội Thiền Tâm Đức] 0.96 lần 1 | Đúng hết rồi! Thỏ Bông tìm giỏi quá! | nghe: Đúng hết rồi. Thỏ bông tình giỏi quá.
-[Hà Nội Thiền Tâm Đức] bear   59.2s  2.39s  Đúng hết rồi! Thỏ Bông tìm giỏi quá!
-[Hà Nội Đoan Trang] 1.00 lần 1 | Hôm nay mình học: ở trên, ở dưới, ở trong, ở bên cạnh. | nghe: Hôm nay mình học ở trên, ở dưới, ở trong, ở bên cạnh.
-[Hà Nội Đoan Trang] narr   63.8s  4.03s  Hôm nay mình học: ở trên, ở dưới, ở trong, ở bên cạnh.
-[Hà Nội Đoan Trang] 1.00 lần 1 | Bạn đang ngồi trên ghế hay ngồi dưới sàn? | nghe: bạn đang ngồi trên ghế hay ngồi dưới sàn.
-[Hà Nội Đoan Trang] narr   69.6s  2.11s  Bạn đang ngồi trên ghế hay ngồi dưới sàn?
-[Hà Nội Đoan Trang] 1.00 lần 1 | Hẹn gặp lại các bạn ở tập sau! | nghe: Hẹn gặp lại các bạn ở tập sau.
-[Hà Nội Đoan Trang] narr   75.4s  1.54s  Hẹn gặp lại các bạn ở tập sau!
-[Hà Nội Trúc Ly] 1.00 lần 1 | Tạm biệt các bạn! | nghe: Tạm biệt các bạn!
-[Hà Nội Trúc Ly] bunny  79.4s  0.68s  Tạm biệt các bạn!
-+ ffmpeg -v error -y -i build/tap35/video.mp4 -i build/tap35/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Tho Bong Tinh Nghich - Tap 35 - Qua bong o dau.mp4
-XONG: out/Tho Bong Tinh Nghich - Tap 35 - Qua bong o dau.mp4
+[Hà Nội Trúc Ly] 0.96 lần 1 | Alô? Em đang đứng đợi xe đây! | nghe: Alo, em đang đứng đợi xe đây.
+[Hà Nội Trúc Ly] bunny   0.5s  1.78s  Alô? Em đang đứng đợi xe đây!
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Đứng giữa đường nghe điện thoại, nguy hiểm lắm! | nghe: Đứng giữa đường nghe điện thoại, nguy hiểm lắm.
+[Hà Nội Thiền Tâm Đức] bear    4.6s  2.56s  Đứng giữa đường nghe điện thoại, nguy hiểm lắm!
+[Hà Nội Trúc Ly] 1.00 lần 1 | Kệ em! | nghe: Kệ em!
+[Hà Nội Trúc Ly] bunny   7.6s  0.40s  Kệ em!
+[Hà Nội Thiền Tâm Đức] 0.93 lần 1 | Cẩn thận! Có đứa giật điện thoại kìa! | nghe: Cẩn thận có đứa dựt điện thoại kìa.
+[Hà Nội Thiền Tâm Đức] bear    9.4s  2.09s  Cẩn thận! Có đứa giật điện thoại kìa!
+[Hà Nội Trúc Ly] 1.00 lần 1 | Sợ gì! Em có tận hai cái cơ mà! | nghe: Sợ gì, em có tận 2 cái cơ mà.
+[Hà Nội Trúc Ly] bunny  12.6s  1.93s  Sợ gì! Em có tận hai cái cơ mà!
+[Hà Nội Thiền Tâm Đức] 0.91 lần 1 | Thế, túi xách của em đâu? | nghe: Thế, tui sách của em đâu?
+[Hà Nội Thiền Tâm Đức] bear   16.4s  1.60s  Thế… túi xách của em đâu?
+[Hà Nội Trúc Ly] 0.88 lần 5 | Ơ, túi của em?! | nghe: Ơ tuổi của em
+[Hà Nội Trúc Ly] bunny  18.6s  0.75s  Ơ… túi của em?!
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Giữ được hai điện thoại, mất luôn cái túi! | nghe: Giữ được hai điện thoại, mất luôn cái túi.
++ ffmpeg -v error -y -i build/meo01/line7.mp3 -af atempo=1.133 build/meo01/line7.mp3.nhanh.wav
+[Hà Nội Thiền Tâm Đức] bear   20.6s  2.37s  Giữ được hai điện thoại, mất luôn cái túi!  <-- DÀI HƠN PHỤ ĐỀ
++ ffmpeg -v error -y -i build/meo01/video.mp4 -i build/meo01/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Meo Tam The di duong - Hai dien thoai mat mot cai tui.mp4
+XONG: out/Meo Tam The di duong - Hai dien thoai mat mot cai tui.mp4
