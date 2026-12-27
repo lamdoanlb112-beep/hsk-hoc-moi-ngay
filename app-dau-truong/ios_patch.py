@@ -15,6 +15,7 @@ d.update({
   'LSApplicationCategoryType': 'public.app-category.education',
   'NSCameraUsageDescription': 'Chụp ảnh để làm ảnh đại diện trong game.',
   'NSPhotoLibraryUsageDescription': 'Chọn ảnh của bạn để làm ảnh đại diện trong game.',
+  'NSPhotoLibraryAddUsageDescription': 'Lưu hình trong game vào Ảnh khi bạn chọn Lưu ảnh.',
   'NSMicrophoneUsageDescription': 'Dùng micro để nói chuyện với bạn bè trong phòng Đấu online.',
 })
 pl.write_bytes(plistlib.dumps(d))

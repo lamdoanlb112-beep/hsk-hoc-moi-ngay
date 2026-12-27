@@ -1,6 +1,6 @@
 {
   "name": "dau-truong-han-tu",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "Đấu Trường Hán Tự - game học từ vựng HSK1-6",
   "scripts": {
     "ios:add": "cap add ios",
@@ -8,13 +8,13 @@
     "assets": "capacitor-assets generate --ios"
   },
   "dependencies": {
-    "@capacitor/core": "^9.2.0",
-    "@capacitor/ios": "^9.2.0",
-    "@capgo/native-purchases": "^9.0.1"
+    "@capacitor/core": "^8.7.1",
+    "@capacitor/ios": "^8.7.1",
+    "@capgo/native-purchases": "^8.11.2"
   },
   "private": true,
   "devDependencies": {
     "@capacitor/assets": "^4.0.0",
-    "@capacitor/cli": "^9.2.0"
+    "@capacitor/cli": "^8.7.1"
   }
 }
