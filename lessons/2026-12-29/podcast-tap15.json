@@ -1,0 +1,163 @@
+{
+ "type": "podcast",
+ "episode": 15,
+ "level": "HSK 2–3",
+ "file": "Podcast Tap 15 - Nam nay ban vat va roi",
+ "title_zh": "今年你辛苦了",
+ "title_pinyin": "Jīnnián nǐ xīnkǔ le",
+ "title_vi": "Năm nay bạn vất vả rồi",
+ "intro_vi": "",
+ "lines": [
+  {
+   "who": "A",
+   "zh": "今年快要过去了。",
+   "pinyin": "Jīnnián kuài yào guòqù le.",
+   "vi": "Năm nay sắp qua rồi."
+  },
+  {
+   "who": "B",
+   "zh": "是啊，还有两天。",
+   "pinyin": "Shì a, hái yǒu liǎng tiān.",
+   "vi": "Ừ, còn hai ngày nữa thôi."
+  },
+  {
+   "who": "A",
+   "zh": "我有点儿难过。",
+   "pinyin": "Wǒ yǒudiǎnr nánguò.",
+   "vi": "Mình hơi buồn."
+  },
+  {
+   "who": "A",
+   "zh": "年初想做的事，很多都没做。",
+   "pinyin": "Niánchū xiǎng zuò de shì, hěn duō dōu méi zuò.",
+   "vi": "Nhiều việc định làm từ đầu năm, mình vẫn chưa làm."
+  },
+  {
+   "who": "B",
+   "zh": "那你做了什么？",
+   "pinyin": "Nà nǐ zuò le shénme?",
+   "vi": "Thế cậu đã làm được những gì?"
+  },
+  {
+   "who": "A",
+   "zh": "我每天上班，下班，回家。",
+   "pinyin": "Wǒ měitiān shàngbān, xiàbān, huí jiā.",
+   "vi": "Ngày nào mình cũng đi làm, tan làm, rồi về nhà."
+  },
+  {
+   "who": "B",
+   "zh": "下雨的时候呢？",
+   "pinyin": "Xià yǔ de shíhou ne?",
+   "vi": "Những hôm trời mưa thì sao?"
+  },
+  {
+   "who": "A",
+   "zh": "也去。",
+   "pinyin": "Yě qù.",
+   "vi": "Vẫn đi."
+  },
+  {
+   "who": "B",
+   "zh": "不开心的时候呢？",
+   "pinyin": "Bù kāixīn de shíhou ne?",
+   "vi": "Những hôm không vui thì sao?"
+  },
+  {
+   "who": "A",
+   "zh": "也去。",
+   "pinyin": "Yě qù.",
+   "vi": "Cũng vẫn đi."
+  },
+  {
+   "who": "B",
+   "zh": "你看，你多了不起。",
+   "pinyin": "Nǐ kàn, nǐ duō liǎobuqǐ.",
+   "vi": "Cậu thấy không, cậu giỏi biết bao."
+  },
+  {
+   "who": "A",
+   "zh": "这也算吗？",
+   "pinyin": "Zhè yě suàn ma?",
+   "vi": "Thế cũng tính à?"
+  },
+  {
+   "who": "B",
+   "zh": "当然算。你走过了三百多天。",
+   "pinyin": "Dāngrán suàn. Nǐ zǒuguò le sānbǎi duō tiān.",
+   "vi": "Tính chứ. Cậu đã đi qua hơn ba trăm ngày rồi."
+  },
+  {
+   "who": "A",
+   "zh": "没有人对我说过辛苦了。",
+   "pinyin": "Méiyǒu rén duì wǒ shuōguo xīnkǔ le.",
+   "vi": "Chưa ai nói với mình câu vất vả rồi."
+  },
+  {
+   "who": "B",
+   "zh": "那我来说。今年，你辛苦了。",
+   "pinyin": "Nà wǒ lái shuō. Jīnnián, nǐ xīnkǔ le.",
+   "vi": "Vậy để mình nói. Năm nay, cậu vất vả rồi."
+  },
+  {
+   "who": "A",
+   "zh": "谢谢。我有点儿想哭。",
+   "pinyin": "Xièxie. Wǒ yǒudiǎnr xiǎng kū.",
+   "vi": "Cảm ơn cậu. Mình hơi muốn khóc."
+  },
+  {
+   "who": "B",
+   "zh": "哭吧，我在这儿。",
+   "pinyin": "Kū ba, wǒ zài zhèr.",
+   "vi": "Khóc đi, mình ở đây."
+  },
+  {
+   "who": "A",
+   "zh": "明年会好吗？",
+   "pinyin": "Míngnián huì hǎo ma?",
+   "vi": "Sang năm có tốt lên không?"
+  },
+  {
+   "who": "B",
+   "zh": "我不知道。可是你不用一个人走。",
+   "pinyin": "Wǒ bù zhīdào. Kěshì nǐ bú yòng yí ge rén zǒu.",
+   "vi": "Mình không biết. Nhưng cậu không phải đi một mình."
+  },
+  {
+   "who": "A",
+   "zh": "那就好。晚安，今年。",
+   "pinyin": "Nà jiù hǎo. Wǎn'ān, jīnnián.",
+   "vi": "Vậy là được rồi. Ngủ ngon nhé, năm nay."
+  }
+ ],
+ "vocab": [
+  {
+   "hanzi": "辛苦",
+   "pinyin": "xīnkǔ",
+   "vi": "Vất vả"
+  },
+  {
+   "hanzi": "难过",
+   "pinyin": "nánguò",
+   "vi": "Buồn"
+  },
+  {
+   "hanzi": "了不起",
+   "pinyin": "liǎobuqǐ",
+   "vi": "Giỏi, đáng nể"
+  },
+  {
+   "hanzi": "当然",
+   "pinyin": "dāngrán",
+   "vi": "Tất nhiên"
+  },
+  {
+   "hanzi": "明年",
+   "pinyin": "míngnián",
+   "vi": "Sang năm"
+  }
+ ],
+ "question_zh": "今年，你最想谢谢谁？",
+ "outro_question_vi": "Năm nay, bạn muốn cảm ơn ai nhất?",
+ "outro_vi": "",
+ "caption": "Năm nay bạn vất vả rồi 🌙 Podcast tiếng Trung nghe để chữa lành, tập 15 #hoctiengtrung #tiengtrung #podcast #chualanh"
+}

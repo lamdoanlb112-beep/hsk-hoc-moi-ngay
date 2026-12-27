@@ -1,0 +1,73 @@
+{
+ "level": 1,
+ "lesson": 44,
+ "file": "HSK1 Bai 44 - Don phong don nam moi",
+ "topic_zh": "我的房间很干净",
+ "topic_vi": "Dọn phòng đón năm mới",
+ "badge": "5 từ · 1 phút",
+ "hook": "Sắp sang năm mới rồi, phòng bạn đã dọn chưa? Học 5 từ này rồi mình dọn nhé!",
+ "words": [
+  {
+   "hanzi": "打开",
+   "pinyin": "dǎkāi",
+   "vi": "Mở ra",
+   "tip": "Mở cửa, mở máy đều dùng được",
+   "ex_hanzi": "请打开电脑。",
+   "ex_pinyin": "Qǐng dǎkāi diànnǎo.",
+   "ex_vi": "Bạn mở máy tính lên nhé.",
+   "emoji": "📂"
+  },
+  {
+   "hanzi": "关上",
+   "pinyin": "guānshang",
+   "vi": "Đóng lại",
+   "tip": "Ngược lại với 打开",
+   "ex_hanzi": "请关上门。",
+   "ex_pinyin": "Qǐng guānshang mén.",
+   "ex_vi": "Bạn đóng cửa lại nhé.",
+   "emoji": "🚪"
+  },
+  {
+   "hanzi": "干净",
+   "pinyin": "gānjìng",
+   "vi": "Sạch sẽ",
+   "tip": "Khen phòng sạch thì nói 真干净",
+   "ex_hanzi": "你的房间真干净！",
+   "ex_pinyin": "Nǐ de fángjiān zhēn gānjìng!",
+   "ex_vi": "Phòng của bạn sạch thật!",
+   "emoji": "✨"
+  },
+  {
+   "hanzi": "床",
+   "pinyin": "chuáng",
+   "vi": "Cái giường",
+   "tip": "Thức dậy là 起床, tức là rời giường",
+   "ex_hanzi": "书在床上。",
+   "ex_pinyin": "Shū zài chuáng shang.",
+   "ex_vi": "Quyển sách ở trên giường.",
+   "emoji": "🛏️"
+  },
+  {
+   "hanzi": "门口",
+   "pinyin": "ménkǒu",
+   "vi": "Trước cửa",
+   "tip": "门 là cửa, 口 là miệng",
+   "ex_hanzi": "我在门口等你。",
+   "ex_pinyin": "Wǒ zài ménkǒu děng nǐ.",
+   "ex_vi": "Mình đợi bạn ở trước cửa.",
+   "emoji": "🏠"
+  }
+ ],
+ "quiz": {
+  "hanzi": "干净",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Sạch sẽ",
+   "Đóng lại",
+   "Trước cửa"
+  ],
+  "answer": 0,
+  "say_vi": "Phòng bạn đang sạch hay đang bừa? Comment thật lòng nhé!"
+ },
+ "caption": "Phòng bạn dọn chưa? 5 từ dọn phòng đón năm mới 🧹 HSK1 Bài 44 #hoctiengtrung #tiengtrung #hsk1"
+}

@@ -1,0 +1,261 @@
+{
+ "level": 1,
+ "lesson": 45,
+ "file": "HSK1 Bai 45 day du - On thi HSK",
+ "topic_zh": "明天有考试",
+ "topic_vi": "Ôn thi HSK",
+ "badge": "12 từ mới · hội thoại · quiz",
+ "hook": "Sắp thi HSK mà học trước quên sau? Bài này có đúng những từ bạn cần khi ôn thi. Mình bắt đầu nhé!",
+ "words": [
+  {
+   "hanzi": "考试",
+   "pinyin": "kǎoshì",
+   "vi": "Kỳ thi, đi thi",
+   "hanviet": "khảo thí",
+   "tip": "Vừa là danh từ vừa là động từ",
+   "ex_hanzi": "明天有考试。",
+   "ex_pinyin": "Míngtiān yǒu kǎoshì.",
+   "ex_vi": "Ngày mai có bài thi."
+  },
+  {
+   "hanzi": "汉字",
+   "pinyin": "Hànzì",
+   "vi": "Chữ Hán",
+   "hanviet": "hán tự",
+   "tip": "汉语 là tiếng Hán, 汉字 là chữ Hán",
+   "ex_hanzi": "这个汉字怎么读？",
+   "ex_pinyin": "Zhège Hànzì zěnme dú?",
+   "ex_vi": "Chữ Hán này đọc thế nào?"
+  },
+  {
+   "hanzi": "课文",
+   "pinyin": "kèwén",
+   "vi": "Bài khoá",
+   "hanviet": "khoá văn",
+   "tip": "Đoạn văn trong sách giáo khoa",
+   "ex_hanzi": "我们一起读课文。",
+   "ex_pinyin": "Wǒmen yìqǐ dú kèwén.",
+   "ex_vi": "Chúng ta cùng đọc bài khoá."
+  },
+  {
+   "hanzi": "问题",
+   "pinyin": "wèntí",
+   "vi": "Câu hỏi, vấn đề",
+   "hanviet": "vấn đề",
+   "tip": "Không sao đâu cũng nói là 没问题",
+   "ex_hanzi": "我有一个问题。",
+   "ex_pinyin": "Wǒ yǒu yí ge wèntí.",
+   "ex_vi": "Mình có một câu hỏi."
+  },
+  {
+   "hanzi": "回答",
+   "pinyin": "huídá",
+   "vi": "Trả lời",
+   "hanviet": "hồi đáp",
+   "tip": "回 là quay về, 答 là đáp",
+   "ex_hanzi": "请回答我的问题。",
+   "ex_pinyin": "Qǐng huídá wǒ de wèntí.",
+   "ex_vi": "Hãy trả lời câu hỏi của mình."
+  },
+  {
+   "hanzi": "对",
+   "pinyin": "duì",
+   "vi": "Đúng rồi",
+   "hanviet": "đối",
+   "tip": "Nghe ai nói đúng thì đáp 对对对",
+   "ex_hanzi": "你说得对。",
+   "ex_pinyin": "Nǐ shuō de duì.",
+   "ex_vi": "Bạn nói đúng rồi."
+  },
+  {
+   "hanzi": "错",
+   "pinyin": "cuò",
+   "vi": "Sai rồi",
+   "hanviet": "thác",
+   "tip": "Ngược lại với 对",
+   "ex_hanzi": "这个字写错了。",
+   "ex_pinyin": "Zhège zì xiě cuò le.",
+   "ex_vi": "Chữ này viết sai rồi."
+  },
+  {
+   "hanzi": "记住",
+   "pinyin": "jìzhù",
+   "vi": "Nhớ kỹ",
+   "hanviet": "ký trú",
+   "tip": "记 là ghi nhớ, 住 là giữ lại",
+   "ex_hanzi": "我记住了十个汉字。",
+   "ex_pinyin": "Wǒ jìzhù le shí ge Hànzì.",
+   "ex_vi": "Mình đã nhớ được mười chữ Hán."
+  },
+  {
+   "hanzi": "忘记",
+   "pinyin": "wàngjì",
+   "vi": "Quên mất",
+   "hanviet": "vong ký",
+   "tip": "Chữ 忘 có bộ tâm ở dưới",
+   "ex_hanzi": "别忘记带笔。",
+   "ex_pinyin": "Bié wàngjì dài bǐ.",
+   "ex_vi": "Đừng quên mang bút nhé."
+  },
+  {
+   "hanzi": "教",
+   "pinyin": "jiāo",
+   "vi": "Dạy học",
+   "hanviet": "giáo",
+   "tip": "Dạy ai thì đặt người đó ngay sau 教",
+   "ex_hanzi": "她教我汉语。",
+   "ex_pinyin": "Tā jiāo wǒ Hànyǔ.",
+   "ex_vi": "Cô ấy dạy mình tiếng Trung."
+  },
+  {
+   "hanzi": "小时",
+   "pinyin": "xiǎoshí",
+   "vi": "Tiếng đồng hồ",
+   "hanviet": "tiểu thời",
+   "tip": "Nói khoảng thời gian, khác với 点",
+   "ex_hanzi": "我每天学习一个小时。",
+   "ex_pinyin": "Wǒ měitiān xuéxí yí ge xiǎoshí.",
+   "ex_vi": "Mỗi ngày mình học một tiếng."
+  },
+  {
+   "hanzi": "一定",
+   "pinyin": "yídìng",
+   "vi": "Nhất định",
+   "hanviet": "nhất định",
+   "tip": "Dùng khi rất chắc chắn",
+   "ex_hanzi": "你一定可以！",
+   "ex_pinyin": "Nǐ yídìng kěyǐ!",
+   "ex_vi": "Bạn nhất định làm được!"
+  }
+ ],
+ "dialogue_title_zh": "一起学习",
+ "dialogue_title_vi": "Cùng nhau ôn thi",
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "明天有汉语考试，我很怕。",
+   "pinyin": "Míngtiān yǒu Hànyǔ kǎoshì, wǒ hěn pà.",
+   "vi": "Ngày mai có bài thi tiếng Trung, mình sợ quá."
+  },
+  {
+   "who": "B",
+   "zh": "别怕，我们一起学习吧。",
+   "pinyin": "Bié pà, wǒmen yìqǐ xuéxí ba.",
+   "vi": "Đừng sợ, mình cùng học nhé."
+  },
+  {
+   "who": "A",
+   "zh": "好。我有一个问题。",
+   "pinyin": "Hǎo. Wǒ yǒu yí ge wèntí.",
+   "vi": "Được. Mình có một câu hỏi."
+  },
+  {
+   "who": "B",
+   "zh": "什么问题？你说吧。",
+   "pinyin": "Shénme wèntí? Nǐ shuō ba.",
+   "vi": "Câu hỏi gì thế? Bạn nói đi."
+  },
+  {
+   "who": "A",
+   "zh": "这个汉字怎么读？",
+   "pinyin": "Zhège Hànzì zěnme dú?",
+   "vi": "Chữ Hán này đọc thế nào?"
+  },
+  {
+   "who": "B",
+   "zh": "这个字读“忘”，忘记的忘。",
+   "pinyin": "Zhège zì dú “wàng”, wàngjì de wàng.",
+   "vi": "Chữ này đọc là wàng, trong từ quên mất."
+  },
+  {
+   "who": "A",
+   "zh": "我昨天记住了，今天又忘记了。",
+   "pinyin": "Wǒ zuótiān jìzhù le, jīntiān yòu wàngjì le.",
+   "vi": "Hôm qua mình nhớ rồi, hôm nay lại quên."
+  },
+  {
+   "who": "B",
+   "zh": "没关系，多写几次。",
+   "pinyin": "Méi guānxi, duō xiě jǐ cì.",
+   "vi": "Không sao, viết thêm mấy lần nữa."
+  },
+  {
+   "who": "A",
+   "zh": "你看，我写对了吗？",
+   "pinyin": "Nǐ kàn, wǒ xiě duì le ma?",
+   "vi": "Bạn xem này, mình viết đúng chưa?"
+  },
+  {
+   "who": "B",
+   "zh": "对了！你学得很快。",
+   "pinyin": "Duì le! Nǐ xué de hěn kuài.",
+   "vi": "Đúng rồi! Bạn học nhanh thật."
+  },
+  {
+   "who": "A",
+   "zh": "谢谢你教我。",
+   "pinyin": "Xièxie nǐ jiāo wǒ.",
+   "vi": "Cảm ơn bạn đã dạy mình."
+  },
+  {
+   "who": "B",
+   "zh": "明天你一定可以！",
+   "pinyin": "Míngtiān nǐ yídìng kěyǐ!",
+   "vi": "Ngày mai bạn nhất định làm được!"
+  }
+ ],
+ "quiz": [
+  {
+   "hanzi": "考试",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Kỳ thi, đi thi",
+    "Bài khoá",
+    "Chữ Hán"
+   ],
+   "answer": 0
+  },
+  {
+   "hanzi": "回答",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Quên mất",
+    "Trả lời",
+    "Dạy học"
+   ],
+   "answer": 1
+  },
+  {
+   "hanzi": "忘记",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Nhớ kỹ",
+    "Sai rồi",
+    "Quên mất"
+   ],
+   "answer": 2
+  },
+  {
+   "hanzi": "小时",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Tiếng đồng hồ",
+    "Buổi sáng",
+    "Hôm nay"
+   ],
+   "answer": 0
+  },
+  {
+   "hanzi": "一定",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Câu hỏi",
+    "Nhất định",
+    "Đúng rồi"
+   ],
+   "answer": 1
+  }
+ ],
+ "outro_question_vi": "Bạn định thi HSK mấy? Comment cho mình cổ vũ nhé!",
+ "caption": "12 từ cho người ôn thi HSK 📝 HSK1 Bài 45 đầy đủ #hoctiengtrung #tiengtrung #hsk1"
+}

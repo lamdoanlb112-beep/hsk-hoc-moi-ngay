@@ -1,0 +1,73 @@
+{
+ "level": 1,
+ "lesson": 43,
+ "file": "HSK1 Bai 43 - Dong tay nam bac",
+ "topic_zh": "东南西北",
+ "topic_vi": "Đông, tây, nam, bắc",
+ "badge": "5 từ · 1 phút",
+ "hook": "Hỏi đường ở Trung Quốc, người ta hay chỉ đông tây nam bắc. Bạn nghe có hiểu không?",
+ "words": [
+  {
+   "hanzi": "东边",
+   "pinyin": "dōngbian",
+   "vi": "Phía đông",
+   "tip": "Mặt trời mọc ở 东边",
+   "ex_hanzi": "学校在东边。",
+   "ex_pinyin": "Xuéxiào zài dōngbian.",
+   "ex_vi": "Trường học ở phía đông.",
+   "emoji": "🌅"
+  },
+  {
+   "hanzi": "西边",
+   "pinyin": "xībian",
+   "vi": "Phía tây",
+   "tip": "Tây An là 西安, cùng chữ 西",
+   "ex_hanzi": "商店在西边。",
+   "ex_pinyin": "Shāngdiàn zài xībian.",
+   "ex_vi": "Cửa hàng ở phía tây.",
+   "emoji": "🌇"
+  },
+  {
+   "hanzi": "南边",
+   "pinyin": "nánbian",
+   "vi": "Phía nam",
+   "tip": "Việt Nam là 越南, cùng chữ 南",
+   "ex_hanzi": "我家在南边。",
+   "ex_pinyin": "Wǒ jiā zài nánbian.",
+   "ex_vi": "Nhà mình ở phía nam.",
+   "emoji": "🌴"
+  },
+  {
+   "hanzi": "北边",
+   "pinyin": "běibian",
+   "vi": "Phía bắc",
+   "tip": "Bắc Kinh là 北京, cùng chữ 北",
+   "ex_hanzi": "北边很冷。",
+   "ex_pinyin": "Běibian hěn lěng.",
+   "ex_vi": "Phía bắc rất lạnh.",
+   "emoji": "❄️"
+  },
+  {
+   "hanzi": "马路",
+   "pinyin": "mǎlù",
+   "vi": "Đường cái, đường lớn",
+   "tip": "马 là ngựa, 路 là đường",
+   "ex_hanzi": "过马路要小心。",
+   "ex_pinyin": "Guò mǎlù yào xiǎoxīn.",
+   "ex_vi": "Sang đường phải cẩn thận.",
+   "emoji": "🛣️"
+  }
+ ],
+ "quiz": {
+  "hanzi": "北边",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Phía nam",
+   "Phía tây",
+   "Phía bắc"
+  ],
+  "answer": 2,
+  "say_vi": "Nhà bạn ở phía nào? Comment bằng tiếng Trung nhé!"
+ },
+ "caption": "Đông tây nam bắc bằng tiếng Trung, hỏi đường là hiểu 🧭 HSK1 Bài 43 #hoctiengtrung #tiengtrung #hsk1"
+}
