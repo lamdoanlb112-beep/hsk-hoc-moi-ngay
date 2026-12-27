@@ -1,0 +1,91 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 34 - Khi bi lac",
+ "html": "tap34.html",
+ "audio": "tap34_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 6.0,
+   "text": "Thỏ Bông tinh nghịch. Tập ba mươi tư: Khi bị lạc thì làm gì?"
+  },
+  {
+   "who": "bunny",
+   "start": 7.4,
+   "end": 10.9,
+   "text": "Hôm nay tớ đi chợ với mẹ! Vui quá!"
+  },
+  {
+   "who": "bunny",
+   "start": 12.5,
+   "end": 16.0,
+   "text": "Ơ, mẹ đâu rồi? Tớ không nhìn thấy mẹ!"
+  },
+  {
+   "who": "narr",
+   "start": 17.8,
+   "end": 21.9,
+   "text": "Thỏ Bông bị lạc rồi. Bạn ấy nên làm gì nhỉ?"
+  },
+  {
+   "who": "bear",
+   "start": 23.9,
+   "end": 28.0,
+   "text": "Đừng khóc nhé! Tớ là chú bảo vệ Gấu Mập đây!"
+  },
+  {
+   "who": "bear",
+   "start": 29.2,
+   "end": 32.7,
+   "text": "Khi bị lạc, cháu nhớ ba điều này nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 33.3,
+   "end": 38.1,
+   "text": "Đứng yên một chỗ. Tìm cô chú bảo vệ. Nói tên của mẹ."
+  },
+  {
+   "who": "bunny",
+   "start": 40.9,
+   "end": 44.7,
+   "text": "Cháu đứng yên rồi ạ! Mẹ cháu tên là Hoa!"
+  },
+  {
+   "who": "bear",
+   "start": 46.1,
+   "end": 49.6,
+   "text": "Giỏi lắm! Để chú gọi mẹ cho cháu nhé!"
+  },
+  {
+   "who": "bunny",
+   "start": 52.2,
+   "end": 55.3,
+   "text": "A, mẹ đến rồi! Cháu cảm ơn chú!"
+  },
+  {
+   "who": "narr",
+   "start": 57.5,
+   "end": 62.9,
+   "text": "Bài học hôm nay: bị lạc thì đứng yên và tìm cô chú bảo vệ."
+  },
+  {
+   "who": "narr",
+   "start": 63.7,
+   "end": 67.8,
+   "text": "Bạn có nhớ tên của mẹ không? Nói to lên nào!"
+  },
+  {
+   "who": "narr",
+   "start": 70.6,
+   "end": 73.8,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 74.6,
+   "end": 76.6,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 35 - Qua bong o dau",
+ "html": "tap35.html",
+ "audio": "tap35_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 5.4,
+   "text": "Thỏ Bông tinh nghịch. Tập ba mươi lăm: Quả bóng ở đâu?"
+  },
+  {
+   "who": "bear",
+   "start": 6.8,
+   "end": 10.9,
+   "text": "Thỏ Bông ơi, mình chơi trốn tìm với quả bóng nhé!"
+  },
+  {
+   "who": "bunny",
+   "start": 11.7,
+   "end": 15.2,
+   "text": "Hay quá! Các bạn tìm bóng cùng tớ nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 16.6,
+   "end": 18.9,
+   "text": "Quả bóng ở đâu nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 21.1,
+   "end": 24.2,
+   "text": "Ở trên! Quả bóng ở trên cái hộp!"
+  },
+  {
+   "who": "narr",
+   "start": 26.4,
+   "end": 29.0,
+   "text": "Bây giờ quả bóng ở đâu?"
+  },
+  {
+   "who": "bunny",
+   "start": 31.2,
+   "end": 34.4,
+   "text": "Ở dưới! Quả bóng ở dưới cái bàn!"
+  },
+  {
+   "who": "narr",
+   "start": 36.6,
+   "end": 40.4,
+   "text": "Ơ, quả bóng trốn mất rồi! Bóng ở đâu nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 42.8,
+   "end": 46.0,
+   "text": "Ở trong! Quả bóng ở trong cái hộp!"
+  },
+  {
+   "who": "narr",
+   "start": 48.2,
+   "end": 51.0,
+   "text": "Lần cuối nhé! Quả bóng ở đâu?"
+  },
+  {
+   "who": "bunny",
+   "start": 53.2,
+   "end": 57.0,
+   "text": "Ở bên cạnh! Quả bóng ở bên cạnh Gấu Mập!"
+  },
+  {
+   "who": "bear",
+   "start": 59.2,
+   "end": 62.4,
+   "text": "Đúng hết rồi! Thỏ Bông tìm giỏi quá!"
+  },
+  {
+   "who": "narr",
+   "start": 63.8,
+   "end": 68.6,
+   "text": "Hôm nay mình học: ở trên, ở dưới, ở trong, ở bên cạnh."
+  },
+  {
+   "who": "narr",
+   "start": 69.6,
+   "end": 73.0,
+   "text": "Bạn đang ngồi trên ghế hay ngồi dưới sàn?"
+  },
+  {
+   "who": "narr",
+   "start": 75.4,
+   "end": 78.6,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 79.4,
+   "end": 81.4,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 33 - Cai nay de lam gi",
+ "html": "tap33.html",
+ "audio": "tap33_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 5.7,
+   "text": "Thỏ Bông tinh nghịch. Tập ba mươi ba: Cái này để làm gì?"
+  },
+  {
+   "who": "bear",
+   "start": 7.1,
+   "end": 12.5,
+   "text": "Thỏ Bông ơi, tớ có nhiều đồ lắm! Cậu đoán xem để làm gì nhé!"
+  },
+  {
+   "who": "bunny",
+   "start": 13.3,
+   "end": 16.2,
+   "text": "Được! Các bạn đoán cùng tớ nào!"
+  },
+  {
+   "who": "narr",
+   "start": 17.6,
+   "end": 21.4,
+   "text": "Đây là cái ô. Cái ô để làm gì nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 23.8,
+   "end": 27.2,
+   "text": "Để che mưa! Có ô thì không bị ướt."
+  },
+  {
+   "who": "narr",
+   "start": 29.4,
+   "end": 33.2,
+   "text": "Đây là cái thìa. Cái thìa để làm gì nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 35.6,
+   "end": 39.4,
+   "text": "Để xúc cơm! Tớ tự xúc cơm ăn được rồi."
+  },
+  {
+   "who": "narr",
+   "start": 41.6,
+   "end": 45.4,
+   "text": "Đây là đôi giày. Đôi giày để làm gì nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 47.8,
+   "end": 51.6,
+   "text": "Để đi ra ngoài! Mang giày thì chân không đau."
+  },
+  {
+   "who": "narr",
+   "start": 53.8,
+   "end": 57.6,
+   "text": "Đây là quyển sách. Quyển sách để làm gì nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 60.0,
+   "end": 63.5,
+   "text": "Để đọc! Đọc sách thì biết nhiều điều hay."
+  },
+  {
+   "who": "bear",
+   "start": 65.7,
+   "end": 69.8,
+   "text": "Thỏ Bông giỏi quá! Mình cất đồ vào chỗ cũ nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 71.2,
+   "end": 76.0,
+   "text": "Bài học hôm nay: dùng đồ đúng việc, dùng xong nhớ cất gọn."
+  },
+  {
+   "who": "narr",
+   "start": 76.8,
+   "end": 80.3,
+   "text": "Ở nhà bạn, cái cốc để làm gì nhỉ?"
+  },
+  {
+   "who": "narr",
+   "start": 82.7,
+   "end": 85.8,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 86.6,
+   "end": 88.6,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}
