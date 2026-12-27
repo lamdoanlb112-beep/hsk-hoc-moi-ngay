@@ -1,0 +1,67 @@
+{
+ "lesson": 55,
+ "file": "EN Bai 55 - Thanh ngu ve con vat",
+ "topic_en": "Animal idioms",
+ "topic_vi": "5 thành ngữ về con vật",
+ "badge": "5 thành ngữ · 1 phút",
+ "hook": "Con bướm trong bụng nghĩa là gì? 5 thành ngữ về con vật nghe là nhớ 🦋",
+ "words": [
+  {
+   "en": "Butterflies in my stomach",
+   "ipa": "/ˈbʌtərflaɪz ɪn maɪ ˈstʌmək/",
+   "vi": "Hồi hộp, bồn chồn",
+   "tip": "Như có bướm bay trong bụng",
+   "ex_en": "I had butterflies in my stomach before the test.",
+   "ex_vi": "Trước giờ thi mình hồi hộp lắm.",
+   "emoji": "🦋"
+  },
+  {
+   "en": "As busy as a bee",
+   "ipa": "/əz ˈbɪzi əz ə biː/",
+   "vi": "Bận rộn cả ngày",
+   "tip": "Con ong lúc nào cũng làm việc",
+   "ex_en": "My mom is as busy as a bee.",
+   "ex_vi": "Mẹ mình bận rộn cả ngày.",
+   "emoji": "🐝"
+  },
+  {
+   "en": "Let the cat out of the bag",
+   "ipa": "/let ðə kæt aʊt əv ðə bæɡ/",
+   "vi": "Lỡ nói ra bí mật",
+   "tip": "Con mèo chui ra khỏi túi là lộ hết",
+   "ex_en": "He let the cat out of the bag.",
+   "ex_vi": "Anh ấy lỡ nói ra bí mật rồi.",
+   "emoji": "🐱"
+  },
+  {
+   "en": "Hold your horses",
+   "ipa": "/hoʊld jər ˈhɔːrsɪz/",
+   "vi": "Từ từ đã nào",
+   "tip": "Nghĩa đen là giữ ngựa lại",
+   "ex_en": "Hold your horses. We have time.",
+   "ex_vi": "Từ từ đã nào. Mình còn thời gian mà.",
+   "emoji": "🐴"
+  },
+  {
+   "en": "Eat like a bird",
+   "ipa": "/iːt laɪk ə bɜːrd/",
+   "vi": "Ăn rất ít",
+   "tip": "Ăn rất khoẻ là eat like a horse",
+   "ex_en": "She eats like a bird.",
+   "ex_vi": "Cô ấy ăn rất ít.",
+   "emoji": "🐦"
+  }
+ ],
+ "quiz": {
+  "en": "Butterflies in my stomach",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Hồi hộp, bồn chồn",
+   "Từ từ đã nào",
+   "Ăn rất ít"
+  ],
+  "answer": 0,
+  "say_vi": "Câu hỏi nhanh! Bạn ăn như chim hay ăn như ngựa? Comment nhé!"
+ },
+ "caption": "Con bướm trong bụng nghĩa là gì? 🦋 #hoctienganh #idioms #english #shorts"
+}

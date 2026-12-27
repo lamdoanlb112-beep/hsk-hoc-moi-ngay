@@ -1,0 +1,67 @@
+{
+ "lesson": 56,
+ "file": "EN Bai 56 - Noi ve gia dinh",
+ "topic_en": "Talking about family",
+ "topic_vi": "5 câu kể về gia đình",
+ "badge": "5 câu · 1 phút",
+ "hook": "Có người hỏi về gia đình mà bạn chỉ biết nói my family? Thử 5 câu này nhé 👨‍👩‍👧",
+ "words": [
+  {
+   "en": "I come from a big family",
+   "ipa": "/aɪ kʌm frəm ə bɪɡ ˈfæməli/",
+   "vi": "Nhà mình đông người",
+   "tip": "Ít người thì đổi big thành small",
+   "ex_en": "I come from a big family of seven.",
+   "ex_vi": "Nhà mình đông người, có bảy người.",
+   "emoji": "🏠"
+  },
+  {
+   "en": "I'm the youngest",
+   "ipa": "/aɪm ðə ˈjʌŋɡɪst/",
+   "vi": "Mình là con út",
+   "tip": "Con cả là the oldest",
+   "ex_en": "I'm the youngest of three.",
+   "ex_vi": "Mình là con út trong ba anh chị em.",
+   "emoji": "👶"
+  },
+  {
+   "en": "I take after my mom",
+   "ipa": "/aɪ teɪk ˈæftər maɪ mɑːm/",
+   "vi": "Mình giống mẹ",
+   "tip": "Giống về nét mặt hoặc tính cách",
+   "ex_en": "I take after my mom. We both talk a lot.",
+   "ex_vi": "Mình giống mẹ. Hai mẹ con đều nói nhiều.",
+   "emoji": "👩"
+  },
+  {
+   "en": "We're very close",
+   "ipa": "/wɪr ˈveri kloʊs/",
+   "vi": "Nhà mình rất thân nhau",
+   "tip": "Close ở đây đọc âm S ở cuối",
+   "ex_en": "My sister and I are very close.",
+   "ex_vi": "Mình và chị gái rất thân nhau.",
+   "emoji": "🤗"
+  },
+  {
+   "en": "I miss my family",
+   "ipa": "/aɪ mɪs maɪ ˈfæməli/",
+   "vi": "Mình nhớ nhà",
+   "tip": "Miss ở đây là nhớ, không phải lỡ",
+   "ex_en": "I miss my family at New Year.",
+   "ex_vi": "Năm mới mình nhớ nhà lắm.",
+   "emoji": "💌"
+  }
+ ],
+ "quiz": {
+  "en": "I'm the youngest",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Mình nhớ nhà",
+   "Mình là con út",
+   "Mình giống mẹ"
+  ],
+  "answer": 1,
+  "say_vi": "Câu hỏi nhanh! Bạn giống bố hay giống mẹ? Comment nhé!"
+ },
+ "caption": "Kể về gia đình bằng tiếng Anh 👨‍👩‍👧 #hoctienganh #tienganhgiaotiep #english #shorts"
+}

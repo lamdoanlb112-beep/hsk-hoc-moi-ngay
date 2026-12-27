@@ -1,0 +1,67 @@
+{
+ "lesson": 53,
+ "file": "EN Bai 53 - Khi den muon",
+ "topic_en": "Running late",
+ "topic_vi": "5 câu khi bạn đến muộn",
+ "badge": "5 câu · 1 phút",
+ "hook": "Hẹn 7 giờ mà 7 giờ 15 còn ở nhà? Nhắn 5 câu này cho đỡ ngại nhé 😅",
+ "words": [
+  {
+   "en": "I'm running late",
+   "ipa": "/aɪm ˈrʌnɪŋ leɪt/",
+   "vi": "Mình bị muộn rồi",
+   "tip": "Nói khi đang trễ, chưa tới nơi",
+   "ex_en": "Sorry, I'm running late.",
+   "ex_vi": "Xin lỗi, mình bị muộn rồi.",
+   "emoji": "🏃"
+  },
+  {
+   "en": "I'm on my way",
+   "ipa": "/aɪm ɑːn maɪ weɪ/",
+   "vi": "Mình đang trên đường",
+   "tip": "Nhắn tin hay viết tắt là OMW",
+   "ex_en": "I'm on my way. Wait for me.",
+   "ex_vi": "Mình đang trên đường. Đợi mình nhé.",
+   "emoji": "🛵"
+  },
+  {
+   "en": "I'm stuck in traffic",
+   "ipa": "/aɪm stʌk ɪn ˈtræfɪk/",
+   "vi": "Mình đang bị kẹt xe",
+   "tip": "Stuck là mắc kẹt",
+   "ex_en": "I'm stuck in traffic downtown.",
+   "ex_vi": "Mình đang bị kẹt xe ở trung tâm.",
+   "emoji": "🚗"
+  },
+  {
+   "en": "I'll be there in five",
+   "ipa": "/aɪl bi ðer ɪn faɪv/",
+   "vi": "Năm phút nữa mình tới",
+   "tip": "Hiểu ngầm là five minutes",
+   "ex_en": "Don't leave. I'll be there in five.",
+   "ex_vi": "Đừng về nhé. Năm phút nữa mình tới.",
+   "emoji": "⏰"
+  },
+  {
+   "en": "Thanks for waiting",
+   "ipa": "/θæŋks fər ˈweɪtɪŋ/",
+   "vi": "Cảm ơn bạn đã đợi",
+   "tip": "Dễ thương hơn là xin lỗi mãi",
+   "ex_en": "Thanks for waiting. Coffee is on me.",
+   "ex_vi": "Cảm ơn bạn đã đợi. Cà phê mình mời.",
+   "emoji": "☕"
+  }
+ ],
+ "quiz": {
+  "en": "I'm stuck in traffic",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Mình đang trên đường",
+   "Mình đang bị kẹt xe",
+   "Năm phút nữa mình tới"
+  ],
+  "answer": 1,
+  "say_vi": "Câu hỏi nhanh! Bạn hay đến sớm hay đến muộn? Comment thật lòng nhé!"
+ },
+ "caption": "Đến muộn thì nhắn gì bằng tiếng Anh? 😅 #hoctienganh #tienganhgiaotiep #english #shorts"
+}
