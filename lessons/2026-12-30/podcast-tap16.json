@@ -1,0 +1,163 @@
+{
+ "type": "podcast",
+ "episode": 16,
+ "level": "HSK 2–3",
+ "file": "Podcast Tap 16 - Nua dem khong ngu duoc",
+ "title_zh": "半夜睡不着",
+ "title_pinyin": "Bànyè shuì bu zháo",
+ "title_vi": "Nửa đêm không ngủ được",
+ "intro_vi": "",
+ "lines": [
+  {
+   "who": "A",
+   "zh": "你睡了吗？",
+   "pinyin": "Nǐ shuì le ma?",
+   "vi": "Cậu ngủ chưa?"
+  },
+  {
+   "who": "B",
+   "zh": "还没有。怎么了？",
+   "pinyin": "Hái méiyǒu. Zěnme le?",
+   "vi": "Chưa. Sao thế?"
+  },
+  {
+   "who": "A",
+   "zh": "我睡不着，已经两点了。",
+   "pinyin": "Wǒ shuì bu zháo, yǐjīng liǎng diǎn le.",
+   "vi": "Mình không ngủ được, đã hai giờ rồi."
+  },
+  {
+   "who": "B",
+   "zh": "是不是喝咖啡了？",
+   "pinyin": "Shì bu shì hē kāfēi le?",
+   "vi": "Có phải cậu uống cà phê không?"
+  },
+  {
+   "who": "A",
+   "zh": "下午喝了一杯……",
+   "pinyin": "Xiàwǔ hē le yì bēi……",
+   "vi": "Chiều mình uống một ly…"
+  },
+  {
+   "who": "B",
+   "zh": "难怪！",
+   "pinyin": "Nánguài!",
+   "vi": "Thảo nào!"
+  },
+  {
+   "who": "A",
+   "zh": "我一直在想明天的事。",
+   "pinyin": "Wǒ yìzhí zài xiǎng míngtiān de shì.",
+   "vi": "Mình cứ nghĩ mãi chuyện ngày mai."
+  },
+  {
+   "who": "B",
+   "zh": "明天有什么事？",
+   "pinyin": "Míngtiān yǒu shénme shì?",
+   "vi": "Mai có chuyện gì thế?"
+  },
+  {
+   "who": "A",
+   "zh": "我要跟老板见面，我很紧张。",
+   "pinyin": "Wǒ yào gēn lǎobǎn jiànmiàn, wǒ hěn jǐnzhāng.",
+   "vi": "Mình phải gặp sếp, mình hồi hộp lắm."
+  },
+  {
+   "who": "B",
+   "zh": "你准备好了吗？",
+   "pinyin": "Nǐ zhǔnbèi hǎo le ma?",
+   "vi": "Cậu chuẩn bị xong chưa?"
+  },
+  {
+   "who": "A",
+   "zh": "准备好了。",
+   "pinyin": "Zhǔnbèi hǎo le.",
+   "vi": "Chuẩn bị xong rồi."
+  },
+  {
+   "who": "B",
+   "zh": "那就别想了。现在想也没用。",
+   "pinyin": "Nà jiù bié xiǎng le. Xiànzài xiǎng yě méi yòng.",
+   "vi": "Vậy thì đừng nghĩ nữa. Giờ nghĩ cũng chẳng ích gì."
+  },
+  {
+   "who": "A",
+   "zh": "我知道，可是脑子停不下来。",
+   "pinyin": "Wǒ zhīdào, kěshì nǎozi tíng bu xiàlái.",
+   "vi": "Mình biết, nhưng đầu óc không dừng lại được."
+  },
+  {
+   "who": "B",
+   "zh": "你试试闭上眼睛，慢慢呼吸。",
+   "pinyin": "Nǐ shìshi bì shàng yǎnjing, mànman hūxī.",
+   "vi": "Cậu thử nhắm mắt lại, thở thật chậm."
+  },
+  {
+   "who": "A",
+   "zh": "好……吸气……呼气……",
+   "pinyin": "Hǎo…… xī qì…… hū qì……",
+   "vi": "Được… hít vào… thở ra…"
+  },
+  {
+   "who": "B",
+   "zh": "别看手机了，放下吧。",
+   "pinyin": "Bié kàn shǒujī le, fàngxià ba.",
+   "vi": "Đừng xem điện thoại nữa, đặt xuống đi."
+  },
+  {
+   "who": "A",
+   "zh": "你怎么知道我在看手机？",
+   "pinyin": "Nǐ zěnme zhīdào wǒ zài kàn shǒujī?",
+   "vi": "Sao cậu biết mình đang xem điện thoại?"
+  },
+  {
+   "who": "B",
+   "zh": "因为你在给我发消息啊。",
+   "pinyin": "Yīnwèi nǐ zài gěi wǒ fā xiāoxi a.",
+   "vi": "Vì cậu đang nhắn tin cho mình mà."
+  },
+  {
+   "who": "A",
+   "zh": "哈哈，对哦。那我放下了。",
+   "pinyin": "Hāha, duì o. Nà wǒ fàngxià le.",
+   "vi": "Haha, ừ nhỉ. Vậy mình đặt xuống đây."
+  },
+  {
+   "who": "B",
+   "zh": "晚安，明天你一定没问题。",
+   "pinyin": "Wǎn'ān, míngtiān nǐ yídìng méi wèntí.",
+   "vi": "Ngủ ngon, mai cậu nhất định sẽ ổn thôi."
+  }
+ ],
+ "vocab": [
+  {
+   "hanzi": "睡不着",
+   "pinyin": "shuì bu zháo",
+   "vi": "Không ngủ được"
+  },
+  {
+   "hanzi": "难怪",
+   "pinyin": "nánguài",
+   "vi": "Thảo nào"
+  },
+  {
+   "hanzi": "呼吸",
+   "pinyin": "hūxī",
+   "vi": "Hít thở"
+  },
+  {
+   "hanzi": "放下",
+   "pinyin": "fàngxià",
+   "vi": "Đặt xuống, buông xuống"
+  },
+  {
+   "hanzi": "消息",
+   "pinyin": "xiāoxi",
+   "vi": "Tin nhắn"
+  }
+ ],
+ "question_zh": "你睡不着的时候做什么？",
+ "outro_question_vi": "Khi mất ngủ, bạn thường làm gì?",
+ "outro_vi": "",
+ "caption": "Nửa đêm không ngủ được 🌙 Podcast tiếng Trung nghe để chữa lành, tập 16 #hoctiengtrung #tiengtrung #podcast #chualanh"
+}

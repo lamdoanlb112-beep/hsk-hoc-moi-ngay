@@ -1,0 +1,260 @@
+{
+ "level": 1,
+ "lesson": 48,
+ "file": "HSK1 Bai 48 day du - Di xe buyt di lam",
+ "topic_zh": "坐公共汽车上班",
+ "topic_vi": "Đi xe buýt đi làm",
+ "badge": "12 từ mới · hội thoại · quiz",
+ "hook": "Xe buýt, xe đạp, 'vừa nãy', 'đôi khi'… 12 từ này bạn dùng mỗi sáng đấy! Mình học nhé.",
+ "words": [
+  {
+   "hanzi": "公共汽车",
+   "pinyin": "gōnggòng qìchē",
+   "vi": "Xe buýt",
+   "hanviet": "công cộng khí xa",
+   "tip": "Nói ngắn là 公交 gōngjiāo",
+   "ex_hanzi": "我坐公共汽车上班。",
+   "ex_pinyin": "Wǒ zuò gōnggòng qìchē shàngbān.",
+   "ex_vi": "Mình đi xe buýt đi làm."
+  },
+  {
+   "hanzi": "自行车",
+   "pinyin": "zìxíngchē",
+   "vi": "Xe đạp",
+   "hanviet": "tự hành xa",
+   "tip": "Tự mình đi = xe đạp",
+   "ex_hanzi": "我想买一辆自行车。",
+   "ex_pinyin": "Wǒ xiǎng mǎi yí liàng zìxíngchē.",
+   "ex_vi": "Mình muốn mua một chiếc xe đạp."
+  },
+  {
+   "hanzi": "骑",
+   "pinyin": "qí",
+   "vi": "Đi (xe đạp, xe máy)",
+   "hanviet": "kỵ",
+   "tip": "Xe ngồi dạng chân thì dùng 骑, ô tô thì dùng 坐",
+   "ex_hanzi": "我骑自行车去学校。",
+   "ex_pinyin": "Wǒ qí zìxíngchē qù xuéxiào.",
+   "ex_vi": "Mình đạp xe đến trường."
+  },
+  {
+   "hanzi": "分钟",
+   "pinyin": "fēnzhōng",
+   "vi": "Phút (khoảng thời gian)",
+   "hanviet": "phân chung",
+   "tip": "Ba giờ năm phút là 三点五分; mất năm phút là 五分钟",
+   "ex_hanzi": "走路十分钟就到。",
+   "ex_pinyin": "Zǒulù shí fēnzhōng jiù dào.",
+   "ex_vi": "Đi bộ mười phút là tới."
+  },
+  {
+   "hanzi": "刚才",
+   "pinyin": "gāngcái",
+   "vi": "Vừa nãy",
+   "hanviet": "cương tài",
+   "tip": "Chuyện vừa xảy ra cách đây ít phút",
+   "ex_hanzi": "车刚才走了。",
+   "ex_pinyin": "Chē gāngcái zǒu le.",
+   "ex_vi": "Xe vừa đi mất rồi."
+  },
+  {
+   "hanzi": "方便",
+   "pinyin": "fāngbiàn",
+   "vi": "Tiện lợi",
+   "hanviet": "phương tiện",
+   "tip": "Hán Việt là 'phương tiện' nhưng nghĩa là tiện lợi",
+   "ex_hanzi": "坐地铁很方便。",
+   "ex_pinyin": "Zuò dìtiě hěn fāngbiàn.",
+   "ex_vi": "Đi tàu điện ngầm rất tiện."
+  },
+  {
+   "hanzi": "一般",
+   "pinyin": "yìbān",
+   "vi": "Thường thường",
+   "hanviet": "nhất ban",
+   "tip": "Hỏi phim hay không, đáp 一般 = cũng thường thôi",
+   "ex_hanzi": "我一般七点出门。",
+   "ex_pinyin": "Wǒ yìbān qī diǎn chūmén.",
+   "ex_vi": "Mình thường bảy giờ ra khỏi nhà."
+  },
+  {
+   "hanzi": "有时候",
+   "pinyin": "yǒu shíhou",
+   "vi": "Đôi khi, có lúc",
+   "tip": "有 + 时候 = có những lúc",
+   "ex_hanzi": "有时候我骑自行车。",
+   "ex_pinyin": "Yǒu shíhou wǒ qí zìxíngchē.",
+   "ex_vi": "Đôi khi mình đạp xe."
+  },
+  {
+   "hanzi": "总是",
+   "pinyin": "zǒngshì",
+   "vi": "Lúc nào cũng",
+   "hanviet": "tổng thị",
+   "tip": "Mạnh hơn 一般, gần như luôn luôn",
+   "ex_hanzi": "他总是迟到。",
+   "ex_pinyin": "Tā zǒngshì chídào.",
+   "ex_vi": "Anh ấy lúc nào cũng đến muộn."
+  },
+  {
+   "hanzi": "比",
+   "pinyin": "bǐ",
+   "vi": "Hơn (so sánh)",
+   "hanviet": "tỉ",
+   "tip": "A 比 B + tính từ = A hơn B",
+   "ex_hanzi": "地铁比公共汽车快。",
+   "ex_pinyin": "Dìtiě bǐ gōnggòng qìchē kuài.",
+   "ex_vi": "Tàu điện ngầm nhanh hơn xe buýt."
+  },
+  {
+   "hanzi": "差不多",
+   "pinyin": "chàbuduō",
+   "vi": "Khoảng, gần như",
+   "hanviet": "sai bất đa",
+   "tip": "Câu cửa miệng của người Trung: 差不多 là được!",
+   "ex_hanzi": "差不多二十分钟。",
+   "ex_pinyin": "Chàbuduō èrshí fēnzhōng.",
+   "ex_vi": "Khoảng hai mươi phút."
+  },
+  {
+   "hanzi": "出门",
+   "pinyin": "chūmén",
+   "vi": "Ra khỏi nhà",
+   "hanviet": "xuất môn",
+   "tip": "出 ra + 门 cửa",
+   "ex_hanzi": "你几点出门？",
+   "ex_pinyin": "Nǐ jǐ diǎn chūmén?",
+   "ex_vi": "Mấy giờ bạn ra khỏi nhà?"
+  }
+ ],
+ "dialogue_title_zh": "你怎么上班？",
+ "dialogue_title_vi": "Bạn đi làm bằng gì?",
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "你每天怎么上班？",
+   "pinyin": "Nǐ měitiān zěnme shàngbān?",
+   "vi": "Mỗi ngày bạn đi làm bằng gì?"
+  },
+  {
+   "who": "B",
+   "zh": "我一般坐公共汽车。",
+   "pinyin": "Wǒ yìbān zuò gōnggòng qìchē.",
+   "vi": "Mình thường đi xe buýt."
+  },
+  {
+   "who": "A",
+   "zh": "要多长时间？",
+   "pinyin": "Yào duō cháng shíjiān?",
+   "vi": "Mất bao lâu?"
+  },
+  {
+   "who": "B",
+   "zh": "差不多三十分钟。你呢？",
+   "pinyin": "Chàbuduō sānshí fēnzhōng. Nǐ ne?",
+   "vi": "Khoảng ba mươi phút. Còn bạn?"
+  },
+  {
+   "who": "A",
+   "zh": "我骑自行车，十五分钟就到。",
+   "pinyin": "Wǒ qí zìxíngchē, shíwǔ fēnzhōng jiù dào.",
+   "vi": "Mình đạp xe, mười lăm phút là tới."
+  },
+  {
+   "who": "B",
+   "zh": "骑自行车比坐车快！",
+   "pinyin": "Qí zìxíngchē bǐ zuò chē kuài!",
+   "vi": "Đạp xe nhanh hơn đi xe buýt!"
+  },
+  {
+   "who": "A",
+   "zh": "对，也很方便。",
+   "pinyin": "Duì, yě hěn fāngbiàn.",
+   "vi": "Đúng vậy, lại còn tiện nữa."
+  },
+  {
+   "who": "B",
+   "zh": "可是我总是起床很晚。",
+   "pinyin": "Kěshì wǒ zǒngshì qǐchuáng hěn wǎn.",
+   "vi": "Nhưng mình lúc nào cũng dậy muộn."
+  },
+  {
+   "who": "A",
+   "zh": "你几点出门？",
+   "pinyin": "Nǐ jǐ diǎn chūmén?",
+   "vi": "Bạn mấy giờ ra khỏi nhà?"
+  },
+  {
+   "who": "B",
+   "zh": "八点。刚才我又没坐上车。",
+   "pinyin": "Bā diǎn. Gāngcái wǒ yòu méi zuò shàng chē.",
+   "vi": "Tám giờ. Vừa nãy mình lại lỡ xe nữa."
+  },
+  {
+   "who": "A",
+   "zh": "明天早一点儿出门吧！",
+   "pinyin": "Míngtiān zǎo yìdiǎnr chūmén ba!",
+   "vi": "Mai ra khỏi nhà sớm một chút nhé!"
+  },
+  {
+   "who": "B",
+   "zh": "好，有时候我也骑自行车！",
+   "pinyin": "Hǎo, yǒu shíhou wǒ yě qí zìxíngchē!",
+   "vi": "Ừ, thỉnh thoảng mình cũng sẽ đạp xe!"
+  }
+ ],
+ "quiz": [
+  {
+   "hanzi": "自行车",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Xe buýt",
+    "Xe đạp",
+    "Tàu điện ngầm"
+   ],
+   "answer": 1
+  },
+  {
+   "hanzi": "刚才",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Vừa nãy",
+    "Ngày mai",
+    "Đôi khi"
+   ],
+   "answer": 0
+  },
+  {
+   "hanzi": "方便",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Đắt",
+    "Xa",
+    "Tiện lợi"
+   ],
+   "answer": 2
+  },
+  {
+   "hanzi": "总是",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Lúc nào cũng",
+    "Thỉnh thoảng",
+    "Không bao giờ"
+   ],
+   "answer": 0
+  },
+  {
+   "hanzi": "差不多",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Rất nhiều",
+    "Khoảng, gần như",
+    "Hơn"
+   ],
+   "answer": 1
+  }
+ ],
+ "outro_question_vi": "Bạn đi làm, đi học bằng gì? Comment cho mình biết nhé!",
+ "caption": "12 từ cho buổi sáng đi làm 🚌🚲 HSK1 Bài 48 đầy đủ #hoctiengtrung #tiengtrung #hsk1"
+}

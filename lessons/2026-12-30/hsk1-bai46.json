@@ -1,0 +1,68 @@
+{
+ "level": 1,
+ "lesson": 46,
+ "file": "HSK1 Bai 46 - So lon tram nghin van",
+ "topic_zh": "百千万",
+ "topic_vi": "Số lớn: trăm, nghìn, vạn",
+ "badge": "5 từ · 1 phút",
+ "hook": "100.000 tiếng Trung không nói là 'một trăm nghìn' đâu! Vậy nói sao? Xem hết là biết!",
+ "words": [
+  {
+   "hanzi": "零",
+   "pinyin": "líng",
+   "vi": "Số không (0)",
+   "tip": "Đọc số phòng, số điện thoại: số 0 đọc là líng",
+   "ex_hanzi": "我的房间是三零二。",
+   "ex_pinyin": "Wǒ de fángjiān shì sān líng èr.",
+   "ex_vi": "Phòng mình là phòng 302."
+  },
+  {
+   "hanzi": "两",
+   "pinyin": "liǎng",
+   "vi": "Hai (trước lượng từ)",
+   "tip": "Đếm đồ vật nói 两个, không nói 二个",
+   "ex_hanzi": "两个苹果",
+   "ex_pinyin": "liǎng ge píngguǒ",
+   "ex_vi": "Hai quả táo"
+  },
+  {
+   "hanzi": "百",
+   "pinyin": "bǎi",
+   "vi": "Trăm",
+   "tip": "Hán Việt: bách, như 'bách khoa'. 一百 = 100",
+   "ex_hanzi": "一百块",
+   "ex_pinyin": "yìbǎi kuài",
+   "ex_vi": "Một trăm tệ"
+  },
+  {
+   "hanzi": "千",
+   "pinyin": "qiān",
+   "vi": "Nghìn",
+   "tip": "Hán Việt: thiên, như 'thiên lý'",
+   "ex_hanzi": "三千人",
+   "ex_pinyin": "sānqiān rén",
+   "ex_vi": "Ba nghìn người"
+  },
+  {
+   "hanzi": "万",
+   "pinyin": "wàn",
+   "vi": "Vạn (mười nghìn)",
+   "tip": "Người Trung đếm theo vạn: 100.000 là 十万!",
+   "ex_hanzi": "一万块钱",
+   "ex_pinyin": "yíwàn kuài qián",
+   "ex_vi": "Mười nghìn tệ"
+  }
+ ],
+ "quiz": {
+  "hanzi": "万",
+  "question_vi": "là bao nhiêu?",
+  "options": [
+   "100",
+   "1.000",
+   "10.000"
+  ],
+  "answer": 2,
+  "say_vi": "Câu hỏi nhanh! Một vạn bằng bao nhiêu? Comment đáp án nhé!"
+ },
+ "caption": "100.000 tiếng Trung nói sao? Số lớn trăm, nghìn, vạn 💰 HSK1 Bài 46 #hoctiengtrung #tiengtrung #hsk1"
+}

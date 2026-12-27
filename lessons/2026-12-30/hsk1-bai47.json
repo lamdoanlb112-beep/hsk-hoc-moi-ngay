@@ -1,0 +1,68 @@
+{
+ "level": 1,
+ "lesson": 47,
+ "file": "HSK1 Bai 47 - Ong ba va con cai",
+ "topic_zh": "爷爷奶奶",
+ "topic_vi": "Ông bà và con cái",
+ "badge": "5 từ · 1 phút",
+ "hook": "Ông nội, bà nội tiếng Trung gọi thế nào? Nghe dễ thương lắm!",
+ "words": [
+  {
+   "hanzi": "爷爷",
+   "pinyin": "yéye",
+   "vi": "Ông nội",
+   "tip": "Lặp 2 lần, chữ sau đọc nhẹ giống 爸爸, 妈妈",
+   "ex_hanzi": "我爷爷八十岁了。",
+   "ex_pinyin": "Wǒ yéye bāshí suì le.",
+   "ex_vi": "Ông nội mình tám mươi tuổi rồi."
+  },
+  {
+   "hanzi": "奶奶",
+   "pinyin": "nǎinai",
+   "vi": "Bà nội",
+   "tip": "奶 cũng là chữ trong 牛奶 (sữa bò)",
+   "ex_hanzi": "奶奶做的菜很好吃。",
+   "ex_pinyin": "Nǎinai zuò de cài hěn hǎochī.",
+   "ex_vi": "Món bà nấu ngon lắm."
+  },
+  {
+   "hanzi": "儿子",
+   "pinyin": "érzi",
+   "vi": "Con trai",
+   "tip": "儿 là con, 子 là hậu tố",
+   "ex_hanzi": "他有一个儿子。",
+   "ex_pinyin": "Tā yǒu yí ge érzi.",
+   "ex_vi": "Anh ấy có một cậu con trai."
+  },
+  {
+   "hanzi": "女儿",
+   "pinyin": "nǚ'ér",
+   "vi": "Con gái",
+   "tip": "女 nữ + 儿 con = con gái",
+   "ex_hanzi": "她女儿很可爱。",
+   "ex_pinyin": "Tā nǚ'ér hěn kě'ài.",
+   "ex_vi": "Con gái chị ấy rất đáng yêu."
+  },
+  {
+   "hanzi": "大家",
+   "pinyin": "dàjiā",
+   "vi": "Mọi người",
+   "tip": "Chào cả lớp, cả nhà: 大家好!",
+   "ex_hanzi": "大家好！",
+   "ex_pinyin": "Dàjiā hǎo!",
+   "ex_vi": "Chào mọi người!"
+  }
+ ],
+ "quiz": {
+  "hanzi": "女儿",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Con trai",
+   "Con gái",
+   "Bà nội"
+  ],
+  "answer": 1,
+  "say_vi": "Nhà bạn có mấy người? Comment kể mình nghe nhé!"
+ },
+ "caption": "Ông nội, bà nội tiếng Trung gọi sao? 👴👵 HSK1 Bài 47 #hoctiengtrung #tiengtrung #hsk1"
+}
