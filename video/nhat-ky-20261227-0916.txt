@@ -1,0 +1,97 @@
+[0;93m2026-12-27 09:03:14.184142352 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.92 lần 2 | Bài 53. Hẹn 7 giờ mà 7 giờ 15 còn ở nhà? Nhắn 5 câu này cho đỡ ngại nhé | nghe: Bài 53, hẹn 7h mà 7h15 còn ở nhà. Nhắn 5 câu này cho đỡ ngại nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình bị muộn rồi | nghe: Mình bị muộn rồi
+[Hà Nội Đoan Trang] 1.00 lần 1 | Xin lỗi, mình bị muộn rồi. | nghe: Xin lỗi, mình bị muộn rồi
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình đang trên đường | nghe: Mình đang trên đường
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình đang trên đường. Đợi mình nhé. | nghe: Mình đang trên đường, đợi mình nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình đang bị kẹt xe | nghe: Mình đang bị kẹt xe.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình đang bị kẹt xe ở trung tâm. | nghe: Mình đang bị kẹt xe ở trung tâm.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Năm phút nữa mình tới | nghe: 5 phút nữa mình tới
+[Hà Nội Đoan Trang] 0.94 lần 1 | Đừng về nhé. Năm phút nữa mình tới. | nghe: Đừng về nha, 5 phút nữa mình tối.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Cảm ơn bạn đã đợi | nghe: Cảm ơn bạn đã đợi!
+[Hà Nội Đoan Trang] 0.97 lần 1 | Cảm ơn bạn đã đợi. Cà phê mình mời. | nghe: Cảm ơn bạn đã đợi. Cá phê mình mời.
+[Hà Nội Đoan Trang] 0.92 lần 1 | Đố vui! Câu này nghĩa là gì? | nghe: Lô vui, câu này nghĩa là gì?
+[Hà Nội Đoan Trang] 0.94 lần 1 | Đáp án là B: Mình đang bị kẹt xe! | nghe: Láp án là b, mình đang bị kết xe.
+[Hà Nội Đoan Trang] 0.97 lần 2 | Câu hỏi nhanh! Bạn hay đến sớm hay đến muộn? Comment thật lòng nhé! | nghe: Câu hỏi nhanh, bạn hãy đến sớm, hãy đến muộn, comment thật lòng nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhớ đăng ký kênh để học mỗi ngày nhé!
+khung 0 / 2817
+khung 600 / 2817
+khung 1200 / 2817
+khung 1800 / 2817
+khung 2400 / 2817
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 53 - Khi den muon.mp4  (93.9s, 31 câu đọc)
+[0;93m2026-12-27 09:06:19.363805201 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.94 lần 1 | Bài 54. Turn on, turn up, turn into, Một chữ turn mà 5 nghĩa khác nhau! | nghe: 7-54  Turn on, turn up, turn into  1 chữ thân mà 5 nghĩa khác nhau
+[Hà Nội Đoan Trang] 1.00 lần 2 | Bật lên | nghe: Bật lên!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Bật đèn lên giúp mình nhé. | nghe: Bật đèn lên giúp mình nhé!
+[Hà Nội Đoan Trang] 1.00 lần 5 | Tắt đi | nghe: Tắt đi! (cắt từ câu)
+[Hà Nội Đoan Trang] 1.00 lần 1 | Tắt điện thoại rồi đi ngủ đi. | nghe: Tắt điện thoại rồi đi ngủ đi.
+[Hà Nội Đoan Trang] 0.95 lần 5 | Vặn to lên | nghe: Vặn tao lên!
+[Hà Nội Đoan Trang] 0.94 lần 1 | Mình thích bài này. Vặn to lên đi! | nghe: Mình thích đài này, vẫn to lên đi.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Biến thành | nghe: biến thành
+[Hà Nội Đoan Trang] 0.96 lần 1 | Mưa đã biến thành tuyết. | nghe: Mưa đã biến thành quyết.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Quay người lại | nghe: Quay người lại.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Quay người lại và cười nào. | nghe: Quay người lại và cười nào.
+[Hà Nội Đoan Trang] 0.96 lần 1 | Đố vui! Câu này nghĩa là gì? | nghe: Đồ vui, câu này nghĩa là gì?
+[Hà Nội Đoan Trang] 0.92 lần 5 | Đáp án là C: Tắt đi! | nghe: Đáp hãn là C, tắt đi.
+[Hà Nội Đoan Trang] 0.93 lần 1 | Câu hỏi nhanh! Trước khi ngủ bạn có tắt điện thoại không? Comment nhé! | nghe: Câu hỏi nhanh, trước khi ngủ bạn có tắt điện thoại không? Con mê nha!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhớ đăng ký kênh để học mỗi ngày nhé!
+khung 0 / 2429
+khung 600 / 2429
+khung 1200 / 2429
+khung 1800 / 2429
+khung 2400 / 2429
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 54 - Cum dong tu voi turn.mp4  (81.0s, 31 câu đọc)
+[0;93m2026-12-27 09:09:37.824083114 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.93 lần 1 | Bài 55. Con bướm trong bụng nghĩa là gì? 5 thành ngữ về con vật nghe là nhớ | nghe: Bài 55. Con bướm trong bộ nghĩa là gì? Nằm thành ngữ về con vật nghe là nhữ.
+[Hà Nội Đoan Trang] 1.00 lần 5 | Hồi hộp, bồn chồn | nghe: Hồi Hộp, Bồn Chồn (cắt từ câu)
+[Hà Nội Đoan Trang] 0.90 lần 3 | Trước giờ thi mình hồi hộp lắm. | nghe: Chước giờ thì mình hồi hộp lắm.
+[Hà Nội Đoan Trang] 0.93 lần 1 | Bận rộn cả ngày | nghe: Bận rộn cả ngay.
+[Hà Nội Đoan Trang] 1.00 lần 2 | Mẹ mình bận rộn cả ngày. | nghe: Mẹ mình bận rộn cả ngày.
+[Hà Nội Đoan Trang] 0.94 lần 1 | Lỡ nói ra bí mật | nghe: Lỡ nổi ra bí mật.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Anh ấy lỡ nói ra bí mật rồi. | nghe: Anh ấy lỡ nói ra bí mật rồi.
+[Hà Nội Đoan Trang] 1.00 lần 2 | Từ từ đã nào | nghe: Từ từ đã nào?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Từ từ đã nào. Mình còn thời gian mà. | nghe: Từ từ đã nào, mình còn thời gian mà.
+[Hà Nội Đoan Trang] 0.78 lần 5 | Ăn rất ít | nghe: Ăn sợt ít? (cắt từ câu)
+[Hà Nội Đoan Trang] 0.79 lần 5 | Cô ấy ăn rất ít. | nghe: Cồi ăn rất ít.
+[Hà Nội Đoan Trang] 0.96 lần 1 | Đố vui! Câu này nghĩa là gì? | nghe: Đó vui, câu này nghĩa là gì?
+[Hà Nội Đoan Trang] 0.91 lần 2 | Đáp án là A: Hồi hộp, bồn chồn! | nghe: Đáp án là A. Hồi hộp, buồn trồn.
+[Hà Nội Đoan Trang] 0.97 lần 2 | Câu hỏi nhanh! Bạn ăn như chim hay ăn như ngựa? Comment nhé! | nghe: Câu hỏi nhanh, bạn ăn nhiều chim hay ăn như ngựa, comment nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhớ đăng ký kênh để học mỗi ngày nhé!
+khung 0 / 2766
+khung 600 / 2766
+khung 1200 / 2766
+khung 1800 / 2766
+khung 2400 / 2766
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 55 - Thanh ngu ve con vat.mp4  (92.2s, 31 câu đọc)
+[0;93m2026-12-27 09:14:01.504820066 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Bài 56. Có người hỏi về gia đình mà bạn chỉ biết nói my family? Thử 5 câu này nhé | nghe: Bài 56, có người hỏi về gia đình mà bạn chỉ biết nói My Family. Thử 5 câu này nhé.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nhà mình đông người | nghe: Nhà mình đông người
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nhà mình đông người, có bảy người. | nghe: Nhà mình đông người có 7 người.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình là con út | nghe: Mình là con út.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình là con út trong ba anh chị em. | nghe: Mình là con út trong ba anh chị em.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình giống mẹ | nghe: Mình giống mẹ.
+[Hà Nội Đoan Trang] 1.00 lần 2 | Mình giống mẹ. Hai mẹ con đều nói nhiều. | nghe: Mình giống mẹ, hai mẹ con đều nói nhiều.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nhà mình rất thân nhau | nghe: Nhà mình rất thân nhau.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình và chị gái rất thân nhau. | nghe: Mình và chị gái rất thân nhau.
+[Hà Nội Đoan Trang] 0.92 lần 5 | Mình nhớ nhà | nghe: Mình nhớ nha.
+[Hà Nội Đoan Trang] 0.93 lần 4 | Năm mới mình nhớ nhà lắm. | nghe: Năm mới mình nhựa nhà lắm.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Đố vui! Câu này nghĩa là gì? | nghe: Đố vui, câu này nghĩa là gì?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Đáp án là B: Mình là con út! | nghe: Đáp án là b, mình là con út.
+[Hà Nội Đoan Trang] 0.98 lần 1 | Câu hỏi nhanh! Bạn giống bố hay giống mẹ? Comment nhé! | nghe: Câu hỏi nhanh, bạn giống bố hay giống mẹ? Comment nha!
+[Hà Nội Đoan Trang] 0.94 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhự đăng ký kênh để học mỗi ngày nhá.
+khung 0 / 2848
+khung 600 / 2848
+khung 1200 / 2848
+khung 1800 / 2848
+khung 2400 / 2848
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 56 - Noi ve gia dinh.mp4  (94.9s, 31 câu đọc)
+CÒN LẠI (lượt sau):
