@@ -1,0 +1,97 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 37 - Tat den khoa nuoc",
+ "html": "tap37.html",
+ "audio": "tap37_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 5.7,
+   "text": "Thỏ Bông tinh nghịch. Tập ba mươi bảy: Tắt đèn, khoá nước nhé!"
+  },
+  {
+   "who": "bunny",
+   "start": 7.1,
+   "end": 10.3,
+   "text": "Gấu Mập ơi, mình ra ngoài chơi đi!"
+  },
+  {
+   "who": "bear",
+   "start": 11.1,
+   "end": 14.0,
+   "text": "Khoan đã! Đèn vẫn còn sáng kìa!"
+  },
+  {
+   "who": "narr",
+   "start": 15.2,
+   "end": 18.4,
+   "text": "Ra khỏi phòng thì mình làm gì nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 20.8,
+   "end": 23.6,
+   "text": "Tắt đèn! Tách! Tớ tắt đèn rồi!"
+  },
+  {
+   "who": "bear",
+   "start": 26.0,
+   "end": 29.8,
+   "text": "Nghe này! Tí tách, tí tách. Tiếng gì thế nhỉ?"
+  },
+  {
+   "who": "narr",
+   "start": 31.8,
+   "end": 35.3,
+   "text": "Vòi nước còn chảy kìa! Mình làm gì nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 37.7,
+   "end": 41.2,
+   "text": "Khoá vòi nước! Vặn chặt nào! Hết chảy rồi!"
+  },
+  {
+   "who": "narr",
+   "start": 43.6,
+   "end": 47.7,
+   "text": "Quạt vẫn quay mà không có ai. Mình làm gì nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 50.1,
+   "end": 53.3,
+   "text": "Tắt quạt! Quạt ơi, nghỉ một chút nhé!"
+  },
+  {
+   "who": "bear",
+   "start": 55.7,
+   "end": 59.2,
+   "text": "Giỏi quá! Bây giờ mình đi chơi được rồi!"
+  },
+  {
+   "who": "narr",
+   "start": 60.6,
+   "end": 65.3,
+   "text": "Bài học hôm nay: dùng xong thì tắt đèn, tắt quạt, khoá nước."
+  },
+  {
+   "who": "narr",
+   "start": 66.1,
+   "end": 70.5,
+   "text": "Hôm nay ở nhà, bạn đã tắt đèn giúp bố mẹ chưa?"
+  },
+  {
+   "who": "narr",
+   "start": 72.9,
+   "end": 76.1,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 76.9,
+   "end": 78.9,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}

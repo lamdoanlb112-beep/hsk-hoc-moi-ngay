@@ -1,0 +1,103 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 38 - Tieng nhac gi the",
+ "html": "tap38.html",
+ "audio": "tap38_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 5.4,
+   "text": "Thỏ Bông tinh nghịch. Tập ba mươi tám: Tiếng nhạc gì thế?"
+  },
+  {
+   "who": "bear",
+   "start": 6.8,
+   "end": 10.0,
+   "text": "Thỏ Bông ơi, mình mở ban nhạc nhé!"
+  },
+  {
+   "who": "bunny",
+   "start": 10.8,
+   "end": 14.6,
+   "text": "Hay quá! Các bạn nghe rồi đoán cùng tớ nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 16.0,
+   "end": 18.9,
+   "text": "Nghe này! Đây là tiếng gì nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 22.9,
+   "end": 25.1,
+   "text": "Tiếng trống! Tùng tùng tùng!"
+  },
+  {
+   "who": "narr",
+   "start": 27.7,
+   "end": 30.9,
+   "text": "Nghe tiếp nhé! Đây là tiếng gì nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 34.9,
+   "end": 37.5,
+   "text": "Tiếng chuông! Leng keng leng keng!"
+  },
+  {
+   "who": "narr",
+   "start": 40.1,
+   "end": 43.6,
+   "text": "Lần này khó hơn! Đây là tiếng gì nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 48.0,
+   "end": 50.8,
+   "text": "Tiếng đàn! Đồ rê mi pha son!"
+  },
+  {
+   "who": "narr",
+   "start": 53.4,
+   "end": 56.6,
+   "text": "Lần cuối rồi! Đây là tiếng gì nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 61.0,
+   "end": 63.2,
+   "text": "Tiếng sáo! Nghe êm quá!"
+  },
+  {
+   "who": "bear",
+   "start": 65.8,
+   "end": 68.7,
+   "text": "Bây giờ tất cả cùng chơi nào!"
+  },
+  {
+   "who": "narr",
+   "start": 73.7,
+   "end": 78.5,
+   "text": "Mỗi nhạc cụ có một tiếng riêng, chơi cùng nhau nghe thật vui."
+  },
+  {
+   "who": "narr",
+   "start": 79.2,
+   "end": 81.8,
+   "text": "Bạn thích tiếng nhạc nào nhất?"
+  },
+  {
+   "who": "narr",
+   "start": 84.2,
+   "end": 87.4,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 88.2,
+   "end": 90.2,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}
