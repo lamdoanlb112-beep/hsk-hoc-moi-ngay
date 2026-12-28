@@ -1,0 +1,67 @@
+{
+ "lesson": 59,
+ "file": "EN Bai 59 - Thanh ngu mau sac",
+ "topic_en": "Color idioms",
+ "topic_vi": "5 thành ngữ về màu sắc",
+ "badge": "5 thành ngữ · 1 phút",
+ "hook": "Feeling blue không phải là thấy màu xanh đâu! 5 thành ngữ về màu sắc 🎨",
+ "words": [
+  {
+   "en": "Feeling blue",
+   "ipa": "/ˈfiːlɪŋ bluː/",
+   "vi": "Thấy buồn",
+   "tip": "Blue ở đây là buồn",
+   "ex_en": "I'm feeling blue today.",
+   "ex_vi": "Hôm nay mình thấy buồn.",
+   "emoji": "💙"
+  },
+  {
+   "en": "Green with envy",
+   "ipa": "/ɡriːn wɪð ˈenvi/",
+   "vi": "Ghen tị lắm",
+   "tip": "Envy là sự ghen tị",
+   "ex_en": "She was green with envy.",
+   "ex_vi": "Cô ấy ghen tị lắm.",
+   "emoji": "💚"
+  },
+  {
+   "en": "Once in a blue moon",
+   "ipa": "/wʌns ɪn ə bluː muːn/",
+   "vi": "Hiếm khi",
+   "tip": "Trăng xanh rất ít khi có",
+   "ex_en": "I eat fast food once in a blue moon.",
+   "ex_vi": "Mình hiếm khi ăn đồ ăn nhanh.",
+   "emoji": "🌕"
+  },
+  {
+   "en": "Out of the blue",
+   "ipa": "/aʊt əv ðə bluː/",
+   "vi": "Bất ngờ, không báo trước",
+   "tip": "Như từ trên trời rơi xuống",
+   "ex_en": "He called me out of the blue.",
+   "ex_vi": "Anh ấy bất ngờ gọi cho mình.",
+   "emoji": "⚡"
+  },
+  {
+   "en": "A white lie",
+   "ipa": "/ə waɪt laɪ/",
+   "vi": "Lời nói dối vô hại",
+   "tip": "Nói dối để người khác khỏi buồn",
+   "ex_en": "It was just a white lie.",
+   "ex_vi": "Đó chỉ là một lời nói dối vô hại thôi.",
+   "emoji": "🤍"
+  }
+ ],
+ "quiz": {
+  "en": "Once in a blue moon",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Hiếm khi",
+   "Thấy buồn",
+   "Ghen tị lắm"
+  ],
+  "answer": 0,
+  "say_vi": "Câu hỏi nhanh! Hôm nay bạn vui hay feeling blue? Comment nhé!"
+ },
+ "caption": "Feeling blue nghĩa là gì? 🎨 #hoctienganh #idioms #english #shorts"
+}

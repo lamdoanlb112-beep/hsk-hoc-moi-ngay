@@ -1,0 +1,67 @@
+{
+ "lesson": 57,
+ "file": "EN Bai 57 - Di tap gym",
+ "topic_en": "At the gym",
+ "topic_vi": "5 câu dùng ở phòng gym",
+ "badge": "5 câu · 1 phút",
+ "hook": "Năm mới định đi tập gym? Học trước 5 câu này để hỏi chuyện nhé 💪",
+ "words": [
+  {
+   "en": "I'm just getting started",
+   "ipa": "/aɪm dʒʌst ˈɡetɪŋ ˈstɑːrtɪd/",
+   "vi": "Mình mới bắt đầu thôi",
+   "tip": "Người mới tập cứ nói câu này",
+   "ex_en": "I'm just getting started. Can you help me?",
+   "ex_vi": "Mình mới bắt đầu thôi. Bạn giúp mình được không?",
+   "emoji": "🌱"
+  },
+  {
+   "en": "Are you using this?",
+   "ipa": "/ɑːr ju ˈjuːzɪŋ ðɪs/",
+   "vi": "Bạn có đang dùng cái này không?",
+   "tip": "Hỏi lịch sự trước khi dùng máy",
+   "ex_en": "Hi! Are you using this?",
+   "ex_vi": "Chào bạn! Bạn có đang dùng cái này không?",
+   "emoji": "🏋️"
+  },
+  {
+   "en": "How many sets left?",
+   "ipa": "/haʊ ˈmeni sets left/",
+   "vi": "Bạn còn mấy hiệp nữa?",
+   "tip": "Set là một hiệp tập",
+   "ex_en": "How many sets left? I can wait.",
+   "ex_vi": "Bạn còn mấy hiệp nữa? Mình đợi được.",
+   "emoji": "🔢"
+  },
+  {
+   "en": "I need to warm up",
+   "ipa": "/aɪ niːd tə wɔːrm ʌp/",
+   "vi": "Mình cần khởi động",
+   "tip": "Tập xong thả lỏng là cool down",
+   "ex_en": "I need to warm up first.",
+   "ex_vi": "Mình cần khởi động trước đã.",
+   "emoji": "🤸"
+  },
+  {
+   "en": "I'm so sore",
+   "ipa": "/aɪm soʊ sɔːr/",
+   "vi": "Mình ê ẩm cả người",
+   "tip": "Đau cơ sau khi tập thì dùng sore",
+   "ex_en": "I'm so sore after yesterday.",
+   "ex_vi": "Tập hôm qua xong mình ê ẩm cả người.",
+   "emoji": "😵"
+  }
+ ],
+ "quiz": {
+  "en": "I need to warm up",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Mình ê ẩm cả người",
+   "Mình cần khởi động",
+   "Mình mới bắt đầu thôi"
+  ],
+  "answer": 1,
+  "say_vi": "Câu hỏi nhanh! Năm mới bạn có định đi tập không? Comment nhé!"
+ },
+ "caption": "5 câu tiếng Anh dùng ở phòng gym 💪 #hoctienganh #tienganhgiaotiep #english #shorts"
+}

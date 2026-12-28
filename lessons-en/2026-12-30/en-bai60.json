@@ -1,0 +1,67 @@
+{
+ "lesson": 60,
+ "file": "EN Bai 60 - Dong y va khong dong y",
+ "topic_en": "Agree and disagree",
+ "topic_vi": "5 câu đồng ý và không đồng ý",
+ "badge": "5 câu · 1 phút",
+ "hook": "Đồng ý mà chỉ biết nói yes, không đồng ý chỉ biết nói no? Thử 5 câu này nhé 🙌",
+ "words": [
+  {
+   "en": "I totally agree",
+   "ipa": "/aɪ ˈtoʊtəli əˈɡriː/",
+   "vi": "Mình hoàn toàn đồng ý",
+   "tip": "Không nói I am agree nhé",
+   "ex_en": "I totally agree with you.",
+   "ex_vi": "Mình hoàn toàn đồng ý với bạn.",
+   "emoji": "💯"
+  },
+  {
+   "en": "Good point",
+   "ipa": "/ɡʊd pɔɪnt/",
+   "vi": "Bạn nói có lý",
+   "tip": "Khen ý kiến của người khác",
+   "ex_en": "Good point. I didn't think of that.",
+   "ex_vi": "Bạn nói có lý. Mình chưa nghĩ tới điều đó.",
+   "emoji": "👍"
+  },
+  {
+   "en": "I'm not so sure",
+   "ipa": "/aɪm nɑːt soʊ ʃʊr/",
+   "vi": "Mình không chắc lắm",
+   "tip": "Cách nhẹ nhàng để nói chưa đồng ý",
+   "ex_en": "I'm not so sure about that.",
+   "ex_vi": "Chuyện đó mình không chắc lắm.",
+   "emoji": "🤔"
+  },
+  {
+   "en": "I see it differently",
+   "ipa": "/aɪ siː ɪt ˈdɪfrəntli/",
+   "vi": "Mình nghĩ khác",
+   "tip": "Lịch sự hơn là you are wrong",
+   "ex_en": "Sorry, I see it differently.",
+   "ex_vi": "Xin lỗi, mình nghĩ khác.",
+   "emoji": "👀"
+  },
+  {
+   "en": "It depends",
+   "ipa": "/ɪt dɪˈpendz/",
+   "vi": "Còn tuỳ",
+   "tip": "Khi câu trả lời không cố định",
+   "ex_en": "It depends on the weather.",
+   "ex_vi": "Còn tuỳ thời tiết nữa.",
+   "emoji": "⚖️"
+  }
+ ],
+ "quiz": {
+  "en": "It depends",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Mình nghĩ khác",
+   "Còn tuỳ",
+   "Bạn nói có lý"
+  ],
+  "answer": 1,
+  "say_vi": "Câu hỏi nhanh! Tiền có mua được hạnh phúc không? Trả lời bằng một câu vừa học nhé!"
+ },
+ "caption": "Đồng ý và không đồng ý bằng tiếng Anh thật tự nhiên 🙌 #hoctienganh #tienganhgiaotiep #english #shorts"
+}

@@ -1,0 +1,67 @@
+{
+ "lesson": 58,
+ "file": "EN Bai 58 - Cum dong tu voi put",
+ "topic_en": "Phrasal verbs with PUT",
+ "topic_vi": "5 cụm động từ với PUT",
+ "badge": "5 cụm từ · 1 phút",
+ "hook": "Put on, put off, put up with... Một chữ put mà đủ thứ nghĩa! 🧥",
+ "words": [
+  {
+   "en": "Put on",
+   "ipa": "/pʊt ɑːn/",
+   "vi": "Mặc vào, đeo vào",
+   "tip": "Quần áo, giày, kính đều dùng được",
+   "ex_en": "Put on your jacket. It's cold.",
+   "ex_vi": "Mặc áo khoác vào đi. Trời lạnh đấy.",
+   "emoji": "🧥"
+  },
+  {
+   "en": "Put off",
+   "ipa": "/pʊt ɔːf/",
+   "vi": "Trì hoãn",
+   "tip": "Để việc hôm nay sang ngày mai",
+   "ex_en": "Don't put off your homework.",
+   "ex_vi": "Đừng trì hoãn bài tập nữa.",
+   "emoji": "📅"
+  },
+  {
+   "en": "Put away",
+   "ipa": "/pʊt əˈweɪ/",
+   "vi": "Cất đi",
+   "tip": "Cất đồ về đúng chỗ",
+   "ex_en": "Put away your phone and eat.",
+   "ex_vi": "Cất điện thoại đi rồi ăn cơm nào.",
+   "emoji": "📦"
+  },
+  {
+   "en": "Put up with",
+   "ipa": "/pʊt ʌp wɪð/",
+   "vi": "Chịu đựng",
+   "tip": "Chịu một điều khó chịu",
+   "ex_en": "I can't put up with the noise.",
+   "ex_vi": "Mình không chịu đựng được tiếng ồn này.",
+   "emoji": "😤"
+  },
+  {
+   "en": "Put down",
+   "ipa": "/pʊt daʊn/",
+   "vi": "Đặt xuống",
+   "tip": "Ngược lại là pick up, nhặt lên",
+   "ex_en": "Put down the bag and sit.",
+   "ex_vi": "Đặt túi xuống rồi ngồi đi.",
+   "emoji": "👜"
+  }
+ ],
+ "quiz": {
+  "en": "Put off",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Cất đi",
+   "Đặt xuống",
+   "Trì hoãn"
+  ],
+  "answer": 2,
+  "say_vi": "Câu hỏi nhanh! Bạn hay trì hoãn việc gì nhất? Comment nhé!"
+ },
+ "caption": "5 cụm động từ với PUT dùng mỗi ngày 🧥 #hoctienganh #phrasalverbs #english #shorts"
+}
