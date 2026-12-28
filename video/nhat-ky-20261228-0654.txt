@@ -1,0 +1,97 @@
+[0;93m2026-12-28 06:36:35.140044432 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.97 lần 1 | Bài 57. Năm mới định đi tập gym? Học trước 5 câu này để hỏi chuyện nhé | nghe: Lại 57, năm mới định đi tập gym, học trước 5 câu này để hỏi chuyện nhé.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình mới bắt đầu thôi | nghe: Mình mới bắt đầu thôi.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình mới bắt đầu thôi. Bạn giúp mình được không? | nghe: Mình mới bắt đầu thôi, bạn giúp mình được không?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Bạn có đang dùng cái này không? | nghe: Bạn có đang dùng cái này không?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Chào bạn! Bạn có đang dùng cái này không? | nghe: Chào bạn, bạn có đang dùng cái này không?
+[Hà Nội Đoan Trang] 1.00 lần 3 | Bạn còn mấy hiệp nữa? | nghe: bạn còn mấy hiệp nữa
+[Hà Nội Đoan Trang] 0.93 lần 2 | Bạn còn mấy hiệp nữa? Mình đợi được. | nghe: Bạn còn mấy yếp nữa, mình đợi được.
+[Hà Nội Đoan Trang] 1.00 lần 4 | Mình cần khởi động | nghe: Mình cần khởi động.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình cần khởi động trước đã. | nghe: Mình cần khởi động trước đã.
+[Hà Nội Đoan Trang] 0.84 lần 5 | Mình ê ẩm cả người | nghe: Mình ấy ầm cản người.
+[Hà Nội Đoan Trang] 0.90 lần 1 | Tập hôm qua xong mình ê ẩm cả người. | nghe: Tập hôm qua xong mình ít ẩm càng người.
+[Hà Nội Đoan Trang] 0.94 lần 1 | Đố vui! Câu này nghĩa là gì? | nghe: Đầu vui, câu này nghĩa là gì?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Đáp án là B: Mình cần khởi động! | nghe: Đáp án là b, mình cần khởi động.
+[Hà Nội Đoan Trang] 0.90 lần 1 | Câu hỏi nhanh! Năm mới bạn có định đi tập không? Comment nhé! | nghe: Cô hỏi nhanh, năm mới bạn có định đi tập không? Còn mềm nhé!
+[Hà Nội Đoan Trang] 0.94 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhớ đăng kỳ kênh để học bỗi ngày nhé!
+khung 0 / 2806
+khung 600 / 2806
+khung 1200 / 2806
+khung 1800 / 2806
+khung 2400 / 2806
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 57 - Di tap gym.mp4  (93.5s, 31 câu đọc)
+[0;93m2026-12-28 06:40:46.964870181 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.93 lần 1 | Bài 58. Put on, put off, put up with, Một chữ put mà đủ thứ nghĩa! | nghe: 78. Put on. Put off. Put up with. Một chữ put mà đủ thử nghĩa.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mặc vào, đeo vào | nghe: Mặc vào, đeo vào.
+[Hà Nội Đoan Trang] 0.91 lần 2 | Mặc áo khoác vào đi. Trời lạnh đấy. | nghe: Mặc áo khoác vào đi. Chồi lạnh đấy.
+[Hà Nội Đoan Trang] 0.67 lần 5 | Trì hoãn | nghe: tỷ hoàn
+[Hà Nội Đoan Trang] 0.88 lần 5 | Đừng trì hoãn bài tập nữa. | nghe: Đừng chi hoãn bài tập nữa.
+[Hà Nội Đoan Trang] 1.00 lần 4 | Cất đi | nghe: Cất đi!
+[Hà Nội Đoan Trang] 0.97 lần 1 | Cất điện thoại đi rồi ăn cơm nào. | nghe: Cắt điện thoại đi rồi. Ăn cơm nào.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Chịu đựng | nghe: Chịu đựng.
+[Hà Nội Đoan Trang] 0.97 lần 1 | Mình không chịu đựng được tiếng ồn này. | nghe: Mình không chịu đựng được tiếng ôn này.
+[Hà Nội Đoan Trang] 1.00 lần 2 | Đặt xuống | nghe: Đặt xuống.
+[Hà Nội Đoan Trang] 0.92 lần 1 | Đặt túi xuống rồi ngồi đi. | nghe: Đập túi xuống rồi ngồi đi.
+[Hà Nội Đoan Trang] 0.94 lần 1 | Đố vui! Câu này nghĩa là gì? | nghe: Đấu vui, câu này nghĩa là gì?
+[Hà Nội Đoan Trang] 0.80 lần 5 | Đáp án là C: Trì hoãn! | nghe: Đấp án là C, chi hoãn.
+[Hà Nội Đoan Trang] 0.91 lần 2 | Câu hỏi nhanh! Bạn hay trì hoãn việc gì nhất? Comment nhé! | nghe: Câu hỏi nhanh, bạn hãy chỉ hoãn việc gì nhất. Comment nha!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhớ đăng ký kênh để học mỗi ngày nhé!
+khung 0 / 2429
+khung 600 / 2429
+khung 1200 / 2429
+khung 1800 / 2429
+khung 2400 / 2429
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 58 - Cum dong tu voi put.mp4  (81.0s, 31 câu đọc)
+[0;93m2026-12-28 06:45:37.069665352 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.97 lần 1 | Bài 59. Feeling blue không phải là thấy màu xanh đâu! 5 thành ngữ về màu sắc | nghe: Bài 59, feeling blue không phải là thấy màu xanh đâu, nằm thành ngữ về màu sắc.
+[Hà Nội Đoan Trang] 1.00 lần 5 | Thấy buồn | nghe: Thấy buồn.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Hôm nay mình thấy buồn. | nghe: Hôm nay mình thấy buồn.
+[Hà Nội Đoan Trang] 1.00 lần 3 | Ghen tị lắm | nghe: Ghen tị lắm
+[Hà Nội Đoan Trang] 0.88 lần 5 | Cô ấy ghen tị lắm. | nghe: Cô ấy gian tị lắm.
+[Hà Nội Đoan Trang] 0.88 lần 5 | Hiếm khi | nghe: Hiếm khí! (cắt từ câu)
+[Hà Nội Đoan Trang] 0.96 lần 1 | Mình hiếm khi ăn đồ ăn nhanh. | nghe: Mình hiểm khi ăn đồ ăn nhanh.
+[Hà Nội Đoan Trang] 0.91 lần 1 | Bất ngờ, không báo trước | nghe: Mất ngờ không bảo trước.
+[Hà Nội Đoan Trang] 0.96 lần 1 | Anh ấy bất ngờ gọi cho mình. | nghe: Anh ấy rất ngờ gọi cho mình.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Lời nói dối vô hại | nghe: Lời nói dối vô hại.
+[Hà Nội Đoan Trang] 0.97 lần 1 | Đó chỉ là một lời nói dối vô hại thôi. | nghe: Nó chỉ là một lời nói dối vô hại thôi.
+[Hà Nội Đoan Trang] 0.96 lần 1 | Đố vui! Câu này nghĩa là gì? | nghe: Đó vui! Câu này nghĩa là gì?
+[Hà Nội Đoan Trang] 0.95 lần 1 | Đáp án là A: Hiếm khi! | nghe: Đập án là A, hiếm khi.
+[Hà Nội Đoan Trang] 0.91 lần 1 | Câu hỏi nhanh! Hôm nay bạn vui hay feeling blue? Comment nhé! | nghe: Câu hỏi nhanh, hôm nay bạn vui hay phi linh blu, comment nhé!
+[Hà Nội Đoan Trang] 0.97 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhớ đăng ký kênh để học mỗi ngày nhá!
+khung 0 / 2570
+khung 600 / 2570
+khung 1200 / 2570
+khung 1800 / 2570
+khung 2400 / 2570
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 59 - Thanh ngu mau sac.mp4  (85.7s, 31 câu đọc)
+[0;93m2026-12-28 06:50:10.655314764 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.94 lần 1 | Bài 60. Đồng ý mà chỉ biết nói yes, không đồng ý chỉ biết nói no? Thử 5 câu này nhé | nghe: 360, đồng ý mà chị biết nói yes, không đồng ý chị biết nói no. Thử 5 câu này nhé.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình hoàn toàn đồng ý | nghe: Mình hoàn toàn đồng ý.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình hoàn toàn đồng ý với bạn. | nghe: Mình hoàn toàn đồng ý với bạn.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Bạn nói có lý | nghe: Bạn nói có lý?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Bạn nói có lý. Mình chưa nghĩ tới điều đó. | nghe: Bạn nói có lý, mình chưa nghĩ tới điều đó.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình không chắc lắm | nghe: Mình không chắc lắm.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Chuyện đó mình không chắc lắm. | nghe: Chuyện đó mình không chắc lắm.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình nghĩ khác | nghe: Mình nghĩ khác.
+[Hà Nội Đoan Trang] 1.00 lần 2 | Xin lỗi, mình nghĩ khác. | nghe: Xin lỗi, mình nghĩ khác.
+[Hà Nội Đoan Trang] 0.86 lần 5 | Còn tuỳ | nghe: Còn tuy
+[Hà Nội Đoan Trang] 0.95 lần 2 | Còn tuỳ thời tiết nữa. | nghe: Còn tuy thời tiết nữa.
+[Hà Nội Đoan Trang] 0.90 lần 1 | Đố vui! Câu này nghĩa là gì? | nghe: Lố vui, cô này nghĩa là gì?
+[Hà Nội Đoan Trang] 0.95 lần 1 | Đáp án là B: Còn tuỳ! | nghe: Đáp án là b, còn tuy.
+[Hà Nội Đoan Trang] 0.97 lần 1 | Câu hỏi nhanh! Tiền có mua được hạnh phúc không? Trả lời bằng một câu vừa học nhé! | nghe: Câu hỏi nhanh, tiền có mua được hạnh phúc không? Chả lời bằng một câu vừa học nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhớ đăng ký kênh để học mỗi ngày nhé.
+khung 0 / 2660
+khung 600 / 2660
+khung 1200 / 2660
+khung 1800 / 2660
+khung 2400 / 2660
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 60 - Dong y va khong dong y.mp4  (88.7s, 31 câu đọc)
+CÒN LẠI (lượt sau):
