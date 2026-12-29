@@ -1,0 +1,97 @@
+[0;93m2026-12-29 17:51:37.555133384 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Bài 65. Năm mới bạn muốn thay đổi điều gì? 5 câu này nói được hết | nghe: Bài 65, năm mới bạn muốn thay đổi điều gì? Năm câu này nói được hết.
+[Hà Nội Đoan Trang] 0.92 lần 1 | Mình muốn khoẻ và gọn hơn | nghe: Mình muốn khỏe và gọn hơn.
+[Hà Nội Đoan Trang] 0.94 lần 2 | Năm nay mình muốn khoẻ và gọn hơn. | nghe: Năm nay mình muốn khỏe và gọn hơn.
+[Hà Nội Đoan Trang] 0.96 lần 1 | Mình đang cố tiết kiệm tiền | nghe: Mình đang cố tiết kiện tiền.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình không đi được, mình đang cố tiết kiệm. | nghe: Mình không đi được, mình đang cố tiết kiệm.
+[Hà Nội Đoan Trang] 0.91 lần 1 | Từng bước một thôi | nghe: Từng bước mổ thôi.
+[Hà Nội Đoan Trang] 0.92 lần 3 | Đừng lo, từng bước một thôi. | nghe: Đừng lo từng bước mùa thôi!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình sẽ kiên trì | nghe: Mình sẽ kiên trì.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Khó thật, nhưng mình sẽ kiên trì. | nghe: Khó thật, nhưng mình sẽ kiên trì.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Không bao giờ là quá muộn | nghe: Không bao giờ là quá muộn.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Học thì không bao giờ là quá muộn. | nghe: Học thì không bao giờ là quá muộn.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Đố vui! Câu này nghĩa là gì? | nghe: Đố vui, câu này nghĩa là gì?
+[Hà Nội Đoan Trang] 0.91 lần 1 | Đáp án là C: Từng bước một thôi! | nghe: Đá tán là xe từng bước một thôi.
+[Hà Nội Đoan Trang] 0.95 lần 1 | Câu hỏi nhanh! Năm nay bạn muốn làm được điều gì? Comment nhé! | nghe: Câu hỏi nhanh! Năm nay bạn muốn làm được điều gì? Cóu men nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhớ đăng ký kênh để học mỗi ngày nhé!
+khung 0 / 2838
+khung 600 / 2838
+khung 1200 / 2838
+khung 1800 / 2838
+khung 2400 / 2838
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 65 - Muc tieu nam moi.mp4  (94.6s, 31 câu đọc)
+[0;93m2026-12-29 17:55:18.372881481 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.90 lần 2 | Bài 66. Come không chỉ là đến đâu nhé! 5 cụm từ với COME hay gặp nhất | nghe: Bài 66, không chỉ là đến đâu nhé. Năm cộng từ với CO mở E hay gặp nhất.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mời vào | nghe: Mời vào!
+[Hà Nội Đoan Trang] 0.95 lần 2 | Mời vào, cửa đang mở mà. | nghe: Mời vào cửa đăng mở mà!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Quay lại | nghe: Quay lại!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mười phút nữa mình quay lại. | nghe: 10 phút nữa mình quay lại
+[Hà Nội Đoan Trang] 0.87 lần 5 | Ghé nhà chơi | nghe: Gẽ nhà chơi (cắt từ câu)
+[Hà Nội Đoan Trang] 1.00 lần 1 | Tối nay bạn ghé nhà mình chơi không? | nghe: Tối nay bạn ghé nhà mình chơi không?
+[Hà Nội Đoan Trang] 1.00 lần 3 | Nghĩ ra | nghe: Nghĩ ra!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Cô ấy nghĩ ra một ý rất hay. | nghe: cô ấy nghĩ ra một ý rất hay.
+[Hà Nội Đoan Trang] 0.91 lần 5 | Tình cờ gặp | nghe: Tình cơ gặp!
+[Hà Nội Đoan Trang] 0.94 lần 1 | Mình tình cờ thấy tấm ảnh cũ này. | nghe: Mình tình cơ thấy tấm anh cũ này.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Đố vui! Câu này nghĩa là gì? | nghe: Đố vui, câu này nghĩa là gì?
+[Hà Nội Đoan Trang] 0.95 lần 1 | Đáp án là A: Nghĩ ra! | nghe: Đáp án là à, nghĩ ra.
+[Hà Nội Đoan Trang] 0.95 lần 3 | Câu hỏi nhanh! Bạn hay come over nhà ai nhất? Comment nhé! | nghe: Câu hỏi nhanh, bạn hay come over nhà anh ít, comment nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhớ đăng ký kênh để học mỗi ngày nhé!
+khung 0 / 2448
+khung 600 / 2448
+khung 1200 / 2448
+khung 1800 / 2448
+khung 2400 / 2448
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 66 - Cum dong tu voi come.mp4  (81.6s, 31 câu đọc)
+[0;93m2026-12-29 18:00:01.545177116 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.95 lần 2 | Bài 67. Đắt đến mức mất một cánh tay và một cái chân? 5 thành ngữ về tiền | nghe: Bài 67. Lắt đến mức mất một cánh tay vào một cái chân, nằm thành ngữ về tiền.
+[Hà Nội Đoan Trang] 0.90 lần 5 | Đắt cắt cổ | nghe: Đặt cắt cổ. (cắt từ câu)
+[Hà Nội Đoan Trang] 0.93 lần 1 | Cái túi này đắt cắt cổ. | nghe: Cái tuổi này đắt cắt cổ.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình hết sạch tiền rồi | nghe: Mình hết sạch tiền rồi.
+[Hà Nội Đoan Trang] 0.98 lần 1 | Mình không đi chơi được, hết sạch tiền rồi. | nghe: Mình không đi chối được, hết sạch tiền rồi.
+[Hà Nội Đoan Trang] 0.80 lần 5 | Rẻ như cho | nghe: Dẻ nhu cho. (cắt từ câu)
+[Hà Nội Đoan Trang] 0.92 lần 1 | Có năm đô thôi à? Rẻ như cho! | nghe: Có 5 đô thôi à, dễ như cho.
+[Hà Nội Đoan Trang] 0.93 lần 2 | Xoay xở đủ sống | nghe: Xoay sở đủ sống.
+[Hà Nội Đoan Trang] 0.94 lần 1 | Anh ấy làm hai việc để xoay xở đủ sống. | nghe: Anh ấy làm hai việc để xoay sự đủ sống.
+[Hà Nội Đoan Trang] 1.00 lần 3 | Đáng từng đồng | nghe: Đáng từng đồng.
+[Hà Nội Đoan Trang] 0.94 lần 1 | Chiếc điện thoại này đáng từng đồng. | nghe: Chiến điện thoại này đáng từng đông.
+[Hà Nội Đoan Trang] 0.96 lần 1 | Đố vui! Câu này nghĩa là gì? | nghe: Đồ vui, câu này nghĩa là gì?
+[Hà Nội Đoan Trang] 0.91 lần 2 | Đáp án là B: Rẻ như cho! | nghe: Đắp án là B, dẻ như cho.
+[Hà Nội Đoan Trang] 0.98 lần 1 | Câu hỏi nhanh! Món nào bạn mua mà thấy đáng từng đồng? Comment nhé! | nghe: Câu hỏi nhanh, món nào bạn mua mà thầy đáng từng đồng, comment né!
+[Hà Nội Đoan Trang] 0.97 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhớ đăng ký kênh để học mỗi ngày nha.
+khung 0 / 2916
+khung 600 / 2916
+khung 1200 / 2916
+khung 1800 / 2916
+khung 2400 / 2916
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 67 - Thanh ngu tien bac.mp4  (97.2s, 31 câu đọc)
+[0;93m2026-12-29 18:06:14.142209702 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.99 lần 1 | Bài 68. Người ta nói nhanh quá, đừng chỉ đứng cười! Dùng 5 câu này nhé | nghe: Bài 68, người ta nói nhanh quá, đừng chỉ đứng cười, dùng 5 câu này nha.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Bạn nói lại được không? | nghe: Bạn nói lại được không?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Xin lỗi, bạn nói lại được không? | nghe: Xin lỗi, bạn nói lại được không?
+[Hà Nội Đoan Trang] 0.91 lần 1 | Bạn nói chậm hơn được không? | nghe: Mà nói chậm hơn được không?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Bạn nói chậm hơn giúp mình nhé? | nghe: Bạn nói chậm hơn giúp mình nhé!
+[Hà Nội Đoan Trang] 0.94 lần 1 | Mình chưa nghe kịp | nghe: Mình chua nghe kịp.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Xin lỗi, mình chưa nghe kịp. | nghe: Xin lỗi, mình chưa nghe kịp.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Cái đó nghĩa là gì? | nghe: Cái đó nghĩa là gì?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Trong tiếng Anh cái đó nghĩa là gì? | nghe: Trong tiếng Anh, cái đó nghĩa là gì?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình hiểu rồi | nghe: Mình hiểu rồi.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình hiểu rồi. Cảm ơn bạn nhiều! | nghe: Mình hiểu rồi. Cảm ơn bạn nhiều.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Đố vui! Câu này nghĩa là gì? | nghe: Đố vui, câu này nghĩa là gì?
+[Hà Nội Đoan Trang] 0.92 lần 1 | Đáp án là B: Mình chưa nghe kịp! | nghe: Đắp Ản là bê, mình chưa nghe kịp.
+[Hà Nội Đoan Trang] 0.94 lần 3 | Câu hỏi nhanh! Bạn thấy nghe hay nói khó hơn? Comment nhé! | nghe: Cô hỏi nhanh, bạn thấy ngay hay nói khó hơn, comment nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhớ đăng ký kênh để học mỗi ngày nhé!
+khung 0 / 2596
+khung 600 / 2596
+khung 1200 / 2596
+khung 1800 / 2596
+khung 2400 / 2596
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 68 - Nghe khong kip.mp4  (86.6s, 31 câu đọc)
+CÒN LẠI (lượt sau):
