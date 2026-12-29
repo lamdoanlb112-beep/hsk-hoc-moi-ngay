@@ -1,0 +1,45 @@
+name: Giong quang cao Dau Truong
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/giong-dau-truong.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  giong:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg && pip install edge-tts vieneu faster-whisper soundfile numpy
+      - name: Tao giong
+        run: |
+          mkdir -p /tmp/g
+          cat > g_tam.py <<'PY'
+          import asyncio, edge_tts, giong
+          L = {'a': 'Đố bạn, chữ này nghĩa là gì?', 'a2': 'Ba, hai, một!', 'a4': 'Bạn bè! Đúng rồi, ra chiêu luôn!',
+               'c2': 'Nhìn chữ, chọn đúng nghĩa để tấn công. Đúng ba câu liền là có đòn đặc biệt!',
+               'd': 'Đua sáu mươi giây, mưa chữ, lật thẻ, xếp chữ, rồi leo tháp gặp trùm!',
+               'o': 'Rủ bạn bè đấu cùng, xem ai nhớ nhiều từ hơn!',
+               'g': 'Đấu Trường Hán Tự. Tải miễn phí trên App Store nhé!'}
+          giong.HN['qc'] = ('Đoan Trang', 1.03, 0)
+          for k, t in L.items(): giong.hanoi(t, 'qc', f'/tmp/g/{k}.mp3')
+          async def zh():
+              for k, t in {'z1': '朋友', 'z4': '老师'}.items():
+                  for n in range(6):
+                      try: await edge_tts.Communicate(t, 'zh-CN-XiaoyiNeural', rate='-15%').save(f'/tmp/g/{k}.mp3'); break
+                      except Exception as e: print(k, e); await asyncio.sleep(3 * (n + 1))
+          asyncio.run(zh())
+          PY
+          python g_tam.py | tee /tmp/g/nhat-ky.txt; ls -la /tmp/g
+      - name: Luu
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git checkout -f --orphan giong-dau-truong && git rm -rf -q . ; rm -rf giong*
+          mkdir -p giong && cp /tmp/g/*.mp3 /tmp/g/nhat-ky.txt giong/
+          git add giong && git commit -m "Giong quang cao Dau Truong" && git push -f origin giong-dau-truong
