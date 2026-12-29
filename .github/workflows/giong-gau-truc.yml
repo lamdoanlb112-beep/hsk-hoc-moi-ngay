@@ -1,0 +1,43 @@
+name: Giong quang cao Gau Truc
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/giong-gau-truc.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  giong:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg && pip install edge-tts vieneu faster-whisper soundfile numpy
+      - name: Tao giong
+        run: |
+          mkdir -p /tmp/g
+          cat > g_tam.py <<'PY'
+          import asyncio, edge_tts, giong
+          L = {'a': 'Gấu đói rồi! Món nào là trà nhỉ?', 'a2': 'Đúng rồi! Gấu ăn luôn!', 'b': 'Nhớ đúng từ tiếng Trung là gấu có món ngon.',
+               'c': 'Bạn còn được tập viết chữ Hán theo từng nét.', 'd': 'Có đủ từ vựng, từ cấp một đến cấp chín.',
+               'e': 'Gom kim cương để mua áo mới cho gấu nhé!', 'f': 'Gấu Trúc Háu Ăn. Vừa chơi, vừa nhớ từ tiếng Trung!'}
+          giong.HN['qc'] = ('Đoan Trang', 1.03, 0)
+          for k, t in L.items(): giong.hanoi(t, 'qc', f'/tmp/g/{k}.mp3')
+          async def zh():
+              for k, t in {'z1': '茶', 'z2': '苹果', 'z3': '西瓜', 'z4': '好'}.items():
+                  for n in range(6):
+                      try: await edge_tts.Communicate(t, 'zh-CN-XiaoyiNeural', rate='-15%').save(f'/tmp/g/{k}.mp3'); break
+                      except Exception as e: print(k, e); await asyncio.sleep(3 * (n + 1))
+          asyncio.run(zh())
+          PY
+          python g_tam.py | tee /tmp/g/nhat-ky.txt; ls -la /tmp/g
+      - name: Luu
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git checkout -f --orphan giong-gau-truc && git rm -rf -q . ; rm -rf giong*
+          mkdir -p giong && cp /tmp/g/*.mp3 /tmp/g/nhat-ky.txt giong/
+          git add giong && git commit -m "Giong quang cao Gau Truc" && git push -f origin giong-gau-truc
