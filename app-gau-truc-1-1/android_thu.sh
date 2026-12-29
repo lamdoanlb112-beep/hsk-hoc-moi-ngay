@@ -15,8 +15,8 @@ c=[r for t,r in b if t.strip().startswith('+15')] or [r for t,r in b if '+15' in
 if c: r=c[0];print((r[0]+r[2])//2,(r[1]+r[3])//2)
 P
 )
-echo "nut xem: $XY" > "$K/con-chay.txt"
-adb shell input tap ${XY:-$((W*82/100)) $((H*70/100))}; sleep 4; c 3; sleep 14; c 4; sleep 25; c 5
+echo "nut xem: $XY $W $H" > "$K/con-chay.txt"
+adb shell input tap ${XY:-$((W*85/100)) $((H*32/100))}; sleep 4; c 3; sleep 14; c 4; sleep 25; c 5
 adb shell input keyevent 4; sleep 4; c 6
 adb shell input keyevent 4; sleep 3; c 7
 adb shell pidof $P >> "$K/con-chay.txt" || echo "APP DA TAT" >> "$K/con-chay.txt"
