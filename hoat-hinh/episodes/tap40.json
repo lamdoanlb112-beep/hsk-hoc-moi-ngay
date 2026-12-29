@@ -1,0 +1,103 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 40 - Nang hay nhe",
+ "html": "tap40.html",
+ "audio": "tap40_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 4.8,
+   "text": "Thỏ Bông tinh nghịch. Tập bốn mươi: Nặng hay nhẹ?"
+  },
+  {
+   "who": "bunny",
+   "start": 6.2,
+   "end": 9.7,
+   "text": "Gấu Mập ơi, cái bập bênh này vui quá!"
+  },
+  {
+   "who": "bear",
+   "start": 10.5,
+   "end": 14.3,
+   "text": "Mình thử xem đồ nào nặng, đồ nào nhẹ nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 15.5,
+   "end": 19.9,
+   "text": "Quả dưa hấu và chiếc lông vũ. Cái nào nặng hơn nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 22.7,
+   "end": 26.5,
+   "text": "Quả dưa hấu nặng hơn! Bập bênh nghiêng xuống rồi!"
+  },
+  {
+   "who": "narr",
+   "start": 28.7,
+   "end": 32.8,
+   "text": "Quả bóng bay và hòn đá. Cái nào nặng hơn nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 35.6,
+   "end": 38.8,
+   "text": "Hòn đá nặng hơn! Bóng bay nhẹ tênh!"
+  },
+  {
+   "who": "narr",
+   "start": 41.0,
+   "end": 46.4,
+   "text": "Bây giờ tìm đồ nhẹ nhé! Chiếc lá và xô nước, cái nào nhẹ hơn?"
+  },
+  {
+   "who": "bunny",
+   "start": 49.1,
+   "end": 52.3,
+   "text": "Chiếc lá nhẹ hơn! Nó lên cao kìa!"
+  },
+  {
+   "who": "narr",
+   "start": 54.5,
+   "end": 58.6,
+   "text": "Lần cuối! Thỏ Bông và Gấu Mập, ai nặng hơn nhỉ?"
+  },
+  {
+   "who": "bear",
+   "start": 61.4,
+   "end": 65.2,
+   "text": "Tớ nặng hơn! Tại tớ ăn nhiều mật ong đấy!"
+  },
+  {
+   "who": "bunny",
+   "start": 67.4,
+   "end": 70.3,
+   "text": "Ha ha! Gấu Mập đáng yêu quá!"
+  },
+  {
+   "who": "narr",
+   "start": 71.7,
+   "end": 76.8,
+   "text": "Bài học hôm nay: đồ nặng thì bé nhớ nhờ người lớn bê giúp."
+  },
+  {
+   "who": "narr",
+   "start": 77.5,
+   "end": 80.4,
+   "text": "Trong nhà bạn, cái gì nặng nhất?"
+  },
+  {
+   "who": "narr",
+   "start": 82.8,
+   "end": 86.0,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 86.8,
+   "end": 88.8,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}

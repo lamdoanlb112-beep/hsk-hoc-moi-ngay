@@ -1,0 +1,103 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 41 - Hinh nao khac nhi",
+ "html": "tap41.html",
+ "audio": "tap41_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 5.4,
+   "text": "Thỏ Bông tinh nghịch. Tập bốn mươi mốt: Hình nào khác nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 6.8,
+   "end": 11.6,
+   "text": "Tớ có trò chơi mới! Tìm hình khác với các hình còn lại!"
+  },
+  {
+   "who": "bear",
+   "start": 12.4,
+   "end": 15.5,
+   "text": "Các bạn nhìn thật kỹ cùng tớ nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 16.7,
+   "end": 19.9,
+   "text": "Nhìn này! Trong bốn hình, hình nào khác?"
+  },
+  {
+   "who": "bunny",
+   "start": 23.3,
+   "end": 26.5,
+   "text": "Quả chuối! Còn lại đều là quả táo!"
+  },
+  {
+   "who": "narr",
+   "start": 28.7,
+   "end": 31.9,
+   "text": "Giỏi quá! Bây giờ, bông hoa nào khác?"
+  },
+  {
+   "who": "bunny",
+   "start": 35.3,
+   "end": 38.8,
+   "text": "Bông hoa màu xanh! Các bông kia màu hồng!"
+  },
+  {
+   "who": "narr",
+   "start": 41.0,
+   "end": 44.1,
+   "text": "Khó hơn một chút! Ngôi sao nào khác?"
+  },
+  {
+   "who": "bunny",
+   "start": 47.5,
+   "end": 51.3,
+   "text": "Ngôi sao bé tí! Các ngôi sao kia đều to!"
+  },
+  {
+   "who": "narr",
+   "start": 53.5,
+   "end": 56.4,
+   "text": "Lần cuối rồi! Bạn nào khác nhỉ?"
+  },
+  {
+   "who": "bear",
+   "start": 60.0,
+   "end": 63.5,
+   "text": "Bạn này đang buồn! Các bạn kia đang cười!"
+  },
+  {
+   "who": "bunny",
+   "start": 65.7,
+   "end": 69.5,
+   "text": "Mình rủ bạn ấy chơi cùng cho bạn vui nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 72.1,
+   "end": 77.1,
+   "text": "Bài học hôm nay: nhìn thật kỹ, và quan tâm khi thấy bạn buồn."
+  },
+  {
+   "who": "narr",
+   "start": 77.9,
+   "end": 80.8,
+   "text": "Hôm nay bạn đang vui hay buồn?"
+  },
+  {
+   "who": "narr",
+   "start": 83.2,
+   "end": 86.4,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 87.2,
+   "end": 89.2,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}
