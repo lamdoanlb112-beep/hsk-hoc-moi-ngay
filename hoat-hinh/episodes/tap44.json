@@ -1,0 +1,103 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 44 - Tron mau that vui",
+ "html": "tap44.html",
+ "audio": "tap44_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 5.4,
+   "text": "Thỏ Bông tinh nghịch. Tập bốn mươi bốn: Trộn màu thật vui!"
+  },
+  {
+   "who": "bunny",
+   "start": 6.8,
+   "end": 10.6,
+   "text": "Tớ có mấy lọ màu này! Mình trộn thử nhé!"
+  },
+  {
+   "who": "bear",
+   "start": 11.4,
+   "end": 15.5,
+   "text": "Hay quá! Trộn hai màu lại sẽ ra màu gì nhỉ?"
+  },
+  {
+   "who": "narr",
+   "start": 16.7,
+   "end": 20.2,
+   "text": "Màu đỏ trộn với màu vàng, ra màu gì?"
+  },
+  {
+   "who": "bunny",
+   "start": 23.4,
+   "end": 26.3,
+   "text": "Ra màu cam! Giống quả cam ghê!"
+  },
+  {
+   "who": "narr",
+   "start": 28.5,
+   "end": 32.3,
+   "text": "Màu xanh dương trộn với màu vàng, ra màu gì?"
+  },
+  {
+   "who": "bear",
+   "start": 35.5,
+   "end": 39.0,
+   "text": "Ra màu xanh lá! Giống chiếc lá trên cây!"
+  },
+  {
+   "who": "narr",
+   "start": 41.2,
+   "end": 45.0,
+   "text": "Màu đỏ trộn với màu xanh dương, ra màu gì?"
+  },
+  {
+   "who": "bunny",
+   "start": 48.2,
+   "end": 51.0,
+   "text": "Ra màu tím! Giống chùm nho ngọt!"
+  },
+  {
+   "who": "narr",
+   "start": 53.2,
+   "end": 56.7,
+   "text": "Màu đỏ trộn với màu trắng, ra màu gì?"
+  },
+  {
+   "who": "bear",
+   "start": 59.9,
+   "end": 63.1,
+   "text": "Ra màu hồng! Giống má của Thỏ Bông!"
+  },
+  {
+   "who": "bunny",
+   "start": 65.3,
+   "end": 69.4,
+   "text": "Ha ha! Vẽ xong mình cùng rửa tay, dọn màu nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 70.8,
+   "end": 76.5,
+   "text": "Bài học hôm nay: chơi màu xong, bé nhớ rửa tay và dọn dẹp gọn gàng."
+  },
+  {
+   "who": "narr",
+   "start": 77.3,
+   "end": 79.5,
+   "text": "Bạn thích màu nào nhất?"
+  },
+  {
+   "who": "narr",
+   "start": 81.9,
+   "end": 85.1,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 85.9,
+   "end": 87.9,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}

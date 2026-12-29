@@ -1,0 +1,103 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 43 - Nhieu hay it",
+ "html": "tap43.html",
+ "audio": "tap43_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 5.1,
+   "text": "Thỏ Bông tinh nghịch. Tập bốn mươi ba: Nhiều hay ít?"
+  },
+  {
+   "who": "bunny",
+   "start": 6.5,
+   "end": 10.0,
+   "text": "Gấu Mập ơi, tớ hái được nhiều táo lắm!"
+  },
+  {
+   "who": "bear",
+   "start": 10.8,
+   "end": 14.3,
+   "text": "Mình cùng so xem bên nào nhiều hơn nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 15.5,
+   "end": 19.3,
+   "text": "Bên trái và bên phải. Bên nào nhiều táo hơn?"
+  },
+  {
+   "who": "bunny",
+   "start": 22.3,
+   "end": 25.8,
+   "text": "Bên trái nhiều hơn! Có tận năm quả táo!"
+  },
+  {
+   "who": "narr",
+   "start": 28.0,
+   "end": 31.8,
+   "text": "Bây giờ là quả chuối. Bên nào ít hơn nhỉ?"
+  },
+  {
+   "who": "bear",
+   "start": 34.8,
+   "end": 38.3,
+   "text": "Bên trái ít hơn! Chỉ có một quả thôi!"
+  },
+  {
+   "who": "narr",
+   "start": 40.5,
+   "end": 44.0,
+   "text": "Đến lượt bông hoa. Bên nào nhiều hơn nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 47.0,
+   "end": 50.1,
+   "text": "Bên phải nhiều hơn! Có sáu bông hoa!"
+  },
+  {
+   "who": "narr",
+   "start": 52.3,
+   "end": 56.1,
+   "text": "Câu này khó nhé! Bên nào nhiều ngôi sao hơn?"
+  },
+  {
+   "who": "bear",
+   "start": 59.5,
+   "end": 63.3,
+   "text": "Ồ! Hai bên bằng nhau! Đều có ba ngôi sao!"
+  },
+  {
+   "who": "bunny",
+   "start": 65.7,
+   "end": 69.2,
+   "text": "Tớ chia cho cậu một nửa số táo nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 70.6,
+   "end": 76.0,
+   "text": "Bài học hôm nay: có nhiều đồ ngon, bé nhớ chia cho bạn cùng ăn."
+  },
+  {
+   "who": "narr",
+   "start": 76.8,
+   "end": 80.0,
+   "text": "Nhà bạn có mấy người? Nhiều hay ít?"
+  },
+  {
+   "who": "narr",
+   "start": 82.4,
+   "end": 85.5,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 86.3,
+   "end": 88.3,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 42 - Doan bong xem la gi",
+ "html": "tap42.html",
+ "audio": "tap42_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 5.7,
+   "text": "Thỏ Bông tinh nghịch. Tập bốn mươi hai: Đoán bóng xem là gì?"
+  },
+  {
+   "who": "bunny",
+   "start": 7.1,
+   "end": 10.9,
+   "text": "Gấu Mập ơi, trên tường có cái bóng lạ quá!"
+  },
+  {
+   "who": "bear",
+   "start": 11.7,
+   "end": 15.2,
+   "text": "Mình bật đèn lên xem là cái gì nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 16.4,
+   "end": 20.2,
+   "text": "Cái bóng đầu tiên cong cong. Là quả gì nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 23.4,
+   "end": 26.6,
+   "text": "Là quả chuối! Chuối chín vàng thơm ngon!"
+  },
+  {
+   "who": "narr",
+   "start": 28.8,
+   "end": 33.5,
+   "text": "Cái bóng này có quai và đựng được nước. Là cái gì nhỉ?"
+  },
+  {
+   "who": "bear",
+   "start": 36.7,
+   "end": 40.5,
+   "text": "Là cái xô! Tớ hay xách xô đi tưới cây!"
+  },
+  {
+   "who": "narr",
+   "start": 42.7,
+   "end": 47.2,
+   "text": "Cái bóng này tròn tròn, có dây dài. Là cái gì nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 50.4,
+   "end": 53.5,
+   "text": "Là quả bóng bay! Màu hồng xinh quá!"
+  },
+  {
+   "who": "narr",
+   "start": 55.7,
+   "end": 59.8,
+   "text": "Cái bóng cuối có năm cánh nhọn. Là cái gì nhỉ?"
+  },
+  {
+   "who": "bear",
+   "start": 63.0,
+   "end": 65.9,
+   "text": "Là ngôi sao! Lấp lánh lấp lánh!"
+  },
+  {
+   "who": "bunny",
+   "start": 68.1,
+   "end": 72.2,
+   "text": "Bóng chỉ là bóng thôi, chẳng có gì đáng sợ cả!"
+  },
+  {
+   "who": "narr",
+   "start": 73.6,
+   "end": 79.6,
+   "text": "Bài học hôm nay: thấy cái bóng lạ, bé đừng sợ, mình bật đèn lên xem nhé."
+  },
+  {
+   "who": "narr",
+   "start": 80.4,
+   "end": 83.3,
+   "text": "Bạn đoán đúng mấy cái bóng rồi?"
+  },
+  {
+   "who": "narr",
+   "start": 85.7,
+   "end": 88.8,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 89.6,
+   "end": 91.6,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}
