@@ -1,0 +1,23 @@
+{
+  "name": "gau-truc-hau-an",
+  "version": "1.1.0",
+  "description": "Gấu Trúc Háu Ăn - học từ vựng và viết chữ Hán HSK 1-9",
+  "scripts": {
+    "ios:add": "cap add ios",
+    "ios:sync": "cap sync ios",
+    "assets": "capacitor-assets generate --ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "^8.7.1",
+    "@capacitor/ios": "^8.7.1",
+    "@capgo/native-purchases": "^8.11.2",
+    "@capacitor-community/admob": "8.5.1",
+    "@capacitor/app": "^8.1.0",
+    "@capacitor/android": "^8.7.1"
+  },
+  "private": true,
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^8.7.1"
+  }
+}
