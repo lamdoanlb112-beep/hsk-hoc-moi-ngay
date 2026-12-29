@@ -1,0 +1,46 @@
+name: Giong quang cao ban 2
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/giong-qc-2.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  giong:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg && pip install edge-tts vieneu faster-whisper soundfile numpy
+      - name: Tao giong
+        run: |
+          mkdir -p /tmp/g
+          cat > g_tam.py <<'PY'
+          import asyncio, edge_tts, giong
+          L = {'p': 'Game mới học tiếng Trung, vừa học vừa chơi!', 'p2': 'Game mới đây! Vừa học tiếng Trung, vừa chơi cùng gấu trúc.',
+               'a': 'Đố bạn, chữ này nghĩa là gì?', 'a2': 'Ba. Hai. Một.', 'a4': 'Là bạn bè! Trả lời đúng là ra chiêu.',
+               'c2': 'Cách chơi rất dễ. Bạn nhìn chữ, rồi chọn đúng nghĩa để tấn công.',
+               'd1': 'Muốn nhanh thì đua sáu mươi giây.', 'd2': 'Thích thư giãn thì bắt chữ đang rơi.', 'd4': 'Muốn nhớ mặt chữ thì xếp chữ thành từ.', 'd5': 'Giỏi rồi thì leo tháp, đấu với trùm.',
+               'o': 'Bạn còn rủ được bạn bè vào đấu cùng.',
+               'g': 'Đấu Trường Hán Tự. Tải miễn phí trên App Store nhé!'}
+          giong.HN['qc'] = ('Đoan Trang', .92, 0)
+          for k, t in L.items(): giong.hanoi(t, 'qc', f'/tmp/g/{k}.mp3')
+          async def zh():
+              for k, t in {'z1': '朋友', 'z4': '老师'}.items():
+                  for n in range(6):
+                      try: await edge_tts.Communicate(t, 'zh-CN-XiaoyiNeural', rate='-15%').save(f'/tmp/g/{k}.mp3'); break
+                      except Exception as e: print(k, e); await asyncio.sleep(3 * (n + 1))
+          asyncio.run(zh())
+          PY
+          python g_tam.py | tee /tmp/g/nhat-ky.txt; ls -la /tmp/g
+      - name: Luu
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git checkout -f --orphan giong-qc-2 && git rm -rf -q . ; rm -rf giong*
+          mkdir -p giong && cp /tmp/g/*.mp3 /tmp/g/nhat-ky.txt giong/
+          git add giong && git commit -m "Giong quang cao ban 2" && git push -f origin giong-qc-2
