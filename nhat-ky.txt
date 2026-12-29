@@ -1,0 +1,23 @@
+12-29 04:40:46.211  2490  2490 E chromium: [ERROR:filesystem_posix.cc(62)] mkdir /data/user/0/vn.metiengtrung.gautruchauan/cache/WebView/Crashpad: No such file or directory (2)
+12-29 04:40:47.958  2490  2490 E Capacitor/Console: File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read property 'style' of null
+12-29 04:40:47.976  2490  2490 E Capacitor/Console: File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read property 'style' of null
+12-29 04:40:48.440  2490  2490 I Capacitor/Console: File: https://localhost/ - Line 341 - Msg: [object Object]
+12-29 04:40:48.866  2490  2490 I Capacitor/Console: File: https://localhost/ - Line 341 - Msg: [object Object]
+12-29 04:40:49.875  2490  2490 I Capacitor/Console: File: https://localhost/ - Line 325 - Msg: undefined
+12-29 04:40:49.876  2490  2490 I Capacitor/Console: File: https://localhost/ - Line 341 - Msg: [object Object]
+12-29 04:40:49.876  2490  2490 I Capacitor/Console: File: https://localhost/ - Line 341 - Msg: [object Object]
+12-29 04:40:51.345  2490  2490 E Capacitor/Console: File: https://localhost/ - Line 322 - Msg: [object Object]
+12-29 04:40:51.345  2490  2490 I Capacitor/Console: File: https://localhost/ - Line 341 - Msg: [object Object]
+12-29 04:40:52.473  2490  2490 E Capacitor/Console: File: https://localhost/ - Line 322 - Msg: [object Object]
+12-29 04:40:52.473  2490  2490 I Capacitor/Console: File: https://localhost/ - Line 341 - Msg: [object Object]
+12-29 04:40:53.490  2490  2490 E Capacitor/Console: File: https://localhost/ - Line 322 - Msg: [object Object]
+12-29 04:41:13.516  5452  5452 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 04:41:13.525  5452  5452 I AndroidRuntime: Using default boot image
+12-29 04:41:13.525  5452  5452 I AndroidRuntime: Leaving lock profiling enabled
+12-29 04:41:13.843  5452  5452 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 04:41:13.901  5452  5452 D AndroidRuntime: Shutting down VM
+12-29 04:41:19.014  5633  5633 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 04:41:19.023  5633  5633 I AndroidRuntime: Using default boot image
+12-29 04:41:19.023  5633  5633 I AndroidRuntime: Leaving lock profiling enabled
+12-29 04:41:19.257  5633  5633 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 04:41:19.294  5633  5633 D AndroidRuntime: Shutting down VM
