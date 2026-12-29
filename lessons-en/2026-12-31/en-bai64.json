@@ -1,0 +1,67 @@
+{
+ "lesson": 64,
+ "file": "EN Bai 64 - Trong bep",
+ "topic_en": "In the kitchen",
+ "topic_vi": "5 câu dùng trong bếp",
+ "badge": "5 câu · 1 phút",
+ "hook": "Vào bếp nấu ăn cùng nhau thì nói gì bằng tiếng Anh? 5 câu này nhé 🍳",
+ "words": [
+  {
+   "en": "It smells so good",
+   "ipa": "/ɪt smelz soʊ ɡʊd/",
+   "vi": "Thơm quá",
+   "tip": "Khen người nấu ngay khi bước vào",
+   "ex_en": "Wow, it smells so good!",
+   "ex_vi": "Ôi, thơm quá!",
+   "emoji": "😋"
+  },
+  {
+   "en": "Can you chop the onions?",
+   "ipa": "/kæn ju tʃɑːp ði ˈʌnjənz/",
+   "vi": "Bạn thái hành giúp mình nhé?",
+   "tip": "Chop là thái, băm",
+   "ex_en": "Can you chop the onions, please?",
+   "ex_vi": "Bạn thái hành giúp mình nhé?",
+   "emoji": "🧅"
+  },
+  {
+   "en": "It needs more salt",
+   "ipa": "/ɪt niːdz mɔːr sɔːlt/",
+   "vi": "Cần thêm chút muối",
+   "tip": "Thay salt bằng sugar là thêm đường",
+   "ex_en": "The soup needs more salt.",
+   "ex_vi": "Canh cần thêm chút muối.",
+   "emoji": "🧂"
+  },
+  {
+   "en": "Dinner is ready",
+   "ipa": "/ˈdɪnər ɪz ˈredi/",
+   "vi": "Cơm tối xong rồi",
+   "tip": "Gọi cả nhà ra ăn",
+   "ex_en": "Dinner is ready! Come and eat.",
+   "ex_vi": "Cơm tối xong rồi! Ra ăn thôi.",
+   "emoji": "🍲"
+  },
+  {
+   "en": "I'll do the dishes",
+   "ipa": "/aɪl duː ðə ˈdɪʃɪz/",
+   "vi": "Để mình rửa bát",
+   "tip": "Câu ai nghe cũng thích",
+   "ex_en": "You cooked, so I'll do the dishes.",
+   "ex_vi": "Bạn nấu rồi thì để mình rửa bát.",
+   "emoji": "🍽️"
+  }
+ ],
+ "quiz": {
+  "en": "I'll do the dishes",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Cơm tối xong rồi",
+   "Để mình rửa bát",
+   "Thơm quá"
+  ],
+  "answer": 1,
+  "say_vi": "Câu hỏi nhanh! Ở nhà ai hay rửa bát? Comment nhé!"
+ },
+ "caption": "5 câu tiếng Anh dùng trong bếp 🍳 #hoctienganh #tienganhgiaotiep #english #shorts"
+}
