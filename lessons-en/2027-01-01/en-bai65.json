@@ -1,0 +1,67 @@
+{
+ "lesson": 65,
+ "file": "EN Bai 65 - Muc tieu nam moi",
+ "topic_en": "New goals",
+ "topic_vi": "5 câu nói về mục tiêu năm mới",
+ "badge": "5 câu · 1 phút",
+ "hook": "Năm mới bạn muốn thay đổi điều gì? 5 câu này nói được hết ✨",
+ "words": [
+  {
+   "en": "I want to get in shape",
+   "ipa": "/aɪ wɑːnt tə ɡet ɪn ʃeɪp/",
+   "vi": "Mình muốn khoẻ và gọn hơn",
+   "tip": "In shape là khoẻ khoắn",
+   "ex_en": "I want to get in shape this year.",
+   "ex_vi": "Năm nay mình muốn khoẻ và gọn hơn.",
+   "emoji": "🏃"
+  },
+  {
+   "en": "I'm trying to save money",
+   "ipa": "/aɪm ˈtraɪɪŋ tə seɪv ˈmʌni/",
+   "vi": "Mình đang cố tiết kiệm tiền",
+   "tip": "Save là để dành",
+   "ex_en": "I can't go. I'm trying to save money.",
+   "ex_vi": "Mình không đi được, mình đang cố tiết kiệm.",
+   "emoji": "💰"
+  },
+  {
+   "en": "One step at a time",
+   "ipa": "/wʌn step ət ə taɪm/",
+   "vi": "Từng bước một thôi",
+   "tip": "Tự nhắc mình đừng vội",
+   "ex_en": "Don't worry. One step at a time.",
+   "ex_vi": "Đừng lo, từng bước một thôi.",
+   "emoji": "👣"
+  },
+  {
+   "en": "I'll stick with it",
+   "ipa": "/aɪl stɪk wɪð ɪt/",
+   "vi": "Mình sẽ kiên trì",
+   "tip": "Stick with là theo đến cùng",
+   "ex_en": "It's hard, but I'll stick with it.",
+   "ex_vi": "Khó thật, nhưng mình sẽ kiên trì.",
+   "emoji": "💪"
+  },
+  {
+   "en": "It's never too late",
+   "ipa": "/ɪts ˈnevər tuː leɪt/",
+   "vi": "Không bao giờ là quá muộn",
+   "tip": "Dùng để động viên người khác",
+   "ex_en": "It's never too late to learn.",
+   "ex_vi": "Học thì không bao giờ là quá muộn.",
+   "emoji": "🌱"
+  }
+ ],
+ "quiz": {
+  "en": "One step at a time",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Mình sẽ kiên trì",
+   "Không bao giờ là quá muộn",
+   "Từng bước một thôi"
+  ],
+  "answer": 2,
+  "say_vi": "Câu hỏi nhanh! Năm nay bạn muốn làm được điều gì? Comment nhé!"
+ },
+ "caption": "5 câu tiếng Anh nói về mục tiêu năm mới ✨ #hoctienganh #tienganhgiaotiep #english #shorts"
+}

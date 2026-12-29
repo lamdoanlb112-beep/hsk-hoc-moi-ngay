@@ -1,0 +1,67 @@
+{
+ "lesson": 68,
+ "file": "EN Bai 68 - Nghe khong kip",
+ "topic_en": "When you can't follow",
+ "topic_vi": "5 câu khi nghe không kịp",
+ "badge": "5 câu · 1 phút",
+ "hook": "Người ta nói nhanh quá, đừng chỉ đứng cười! Dùng 5 câu này nhé 👂",
+ "words": [
+  {
+   "en": "Could you say that again?",
+   "ipa": "/kʊd ju seɪ ðæt əˈɡen/",
+   "vi": "Bạn nói lại được không?",
+   "tip": "Lịch sự hơn nói What",
+   "ex_en": "Sorry, could you say that again?",
+   "ex_vi": "Xin lỗi, bạn nói lại được không?",
+   "emoji": "🔁"
+  },
+  {
+   "en": "Could you speak slower?",
+   "ipa": "/kʊd ju spiːk ˈsloʊər/",
+   "vi": "Bạn nói chậm hơn được không?",
+   "tip": "Slower là chậm hơn",
+   "ex_en": "Could you speak slower, please?",
+   "ex_vi": "Bạn nói chậm hơn giúp mình nhé?",
+   "emoji": "🐢"
+  },
+  {
+   "en": "I didn't catch that",
+   "ipa": "/aɪ ˈdɪdnt kætʃ ðæt/",
+   "vi": "Mình chưa nghe kịp",
+   "tip": "Catch ở đây là nghe kịp",
+   "ex_en": "Sorry, I didn't catch that.",
+   "ex_vi": "Xin lỗi, mình chưa nghe kịp.",
+   "emoji": "👂"
+  },
+  {
+   "en": "What does that mean?",
+   "ipa": "/wʌt dʌz ðæt miːn/",
+   "vi": "Cái đó nghĩa là gì?",
+   "tip": "Hỏi khi gặp từ lạ",
+   "ex_en": "What does that mean in English?",
+   "ex_vi": "Trong tiếng Anh cái đó nghĩa là gì?",
+   "emoji": "🤔"
+  },
+  {
+   "en": "Got it",
+   "ipa": "/ɡɑːt ɪt/",
+   "vi": "Mình hiểu rồi",
+   "tip": "Trả lời khi đã nghe rõ",
+   "ex_en": "Got it. Thank you so much!",
+   "ex_vi": "Mình hiểu rồi. Cảm ơn bạn nhiều!",
+   "emoji": "👌"
+  }
+ ],
+ "quiz": {
+  "en": "I didn't catch that",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Mình hiểu rồi",
+   "Mình chưa nghe kịp",
+   "Cái đó nghĩa là gì?"
+  ],
+  "answer": 1,
+  "say_vi": "Câu hỏi nhanh! Bạn thấy nghe hay nói khó hơn? Comment nhé!"
+ },
+ "caption": "5 câu tiếng Anh khi nghe không kịp 👂 #hoctienganh #tienganhgiaotiep #english #shorts"
+}
