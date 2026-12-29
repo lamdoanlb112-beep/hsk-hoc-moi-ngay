@@ -9,7 +9,7 @@ on:
 permissions:
   contents: write
 
-# Chỉ dựng bản thử (chưa ký để đăng Google Play), chạy trên máy ảo rồi chụp màn hình.
+# Dựng bản thử lần 2: bấm đúng nút quảng cáo (chưa ký, không đăng).
 jobs:
   android:
     runs-on: ubuntu-latest
