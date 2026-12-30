@@ -1,149 +1,149 @@
-+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python render.py episodes/tap42.html video build/tap42/video.mp4
-frame 0 / 2862
-frame 300 / 2862
-frame 600 / 2862
-frame 900 / 2862
-frame 1200 / 2862
-frame 1500 / 2862
-frame 1800 / 2862
-frame 2100 / 2862
-frame 2400 / 2862
-frame 2700 / 2862
++ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python render.py episodes/tap45.html video build/tap45/video.mp4
+frame 0 / 2709
+frame 300 / 2709
+frame 600 / 2709
+frame 900 / 2709
+frame 1200 / 2709
+frame 1500 / 2709
+frame 1800 / 2709
+frame 2100 / 2709
+frame 2400 / 2709
+frame 2700 / 2709
 rc 0
 errors: []
-+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python episodes/tap42_audio.py
++ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python episodes/tap45_audio.py
 ok
-[0;93m2026-12-29 17:54:41.340812710 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-30 15:35:23.045098474 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[Hà Nội Đoan Trang] 0.90 lần 1 | Thỏ Bông tinh nghịch. Tập bốn mươi hai: Đoán bóng xem là gì? | nghe: Thò bông tinh nghịch, tập 42, đoàn bóng xem là gì.
-[Hà Nội Đoan Trang] narr    1.0s  3.50s  Thỏ Bông tinh nghịch. Tập bốn mươi hai: Đoán bóng xem là gì?
-[Hà Nội Trúc Ly] 0.91 lần 1 | Gấu Mập ơi, trên tường có cái bóng lạ quá! | nghe: Gỗ mặc ơi, trên tường có cái bóng lạ quá!
-[Hà Nội Trúc Ly] bunny   7.1s  2.17s  Gấu Mập ơi, trên tường có cái bóng lạ quá!
-[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Mình bật đèn lên xem là cái gì nhé! | nghe: Mình bật đèn lên xem là cái gì nhé.
-[Hà Nội Thiền Tâm Đức] bear   11.7s  2.32s  Mình bật đèn lên xem là cái gì nhé!
-[Hà Nội Đoan Trang] 0.95 lần 1 | Cái bóng đầu tiên cong cong. Là quả gì nhỉ? | nghe: Cái bóng đầu tiên công công là quả gì nhỉ?
-[Hà Nội Đoan Trang] narr   16.4s  2.56s  Cái bóng đầu tiên cong cong. Là quả gì nhỉ?
-[Hà Nội Trúc Ly] 1.00 lần 1 | Là quả chuối! Chuối chín vàng thơm ngon! | nghe: Là quả chuối, chuối chín vàng thơm ngon.
-[Hà Nội Trúc Ly] bunny  23.4s  2.03s  Là quả chuối! Chuối chín vàng thơm ngon!
-[Hà Nội Đoan Trang] 0.98 lần 1 | Cái bóng này có quai và đựng được nước. Là cái gì nhỉ? | nghe: Cái bóng này có quay và đựng được nước là cái gì nhỉ?
-[Hà Nội Đoan Trang] narr   28.8s  3.30s  Cái bóng này có quai và đựng được nước. Là cái gì nhỉ?
-[Hà Nội Thiền Tâm Đức] 0.87 lần 5 | Là cái xô! Tớ hay xách xô đi tưới cây! | nghe: là cái xô, tớ hãy sắt xô đi tưới cây.
-[Hà Nội Thiền Tâm Đức] bear   36.7s  3.00s  Là cái xô! Tớ hay xách xô đi tưới cây!
-[Hà Nội Đoan Trang] 1.00 lần 1 | Cái bóng này tròn tròn, có dây dài. Là cái gì nhỉ? | nghe: Cái bóng này tròn tròn có dây dài là cái gì nhỉ?
-[Hà Nội Đoan Trang] narr   42.7s  3.28s  Cái bóng này tròn tròn, có dây dài. Là cái gì nhỉ?
-[Hà Nội Trúc Ly] 0.97 lần 1 | Là quả bóng bay! Màu hồng xinh quá! | nghe: Là quả bóng bay màu hồng sinh quá!
-[Hà Nội Trúc Ly] bunny  50.4s  1.70s  Là quả bóng bay! Màu hồng xinh quá!
-[Hà Nội Đoan Trang] 0.94 lần 1 | Cái bóng cuối có năm cánh nhọn. Là cái gì nhỉ? | nghe: Kệ bóng cuối có 5 cánh nhọn là cái gì nhỉ?
-[Hà Nội Đoan Trang] narr   55.7s  3.44s  Cái bóng cuối có năm cánh nhọn. Là cái gì nhỉ?
-[Hà Nội Thiền Tâm Đức] 0.89 lần 5 | Là ngôi sao! Lấp lánh lấp lánh! | nghe: Là ngôi sao, lấp lắn, lấp lắn.
-[Hà Nội Thiền Tâm Đức] bear   63.0s  2.40s  Là ngôi sao! Lấp lánh lấp lánh!
-[Hà Nội Trúc Ly] 1.00 lần 1 | Bóng chỉ là bóng thôi, chẳng có gì đáng sợ cả! | nghe: Bóng chỉ là bóng thôi, chẳng có gì đáng sợ cả.
-[Hà Nội Trúc Ly] bunny  68.1s  1.96s  Bóng chỉ là bóng thôi, chẳng có gì đáng sợ cả!
-[Hà Nội Đoan Trang] 0.94 lần 1 | Bài học hôm nay: thấy cái bóng lạ, bé đừng sợ, mình bật đèn lên xem nhé. | nghe: Vậy học hôm nay thấy cái bóng lạ, bé đừng sợ mình mật đèn lên xem nhé.
-[Hà Nội Đoan Trang] narr   73.6s  4.07s  Bài học hôm nay: thấy cái bóng lạ, bé đừng sợ, mình bật đèn lên xem nhé.
-[Hà Nội Đoan Trang] 1.00 lần 2 | Bạn đoán đúng mấy cái bóng rồi? | nghe: Bạn đoán đúng mấy cái bóng rồi.
-[Hà Nội Đoan Trang] narr   80.4s  1.61s  Bạn đoán đúng mấy cái bóng rồi?
+[Hà Nội Đoan Trang] 0.87 lần 5 | Thỏ Bông tinh nghịch. Tập bốn mươi lăm: Mềm hay cứng? | nghe: Thỏ bông tin nghịch, tập 45, mềm hay cứng.
+[Hà Nội Đoan Trang] narr    1.0s  3.04s  Thỏ Bông tinh nghịch. Tập bốn mươi lăm: Mềm hay cứng?
+[Hà Nội Trúc Ly] 0.93 lần 2 | Gấu Mập ơi, tớ nằm lên cái gì êm quá! | nghe: Gấu mập ơi, tửa nằm lên cái gì em quá!
+[Hà Nội Trúc Ly] bunny   6.5s  1.95s  Gấu Mập ơi, tớ nằm lên cái gì êm quá!
+[Hà Nội Thiền Tâm Đức] 0.97 lần 1 | Mình cùng sờ thử từng thứ xem nhé! | nghe: Mình cùng sợ thử từng thứ xem nhé!
+[Hà Nội Thiền Tâm Đức] bear   11.1s  2.10s  Mình cùng sờ thử từng thứ xem nhé!
+[Hà Nội Đoan Trang] 1.00 lần 2 | Đây là cái gối. Cái gối mềm hay cứng? | nghe: Đây là cái gối. Cái gối mềm hay cứng.
+[Hà Nội Đoan Trang] narr   15.5s  2.67s  Đây là cái gối. Cái gối mềm hay cứng?
+[Hà Nội Trúc Ly] 0.94 lần 4 | Cái gối mềm! Nằm lên êm ơi là êm! | nghe: Cái gối mềm, nằm lên em ơi là em.
+[Hà Nội Trúc Ly] bunny  22.0s  1.90s  Cái gối mềm! Nằm lên êm ơi là êm!
+[Hà Nội Đoan Trang] 0.92 lần 1 | Đây là hòn đá. Hòn đá mềm hay cứng? | nghe: Li là hòn đá. Hòn đá mềm hay cứng?
+[Hà Nội Đoan Trang] narr   27.7s  2.20s  Đây là hòn đá. Hòn đá mềm hay cứng?
+[Hà Nội Thiền Tâm Đức] 0.92 lần 1 | Hòn đá cứng! Gõ vào nghe cốc cốc! | nghe: Họng đá cứng, gó vào nghe cốc cốc.
+[Hà Nội Thiền Tâm Đức] bear   34.2s  2.30s  Hòn đá cứng! Gõ vào nghe cốc cốc!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Đây là kẹo bông. Kẹo bông mềm hay cứng? | nghe: Đây là kẹo bông, kẹo bông mềm hay cứng.
+[Hà Nội Đoan Trang] narr   39.5s  2.30s  Đây là kẹo bông. Kẹo bông mềm hay cứng?
+[Hà Nội Trúc Ly] 1.00 lần 1 | Kẹo bông mềm! Mềm như đám mây! | nghe: Kẹo bông mềm, mềm như đám mây.
+[Hà Nội Trúc Ly] bunny  46.0s  1.65s  Kẹo bông mềm! Mềm như đám mây!
+[Hà Nội Đoan Trang] 0.95 lần 1 | Đây là cái thìa. Cái thìa mềm hay cứng? | nghe: Đây là cái thia, cái thia mềm hay cứng.
+[Hà Nội Đoan Trang] narr   51.1s  2.17s  Đây là cái thìa. Cái thìa mềm hay cứng?
+[Hà Nội Thiền Tâm Đức] 0.83 lần 5 | Cái thìa cứng! Tớ dùng thìa xúc cơm! | nghe: Cái thịt cứng tới dùng thịa xuất cơm.
+[Hà Nội Thiền Tâm Đức] bear   57.6s  2.30s  Cái thìa cứng! Tớ dùng thìa xúc cơm!
+[Hà Nội Trúc Ly] 0.95 lần 1 | Còn Gấu Mập thì mềm nhất! Cho tớ ôm một cái nhé! | nghe: Còn gấu mập thì nềm nhất cho tự ôm một cái nhé!
+[Hà Nội Trúc Ly] bunny  63.0s  2.33s  Còn Gấu Mập thì mềm nhất! Cho tớ ôm một cái nhé!
+[Hà Nội Đoan Trang] 0.95 lần 1 | Bài học hôm nay: đồ cứng thì mình cầm nhẹ tay, không ném vào bạn nhé. | nghe: Này học hôm nay, đô cứng thì mình cầm nhẹ tay, không ném vào bạn nhé!
+[Hà Nội Đoan Trang] narr   68.8s  3.97s  Bài học hôm nay: đồ cứng thì mình cầm nhẹ tay, không ném vào bạn nhé.
+[Hà Nội Đoan Trang] 0.96 lần 1 | Đồ chơi nào của bạn mềm nhất? | nghe: lồ chơi nào của bạn mềm nhất
+[Hà Nội Đoan Trang] narr   75.2s  1.35s  Đồ chơi nào của bạn mềm nhất?
 [Hà Nội Đoan Trang] 1.00 lần 1 | Hẹn gặp lại các bạn ở tập sau! | nghe: Hẹn gặp lại các bạn ở tập sau.
-[Hà Nội Đoan Trang] narr   85.7s  1.82s  Hẹn gặp lại các bạn ở tập sau!
+[Hà Nội Đoan Trang] narr   80.5s  1.69s  Hẹn gặp lại các bạn ở tập sau!
 [Hà Nội Trúc Ly] 1.00 lần 1 | Tạm biệt các bạn! | nghe: Tạm biệt các bạn!
-[Hà Nội Trúc Ly] bunny  89.6s  0.76s  Tạm biệt các bạn!
-+ ffmpeg -v error -y -i build/tap42/video.mp4 -i build/tap42/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Tho Bong Tinh Nghich - Tap 42 - Doan bong xem la gi.mp4
-XONG: out/Tho Bong Tinh Nghich - Tap 42 - Doan bong xem la gi.mp4
-+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python render.py episodes/tap43.html video build/tap43/video.mp4
-frame 0 / 2763
-frame 300 / 2763
-frame 600 / 2763
-frame 900 / 2763
-frame 1200 / 2763
-frame 1500 / 2763
-frame 1800 / 2763
-frame 2100 / 2763
-frame 2400 / 2763
-frame 2700 / 2763
+[Hà Nội Trúc Ly] bunny  84.5s  0.69s  Tạm biệt các bạn!
++ ffmpeg -v error -y -i build/tap45/video.mp4 -i build/tap45/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Tho Bong Tinh Nghich - Tap 45 - Mem hay cung.mp4
+XONG: out/Tho Bong Tinh Nghich - Tap 45 - Mem hay cung.mp4
++ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python render.py episodes/tap46.html video build/tap46/video.mp4
+frame 0 / 2778
+frame 300 / 2778
+frame 600 / 2778
+frame 900 / 2778
+frame 1200 / 2778
+frame 1500 / 2778
+frame 1800 / 2778
+frame 2100 / 2778
+frame 2400 / 2778
+frame 2700 / 2778
 rc 0
 errors: []
-+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python episodes/tap43_audio.py
++ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python episodes/tap46_audio.py
 ok
-[Hà Nội Đoan Trang] 0.92 lần 1 | Thỏ Bông tinh nghịch. Tập bốn mươi ba: Nhiều hay ít? | nghe: Thỏ bông tin nghịch, tập 43, nhiều hay ít.
-[Hà Nội Đoan Trang] narr    1.0s  2.60s  Thỏ Bông tinh nghịch. Tập bốn mươi ba: Nhiều hay ít?
-[Hà Nội Trúc Ly] 0.89 lần 5 | Gấu Mập ơi, tớ hái được nhiều táo lắm! | nghe: Cấu mập ơi từ Hải được nhiều tao lắm
-[Hà Nội Trúc Ly] bunny   6.5s  1.79s  Gấu Mập ơi, tớ hái được nhiều táo lắm!
-[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Mình cùng so xem bên nào nhiều hơn nhé! | nghe: Mình cùng so xem bên nào nhiều hơn nhé.
-[Hà Nội Thiền Tâm Đức] bear   10.8s  2.23s  Mình cùng so xem bên nào nhiều hơn nhé!
-[Hà Nội Đoan Trang] 0.98 lần 1 | Bên trái và bên phải. Bên nào nhiều táo hơn? | nghe: Bên trái và bên phải, bên nào nhiều tạo hơn.
-[Hà Nội Đoan Trang] narr   15.5s  2.75s  Bên trái và bên phải. Bên nào nhiều táo hơn?
-[Hà Nội Trúc Ly] 1.00 lần 1 | Bên trái nhiều hơn! Có tận năm quả táo! | nghe: Bên trái nhiều hơn có tận 5 quả táo.
-[Hà Nội Trúc Ly] bunny  22.3s  2.08s  Bên trái nhiều hơn! Có tận năm quả táo!
-[Hà Nội Đoan Trang] 0.92 lần 1 | Bây giờ là quả chuối. Bên nào ít hơn nhỉ? | nghe: Bây giờ là quả chuối, với nào ít hơn nhỉ?
-[Hà Nội Đoan Trang] narr   28.0s  2.53s  Bây giờ là quả chuối. Bên nào ít hơn nhỉ?
-[Hà Nội Thiền Tâm Đức] 0.96 lần 1 | Bên trái ít hơn! Chỉ có một quả thôi! | nghe: Bình trái ít hơn chỉ có một quả thôi.
-[Hà Nội Thiền Tâm Đức] bear   34.8s  2.42s  Bên trái ít hơn! Chỉ có một quả thôi!
-[Hà Nội Đoan Trang] 1.00 lần 1 | Đến lượt bông hoa. Bên nào nhiều hơn nhỉ? | nghe: Đến lượt bông hoa bên nào nhiều hơn nhỉ?
-[Hà Nội Đoan Trang] narr   40.5s  2.17s  Đến lượt bông hoa. Bên nào nhiều hơn nhỉ?
-[Hà Nội Trúc Ly] 0.94 lần 2 | Bên phải nhiều hơn! Có sáu bông hoa! | nghe: Đến phải nhiều hơn có 6 bông hoa.
-[Hà Nội Trúc Ly] bunny  47.0s  1.85s  Bên phải nhiều hơn! Có sáu bông hoa!
-[Hà Nội Đoan Trang] 0.94 lần 1 | Câu này khó nhé! Bên nào nhiều ngôi sao hơn? | nghe: Cái câu này khó nhé? Bên nào nhiều nguôi sao hơn?
-[Hà Nội Đoan Trang] narr   52.3s  2.44s  Câu này khó nhé! Bên nào nhiều ngôi sao hơn?
-[Hà Nội Thiền Tâm Đức] 0.90 lần 1 | Ồ! Hai bên bằng nhau! Đều có ba ngôi sao! | nghe: Ổ, hai binh bằng nhau, đều có ba ngôi sau.
-[Hà Nội Thiền Tâm Đức] bear   59.5s  2.60s  Ồ! Hai bên bằng nhau! Đều có ba ngôi sao!
-[Hà Nội Trúc Ly] 1.00 lần 1 | Tớ chia cho cậu một nửa số táo nhé! | nghe: Tớ chia cho cậu 1 nửa số táo nhé!
-[Hà Nội Trúc Ly] bunny  65.7s  1.62s  Tớ chia cho cậu một nửa số táo nhé!
-[Hà Nội Đoan Trang] 1.00 lần 1 | Bài học hôm nay: có nhiều đồ ngon, bé nhớ chia cho bạn cùng ăn. | nghe: Bài học hôm nay có nhiều đồ ngon bé nhớ chia cho bạn cùng ăn.
-[Hà Nội Đoan Trang] narr   70.6s  4.04s  Bài học hôm nay: có nhiều đồ ngon, bé nhớ chia cho bạn cùng ăn.
-[Hà Nội Đoan Trang] 1.00 lần 1 | Nhà bạn có mấy người? Nhiều hay ít? | nghe: Nhà bạn có mấy người, nhiều hay ít?
-[Hà Nội Đoan Trang] narr   76.8s  2.10s  Nhà bạn có mấy người? Nhiều hay ít?
+[Hà Nội Đoan Trang] 0.94 lần 1 | Thỏ Bông tinh nghịch. Tập bốn mươi sáu: Cái gì tiếp theo? | nghe: Thỏ bông tinh nghịch, tập 46, cái gì tiếp theo?
+[Hà Nội Đoan Trang] narr    1.0s  3.25s  Thỏ Bông tinh nghịch. Tập bốn mươi sáu: Cái gì tiếp theo?
+[Hà Nội Trúc Ly] 0.91 lần 3 | Gấu Mập ơi, tớ xếp đồ thành hàng này! | nghe: Gấu mập ơi tự xét đồ thành hàng này
+[Hà Nội Trúc Ly] bunny   6.8s  1.78s  Gấu Mập ơi, tớ xếp đồ thành hàng này!
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Đẹp quá! Mình đoán xem cái gì tiếp theo nhé! | nghe: Đẹp quá! Mình đoán xem cái gì tiếp theo nhé!
+[Hà Nội Thiền Tâm Đức] bear   11.1s  2.86s  Đẹp quá! Mình đoán xem cái gì tiếp theo nhé!
+[Hà Nội Đoan Trang] 0.95 lần 1 | Táo, chuối, táo, chuối. Tiếp theo là quả gì? | nghe: Tao, chuối, tao, chuối, tiếp theo là quả gì?
+[Hà Nội Đoan Trang] narr   16.1s  2.99s  Táo, chuối, táo, chuối. Tiếp theo là quả gì?
+[Hà Nội Trúc Ly] 0.98 lần 1 | Là quả táo! Hết chuối lại đến táo! | nghe: Là quả táo, hết chối lại đến táo.
+[Hà Nội Trúc Ly] bunny  22.8s  1.79s  Là quả táo! Hết chuối lại đến táo!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Ngôi sao, bông hoa, ngôi sao, bông hoa. Tiếp theo là gì? | nghe: Ngôi sao bông hoa? Ngôi sao bông hoa? Tiếp theo là gì?
+[Hà Nội Đoan Trang] narr   28.2s  3.27s  Ngôi sao, bông hoa, ngôi sao, bông hoa. Tiếp theo là gì?
+[Hà Nội Thiền Tâm Đức] 0.89 lần 5 | Là ngôi sao! Lấp lánh lấp lánh! | nghe: Là ngôi sao, lấp lấn lấp lấn.
+[Hà Nội Thiền Tâm Đức] bear   35.8s  2.12s  Là ngôi sao! Lấp lánh lấp lánh!
+[Hà Nội Đoan Trang] 0.94 lần 1 | Đỏ, vàng, xanh, đỏ, vàng. Tiếp theo là màu gì? | nghe: Đỏ, vàng, xanh, đỏ vàng. Kết theo là màu gì?
+[Hà Nội Đoan Trang] narr   40.9s  3.08s  Đỏ, vàng, xanh, đỏ, vàng. Tiếp theo là màu gì?
+[Hà Nội Trúc Ly] 0.95 lần 1 | Là màu xanh! Tớ đoán đúng rồi! | nghe: Làm màu xanh tờ đoán đúng rồi.
+[Hà Nội Trúc Ly] bunny  48.1s  1.54s  Là màu xanh! Tớ đoán đúng rồi!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Hai quả táo, một chiếc lá, hai quả táo. Tiếp theo là gì? | nghe: 2 quả táo, 1 chiếc lá, 2 quả táo.  Tiếp theo là gì?
+[Hà Nội Đoan Trang] narr   53.1s  4.15s  Hai quả táo, một chiếc lá, hai quả táo. Tiếp theo là gì?
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Là chiếc lá! Câu này khó ghê! | nghe: là chiếc lá, câu này khó ghê.
+[Hà Nội Thiền Tâm Đức] bear   61.5s  2.20s  Là chiếc lá! Câu này khó ghê!
+[Hà Nội Trúc Ly] 1.00 lần 4 | Hay quá! Mình xếp thêm một hàng nữa đi! | nghe: Hay quá! Mình xếp thêm 1 hàng nữa đi!
+[Hà Nội Trúc Ly] bunny  66.5s  1.95s  Hay quá! Mình xếp thêm một hàng nữa đi!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Bài học hôm nay: mình nhìn thật kỹ từ đầu hàng, là sẽ đoán ra ngay. | nghe: Bài học hôm nay mình nhìn thật kỹ từ đầu hàng là sẽ đoán ra ngay.
+[Hà Nội Đoan Trang] narr   71.4s  3.86s  Bài học hôm nay: mình nhìn thật kỹ từ đầu hàng, là sẽ đoán ra ngay.
+[Hà Nội Đoan Trang] 0.90 lần 1 | Bạn đoán đúng mấy câu rồi? | nghe: Mạng loán đúng mấy câu rồi.
+[Hà Nội Đoan Trang] narr   77.9s  1.61s  Bạn đoán đúng mấy câu rồi?
 [Hà Nội Đoan Trang] 1.00 lần 1 | Hẹn gặp lại các bạn ở tập sau! | nghe: Hẹn gặp lại các bạn ở tập sau.
-[Hà Nội Đoan Trang] narr   82.4s  1.72s  Hẹn gặp lại các bạn ở tập sau!
-[Hà Nội Trúc Ly] 1.00 lần 2 | Tạm biệt các bạn! | nghe: Tạm biệt các bạn
-[Hà Nội Trúc Ly] bunny  86.3s  0.72s  Tạm biệt các bạn!
-+ ffmpeg -v error -y -i build/tap43/video.mp4 -i build/tap43/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Tho Bong Tinh Nghich - Tap 43 - Nhieu hay it.mp4
-XONG: out/Tho Bong Tinh Nghich - Tap 43 - Nhieu hay it.mp4
-+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python render.py episodes/tap44.html video build/tap44/video.mp4
-frame 0 / 2751
-frame 300 / 2751
-frame 600 / 2751
-frame 900 / 2751
-frame 1200 / 2751
-frame 1500 / 2751
-frame 1800 / 2751
-frame 2100 / 2751
-frame 2400 / 2751
-frame 2700 / 2751
+[Hà Nội Đoan Trang] narr   82.8s  1.56s  Hẹn gặp lại các bạn ở tập sau!
+[Hà Nội Trúc Ly] 1.00 lần 1 | Tạm biệt các bạn! | nghe: Tạm biệt các bạn!
+[Hà Nội Trúc Ly] bunny  86.8s  0.74s  Tạm biệt các bạn!
++ ffmpeg -v error -y -i build/tap46/video.mp4 -i build/tap46/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Tho Bong Tinh Nghich - Tap 46 - Cai gi tiep theo.mp4
+XONG: out/Tho Bong Tinh Nghich - Tap 46 - Cai gi tiep theo.mp4
++ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python render.py episodes/tap47.html video build/tap47/video.mp4
+frame 0 / 2709
+frame 300 / 2709
+frame 600 / 2709
+frame 900 / 2709
+frame 1200 / 2709
+frame 1500 / 2709
+frame 1800 / 2709
+frame 2100 / 2709
+frame 2400 / 2709
+frame 2700 / 2709
 rc 0
 errors: []
-+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python episodes/tap44_audio.py
++ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python episodes/tap47_audio.py
 ok
-[Hà Nội Đoan Trang] 0.89 lần 5 | Thỏ Bông tinh nghịch. Tập bốn mươi bốn: Trộn màu thật vui! | nghe: Thỏ bông tinh nghịch, tập 44, chuộn màu thật vui.
-[Hà Nội Đoan Trang] narr    1.0s  3.37s  Thỏ Bông tinh nghịch. Tập bốn mươi bốn: Trộn màu thật vui!
-[Hà Nội Trúc Ly] 0.94 lần 4 | Tớ có mấy lọ màu này! Mình trộn thử nhé! | nghe: Tôi có mấy lo màu này, mình trộn thử nhé.
-[Hà Nội Trúc Ly] bunny   6.8s  2.01s  Tớ có mấy lọ màu này! Mình trộn thử nhé!
-[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Hay quá! Trộn hai màu lại sẽ ra màu gì nhỉ? | nghe: Hay quá! Trộn 2 màu lại sẽ ra màu gì nhỉ?
-[Hà Nội Thiền Tâm Đức] bear   11.4s  3.34s  Hay quá! Trộn hai màu lại sẽ ra màu gì nhỉ?
-[Hà Nội Đoan Trang] 1.00 lần 2 | Màu đỏ trộn với màu vàng, ra màu gì? | nghe: Màu đỏ trộn với màu vàng ra màu gì?
-[Hà Nội Đoan Trang] narr   16.7s  2.49s  Màu đỏ trộn với màu vàng, ra màu gì?
-[Hà Nội Trúc Ly] 0.95 lần 4 | Ra màu cam! Giống quả cam ghê! | nghe: Sao màu cam, giống quả cam ghê?
-[Hà Nội Trúc Ly] bunny  23.4s  1.78s  Ra màu cam! Giống quả cam ghê!
-[Hà Nội Đoan Trang] 0.98 lần 1 | Màu xanh dương trộn với màu vàng, ra màu gì? | nghe: Màu xanh rương trộn với màu vàng ra màu gì?
-[Hà Nội Đoan Trang] narr   28.5s  2.34s  Màu xanh dương trộn với màu vàng, ra màu gì?
-[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Ra màu xanh lá! Giống chiếc lá trên cây! | nghe: ra màu xanh lá, giống chiếc lá trên cây.
-[Hà Nội Thiền Tâm Đức] bear   35.5s  2.75s  Ra màu xanh lá! Giống chiếc lá trên cây!
-[Hà Nội Đoan Trang] 1.00 lần 1 | Màu đỏ trộn với màu xanh dương, ra màu gì? | nghe: màu đỏ trộn với màu xanh dương ra màu gì.
-[Hà Nội Đoan Trang] narr   41.2s  2.73s  Màu đỏ trộn với màu xanh dương, ra màu gì?
-[Hà Nội Trúc Ly] 0.94 lần 1 | Ra màu tím! Giống chùm nho ngọt! | nghe: Giam màu tím, giống chùm nho ngọt.
-[Hà Nội Trúc Ly] bunny  48.2s  1.68s  Ra màu tím! Giống chùm nho ngọt!
-[Hà Nội Đoan Trang] 0.97 lần 1 | Màu đỏ trộn với màu trắng, ra màu gì? | nghe: Mau đỏ trộn với màu trắng ra màu gì?
-[Hà Nội Đoan Trang] narr   53.2s  2.59s  Màu đỏ trộn với màu trắng, ra màu gì?
-[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Ra màu hồng! Giống má của Thỏ Bông! | nghe: ra màu hồng, giống má của thỏ bông.
-[Hà Nội Thiền Tâm Đức] bear   59.9s  2.26s  Ra màu hồng! Giống má của Thỏ Bông!
-[Hà Nội Trúc Ly] 0.95 lần 1 | Ha ha! Vẽ xong mình cùng rửa tay, dọn màu nhé! | nghe: Ha ha, vẽ xong mình cũng rửa tay rọn màu nhé!
-[Hà Nội Trúc Ly] bunny  65.3s  2.40s  Ha ha! Vẽ xong mình cùng rửa tay, dọn màu nhé!
-[Hà Nội Đoan Trang] 0.97 lần 1 | Bài học hôm nay: chơi màu xong, bé nhớ rửa tay và dọn dẹp gọn gàng. | nghe: Vài học hôm nay, chơi màu xong, bé nhớ rửa tay và rọn dẹp gọn gàng.
-[Hà Nội Đoan Trang] narr   70.8s  4.17s  Bài học hôm nay: chơi màu xong, bé nhớ rửa tay và dọn dẹp gọn gàng.
-[Hà Nội Đoan Trang] 1.00 lần 1 | Bạn thích màu nào nhất? | nghe: bạn thích màu nào nhất?
-[Hà Nội Đoan Trang] narr   77.3s  1.07s  Bạn thích màu nào nhất?
+[Hà Nội Đoan Trang] 0.93 lần 1 | Thỏ Bông tinh nghịch. Tập bốn mươi bảy: Cao hay thấp? | nghe: Thỏ bông tinh nghịch, tập 47, cao hay thấp.
+[Hà Nội Đoan Trang] narr    1.0s  2.96s  Thỏ Bông tinh nghịch. Tập bốn mươi bảy: Cao hay thấp?
+[Hà Nội Trúc Ly] 0.92 lần 4 | Gấu Mập ơi, cái cây kia cao quá! | nghe: Gỗ móp ơi, cái cây kia cao quá!
+[Hà Nội Trúc Ly] bunny   6.5s  1.69s  Gấu Mập ơi, cái cây kia cao quá!
+[Hà Nội Thiền Tâm Đức] 0.90 lần 1 | Mình cùng so xem cái nào cao hơn nhé! | nghe: Mình cùng cho xem cái nậu cao hơn nhé.
+[Hà Nội Thiền Tâm Đức] bear   10.5s  2.14s  Mình cùng so xem cái nào cao hơn nhé!
+[Hà Nội Đoan Trang] 0.94 lần 1 | Có hai cái cây. Cây nào cao hơn nhỉ? | nghe: Có 2 cái cây, cây nọc cao hơn nhỉ?
+[Hà Nội Đoan Trang] narr   15.2s  2.07s  Có hai cái cây. Cây nào cao hơn nhỉ?
+[Hà Nội Trúc Ly] 0.91 lần 1 | Cây bên phải cao hơn! Cao tít lên trời! | nghe: Đây bên phải cao hơn, cao tiếp lên trời.
+[Hà Nội Trúc Ly] bunny  21.7s  2.04s  Cây bên phải cao hơn! Cao tít lên trời!
+[Hà Nội Đoan Trang] 0.99 lần 1 | Có hai ngôi nhà. Nhà nào thấp hơn nhỉ? | nghe: Có 2 nguôi nhà, nhà nào thấp hơn nhỉ?
+[Hà Nội Đoan Trang] narr   27.4s  2.35s  Có hai ngôi nhà. Nhà nào thấp hơn nhỉ?
+[Hà Nội Thiền Tâm Đức] 0.95 lần 1 | Nhà bên phải thấp hơn! Nhà nhỏ xinh xinh! | nghe: Nhà bên phải thấp hơn, nhà nhỏ sinh sinh.
+[Hà Nội Thiền Tâm Đức] bear   33.9s  2.84s  Nhà bên phải thấp hơn! Nhà nhỏ xinh xinh!
+[Hà Nội Đoan Trang] 0.93 lần 1 | Có hai bông hoa. Bông nào cao hơn nhỉ? | nghe: Có 2 bông hoa, bông nào cao hơn gì?
+[Hà Nội Đoan Trang] narr   39.5s  2.17s  Có hai bông hoa. Bông nào cao hơn nhỉ?
+[Hà Nội Trúc Ly] 1.00 lần 1 | Bông bên trái cao hơn! Hoa màu hồng đấy! | nghe: Bông bên trái cao hơn, hoa màu hồng đấy.
+[Hà Nội Trúc Ly] bunny  46.0s  1.85s  Bông bên trái cao hơn! Hoa màu hồng đấy!
+[Hà Nội Đoan Trang] 0.95 lần 3 | Câu này khó nhé! Chồng khối nào cao hơn? | nghe: Câu này khó nhé, trồng khối nào cao hơn?
+[Hà Nội Đoan Trang] narr   51.7s  2.44s  Câu này khó nhé! Chồng khối nào cao hơn?
+[Hà Nội Thiền Tâm Đức] 0.95 lần 3 | Ồ! Hai chồng cao bằng nhau! Đều có bốn khối! | nghe: Ồ, hai trồng cao bằng nhau, đều có bốn khối.
+[Hà Nội Thiền Tâm Đức] bear   58.6s  3.10s  Ồ! Hai chồng cao bằng nhau! Đều có bốn khối!
+[Hà Nội Trúc Ly] 0.92 lần 3 | Tớ sẽ ăn ngoan để mau cao lớn! | nghe: Tôi sẽ ăn ngoan để màu cao lớn.
+[Hà Nội Trúc Ly] bunny  64.8s  1.47s  Tớ sẽ ăn ngoan để mau cao lớn!
+[Hà Nội Đoan Trang] 0.98 lần 1 | Bài học hôm nay: ăn đủ bữa, ngủ đúng giờ, bé sẽ mau cao lớn. | nghe: Bài học hôm nay, ăn đủ bữa, ngủ đúng giờ, bé sẽ mâu cao lớn.
+[Hà Nội Đoan Trang] narr   69.4s  3.80s  Bài học hôm nay: ăn đủ bữa, ngủ đúng giờ, bé sẽ mau cao lớn.
+[Hà Nội Đoan Trang] 0.92 lần 1 | Trong nhà bạn, ai cao nhất? | nghe: Trong nhà bạn, ai còn nhất?
+[Hà Nội Đoan Trang] narr   75.5s  1.57s  Trong nhà bạn, ai cao nhất?
 [Hà Nội Đoan Trang] 1.00 lần 1 | Hẹn gặp lại các bạn ở tập sau! | nghe: Hẹn gặp lại các bạn ở tập sau.
-[Hà Nội Đoan Trang] narr   81.9s  1.67s  Hẹn gặp lại các bạn ở tập sau!
-[Hà Nội Trúc Ly] 0.94 lần 1 | Tạm biệt các bạn! | nghe: Cạm biệt các bạn!
-[Hà Nội Trúc Ly] bunny  85.9s  0.73s  Tạm biệt các bạn!
-+ ffmpeg -v error -y -i build/tap44/video.mp4 -i build/tap44/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Tho Bong Tinh Nghich - Tap 44 - Tron mau that vui.mp4
-XONG: out/Tho Bong Tinh Nghich - Tap 44 - Tron mau that vui.mp4
+[Hà Nội Đoan Trang] narr   80.5s  1.68s  Hẹn gặp lại các bạn ở tập sau!
+[Hà Nội Trúc Ly] 1.00 lần 1 | Tạm biệt các bạn! | nghe: Tạm biệt các bạn!
+[Hà Nội Trúc Ly] bunny  84.5s  0.68s  Tạm biệt các bạn!
++ ffmpeg -v error -y -i build/tap47/video.mp4 -i build/tap47/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Tho Bong Tinh Nghich - Tap 47 - Cao hay thap.mp4
+XONG: out/Tho Bong Tinh Nghich - Tap 47 - Cao hay thap.mp4
