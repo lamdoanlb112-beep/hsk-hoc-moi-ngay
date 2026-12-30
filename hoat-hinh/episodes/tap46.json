@@ -1,0 +1,103 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 46 - Cai gi tiep theo",
+ "html": "tap46.html",
+ "audio": "tap46_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 5.4,
+   "text": "Thỏ Bông tinh nghịch. Tập bốn mươi sáu: Cái gì tiếp theo?"
+  },
+  {
+   "who": "bunny",
+   "start": 6.8,
+   "end": 10.3,
+   "text": "Gấu Mập ơi, tớ xếp đồ thành hàng này!"
+  },
+  {
+   "who": "bear",
+   "start": 11.1,
+   "end": 14.9,
+   "text": "Đẹp quá! Mình đoán xem cái gì tiếp theo nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 16.1,
+   "end": 19.6,
+   "text": "Táo, chuối, táo, chuối. Tiếp theo là quả gì?"
+  },
+  {
+   "who": "bunny",
+   "start": 22.8,
+   "end": 26.0,
+   "text": "Là quả táo! Hết chuối lại đến táo!"
+  },
+  {
+   "who": "narr",
+   "start": 28.2,
+   "end": 32.6,
+   "text": "Ngôi sao, bông hoa, ngôi sao, bông hoa. Tiếp theo là gì?"
+  },
+  {
+   "who": "bear",
+   "start": 35.8,
+   "end": 38.7,
+   "text": "Là ngôi sao! Lấp lánh lấp lánh!"
+  },
+  {
+   "who": "narr",
+   "start": 40.9,
+   "end": 44.7,
+   "text": "Đỏ, vàng, xanh, đỏ, vàng. Tiếp theo là màu gì?"
+  },
+  {
+   "who": "bunny",
+   "start": 48.1,
+   "end": 50.9,
+   "text": "Là màu xanh! Tớ đoán đúng rồi!"
+  },
+  {
+   "who": "narr",
+   "start": 53.1,
+   "end": 57.9,
+   "text": "Hai quả táo, một chiếc lá, hai quả táo. Tiếp theo là gì?"
+  },
+  {
+   "who": "bear",
+   "start": 61.5,
+   "end": 64.3,
+   "text": "Là chiếc lá! Câu này khó ghê!"
+  },
+  {
+   "who": "bunny",
+   "start": 66.5,
+   "end": 70.0,
+   "text": "Hay quá! Mình xếp thêm một hàng nữa đi!"
+  },
+  {
+   "who": "narr",
+   "start": 71.4,
+   "end": 77.1,
+   "text": "Bài học hôm nay: mình nhìn thật kỹ từ đầu hàng, là sẽ đoán ra ngay."
+  },
+  {
+   "who": "narr",
+   "start": 77.9,
+   "end": 80.4,
+   "text": "Bạn đoán đúng mấy câu rồi?"
+  },
+  {
+   "who": "narr",
+   "start": 82.8,
+   "end": 86.0,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 86.8,
+   "end": 88.8,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 45 - Mem hay cung",
+ "html": "tap45.html",
+ "audio": "tap45_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 5.1,
+   "text": "Thỏ Bông tinh nghịch. Tập bốn mươi lăm: Mềm hay cứng?"
+  },
+  {
+   "who": "bunny",
+   "start": 6.5,
+   "end": 10.3,
+   "text": "Gấu Mập ơi, tớ nằm lên cái gì êm quá!"
+  },
+  {
+   "who": "bear",
+   "start": 11.1,
+   "end": 14.3,
+   "text": "Mình cùng sờ thử từng thứ xem nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 15.5,
+   "end": 19.0,
+   "text": "Đây là cái gối. Cái gối mềm hay cứng?"
+  },
+  {
+   "who": "bunny",
+   "start": 22.0,
+   "end": 25.5,
+   "text": "Cái gối mềm! Nằm lên êm ơi là êm!"
+  },
+  {
+   "who": "narr",
+   "start": 27.7,
+   "end": 31.2,
+   "text": "Đây là hòn đá. Hòn đá mềm hay cứng?"
+  },
+  {
+   "who": "bear",
+   "start": 34.2,
+   "end": 37.3,
+   "text": "Hòn đá cứng! Gõ vào nghe cốc cốc!"
+  },
+  {
+   "who": "narr",
+   "start": 39.5,
+   "end": 43.0,
+   "text": "Đây là kẹo bông. Kẹo bông mềm hay cứng?"
+  },
+  {
+   "who": "bunny",
+   "start": 46.0,
+   "end": 48.9,
+   "text": "Kẹo bông mềm! Mềm như đám mây!"
+  },
+  {
+   "who": "narr",
+   "start": 51.1,
+   "end": 54.6,
+   "text": "Đây là cái thìa. Cái thìa mềm hay cứng?"
+  },
+  {
+   "who": "bear",
+   "start": 57.6,
+   "end": 60.8,
+   "text": "Cái thìa cứng! Tớ dùng thìa xúc cơm!"
+  },
+  {
+   "who": "bunny",
+   "start": 63.0,
+   "end": 67.4,
+   "text": "Còn Gấu Mập thì mềm nhất! Cho tớ ôm một cái nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 68.8,
+   "end": 74.5,
+   "text": "Bài học hôm nay: đồ cứng thì mình cầm nhẹ tay, không ném vào bạn nhé."
+  },
+  {
+   "who": "narr",
+   "start": 75.2,
+   "end": 78.1,
+   "text": "Đồ chơi nào của bạn mềm nhất?"
+  },
+  {
+   "who": "narr",
+   "start": 80.5,
+   "end": 83.7,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 84.5,
+   "end": 86.5,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}

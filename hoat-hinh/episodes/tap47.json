@@ -1,0 +1,103 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 47 - Cao hay thap",
+ "html": "tap47.html",
+ "audio": "tap47_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 5.1,
+   "text": "Thỏ Bông tinh nghịch. Tập bốn mươi bảy: Cao hay thấp?"
+  },
+  {
+   "who": "bunny",
+   "start": 6.5,
+   "end": 9.7,
+   "text": "Gấu Mập ơi, cái cây kia cao quá!"
+  },
+  {
+   "who": "bear",
+   "start": 10.5,
+   "end": 14.0,
+   "text": "Mình cùng so xem cái nào cao hơn nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 15.2,
+   "end": 18.7,
+   "text": "Có hai cái cây. Cây nào cao hơn nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 21.7,
+   "end": 25.2,
+   "text": "Cây bên phải cao hơn! Cao tít lên trời!"
+  },
+  {
+   "who": "narr",
+   "start": 27.4,
+   "end": 30.9,
+   "text": "Có hai ngôi nhà. Nhà nào thấp hơn nhỉ?"
+  },
+  {
+   "who": "bear",
+   "start": 33.9,
+   "end": 37.3,
+   "text": "Nhà bên phải thấp hơn! Nhà nhỏ xinh xinh!"
+  },
+  {
+   "who": "narr",
+   "start": 39.5,
+   "end": 43.0,
+   "text": "Có hai bông hoa. Bông nào cao hơn nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 46.0,
+   "end": 49.5,
+   "text": "Bông bên trái cao hơn! Hoa màu hồng đấy!"
+  },
+  {
+   "who": "narr",
+   "start": 51.7,
+   "end": 55.2,
+   "text": "Câu này khó nhé! Chồng khối nào cao hơn?"
+  },
+  {
+   "who": "bear",
+   "start": 58.6,
+   "end": 62.4,
+   "text": "Ồ! Hai chồng cao bằng nhau! Đều có bốn khối!"
+  },
+  {
+   "who": "bunny",
+   "start": 64.8,
+   "end": 68.0,
+   "text": "Tớ sẽ ăn ngoan để mau cao lớn!"
+  },
+  {
+   "who": "narr",
+   "start": 69.4,
+   "end": 74.7,
+   "text": "Bài học hôm nay: ăn đủ bữa, ngủ đúng giờ, bé sẽ mau cao lớn."
+  },
+  {
+   "who": "narr",
+   "start": 75.5,
+   "end": 78.1,
+   "text": "Trong nhà bạn, ai cao nhất?"
+  },
+  {
+   "who": "narr",
+   "start": 80.5,
+   "end": 83.7,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 84.5,
+   "end": 86.5,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}
