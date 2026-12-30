@@ -1,0 +1,97 @@
+[0;93m2026-12-30 16:23:09.795585941 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.98 lần 3 | Bài 73. Run không chỉ là chạy đâu nhé! 5 cụm từ với RUN rất hay gặp | nghe: Bài 73. Run không chỉ là chạy đâu nhá. 5 cụm từ với run rất hay gặp.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Hết sạch | nghe: Hết sạch!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nhà mình hết sạch sữa rồi. | nghe: Nhà mình hết sạch sữa rồi.
+[Hà Nội Đoan Trang] 0.91 lần 5 | Tình cờ gặp | nghe: Tình cơ gặp! (cắt từ câu)
+[Hà Nội Đoan Trang] 0.97 lần 1 | Hôm nay mình tình cờ gặp cô giáo. | nghe: Hôm nay mình tình cử gặp cô giáo.
+[Hà Nội Đoan Trang] 1.00 lần 3 | Bị trễ | nghe: Bị trễ?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Xin lỗi, mình đang bị trễ. | nghe: Xin lỗi, mình đang bị trễ.
+[Hà Nội Đoan Trang] 1.00 lần 3 | Bỏ chạy | nghe: Bỏ chạy.
+[Hà Nội Đoan Trang] 0.93 lần 1 | Con mèo bỏ chạy khỏi con chó. | nghe: Con nào bỏ chạy khỏi con chó?
+[Hà Nội Đoan Trang] 0.93 lần 1 | Đi làm việc vặt | nghe: Đi làm việc vật.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Sáng nay mình phải đi làm mấy việc vặt. | nghe: Sáng nay mình phải đi làm mấy việc vặt.
+[Hà Nội Đoan Trang] 0.91 lần 2 | Đố vui! Câu này nghĩa là gì? | nghe: Đố vui! Câu nảnh nghĩa là gì?
+[Hà Nội Đoan Trang] 0.95 lần 5 | Đáp án là A: Hết sạch! | nghe: Đắp án là A, hết sạch.
+[Hà Nội Đoan Trang] 0.90 lần 2 | Câu hỏi nhanh! Nhà bạn hay hết cái gì nhất? Comment nhé! | nghe: Cô hỏi nhanh, nhà bạn hay hết cái gì nhất? Cô mêm nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhớ đăng ký kênh để học mỗi ngày nhé!
+khung 0 / 2446
+khung 600 / 2446
+khung 1200 / 2446
+khung 1800 / 2446
+khung 2400 / 2446
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 73 - Cum dong tu voi run.mp4  (81.5s, 31 câu đọc)
+[0;93m2026-12-30 16:26:58.496009843 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.95 lần 1 | Bài 74. Ra ngân hàng ở nước ngoài mà không biết nói gì? 5 câu này là đủ | nghe: 774. Sa ngân hàng ở nước ngoài mà không biết nói gì, 5 câu này là đủ.
+[Hà Nội Đoan Trang] 0.95 lần 1 | Tôi muốn mở tài khoản | nghe: Tôi muốn mở tai khoản.
+[Hà Nội Đoan Trang] 0.95 lần 1 | Chào bạn, tôi muốn mở tài khoản. | nghe: Chào bạn, tôi muốn mở tới khoảng.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Cây rút tiền gần nhất ở đâu? | nghe: Cây rút tiền gần nhất ở đâu?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Xin lỗi, cây rút tiền gần nhất ở đâu? | nghe: Xin lỗi, cây rút tiền gần nhất ở đâu?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Thẻ của tôi không dùng được | nghe: Thẻ của tôi không dùng được.
+[Hà Nội Đoan Trang] 0.98 lần 1 | Bạn giúp tôi với? Thẻ của tôi không dùng được. | nghe: bạn giúp tôi với, thể của tôi không dùng được.
+[Hà Nội Đoan Trang] 0.94 lần 2 | Có mất phí không? | nghe: Có mất phì không?
+[Hà Nội Đoan Trang] 0.97 lần 2 | Chuyển khoản này có mất phí không? | nghe: Chuyện khoản này có mất phí không?
+[Hà Nội Đoan Trang] 0.92 lần 2 | Tôi ký ở đâu? | nghe: Tôi kỳ ở đâu?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Được rồi, tôi ký ở đâu? | nghe: Được rồi, tôi ký ở đâu?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Đố vui! Câu này nghĩa là gì? | nghe: Đố vui, câu này nghĩa là gì?
+[Hà Nội Đoan Trang] 0.95 lần 1 | Đáp án là C: Có mất phí không! | nghe: Đáp án là xe có mất phí không?
+[Hà Nội Đoan Trang] 0.91 lần 3 | Câu hỏi nhanh! Bạn hay dùng tiền mặt hay thẻ? Comment nhé! | nghe: Cố hỏi nhanh, bạn hãy dùng tiền mặt hay thẻ. Cố men nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhớ đăng ký kênh để học mỗi ngày nhé.
+khung 0 / 2870
+khung 600 / 2870
+khung 1200 / 2870
+khung 1800 / 2870
+khung 2400 / 2870
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 74 - O ngan hang.mp4  (95.7s, 31 câu đọc)
+[0;93m2026-12-30 16:29:45.893680772 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.93 lần 1 | Bài 75. Bao giờ heo mới biết bay? 5 thành ngữ con vật cực vui | nghe: Bài bảy My Lăng bao giờ heo mới biết bay, 5 thành ngữ con vật cực vui.
+[Hà Nội Đoan Trang] 0.93 lần 1 | Một công đôi việc | nghe: Một công đối việc.
+[Hà Nội Đoan Trang] 0.98 lần 1 | Mình làm một công đôi việc luôn đi. | nghe: Mình là một công đôi việc luôn đi.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Còn lâu mới có chuyện đó | nghe: Còn lâu mới có chuyện đó.
+[Hà Nội Đoan Trang] 0.91 lần 1 | Còn lâu cậu ấy mới dọn phòng. | nghe: Còn lâu cậu ấy mới giọt phòng.
+[Hà Nội Đoan Trang] 0.94 lần 1 | Chuyện ai cũng biết mà né | nghe: Chuyện ai cũng biết mà này.
+[Hà Nội Đoan Trang] 0.96 lần 1 | Mình nói về chuyện ai cũng đang né đi. | nghe: Mình nói về chuyện ai cũng đang nảy đi.
+[Hà Nội Đoan Trang] 0.91 lần 1 | Có người mách mình | nghe: Có người mắc mình.
+[Hà Nội Đoan Trang] 0.96 lần 1 | Có người mách mình hôm nay sinh nhật bạn. | nghe: Có người mắc mình hôm nay sinh nhật bạn.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Bận tối mắt tối mũi | nghe: Bận tối mắt tối mũi.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mẹ lúc nào cũng bận tối mắt tối mũi. | nghe: Mẹ lúc nào cũng bận tối mắt tối mũi.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Đố vui! Câu này nghĩa là gì? | nghe: Đố vui, câu này nghĩa là gì?
+[Hà Nội Đoan Trang] 0.97 lần 1 | Đáp án là B: Còn lâu mới có chuyện đó! | nghe: Đắp án là B, còn lâu mới có chuyện đó.
+[Hà Nội Đoan Trang] 0.92 lần 1 | Câu hỏi nhanh! Bạn thích con vật nào nhất? Comment nhé! | nghe: Câu hỏi nhanh, bạn thích con vật nào nhất, cô mềnh nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhớ đăng ký kênh để học mỗi ngày nhé!
+khung 0 / 2869
+khung 600 / 2869
+khung 1200 / 2869
+khung 1800 / 2869
+khung 2400 / 2869
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 75 - Thanh ngu con vat 2.mp4  (95.7s, 31 câu đọc)
+[0;93m2026-12-30 16:32:22.923575136 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.93 lần 1 | Bài 76. Bạn mình buồn mà không biết nói gì? 5 câu an ủi nhẹ nhàng này nhé | nghe: Vài 76, bạn mình buồn không biết nói gì. Năm câu ăn uổi nhẹ nhàng này nhé.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình hiểu cảm giác của bạn | nghe: Mình hiểu cảm giác của bạn.
+[Hà Nội Đoan Trang] 0.95 lần 1 | Mình hiểu cảm giác của bạn. Đau lòng lắm. | nghe: Mình hiểu cảm giác của bạn, nâu lòng lắm.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Cho mình thêm chút thời gian nhé | nghe: Cho mình thêm chút thời gian nhé.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Hôm nay nghỉ đi. Cho mình thêm chút thời gian nhé. | nghe: Hôm nay nghỉ đi, cho mình thêm chút thời gian nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Khóc cũng không sao đâu | nghe: Khóc cũng không sao đâu
+[Hà Nội Đoan Trang] 1.00 lần 1 | Khóc cũng không sao đâu, cứ khóc cho nhẹ lòng. | nghe: Khóc cũng không sao đâu. Cứ khóc cho nhẹ lòng.
+[Hà Nội Đoan Trang] 0.96 lần 1 | Bạn muốn kể mình nghe không? | nghe: Mạn muốn kể mình nghe không?
+[Hà Nội Đoan Trang] 0.98 lần 1 | Trông bạn buồn quá. Bạn muốn kể mình nghe không? | nghe: Trong bạn buồn quá, bạn muốn kể mình nghe không?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Rồi mọi chuyện sẽ tốt hơn | nghe: Rồi, mọi chuyện sẽ tốt hơn.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Tin mình đi, rồi mọi chuyện sẽ tốt hơn. | nghe: Tin mình đi, rồi mọi chuyện sẽ tốt hơn.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Đố vui! Câu này nghĩa là gì? | nghe: Đố vui, câu này nghĩa là gì?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Đáp án là B: Mình hiểu cảm giác của bạn! | nghe: Đáp án là B. Mình hiểu cảm giác của bạn.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Câu hỏi nhanh! Lúc buồn bạn muốn nghe câu nào nhất? Comment nhé! | nghe: Câu hỏi nhanh, lúc buồn bạn muốn nghe câu nào nhất, comment nhé!
+[Hà Nội Đoan Trang] 0.94 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhờ đăng ký kênh để học mỗi ngày nha.
+khung 0 / 2979
+khung 600 / 2979
+khung 1200 / 2979
+khung 1800 / 2979
+khung 2400 / 2979
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 76 - Khi ban buon.mp4  (99.3s, 31 câu đọc)
+CÒN LẠI (lượt sau):
