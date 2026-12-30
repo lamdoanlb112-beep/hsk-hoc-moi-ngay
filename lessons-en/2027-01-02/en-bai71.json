@@ -1,0 +1,67 @@
+{
+ "lesson": 71,
+ "file": "EN Bai 71 - Thanh ngu thoi gian",
+ "topic_en": "Time idioms",
+ "topic_vi": "5 thành ngữ về thời gian",
+ "badge": "5 thành ngữ · 1 phút",
+ "hook": "Thời gian biết bay thật đấy! 5 thành ngữ về thời gian ⏰",
+ "words": [
+  {
+   "en": "Time flies",
+   "ipa": "/taɪm flaɪz/",
+   "vi": "Thời gian trôi nhanh thật",
+   "tip": "Thời gian như đang bay",
+   "ex_en": "It's January already. Time flies!",
+   "ex_vi": "Đã tháng Một rồi. Thời gian trôi nhanh thật!",
+   "emoji": "🕊️"
+  },
+  {
+   "en": "Better late than never",
+   "ipa": "/ˈbetər leɪt ðæn ˈnevər/",
+   "vi": "Muộn còn hơn không",
+   "tip": "Dù trễ vẫn nên làm",
+   "ex_en": "You came! Better late than never.",
+   "ex_vi": "Bạn tới rồi! Muộn còn hơn không.",
+   "emoji": "😄"
+  },
+  {
+   "en": "In the nick of time",
+   "ipa": "/ɪn ðə nɪk əv taɪm/",
+   "vi": "Vừa kịp lúc",
+   "tip": "Chậm một chút là lỡ",
+   "ex_en": "We got there in the nick of time.",
+   "ex_vi": "Tụi mình đến vừa kịp lúc.",
+   "emoji": "🏁"
+  },
+  {
+   "en": "Once in a blue moon",
+   "ipa": "/wʌns ɪn ə bluː muːn/",
+   "vi": "Hiếm lắm mới có một lần",
+   "tip": "Hiếm như trăng xanh",
+   "ex_en": "I eat fast food once in a blue moon.",
+   "ex_vi": "Hiếm lắm mình mới ăn đồ ăn nhanh.",
+   "emoji": "🌕"
+  },
+  {
+   "en": "Call it a day",
+   "ipa": "/kɔːl ɪt ə deɪ/",
+   "vi": "Hôm nay nghỉ ở đây thôi",
+   "tip": "Nói khi làm xong việc",
+   "ex_en": "I'm tired. Let's call it a day.",
+   "ex_vi": "Mình mệt rồi. Hôm nay nghỉ ở đây thôi.",
+   "emoji": "🌇"
+  }
+ ],
+ "quiz": {
+  "en": "Once in a blue moon",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Vừa kịp lúc",
+   "Muộn còn hơn không",
+   "Hiếm lắm mới có một lần"
+  ],
+  "answer": 2,
+  "say_vi": "Câu hỏi nhanh! Việc gì bạn làm once in a blue moon? Comment nhé!"
+ },
+ "caption": "5 thành ngữ tiếng Anh về thời gian ⏰ #hoctienganh #idioms #english #shorts"
+}

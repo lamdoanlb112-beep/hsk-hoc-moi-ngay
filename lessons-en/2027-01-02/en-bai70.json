@@ -1,0 +1,67 @@
+{
+ "lesson": 70,
+ "file": "EN Bai 70 - Viec nha",
+ "topic_en": "Housework",
+ "topic_vi": "5 câu nói về việc nhà",
+ "badge": "5 câu · 1 phút",
+ "hook": "Làm việc nhà mỗi ngày mà chưa biết nói tiếng Anh thế nào? 5 câu đây 🧹",
+ "words": [
+  {
+   "en": "I'm doing the laundry",
+   "ipa": "/aɪm ˈduːɪŋ ðə ˈlɔːndri/",
+   "vi": "Mình đang giặt quần áo",
+   "tip": "Laundry là đồ cần giặt",
+   "ex_en": "I can't talk, I'm doing the laundry.",
+   "ex_vi": "Mình đang giặt đồ, chưa nói chuyện được.",
+   "emoji": "🧺"
+  },
+  {
+   "en": "Take out the trash",
+   "ipa": "/teɪk aʊt ðə træʃ/",
+   "vi": "Đem rác đi đổ",
+   "tip": "Trash là rác",
+   "ex_en": "Can you take out the trash?",
+   "ex_vi": "Bạn đem rác đi đổ giúp mình nhé?",
+   "emoji": "🗑️"
+  },
+  {
+   "en": "The floor is wet",
+   "ipa": "/ðə flɔːr ɪz wet/",
+   "vi": "Sàn nhà đang ướt",
+   "tip": "Nhắc người khác đi cẩn thận",
+   "ex_en": "Be careful, the floor is wet.",
+   "ex_vi": "Cẩn thận nhé, sàn nhà đang ướt.",
+   "emoji": "⚠️"
+  },
+  {
+   "en": "It's a mess in here",
+   "ipa": "/ɪts ə mes ɪn hɪr/",
+   "vi": "Trong này bừa bộn quá",
+   "tip": "Mess là đống lộn xộn",
+   "ex_en": "Sorry, it's a mess in here.",
+   "ex_vi": "Xin lỗi nhé, trong này bừa bộn quá.",
+   "emoji": "🙈"
+  },
+  {
+   "en": "I'll do the dishes",
+   "ipa": "/aɪl duː ðə ˈdɪʃɪz/",
+   "vi": "Để mình rửa bát",
+   "tip": "Dishes là bát đĩa",
+   "ex_en": "You cooked, so I'll do the dishes.",
+   "ex_vi": "Bạn nấu rồi, để mình rửa bát.",
+   "emoji": "🍽️"
+  }
+ ],
+ "quiz": {
+  "en": "I'll do the dishes",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Để mình rửa bát",
+   "Đem rác đi đổ",
+   "Sàn nhà đang ướt"
+  ],
+  "answer": 0,
+  "say_vi": "Câu hỏi nhanh! Việc nhà nào bạn ghét nhất? Comment nhé!"
+ },
+ "caption": "5 câu tiếng Anh nói về việc nhà 🧹 #hoctienganh #tienganhgiaotiep #english #shorts"
+}
