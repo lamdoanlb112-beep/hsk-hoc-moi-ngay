@@ -1,0 +1,103 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 48 - Day hay voi",
+ "html": "tap48.html",
+ "audio": "tap48_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 5.1,
+   "text": "Thỏ Bông tinh nghịch. Tập bốn mươi tám: Đầy hay vơi?"
+  },
+  {
+   "who": "bunny",
+   "start": 6.5,
+   "end": 10.0,
+   "text": "Gấu Mập ơi, tớ rót nước cho cậu này!"
+  },
+  {
+   "who": "bear",
+   "start": 10.8,
+   "end": 14.0,
+   "text": "Mình cùng xem cái nào đầy hơn nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 15.2,
+   "end": 18.7,
+   "text": "Có hai cốc nước. Cốc nào đầy hơn nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 21.7,
+   "end": 25.5,
+   "text": "Cốc bên trái đầy hơn! Nước gần tới miệng cốc!"
+  },
+  {
+   "who": "narr",
+   "start": 27.7,
+   "end": 31.2,
+   "text": "Có hai rổ táo. Rổ nào vơi hơn nhỉ?"
+  },
+  {
+   "who": "bear",
+   "start": 34.2,
+   "end": 38.0,
+   "text": "Rổ bên trái vơi hơn! Chỉ còn một quả thôi!"
+  },
+  {
+   "who": "narr",
+   "start": 40.2,
+   "end": 43.7,
+   "text": "Có hai hũ kẹo. Hũ nào đầy hơn nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 46.7,
+   "end": 49.8,
+   "text": "Hũ bên phải đầy hơn! Nhiều kẹo quá!"
+  },
+  {
+   "who": "narr",
+   "start": 52.0,
+   "end": 55.8,
+   "text": "Có hai xô cát. Xô nào không có gì nhỉ?"
+  },
+  {
+   "who": "bear",
+   "start": 59.0,
+   "end": 63.1,
+   "text": "Xô bên phải không có gì! Mình đi xúc cát thôi!"
+  },
+  {
+   "who": "bunny",
+   "start": 65.5,
+   "end": 69.3,
+   "text": "Tớ rót nước vừa đủ uống thôi, không để đổ!"
+  },
+  {
+   "who": "narr",
+   "start": 70.7,
+   "end": 76.1,
+   "text": "Bài học hôm nay: bé rót vừa đủ, uống hết cốc nước của mình nhé."
+  },
+  {
+   "who": "narr",
+   "start": 76.9,
+   "end": 80.1,
+   "text": "Hôm nay bạn uống mấy cốc nước rồi?"
+  },
+  {
+   "who": "narr",
+   "start": 82.5,
+   "end": 85.7,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 86.5,
+   "end": 88.5,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}

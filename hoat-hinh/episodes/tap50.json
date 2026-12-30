@@ -1,0 +1,103 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 50 - Sinh nhat Gau Map",
+ "html": "tap50.html",
+ "audio": "tap50_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 5.1,
+   "text": "Thỏ Bông tinh nghịch. Tập năm mươi: Sinh nhật Gấu Mập!"
+  },
+  {
+   "who": "bunny",
+   "start": 6.5,
+   "end": 10.0,
+   "text": "Hôm nay là sinh nhật của Gấu Mập đấy!"
+  },
+  {
+   "who": "narr",
+   "start": 10.8,
+   "end": 14.3,
+   "text": "Thỏ Bông mang ra một chiếc bánh thật to!"
+  },
+  {
+   "who": "bear",
+   "start": 15.9,
+   "end": 19.1,
+   "text": "Oa! Bánh đẹp quá! Cảm ơn cậu nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 20.3,
+   "end": 24.1,
+   "text": "Mình cùng cắm nến lên bánh, đếm thật to nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 25.1,
+   "end": 27.3,
+   "text": "Một, hai, ba, bốn, năm!"
+  },
+  {
+   "who": "bunny",
+   "start": 29.1,
+   "end": 32.3,
+   "text": "Năm cây nến! Gấu Mập năm tuổi rồi!"
+  },
+  {
+   "who": "narr",
+   "start": 34.1,
+   "end": 37.9,
+   "text": "Trước khi thổi nến, mình nhắm mắt và ước nhé."
+  },
+  {
+   "who": "bear",
+   "start": 40.9,
+   "end": 44.1,
+   "text": "Tớ ước chúng mình chơi với nhau mãi!"
+  },
+  {
+   "who": "narr",
+   "start": 45.7,
+   "end": 48.2,
+   "text": "Một, hai, ba, thổi nào! Phù!"
+  },
+  {
+   "who": "bunny",
+   "start": 51.4,
+   "end": 54.6,
+   "text": "Hoan hô! Tớ có quà cho cậu đây!"
+  },
+  {
+   "who": "bear",
+   "start": 56.6,
+   "end": 59.5,
+   "text": "Là quả bóng! Mình cùng chơi nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 61.3,
+   "end": 66.6,
+   "text": "Bài học hôm nay: nhận quà, bé nhớ nói cảm ơn và chơi cùng bạn."
+  },
+  {
+   "who": "narr",
+   "start": 67.4,
+   "end": 70.3,
+   "text": "Sinh nhật của bạn là ngày nào?"
+  },
+  {
+   "who": "narr",
+   "start": 72.7,
+   "end": 75.9,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 76.7,
+   "end": 78.7,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 49 - Tap the duc",
+ "html": "tap49.html",
+ "audio": "tap49_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 5.4,
+   "text": "Thỏ Bông tinh nghịch. Tập bốn mươi chín: Tập thể dục nào!"
+  },
+  {
+   "who": "bunny",
+   "start": 6.8,
+   "end": 10.0,
+   "text": "Bạn ơi, đứng lên tập cùng tớ nhé!"
+  },
+  {
+   "who": "bear",
+   "start": 10.8,
+   "end": 14.6,
+   "text": "Đứng rộng ra một chút, kẻo đụng vào đồ nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 15.8,
+   "end": 19.0,
+   "text": "Đầu tiên, mình giơ tay lên cao nào!"
+  },
+  {
+   "who": "bunny",
+   "start": 24.2,
+   "end": 27.4,
+   "text": "Giỏi quá! Tay bạn cao tới trời luôn!"
+  },
+  {
+   "who": "narr",
+   "start": 29.0,
+   "end": 32.1,
+   "text": "Bây giờ, mình nhún nhảy tại chỗ nào!"
+  },
+  {
+   "who": "bear",
+   "start": 37.3,
+   "end": 39.9,
+   "text": "Bịch bịch bịch! Vui quá đi!"
+  },
+  {
+   "who": "narr",
+   "start": 41.5,
+   "end": 45.0,
+   "text": "Tiếp theo, mình ngồi xuống rồi đứng lên nào!"
+  },
+  {
+   "who": "bunny",
+   "start": 50.2,
+   "end": 53.1,
+   "text": "Lên rồi lại xuống! Chân khoẻ ghê!"
+  },
+  {
+   "who": "narr",
+   "start": 54.7,
+   "end": 58.8,
+   "text": "Cuối cùng, mình hít vào thật sâu, rồi thở ra nào!"
+  },
+  {
+   "who": "bear",
+   "start": 64.0,
+   "end": 66.2,
+   "text": "Phù! Người nhẹ hẳn đi!"
+  },
+  {
+   "who": "bunny",
+   "start": 67.8,
+   "end": 70.7,
+   "text": "Tập xong rồi! Mình uống nước nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 72.1,
+   "end": 77.4,
+   "text": "Bài học hôm nay: mỗi sáng tập một chút, bé sẽ khoẻ mạnh cả ngày."
+  },
+  {
+   "who": "narr",
+   "start": 78.2,
+   "end": 80.8,
+   "text": "Bạn thích động tác nào nhất?"
+  },
+  {
+   "who": "narr",
+   "start": 83.2,
+   "end": 86.4,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 87.2,
+   "end": 89.2,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}
