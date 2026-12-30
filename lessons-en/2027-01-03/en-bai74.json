@@ -1,0 +1,67 @@
+{
+ "lesson": 74,
+ "file": "EN Bai 74 - O ngan hang",
+ "topic_en": "At the bank",
+ "topic_vi": "5 câu dùng ở ngân hàng",
+ "badge": "5 câu · 1 phút",
+ "hook": "Ra ngân hàng ở nước ngoài mà không biết nói gì? 5 câu này là đủ 🏦",
+ "words": [
+  {
+   "en": "I'd like to open an account",
+   "ipa": "/aɪd laɪk tə ˈoʊpən ən əˈkaʊnt/",
+   "vi": "Tôi muốn mở tài khoản",
+   "tip": "I'd like lịch sự hơn I want",
+   "ex_en": "Hi, I'd like to open an account.",
+   "ex_vi": "Chào bạn, tôi muốn mở tài khoản.",
+   "emoji": "🏦"
+  },
+  {
+   "en": "Where is the nearest ATM?",
+   "ipa": "/wer ɪz ðə ˈnɪrəst ˌeɪ tiː ˈem/",
+   "vi": "Cây rút tiền gần nhất ở đâu?",
+   "tip": "Nearest là gần nhất",
+   "ex_en": "Excuse me, where is the nearest ATM?",
+   "ex_vi": "Xin lỗi, cây rút tiền gần nhất ở đâu?",
+   "emoji": "🏧"
+  },
+  {
+   "en": "My card isn't working",
+   "ipa": "/maɪ kɑːrd ˈɪznt ˈwɜːrkɪŋ/",
+   "vi": "Thẻ của tôi không dùng được",
+   "tip": "Khi thẻ bị lỗi",
+   "ex_en": "Can you help? My card isn't working.",
+   "ex_vi": "Bạn giúp tôi với? Thẻ của tôi không dùng được.",
+   "emoji": "💳"
+  },
+  {
+   "en": "Is there a fee?",
+   "ipa": "/ɪz ðer ə fiː/",
+   "vi": "Có mất phí không?",
+   "tip": "Fee là khoản phí",
+   "ex_en": "Is there a fee for this transfer?",
+   "ex_vi": "Chuyển khoản này có mất phí không?",
+   "emoji": "💵"
+  },
+  {
+   "en": "Where do I sign?",
+   "ipa": "/wer duː aɪ saɪn/",
+   "vi": "Tôi ký ở đâu?",
+   "tip": "Sign là ký tên",
+   "ex_en": "Okay, where do I sign?",
+   "ex_vi": "Được rồi, tôi ký ở đâu?",
+   "emoji": "✍️"
+  }
+ ],
+ "quiz": {
+  "en": "Is there a fee?",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Tôi ký ở đâu?",
+   "Tôi muốn mở tài khoản",
+   "Có mất phí không?"
+  ],
+  "answer": 2,
+  "say_vi": "Câu hỏi nhanh! Bạn hay dùng tiền mặt hay thẻ? Comment nhé!"
+ },
+ "caption": "5 câu tiếng Anh ở ngân hàng 🏦 #hoctienganh #tienganhgiaotiep #english #shorts"
+}

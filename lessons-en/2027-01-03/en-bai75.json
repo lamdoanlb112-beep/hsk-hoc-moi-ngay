@@ -1,0 +1,67 @@
+{
+ "lesson": 75,
+ "file": "EN Bai 75 - Thanh ngu con vat 2",
+ "topic_en": "More animal idioms",
+ "topic_vi": "5 thành ngữ con vật, phần 2",
+ "badge": "5 thành ngữ · 1 phút",
+ "hook": "Bao giờ heo mới biết bay? 5 thành ngữ con vật cực vui 🐷",
+ "words": [
+  {
+   "en": "Kill two birds with one stone",
+   "ipa": "/kɪl tuː bɜːrdz wɪð wʌn stoʊn/",
+   "vi": "Một công đôi việc",
+   "tip": "Một hòn đá trúng hai con chim",
+   "ex_en": "Let's kill two birds with one stone.",
+   "ex_vi": "Mình làm một công đôi việc luôn đi.",
+   "emoji": "🐦"
+  },
+  {
+   "en": "When pigs fly",
+   "ipa": "/wen pɪɡz flaɪ/",
+   "vi": "Còn lâu mới có chuyện đó",
+   "tip": "Bao giờ heo biết bay đã nhé",
+   "ex_en": "He'll clean his room when pigs fly.",
+   "ex_vi": "Còn lâu cậu ấy mới dọn phòng.",
+   "emoji": "🐷"
+  },
+  {
+   "en": "The elephant in the room",
+   "ipa": "/ðə ˈelɪfənt ɪn ðə ruːm/",
+   "vi": "Chuyện ai cũng biết mà né",
+   "tip": "To như con voi mà không ai nói",
+   "ex_en": "Let's talk about the elephant in the room.",
+   "ex_vi": "Mình nói về chuyện ai cũng đang né đi.",
+   "emoji": "🐘"
+  },
+  {
+   "en": "A little bird told me",
+   "ipa": "/ə ˈlɪtl bɜːrd toʊld mi/",
+   "vi": "Có người mách mình",
+   "tip": "Không muốn nói tên người kể",
+   "ex_en": "A little bird told me it's your birthday.",
+   "ex_vi": "Có người mách mình hôm nay sinh nhật bạn.",
+   "emoji": "🐤"
+  },
+  {
+   "en": "Busy as a bee",
+   "ipa": "/ˈbɪzi əz ə biː/",
+   "vi": "Bận tối mắt tối mũi",
+   "tip": "Bận như con ong",
+   "ex_en": "Mom is always busy as a bee.",
+   "ex_vi": "Mẹ lúc nào cũng bận tối mắt tối mũi.",
+   "emoji": "🐝"
+  }
+ ],
+ "quiz": {
+  "en": "When pigs fly",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Có người mách mình",
+   "Còn lâu mới có chuyện đó",
+   "Một công đôi việc"
+  ],
+  "answer": 1,
+  "say_vi": "Câu hỏi nhanh! Bạn thích con vật nào nhất? Comment nhé!"
+ },
+ "caption": "5 thành ngữ con vật bằng tiếng Anh 🐷 #hoctienganh #idioms #english #shorts"
+}
