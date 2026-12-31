@@ -1,0 +1,145 @@
+[0;93m2026-12-31 10:25:51.529197440 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.92 lần 1 | HSK 1, bài 61. Năm mới rồi! Năm ngoái, sang năm, hôm kia, ngày kia nói tiếng Trung thế nào nhỉ? | nghe: HK1-761 năm mới rồi, năm ngoái sang năm hôm kia, ngày kia nói kiếng chung thế nào nhỉ?
+[Hà Nội Đoan Trang] 1.00 lần 3 | Năm ngoái | nghe: Năm ngoái
+[Hà Nội Đoan Trang] 0.90 lần 1 | Năm ngoái mình đã đi Trung Quốc. | nghe: Lâm ngoại mình đã đi Trung Quốc.
+[Hà Nội Đoan Trang] 0.83 lần 5 | Sang năm | nghe: Sáng năm
+[Hà Nội Đoan Trang] 1.00 lần 1 | Sang năm bạn muốn làm gì? | nghe: Sang 5 bạn muốn làm gì?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Hôm kia | nghe: Hôm kia!
+[Hà Nội Đoan Trang] 1.00 lần 2 | Hôm kia trời mưa. | nghe: Hôm kia trời mưa.
+[Hà Nội Đoan Trang] 0.93 lần 5 | Ngày kia | nghe: Này Kia!
+[Hà Nội Đoan Trang] 0.94 lần 2 | Ngày kia là thứ Tư. | nghe: Ngày kia là thử tư.
+[Hà Nội Đoan Trang] 1.00 lần 4 | Ngày tháng | nghe: Ngày tháng?
+[Hà Nội Đoan Trang] 0.96 lần 1 | Bạn viết ngày tháng vào nhé. | nghe: Bạn viết ngày thẳng vào nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Đố vui! Chữ này nghĩa là gì? | nghe: Đố vui! Chữ này nghĩa là gì?
+[Hà Nội Đoan Trang] 0.97 lần 3 | Đáp án là C: Ngày kia! | nghe: Đáp án là C này kia.
+[Hà Nội Đoan Trang] 0.98 lần 1 | Năm ngoái bạn đã làm được điều gì vui nhất? Comment nhé! | nghe: Năm ngoái bạn đã làm được điều gì vui nhất?  Comment nhe!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhớ đăng ký kênh để học mỗi ngày nhé!
+khung 0 / 2278
+khung 600 / 2278
+khung 1200 / 2278
+khung 1800 / 2278
+lỗi trang: []
+XONG (phim bài học): out/HSK1 Bai 61 - Nam ngoai sang nam.mp4  (76.0s, 31 câu đọc)
+[0;93m2026-12-31 10:30:21.244565541 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.93 lần 1 | HSK 1, bài 62. Hết nghỉ lễ, đi làm lại rồi! 5 từ này ngày nào ở công ty cũng cần. | nghe: HTS-K1-762 hết nghỉ lễ đi làm lại rồi, năm từ nay ngày nào ở công ty cũng cần.
+[Hà Nội Đoan Trang] 1.00 lần 3 | Họp | nghe: Họp.
+[Hà Nội Đoan Trang] 0.95 lần 3 | Buổi sáng bọn mình họp. | nghe: buổi sáng bọn mình hợp.
+[Hà Nội Đoan Trang] 1.00 lần 2 | Chuẩn bị | nghe: Chuẩn bị!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Bạn chuẩn bị xong chưa? | nghe: Bạn chuẩn bị xong chưa?
+[Hà Nội Đoan Trang] 1.00 lần 5 | Giúp một tay | nghe: giúp một tay (cắt từ câu)
+[Hà Nội Đoan Trang] 1.00 lần 1 | Cảm ơn bạn đã giúp một tay. | nghe: Cảm ơn bạn đã giúp một tay.
+[Hà Nội Đoan Trang] 1.00 lần 2 | Giới thiệu | nghe: Giới thiệu
+[Hà Nội Đoan Trang] 0.97 lần 1 | Mình giới thiệu nhé, đây là Tiểu Vương. | nghe: Mình giới thiệu nhá, đây là tiểu vương.
+[Hà Nội Đoan Trang] 1.00 lần 5 | Xin nghỉ phép | nghe: Xin nghỉ phép (cắt từ câu)
+[Hà Nội Đoan Trang] 0.94 lần 2 | Ngày mai mình muốn xin nghỉ. | nghe: Ngày mai mình muốn xin ghì.
+[Hà Nội Đoan Trang] 0.96 lần 1 | Đố vui! Chữ này nghĩa là gì? | nghe: Lố vui. Chữ này nghĩa là gì?
+[Hà Nội Đoan Trang] 0.90 lần 2 | Đáp án là B: Xin nghỉ phép! | nghe: Đập án là B sinh nghỉ phép.
+[Hà Nội Đoan Trang] 0.94 lần 2 | Hôm nay bạn đi làm có muốn xin nghỉ không? Comment nhé! | nghe: Hôm nay bạn đi làm có muốn xin mì không?  Comment nhé!
+[Hà Nội Đoan Trang] 0.94 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhớ đăng ký kênh để học vũi ngày nhé!
+khung 0 / 2232
+khung 600 / 2232
+khung 1200 / 2232
+khung 1800 / 2232
+lỗi trang: []
+XONG (phim bài học): out/HSK1 Bai 62 - Ngay dau di lam lai.mp4  (74.4s, 31 câu đọc)
+[0;93m2026-12-31 10:34:46.952891440 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Đoan Trang] 0.97 lần 1 | HSK 1, bài 63: Chuyển nhà, chào hàng xóm mới. Vừa chuyển nhà mới, gặp hàng xóm thì nói gì cho thân thiện? Bài này có đủ từ cho bạn. Mình bắt đầu nhé! | nghe: HSK1-763 chuyển nhà chào hàng xóm mới. Vừa chuyển nhà mới, gặp hàng xóm thì nói gì cho thân thiện.  Bài này có đủ tứ cho bạn. Mình bắt đầu nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Hôm nay chúng ta học 12 từ mới, một đoạn hội thoại và làm quiz cuối bài. Bắt đầu nhé! | nghe: Hôm nay chúng ta học 12 từ mới, một đoạn hội thoại và làm quiz cuối bài. Bắt đầu nhé!
+[Hà Nội Đoan Trang] 1.00 lần 5 | Ngôi nhà | nghe: ngôi nhà (cắt từ câu)
+[Hà Nội Đoan Trang] 0.91 lần 2 | là căn phòng, là cả ngôi nhà. | nghe: là cánh phong là cả ngôi nhà.
+[đọc liền câu] là căn phòng, là cả ngôi nhà.
+[ghép Việt–Trung] 房间 | là căn phòng | 房子 | là cả ngôi nhà
+[Hà Nội Đoan Trang] 0.98 lần 1 | Ngôi nhà này đẹp lắm. | nghe: Nguôi nhà này đẹp lắm.
+[Hà Nội Đoan Trang] 0.90 lần 5 | Chuyển nhà | nghe: Chuyển nha!
+[Hà Nội Đoan Trang] 0.89 lần 5 | là khuân, dọn. Có bộ, tay. | nghe: Là khuân giọt có bộ tay.
+[Hà Nội Đoan Trang] 0.93 lần 1 | là khuân, dọn. Có bộ, tay. | nghe: là khuân giọn có bộ tay.
+[đọc liền câu] là khuân, dọn. Có bộ, tay.
+[ghép Việt–Trung] 搬 | là khuân, dọn. Có bộ | 扌 | tay
+[Hà Nội Đoan Trang] 0.96 lần 1 | Hôm qua bọn mình chuyển nhà. | nghe: Hôm qua bọn mình chuyển nha.
+[Hà Nội Đoan Trang] 0.83 lần 5 | Toà nhà, tầng | nghe: toàn nhà tầm (cắt từ câu)
+[Hà Nội Đoan Trang] 0.92 lần 1 | Tầng năm nói là | nghe: Từng năm nói là...
+[ghép Việt–Trung] Tầng năm nói là | 五楼
+[Hà Nội Đoan Trang] 0.94 lần 1 | Nhà mình ở tầng năm. | nghe: Nhà mình ở từng năm
+[Hà Nội Đoan Trang] 0.62 lần 5 | Trên lầu | nghe: Tiến lâu.
+[Hà Nội Đoan Trang] 0.80 lần 5 | là trên | nghe: Lạc trên. (cắt từ câu)
+[ghép Việt–Trung] 上 | là trên
+[Hà Nội Đoan Trang] 0.96 lần 1 | Trên lầu có một thầy giáo ở. | nghe: trên lâu có một thầy giáo ở.
+[Hà Nội Đoan Trang] 1.00 lần 5 | Dưới nhà | nghe: Dưới nhà!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Hẹn gặp ở sảnh thì nói | nghe: Hẹn gặp ở sảnh thì nói.
+[ghép Việt–Trung] Hẹn gặp ở sảnh thì nói | 楼下见
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mình đợi bạn ở dưới nhà. | nghe: Mình đợi bạn ở dưới nhà.
+[Hà Nội Đoan Trang] 1.00 lần 5 | Thang máy | nghe: Thang máy (cắt từ câu)
+[Hà Nội Đoan Trang] 0.90 lần 1 | là điện, là cái thang. | nghe: Là biệt là cái thang.
+[Hà Nội Đoan Trang] 0.90 lần 3 | là điện, là cái thang. | nghe: Là điểm là cái thang.
+[đọc liền câu] là điện, là cái thang.
+[ghép Việt–Trung] 电 | là điện | 梯 | là cái thang
+[Hà Nội Đoan Trang] 1.00 lần 4 | Mình đi thang máy nhé. | nghe: Mình đi thang máy nhé!
+[Hà Nội Đoan Trang] 0.82 lần 5 | Chìa khoá | nghe: Chìa hoa (cắt từ câu)
+[Hà Nội Đoan Trang] 0.97 lần 1 | Cả hai chữ đều khó, nhớ âm trước nhé | nghe: Cả hai chữ đều khó, nhờ âm trước nhé.
+[Hà Nội Đoan Trang] 0.88 lần 5 | Chìa khoá của mình đâu rồi? | nghe: Chia khóa của mình đâu rồi?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Hàng xóm | nghe: Hàng xóm.
+[Hà Nội Đoan Trang] 0.96 lần 1 | là ở: người ở ngay bên cạnh | nghe: là người ở ngay bên cạnh.
+[ghép Việt–Trung] 居 | là ở: người ở ngay bên cạnh
+[Hà Nội Đoan Trang] 1.00 lần 1 | Hàng xóm của mình tốt lắm. | nghe: Hàng xóm của mình tốt lắm.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Mời vào | nghe: Mời vào!
+[Hà Nội Đoan Trang] 0.91 lần 1 | Khách gõ cửa thì nói câu này | nghe: Khách tuỏ cửa thì nói câu này.
+[Hà Nội Đoan Trang] 0.94 lần 1 | Cửa mở đấy, mời vào! | nghe: Cùa mở đấy, mời vào.
+[Hà Nội Đoan Trang] 1.00 lần 5 | Yên tĩnh | nghe: Yên tĩnh (cắt từ câu)
+[Hà Nội Đoan Trang] 1.00 lần 4 | là yên, là lặng. | nghe: Là yên là lặng.
+[Hà Nội Đoan Trang] 1.00 lần 3 | là yên, là lặng. | nghe: Là yên, là lặng.
+[đọc liền câu] là yên, là lặng.
+[ghép Việt–Trung] 安 | là yên | 静 | là lặng
+[Hà Nội Đoan Trang] 1.00 lần 1 | Ở đây buổi tối rất yên tĩnh. | nghe: Ở đây buổi tối rất yên tĩnh.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Ban ngày | nghe: Ban ngày
+[Hà Nội Đoan Trang] 0.75 lần 5 | là trắng: trời sáng trắng | nghe: Là chẳng, trời sáng chẳng.
+[ghép Việt–Trung] 白 | là trắng: trời sáng trắng
+[Hà Nội Đoan Trang] 1.00 lần 1 | Ban ngày mình không có nhà. | nghe: Ban ngày mình không có nhà.
+[Hà Nội Đoan Trang] 1.00 lần 2 | Người nhà | nghe: Người nhà
+[Hà Nội Đoan Trang] 1.00 lần 1 | là nhà, là người. | nghe: Là nhà là người.
+[Hà Nội Đoan Trang] 1.00 lần 1 | là nhà, là người. | nghe: là nhà, là người
+[đọc liền câu] là nhà, là người.
+[ghép Việt–Trung] 家 | là nhà | 人 | là người
+[Hà Nội Đoan Trang] 0.91 lần 1 | Mình muốn gọi điện cho người nhà. | nghe: Mình muốn gọi điện trong người nhà.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Bây giờ cùng nghe một đoạn hội thoại dùng các từ vừa học nhé! | nghe: Bây giờ cùng nghe một đoạn hội thoại dùng các từ vừa học nhé!
+[Hà Nội Đoan Trang] 1.00 lần 1 | Chào bạn! Mình là hàng xóm mới. | nghe: Chào bạn, mình là hàng xóm mới!
+[Hà Nội Thiền Tâm Đức] 0.96 lần 1 | Chào bạn! Mời vào, mời vào. | nghe: Chào bán! Mời vào, mời vào!
+[Hà Nội Đoan Trang] 0.90 lần 1 | Cảm ơn. Hôm qua mình mới chuyển tới, ở trên lầu. | nghe: Thamâng hôm qua mình mới chuyển tới ở trên lầu.
+[Hà Nội Thiền Tâm Đức] 0.96 lần 1 | Tầng sáu à? Căn nhà đó rộng lắm. | nghe: Từng 6 à, căn nhà đó rộng lắm.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Đúng rồi. Ở đây ban ngày có yên tĩnh không? | nghe: Đúng rồi, ở đây ban ngày có yên tĩnh không?
+[Hà Nội Thiền Tâm Đức] 0.94 lần 1 | Yên tĩnh lắm. Bạn ở cùng gia đình à? | nghe: Yên tình lắm, bạn ở cùng gia đình ạ.
+[Hà Nội Đoan Trang] 0.92 lần 1 | Không, mình ở một mình. | nghe: Không, mình là một mình.
+[Hà Nội Thiền Tâm Đức] 0.98 lần 1 | Vậy có việc gì cứ sang tìm mình. | nghe: Vậy có việc gì cứu sang tìm mình?
+[Hà Nội Đoan Trang] 0.90 lần 1 | Tốt quá! Ôi, chìa khoá của mình đâu rồi? | nghe: Tốt quá! Ôi! Chỉ khỏa của mình đâu rồi?
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Đừng vội, có phải ở trong thang máy không? | nghe: Đừng vội, có phải ở trong thang máy không?
+[Hà Nội Đoan Trang] 1.00 lần 1 | Tìm thấy rồi! Ở cửa dưới nhà. | nghe: Tìm thấy rồi, ở cửa dưới nhà.
+[Hà Nội Thiền Tâm Đức] 0.92 lần 1 | Vậy thì tốt rồi. Chào mừng bạn, hàng xóm mới! | nghe: Vậy thì tốt rồi, chào mừng bạn hàng sống mới!
+[Hà Nội Đoan Trang] 0.94 lần 1 | Ôn tập nhanh. Đọc to theo mình nhé! | nghe: Uống tập nhanh. Đọc to theo mình nhé.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Câu 1, nghĩa là gì? | nghe: Câu một nghĩa là gì?
+[Hà Nội Đoan Trang] 1.00 lần 2 | Câu 1, nghĩa là gì? | nghe: Câu 1, nghĩa là gì?
+[đọc liền câu] Câu 1, nghĩa là gì?
+[ghép Việt–Trung] Câu 1 | 搬家 | nghĩa là gì?
+[Hà Nội Đoan Trang] 0.90 lần 1 | Đáp án là Chuyển nhà. | nghe: Lắp án là chuyển nhà.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Câu 2, nghĩa là gì? | nghe: Câu 2 nghĩa là gì?
+[đọc liền câu] Câu 2, nghĩa là gì?
+[ghép Việt–Trung] Câu 2 | 电梯 | nghĩa là gì?
+[Hà Nội Đoan Trang] 0.95 lần 2 | Đáp án là Thang máy. | nghe: Đáp án là thăng máy.
+[Hà Nội Đoan Trang] 0.91 lần 1 | Câu 3, nghĩa là gì? | nghe: Cô Ba, nghĩa là gì?
+[Hà Nội Đoan Trang] 0.91 lần 1 | Câu 3, nghĩa là gì? | nghe: Cô Ba, nghĩa là gì?
+[đọc liền câu] Câu 3, nghĩa là gì?
+[ghép Việt–Trung] Câu 3 | 邻居 | nghĩa là gì?
+[Hà Nội Đoan Trang] 0.94 lần 1 | Đáp án là Hàng xóm. | nghe: Đắp án là hàng xóm.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Câu 4, nghĩa là gì? | nghe: Câu 4, nghĩa là gì?
+[đọc liền câu] Câu 4, nghĩa là gì?
+[ghép Việt–Trung] Câu 4 | 安静 | nghĩa là gì?
+[Hà Nội Đoan Trang] 0.94 lần 1 | Đáp án là Yên tĩnh. | nghe: Đáp án là yên tính.
+[Hà Nội Đoan Trang] 1.00 lần 1 | Câu 5, nghĩa là gì? | nghe: Câu 5, nghĩa là gì?
+[đọc liền câu] Câu 5, nghĩa là gì?
+[ghép Việt–Trung] Câu 5 | 钥匙 | nghĩa là gì?
+[Hà Nội Đoan Trang] 0.68 lần 5 | Đáp án là Chìa khoá. | nghe: Đáp án là chiều hóa.
+[Hà Nội Đoan Trang] 0.99 lần 1 | Bài học hôm nay đến đây là hết. Bạn nhớ được bao nhiêu từ? Comment cho mình biết và đăng ký kênh để học bài tiếp theo nhé! | nghe: Bài học hôm nay đến đây là hết. Bạn nhớ được bao nhiêu tử?  Comment cho mình biết và đăng ký kênh để học bài tiếp theo nhé!
+XONG: out/HSK1 Bai 63 day du - Chuyen nha hang xom moi.mp4  (343.6s, 123 câu đọc)
+XONG: out/Podcast Tap 21 - Mua roi se tanh.mp4  (139.3s, 27 câu đọc)
+CÒN LẠI (lượt sau):
