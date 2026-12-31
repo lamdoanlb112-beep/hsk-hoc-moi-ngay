@@ -1,0 +1,74 @@
+[0;93m2026-12-31 14:30:07.246575493 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Ngọc Huyền] 0.92 lần 1 | HSK 1, bài 64. Lười nấu cơm thì làm gì? Gọi đồ ăn thôi! 5 từ này là gọi được ngay. | nghe: HXK1-764, lưới nấu cơm thì làm gì, gọi đồ ăn thôi, năm từ nay là gọi được ngay.
+[Hà Nội Ngọc Huyền] 0.94 lần 3 | Đồ ăn gọi về nhà | nghe: Đỗ ăn gọi về nhà.
+[Hà Nội Ngọc Huyền] 1.00 lần 1 | Hôm nay mình gọi đồ ăn nhé. | nghe: Hôm nay mình gọi đồ ăn nhé!
+[Hà Nội Ngọc Huyền] 1.00 lần 1 | Thực đơn | nghe: Thực đơn
+[Hà Nội Ngọc Huyền] 1.00 lần 1 | Cho mình xem thực đơn với. | nghe: Cho mình xem thực đơn với.
+[Hà Nội Ngọc Huyền] 0.62 lần 5 | Địa chỉ | nghe: Để chì. (cắt từ câu)
+[Hà Nội Ngọc Huyền] 1.00 lần 1 | Địa chỉ của mình không sai đâu. | nghe: Địa chỉ của mình không sai đâu.
+[Hà Nội Ngọc Huyền] 1.00 lần 3 | Đôi đũa | nghe: Đôi đũa.
+[Hà Nội Ngọc Huyền] 1.00 lần 1 | Cho mình hai đôi đũa nhé? | nghe: Cho mình 2 đôi đũa nhé
+[Hà Nội Ngọc Huyền] 0.33 lần 5 | Cay | nghe: Cái.
+[Hà Nội Ngọc Huyền] 0.93 lần 1 | Món này cay quá! | nghe: Món này cây quá!
+[Hà Nội Ngọc Huyền] 1.00 lần 1 | Đố vui! Chữ này nghĩa là gì? | nghe: Đố vui, chữ này nghĩa là gì?
+[Hà Nội Ngọc Huyền] 0.95 lần 1 | Đáp án là B: Đồ ăn gọi về nhà! | nghe: Đắp án là bê, đồ ăn gọi về nhà.
+[Hà Nội Ngọc Huyền] 1.00 lần 1 | Hôm nay bạn muốn gọi món gì về nhà? Comment nhé! | nghe: Hôm nay bạn muốn gọi món gì về nhà, comment nhé!
+[Hà Nội Ngọc Huyền] 1.00 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhớ đăng ký kênh để học mỗi ngày nhé!
+khung 0 / 2243
+khung 600 / 2243
+khung 1200 / 2243
+khung 1800 / 2243
+lỗi trang: []
+XONG (phim bài học): out/HSK1 Bai 64 - Goi do an ve nha.mp4  (74.8s, 31 câu đọc)
+[0;93m2026-12-31 14:35:42.877439700 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Thiền Tâm Đức] 0.94 lần 1 | HSK 1, bài 65. Sáng nào bạn cũng làm việc này, mà nói tiếng Trung thì chưa chắc biết đâu! | nghe: HSK1-765. Sáng nào bạn cũng làm việc này mà nói tiếng chung thì chưa chắc biết đâu.
+[Hà Nội Thiền Tâm Đức] 0.95 lần 5 | Đánh răng | nghe: Đánh trăng
+[Hà Nội Thiền Tâm Đức] 0.94 lần 1 | Buổi sáng mình đánh răng. | nghe: Buổi sáng mình đánh chăng.
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Rửa mặt | nghe: Rửa mặt.
+[Hà Nội Thiền Tâm Đức] 0.95 lần 1 | Đi rửa mặt nhanh lên! | nghe: Đi rửu mặt nhanh lên.
+[Hà Nội Thiền Tâm Đức] 0.82 lần 5 | Khăn mặt | nghe: Khánh mặt.
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Đây là khăn mặt của mình. | nghe: Đây là khăn mặt của mình.
+[Hà Nội Thiền Tâm Đức] 0.89 lần 5 | Kem đánh răng | nghe: Kim Đánh Trăng
+[Hà Nội Thiền Tâm Đức] 0.90 lần 1 | Kem đánh răng ở đâu? | nghe: Kiệm đánh trăng ở đâu?
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Rửa tay | nghe: Rửa tay
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Trước khi ăn cơm phải rửa tay. | nghe: Trước khi ăn cơm phải rửa tay.
+[Hà Nội Thiền Tâm Đức] 0.98 lần 1 | Đố vui! Chữ này nghĩa là gì? | nghe: Đối vui, chữ này nghĩa là gì?
+[Hà Nội Thiền Tâm Đức] 0.94 lần 1 | Đáp án là C: Kem đánh răng! | nghe: Đáp án là C, kèm đánh trăng.
+[Hà Nội Thiền Tâm Đức] 0.92 lần 1 | Buổi sáng bạn đánh răng trước hay ăn sáng trước? Comment nhé! | nghe: Buổi sáng bạn đánh răng trước, hay ăn sáng trước.  Cổ mênh nha!
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhớ đăng ký kênh để học mỗi ngày nhé!
+khung 0 / 2338
+khung 600 / 2338
+khung 1200 / 2338
+khung 1800 / 2338
+lỗi trang: []
+XONG (phim bài học): out/HSK1 Bai 65 - Buoi sang trong phong tam.mp4  (78.0s, 31 câu đọc)
+[0;93m2026-12-31 14:41:04.820505470 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Thiền Tâm Đức] 1.00 lần 4 | Bông hoa nở chậm | nghe: bông hoa nở chậm
+[Hà Nội Thiền Tâm Đức] 0.96 lần 2 | Cậu nhìn này, chậu hoa nở rồi. | nghe: Cậu nhìn này, chậu hoa nữ rồi.
+[Hà Nội Quỳnh Anh] 0.91 lần 1 | Thật này! Chẳng phải nó sắp chết rồi sao? | nghe: Cần này, chẳng phải nó sắp chết rồi sao?
+[Hà Nội Thiền Tâm Đức] 0.95 lần 1 | Ừ, hồi mùa đông, lá rụng hết cả. | nghe: Ừ, hồi mùa đông, lá trùng hết cả.
+[Hà Nội Quỳnh Anh] 1.00 lần 1 | Thế sao cậu không vứt nó đi? | nghe: Thế sao cậu không vứt nó đi?
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Mình nghĩ, thôi đợi thêm chút nữa. | nghe: Mình nghĩ thôi đợi thêm chút nữa.
+[Hà Nội Quỳnh Anh] 0.97 lần 1 | Ngày nào cậu cũng tưới nước cho nó à? | nghe: Ngày nào, cậu cũng cưới nước cho nó à?
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Không cần mỗi ngày. Nhiều nước quá, nó cũng khó chịu. | nghe: Không cần mỗi ngày, nhiều nước quá, nó cũng khó chịu.
+[Hà Nội Quỳnh Anh] 0.90 lần 1 | Hoá ra hoa cũng cần được nghỉ. | nghe: Khuán xa hoa cũng cần được nghỉ.
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Người cũng vậy thôi. | nghe: Người cũng vậy thôi.
+[Hà Nội Quỳnh Anh] 1.00 lần 1 | Dạo này mình cứ thấy bản thân chậm quá. | nghe: Dạo này mình cứ thấy bản thân chậm quá.
+[Hà Nội Quỳnh Anh] 0.90 lần 1 | Người ta nở hoa cả rồi, còn mình thì chưa. | nghe: Người ta nở hoa cả rồi còn bình thị trưa.
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Mỗi loài hoa nở vào một lúc khác nhau. | nghe: Mỗi loài hoa nở vào một lúc khác nhau.
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Có loài nở mùa xuân, có loài mùa đông mới nở. | nghe: Có loài nở mùa xuân, có loài mùa đông mới nở.
+[Hà Nội Quỳnh Anh] 1.00 lần 1 | Vậy mình là loài nào? | nghe: Vậy mình là loài nào?
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Đừng vội, đến lúc đó cậu sẽ biết. | nghe: Đừng vội, đến lúc đó cậu sẽ biết.
+[Hà Nội Quỳnh Anh] 0.96 lần 1 | Ừ, vậy hôm nay cứ tắm nắng cho đã nhé. | nghe: Ừ, vậy hôm nay cứ tắm nắng cho đại nhé.
+[Hà Nội Thiền Tâm Đức] 1.00 lần 2 | Được, mình ngồi với cậu một lát. | nghe: Được, mình ngồi với cậu một lát.
+[Hà Nội Thiền Tâm Đức] 0.83 lần 5 | Nở hoa | nghe: Nữ Hoa
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Chiếc lá | nghe: Chiếc lá
+[Hà Nội Thiền Tâm Đức] 0.82 lần 5 | Tưới nước | nghe: Tụi nước (cắt từ câu)
+[Hà Nội Thiền Tâm Đức] 1.00 lần 3 | Cần | nghe: Cần
+[Hà Nội Thiền Tâm Đức] 0.88 lần 5 | Tắm nắng | nghe: Tấm nắng
+[Hà Nội Quỳnh Anh] 1.00 lần 1 | Bạn thích loài hoa nào? | nghe: Bạn thích loài hoa nào?
+XONG: out/Podcast Tap 22 - Hoa no muon.mp4  (179.5s, 48 câu đọc)
+CÒN LẠI (lượt sau):
