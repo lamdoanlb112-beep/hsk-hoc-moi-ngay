@@ -1,0 +1,54 @@
+[0;93m2026-12-31 14:50:26.605630555 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Quỳnh Anh] 1.00 lần 1 | Bài 81. Đi biển gặp bạn Tây thì nói gì? 5 câu này là đủ vui rồi | nghe: Bài 81, đi biển gặp bạn Tây thì nói gì? 5 câu này là đủ vui rồi.
+[Hà Nội Quỳnh Anh] 0.86 lần 5 | Bôi kem chống nắng đi | nghe: Bôi kem trùng nắng đi.
+[Hà Nội Quỳnh Anh] 0.87 lần 5 | Bôi kem chống nắng trước đã! | nghe: Bôi kem trộn nắng trước đã.
+[Hà Nội Quỳnh Anh] 0.91 lần 5 | Nước ấm ghê | nghe: Nước ẩm ghê
+[Hà Nội Quỳnh Anh] 0.96 lần 2 | Xuống đây đi! Nước ấm ghê! | nghe: Suống đây đi, nước ấm ghê
+[Hà Nội Quỳnh Anh] 0.86 lần 5 | Mình bị cháy nắng rồi | nghe: Mình bị trái nắng rồi.
+[Hà Nội Quỳnh Anh] 1.00 lần 4 | Hôm qua mình bị cháy nắng. | nghe: Hôm qua mình bị cháy nắng.
+[Hà Nội Quỳnh Anh] 0.93 lần 2 | Bạn trông túi giúp mình nhé? | nghe: Bạn trong tôi giúp mình nhé!
+[Hà Nội Quỳnh Anh] 0.97 lần 2 | Bạn trông túi giúp mình một phút nhé? | nghe: Bạn trong túi giúp mình 1 phút nhé!
+[Hà Nội Quỳnh Anh] 0.91 lần 2 | Mình xây lâu đài cát đi | nghe: Mình xây lâu đại các đi.
+[Hà Nội Quỳnh Anh] 0.93 lần 2 | Nào, mình xây lâu đài cát đi! | nghe: Nào, mình xây lâu đại cáp đi.
+[Hà Nội Quỳnh Anh] 0.96 lần 1 | Đố vui! Câu này nghĩa là gì? | nghe: Đồ vui, câu này nghĩa là gì?
+[Hà Nội Quỳnh Anh] 0.91 lần 1 | Đáp án là B: Mình bị cháy nắng rồi! | nghe: Đáp án là B, mình bị trái nắng rồi.
+[Hà Nội Quỳnh Anh] 0.92 lần 1 | Câu hỏi nhanh! Bạn thích đi biển nào nhất? Comment nhé! | nghe: Câu hỏi nhanh, bạn thích đi biển nào nhất, có mê nhé!
+[Hà Nội Quỳnh Anh] 0.95 lần 1 | Nhớ đăng ký kênh để học mỗi ngày nhé! | nghe: Nhiều đăng ký kênh để học mỗi ngày nhé!
+khung 0 / 2894
+khung 600 / 2894
+khung 1200 / 2894
+khung 1800 / 2894
+khung 2400 / 2894
+lỗi trang: []
+XONG (phim bài học): out/EN Bai 81 - Di bien.mp4  (96.5s, 31 câu đọc)
+[0;93m2026-12-31 14:53:26.754745632 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[Hà Nội Quỳnh Anh] 0.90 lần 4 | Tách trà sau giờ làm | nghe: Tách chà sau giờ làm.
+[Hà Nội Quỳnh Anh] 0.92 lần 2 | Tối nay trông cậu mệt thế. | nghe: Tối nay, chông cậu mệt thế.
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Hôm nay đi làm dài quá. | nghe: Hôm nay đi làm dài quá.
+[Hà Nội Quỳnh Anh] 0.93 lần 1 | Ngồi xuống đi. Mình pha trà cho cậu. | nghe: Ngồi xuống đi, mình phát trả cho cậu.
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Cảm ơn cậu. Thơm quá. | nghe: Cảm ơn cậu, thơm quá!
+[Hà Nội Quỳnh Anh] 1.00 lần 3 | Cẩn thận nhé, còn nóng đấy. | nghe: Cẩn thận nhé còn nóng đấy
+[Hà Nội Thiền Tâm Đức] 1.00 lần 2 | Hôm nay mình làm sai một việc. | nghe: Hôm nay mình làm sai một việc.
+[Hà Nội Quỳnh Anh] 0.93 lần 1 | Có nghiêm trọng không? | nghe: Còn nghiêm trọng không?
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Cũng không hẳn. Nhưng mình cứ nghĩ mãi về nó. | nghe: Cũng không hẳn, nhưng mình cứ nghĩ mãi về nó.
+[Hà Nội Quỳnh Anh] 1.00 lần 1 | Ai cũng có lúc sai mà. Không sao đâu. | nghe: Ai cũng có lúc sai mà không sao đâu.
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Mình chỉ muốn làm tốt hơn thôi. | nghe: Mình chỉ muốn làm tốt hơn thôi.
+[Hà Nội Quỳnh Anh] 1.00 lần 1 | Cậu sẽ làm được. Nhưng không phải tối nay. | nghe: Cậu sẽ làm được, nhưng không phải tối nay.
+edge-tts lỗi (lần 1): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 2): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 3): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+edge-tts lỗi (lần 4): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Không phải tối nay à? | nghe: Không phải tối nay à?
+[Hà Nội Quỳnh Anh] 0.96 lần 1 | Tối nay, cậu cứ uống trà thôi. | nghe: Tối nay, cậu cứ uống trẻ thôi.
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Mình thấy đỡ hơn một chút rồi. | nghe: Mình thấy đỡ hơn một chút rồi.
+[Hà Nội Quỳnh Anh] 1.00 lần 1 | Tốt rồi. Ngày mai là một ngày mới. | nghe: Tốt rồi! Ngày mai là một ngày mới!
+[Hà Nội Quỳnh Anh] 1.00 lần 1 | Mệt | nghe: Mệt!
+[Hà Nội Quỳnh Anh] 1.00 lần 2 | Cẩn thận | nghe: Cẩn thận!
+[Hà Nội Quỳnh Anh] 0.94 lần 1 | Lỗi, điều làm sai | nghe: Lối điều làm sai
+[Hà Nội Quỳnh Anh] 1.00 lần 2 | Tốt hơn | nghe: Tốt hơn!
+[Hà Nội Thiền Tâm Đức] 1.00 lần 1 | Ngày hôm nay của bạn thế nào? | nghe: Ngày hôm nay, của bạn thế nào?
+XONG: out/EN Podcast Tap 1 - Tach tra sau gio lam.mp4  (144.7s, 42 câu đọc)
+CÒN LẠI (lượt sau):
