@@ -1,4 +1,4 @@
-# Dựng podcast tiếng Trung – Việt khổ ngang 1920x1080: chỉ có giọng đọc tiếng Trung, lời dịch tiếng Việt hiện trên màn hình (không đọc).
+# Dựng podcast tiếng Trung – Việt khổ ngang 1920x1080: giọng tiếng Trung (hoặc tiếng Anh, lang=en) rồi giọng Việt đọc lời dịch.
 # Dùng: python build_podcast.py lessons/<ngày>/podcast-tapNN.json  -> out/<file>.mp4
 import json, os, sys, subprocess, wave, asyncio, time, math
 import numpy as np
@@ -14,10 +14,18 @@ HOSTS = {
     'B': dict(name_zh='阿明', name_vi='A Minh', color='#7FA6D6', kind='podB'),
 }
 
+HOSTS_EN = {
+    'A': dict(name_zh='Mia', name_vi='Mia', color='#D9899B', kind='podEA'),
+    'B': dict(name_zh='Ben', name_vi='Ben', color='#7FA6D6', kind='podEB'),
+}
+VIET = {'A': 'podVA', 'B': 'podVB'}   # 31/12/2026: đọc cả lời dịch bằng giọng Quỳnh Anh / Ngọc Huyền và Thiền Tâm Đức
 import giong
 def tts(text, kind, out): giong.speak(text, kind, out)
+EN = [False]
 
 # ---------- vẽ ----------
+from PIL import ImageFont
+def PF(z): return ImageFont.truetype(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fonts', 'DejaVuSans-Bold.ttf'), int(z * .85)) if EN[0] else B.F('py', z)
 def background(P):
     """Đêm yên: trời chuyển xanh tím, trăng mờ, sao thưa, đồi xa."""
     y = np.linspace(0, 1, H)[:, None, None]; a, b, c = (np.array(v, float) for v in ((14, 22, 48), (52, 48, 96), (120, 92, 128)))
@@ -54,6 +62,7 @@ def wave_bars(d, x0, y0, w, h, seed, color):
         d.rounded_rectangle((x, y0 - bh / 2, x + w / n * 0.55, y0 + bh / 2), 5, fill=color)
 
 def zh_block(d, y, text, maxw=980, big=92, small=62):
+    if not any('\u4e00' <= c <= '\u9fff' for c in text): return B.draw_text(d, W / 2, y + 20, text, 'vib', 66 if len(text) < 60 else 56, INK, maxw=maxw, lh=1.3)
     n = len(text)
     if n * small <= maxw:
         zs = min(big, int(maxw / n))
@@ -77,7 +86,7 @@ def scene_line(P, base, i, ln):
     avatar(d, W - 230, 430, 120, HOSTS['B'], ln['who'] == 'B')
     # thẻ thoại
     d.rounded_rectangle((440, 170, W - 440, 880), 46, fill=CREAM)
-    B.draw_text(d, W / 2, 222, f"{host['name_zh']} · {host['name_vi']}", 'vib', 36, host['color'])
+    B.draw_text(d, W / 2, 222, host['name_vi'] if EN[0] else f"{host['name_zh']} · {host['name_vi']}", 'vib', 36, host['color'])
     y = zh_block(d, 300, ln['zh'])
     y = B.draw_text(d, W / 2, y + 18, ln['pinyin'], 'py', 40, RED, maxw=960)
     d.line((640, y + 22, W - 640, y + 22), fill='#E8DCCB', width=3)
@@ -111,8 +120,8 @@ def scene_vocab(P, base, k):
         d.text((390, cy), v['hanzi'], font=B.F('zh', 74), fill=RED if on else WHITE, anchor='lm')
         hw = d.textlength(v['hanzi'], font=B.F('zh', 74))
         x = max(390 + hw + 50, 720)
-        d.text((x, cy), v['pinyin'], font=B.F('py', 42), fill='#7A7068' if on else GREY, anchor='lm')
-        room = W - 390 - (x + d.textlength(v['pinyin'], font=B.F('py', 42))) - 40; fs = 46
+        d.text((x, cy), v['pinyin'], font=PF(42), fill='#7A7068' if on else GREY, anchor='lm')
+        room = W - 390 - (x + d.textlength(v['pinyin'], font=PF(42))) - 40; fs = 46
         while fs > 24 and d.textlength(v['vi'], font=B.F('vib', fs)) > room: fs -= 2
         d.text((W - 390, cy), v['vi'], font=B.F('vib', fs), fill=INK if on else WHITE, anchor='rm')
     return im
@@ -123,13 +132,14 @@ def scene_outro(P, base):
     y = B.draw_text(d, W / 2, 330, P.get('question_zh', '你呢？'), 'zh', 100, WHITE, maxw=1050)
     y = B.draw_text(d, W / 2, y + 20, P['outro_question_vi'], 'vib', 56, YEL, maxw=1000)
     d.rounded_rectangle((W / 2 - 380, y + 70, W / 2 + 380, y + 160), 45, fill=RED)
-    d.text((W / 2, y + 115), 'Comment bằng tiếng Trung nhé!', font=B.F('vib', 42), fill=WHITE, anchor='mm')
+    d.text((W / 2, y + 115), 'Comment bằng tiếng Anh nhé!' if EN[0] else 'Comment bằng tiếng Trung nhé!', font=B.F('vib', 42), fill=WHITE, anchor='mm')
     d.text((W / 2, 900), 'Chúc bạn một đêm bình yên · Đăng ký kênh để nghe mỗi ngày', font=B.F('vib', 38), fill=WHITE, anchor='mm')
     return im
 
 # ---------- dựng ----------
 def build(path):
-    P = json.load(open(path, encoding='utf-8'))
+    P = json.load(open(path, encoding='utf-8')); EN[0] = P.get('lang') == 'en'
+    if EN[0]: HOSTS.update(HOSTS_EN)
     name = os.path.splitext(os.path.basename(path))[0]
     work = os.path.join('build', name); os.makedirs(work, exist_ok=True); os.makedirs('out', exist_ok=True)
     cnt = [0]
@@ -138,19 +148,21 @@ def build(path):
     sil = B.silence
     base = background(P)
     scenes = []
-    # Chỉ dùng giọng tiếng Trung (theo yêu cầu: bỏ giọng đọc dịch tiếng Việt). Lời dịch tiếng Việt vẫn hiện trên màn hình.
-    title_a = say(P['title_zh'], 'podA') if P.get('title_zh') else sil(.1)
+    # Mỗi câu: giọng ngoại ngữ đọc trước, rồi giọng Việt của chính nhân vật đó đọc lời dịch.
+    # Ai nói câu đầu thì người đó dẫn tập ấy (tập này nữ dẫn, tập kia nam dẫn).
+    a0 = P['lines'][0]['who']; b0 = 'B' if a0 == 'A' else 'A'; A_, B_ = HOSTS[a0]['kind'], HOSTS[b0]['kind']
+    title_a = np.concatenate([say(P['title_zh'], A_), sil(.8), say(P['title_vi'], VIET[a0])]) if P.get('title_zh') else sil(.1)
     scenes.append((scene_title(P, base, f"Tập {P['episode']}"), np.concatenate([sil(2.2), title_a, sil(1.2)]), 7.0))
     for i, ln in enumerate(P['lines']):
         h = HOSTS[ln['who']]
         z = say(ln['zh'], h['kind'])
         # thời gian để người xem đọc lời dịch: tối thiểu 3,2 giây, thêm theo độ dài câu tiếng Việt
         read = max(4.2, len(ln.get('vi', '')) * 0.065)
-        scenes.append((scene_line(P, base, i, ln), np.concatenate([sil(.5), z, sil(1.7)]), read))
+        scenes.append((scene_line(P, base, i, ln), np.concatenate([sil(.5), z, sil(.9), say(ln['vi'], VIET[ln['who']]), sil(1.2)]), read))
     for k, v in enumerate(P['vocab']):
-        z = say(v['hanzi'], 'podA')
-        scenes.append((scene_vocab(P, base, k), np.concatenate([sil(.5), z, sil(1.4), z, sil(1.1)]), 4.2))
-    q = say(P['question_zh'], 'podB') if P.get('question_zh') else sil(.1)
+        z = say(v['hanzi'], A_)
+        scenes.append((scene_vocab(P, base, k), np.concatenate([sil(.5), z, sil(.8), say(v['vi'], VIET[a0]), sil(.8), z, sil(1.1)]), 4.2))
+    q = np.concatenate([say(P['question_zh'], B_), sil(.8), say(P['outro_question_vi'], VIET[b0])]) if P.get('question_zh') else sil(.1)
     scenes.append((scene_outro(P, base), np.concatenate([sil(.8), q]), 9.0))
 
     durs = [max(m, len(a) / SR + 0.45) for _, a, m in scenes]

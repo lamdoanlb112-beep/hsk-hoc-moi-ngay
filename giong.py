@@ -9,15 +9,33 @@ V = {
     'en':  ('en-US-AvaNeural', '-24%', '-4Hz'), 'ens': ('en-US-AvaNeural', '-18%', '-4Hz'),
     'vi':  ('vi-VN-HoaiMyNeural', '-7%', '-8Hz'), 'viB': ('vi-VN-NamMinhNeural', '-7%', '-4Hz'),  # chỉ dùng khi giọng Hà Nội lỗi
     # podcast chữa lành: chậm hơn nữa, trầm và ấm
-    'podA': ('zh-CN-XiaoxiaoNeural', '-24%', '-14Hz'), 'podB': ('zh-CN-YunxiNeural', '-22%', '-10Hz'),
+    'podA': ('zh-CN-XiaoxiaoNeural', '-27%', '-16Hz'), 'podB': ('zh-CN-YunxiNeural', '-25%', '-12Hz'),
+    'podEA': ('en-US-AvaNeural', '-24%', '-8Hz'), 'podEB': ('en-US-AndrewNeural', '-22%', '-6Hz'),
+    'podVA': ('vi-VN-HoaiMyNeural', '-12%', '-10Hz'), 'podVB': ('vi-VN-NamMinhNeural', '-12%', '-6Hz'),
 }
 # làm ấm: bớt chói, bớt gắt, đều tiếng
 WARM = 'highpass=f=70,equalizer=f=220:t=q:w=1:g=2.2,equalizer=f=3800:t=q:w=1.1:g=-2.5,treble=g=-3:f=7500,acompressor=threshold=0.12:ratio=2.2:attack=12:release=180:makeup=1.3'
 
-# GIỌNG TIẾNG VIỆT CHUẨN HÀ NỘI (yêu cầu 25/12/2026, người dùng đã nghe thử và chọn "Đoan Trang"): bộ VieNeu-TTS, chạy ngay trên máy dựng.
-# Mỗi giọng: (tên giọng VieNeu, tốc độ, nâng tông tính bằng nửa cung).
-HN = {'vi': ('Đoan Trang', .92, 0), 'viB': ('Thiền Tâm Đức', 1.0, 0),
-      'narr': ('Đoan Trang', .95, 0), 'bear': ('Thiền Tâm Đức', 1.08, -1), 'bunny': ('Trúc Ly', .97, 2.5)}
+# êm hơn nữa, dành cho podcast (yêu cầu 31/12/2026): bớt gió, bớt chói, nói nhỏ nhẹ
+EM = 'highpass=f=65,equalizer=f=200:t=q:w=1:g=2.6,equalizer=f=3400:t=q:w=1.2:g=-4,equalizer=f=6500:t=q:w=1:g=-4,treble=g=-5:f=8000,lowpass=f=11000,acompressor=threshold=0.09:ratio=2.6:attack=18:release=240:makeup=1.3'
+
+# GIỌNG TIẾNG VIỆT CHUẨN HÀ NỘI (người dùng tự chọn 31/12/2026): nữ số 3 Quỳnh Anh, nữ số 4 Ngọc Huyền, nam số 7 Thiền Tâm Đức, CHIA ĐỀU.
+# Không dùng Đoan Trang nữa. Bộ VieNeu-TTS, chạy ngay trên máy dựng. Mỗi giọng: (tên giọng VieNeu, tốc độ, nâng tông tính bằng nửa cung).
+QA, NH, TD = ('Quỳnh Anh', .88, 0), ('Ngọc Huyền', .87, 0), ('Thiền Tâm Đức', 1.0, 0)
+HN = {'bear': ('Thiền Tâm Đức', 1.08, -1), 'bunny': ('Trúc Ly', .97, 2.5),
+      'begai': ('Ngọc Huyền', .95, 4), 'betrai': ('Thanh Bình', .97, 5.5)}   # bạn nhỏ trong Thỏ Bông: bé gái, bé trai
+def chon(n, phim=False):
+    """Chia đều giọng theo số bài: vi = giọng giảng bài, viB = giọng đối đáp. Thỏ Bông: người dẫn chuyện luân phiên hai giọng nữ."""
+    HN['vi'] = (QA, NH, TD)[n % 3]
+    HN['viB'] = (TD, TD, QA if n % 2 else NH)[n % 3]
+    nu = (QA, NH)[n % 2]
+    HN['narr'] = (nu[0], nu[1] + .02, 0)
+    # podcast: chỉ đúng hai giọng, đối đáp với nhau (yêu cầu 31/12/2026)
+    HN['podVA'] = ('Quỳnh Anh', .84, 0); HN['podVB'] = ('Thiền Tâm Đức', .94, 0)
+def _so():
+    import re, sys
+    m = re.findall(r'(?:bai|tap)(\d+)', ' '.join(sys.argv[1:])); return int(m[-1]) if m else 0
+chon(_so())
 _vn = {}
 _SO = dict(zip('một hai ba bốn năm sáu bảy tám chín mười'.split(), '1 2 3 4 5 6 7 8 9 10'.split()))
 def _chuan(s):
@@ -82,7 +100,7 @@ def hanoi(text, kind, out):
     if best[0] < .9 and len(_chuan(t)) <= 4 and _vn['nghe'] is not None: best = _tu_ngan(t, voice, out, best)
     print(f'[Hà Nội {voice}] {best[0]:.2f} lần {k + 1} | {t} | nghe: {best[2]}', flush=True)
     p = 2 ** (semi / 12)
-    af = (f'aresample=48000,asetrate={int(48000 * p)},aresample=48000,atempo={tempo / p:.4f},' if semi else f'atempo={tempo},') + WARM
+    af = (f'aresample=48000,asetrate={int(48000 * p)},aresample=48000,atempo={tempo / p:.4f},' if semi else f'atempo={tempo},') + (EM if kind.startswith('pod') else WARM)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', best[1], '-af', af, '-ar', '44100', '-b:a', '160k', out], check=True)
     for q in range(14):
         if os.path.exists(f'{out}.hn{q}.wav'): os.remove(f'{out}.hn{q}.wav')
@@ -160,7 +178,7 @@ def speak(text, kind, out):
         print('CHUYỂN SANG gTTS cho:', text, flush=True)
         from gtts import gTTS
         gTTS(text, lang='vi' if voice.startswith('vi') else 'en' if voice.startswith('en') else 'zh-CN').save(raw)
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', raw, '-af', WARM, '-b:a', '128k', out], check=True)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', raw, '-af', EM if kind.startswith('pod') else WARM, '-b:a', '128k', out], check=True)
     return 'edge' if ok else 'gtts'
 
 def _note(m): return 440 * 2 ** ((m - 69) / 12)
