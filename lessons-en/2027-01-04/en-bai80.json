@@ -1,0 +1,67 @@
+{
+ "lesson": 80,
+ "file": "EN Bai 80 - Gui hang",
+ "topic_en": "Sending a package",
+ "topic_vi": "5 câu dùng khi gửi hàng",
+ "badge": "5 câu · 1 phút",
+ "hook": "Gửi đồ ra nước ngoài mà không biết nói gì? Lưu 5 câu này lại nhé 📦",
+ "words": [
+  {
+   "en": "I'd like to send this",
+   "ipa": "/aɪd laɪk tə send ðɪs/",
+   "vi": "Tôi muốn gửi cái này",
+   "tip": "Vừa nói vừa đưa gói hàng",
+   "ex_en": "Hi, I'd like to send this to Vietnam.",
+   "ex_vi": "Chào bạn, tôi muốn gửi cái này về Việt Nam.",
+   "emoji": "📦"
+  },
+  {
+   "en": "It's fragile",
+   "ipa": "/ɪts ˈfrædʒl/",
+   "vi": "Đồ dễ vỡ",
+   "tip": "Nhớ báo khi gửi ly, chén",
+   "ex_en": "Please be careful. It's fragile.",
+   "ex_vi": "Làm ơn nhẹ tay. Đồ dễ vỡ đấy.",
+   "emoji": "🥂"
+  },
+  {
+   "en": "When will it arrive?",
+   "ipa": "/wen wɪl ɪt əˈraɪv/",
+   "vi": "Khi nào thì tới nơi?",
+   "tip": "Arrive là đến nơi",
+   "ex_en": "When will it arrive in Hanoi?",
+   "ex_vi": "Khi nào thì tới Hà Nội?",
+   "emoji": "📅"
+  },
+  {
+   "en": "Can I track it?",
+   "ipa": "/kæn aɪ træk ɪt/",
+   "vi": "Tôi theo dõi đơn được không?",
+   "tip": "Track là theo dõi đường đi",
+   "ex_en": "Can I track it online?",
+   "ex_vi": "Tôi theo dõi đơn trên mạng được không?",
+   "emoji": "📍"
+  },
+  {
+   "en": "Where do I write the address?",
+   "ipa": "/wer duː aɪ raɪt ði əˈdres/",
+   "vi": "Tôi viết địa chỉ ở đâu?",
+   "tip": "Address có hai chữ d",
+   "ex_en": "Sorry, where do I write the address?",
+   "ex_vi": "Xin lỗi, tôi viết địa chỉ ở đâu?",
+   "emoji": "🏷️"
+  }
+ ],
+ "quiz": {
+  "en": "It's fragile",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Đồ dễ vỡ",
+   "Khi nào thì tới nơi?",
+   "Tôi viết địa chỉ ở đâu?"
+  ],
+  "answer": 0,
+  "say_vi": "Câu hỏi nhanh! Bạn hay mua gì trên mạng nhất? Comment nhé!"
+ },
+ "caption": "5 câu tiếng Anh khi gửi hàng 📦 #hoctienganh #tienganhgiaotiep #english #shorts"
+}
