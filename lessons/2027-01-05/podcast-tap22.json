@@ -1,0 +1,145 @@
+{
+ "type": "podcast",
+ "episode": 22,
+ "level": "HSK 2–3",
+ "file": "Podcast Tap 22 - Hoa no muon",
+ "title_zh": "慢慢开的花",
+ "title_pinyin": "Mànmàn kāi de huā",
+ "title_vi": "Bông hoa nở chậm",
+ "intro_vi": "",
+ "lines": [
+  {
+   "who": "B",
+   "zh": "你看，这盆花开了。",
+   "pinyin": "Nǐ kàn, zhè pén huā kāi le.",
+   "vi": "Cậu nhìn này, chậu hoa nở rồi."
+  },
+  {
+   "who": "A",
+   "zh": "真的！它不是快死了吗？",
+   "pinyin": "Zhēn de! Tā bú shì kuài sǐ le ma?",
+   "vi": "Thật này! Chẳng phải nó sắp chết rồi sao?"
+  },
+  {
+   "who": "B",
+   "zh": "是啊，冬天的时候，叶子都掉了。",
+   "pinyin": "Shì a, dōngtiān de shíhou, yèzi dōu diào le.",
+   "vi": "Ừ, hồi mùa đông, lá rụng hết cả."
+  },
+  {
+   "who": "A",
+   "zh": "那你为什么没有扔掉它？",
+   "pinyin": "Nà nǐ wèi shénme méiyǒu rēngdiào tā?",
+   "vi": "Thế sao cậu không vứt nó đi?"
+  },
+  {
+   "who": "B",
+   "zh": "我想，再等一等吧。",
+   "pinyin": "Wǒ xiǎng, zài děng yi děng ba.",
+   "vi": "Mình nghĩ, thôi đợi thêm chút nữa."
+  },
+  {
+   "who": "A",
+   "zh": "你每天都给它浇水吗？",
+   "pinyin": "Nǐ měi tiān dōu gěi tā jiāo shuǐ ma?",
+   "vi": "Ngày nào cậu cũng tưới nước cho nó à?"
+  },
+  {
+   "who": "B",
+   "zh": "不用每天。太多水，它也会难受。",
+   "pinyin": "Bú yòng měi tiān. Tài duō shuǐ, tā yě huì nánshòu.",
+   "vi": "Không cần mỗi ngày. Nhiều nước quá, nó cũng khó chịu."
+  },
+  {
+   "who": "A",
+   "zh": "原来花也需要休息。",
+   "pinyin": "Yuánlái huā yě xūyào xiūxi.",
+   "vi": "Hoá ra hoa cũng cần được nghỉ."
+  },
+  {
+   "who": "B",
+   "zh": "人也一样。",
+   "pinyin": "Rén yě yíyàng.",
+   "vi": "Người cũng vậy thôi."
+  },
+  {
+   "who": "A",
+   "zh": "最近我总觉得自己很慢。",
+   "pinyin": "Zuìjìn wǒ zǒng juéde zìjǐ hěn màn.",
+   "vi": "Dạo này mình cứ thấy bản thân chậm quá."
+  },
+  {
+   "who": "A",
+   "zh": "别人都开花了，我还没有。",
+   "pinyin": "Biérén dōu kāi huā le, wǒ hái méiyǒu.",
+   "vi": "Người ta nở hoa cả rồi, còn mình thì chưa."
+  },
+  {
+   "who": "B",
+   "zh": "每种花开的时间都不一样。",
+   "pinyin": "Měi zhǒng huā kāi de shíjiān dōu bù yíyàng.",
+   "vi": "Mỗi loài hoa nở vào một lúc khác nhau."
+  },
+  {
+   "who": "B",
+   "zh": "有的春天开，有的冬天才开。",
+   "pinyin": "Yǒude chūntiān kāi, yǒude dōngtiān cái kāi.",
+   "vi": "Có loài nở mùa xuân, có loài mùa đông mới nở."
+  },
+  {
+   "who": "A",
+   "zh": "那我是哪一种？",
+   "pinyin": "Nà wǒ shì nǎ yì zhǒng?",
+   "vi": "Vậy mình là loài nào?"
+  },
+  {
+   "who": "B",
+   "zh": "不着急，到时候你就知道了。",
+   "pinyin": "Bù zháojí, dào shíhou nǐ jiù zhīdào le.",
+   "vi": "Đừng vội, đến lúc đó cậu sẽ biết."
+  },
+  {
+   "who": "A",
+   "zh": "嗯，那今天先好好晒太阳。",
+   "pinyin": "Ǹg, nà jīntiān xiān hǎohǎo shài tàiyáng.",
+   "vi": "Ừ, vậy hôm nay cứ tắm nắng cho đã nhé."
+  },
+  {
+   "who": "B",
+   "zh": "好，我陪你坐一会儿。",
+   "pinyin": "Hǎo, wǒ péi nǐ zuò yíhuìr.",
+   "vi": "Được, mình ngồi với cậu một lát."
+  }
+ ],
+ "vocab": [
+  {
+   "hanzi": "开花",
+   "pinyin": "kāi huā",
+   "vi": "Nở hoa"
+  },
+  {
+   "hanzi": "叶子",
+   "pinyin": "yèzi",
+   "vi": "Chiếc lá"
+  },
+  {
+   "hanzi": "浇水",
+   "pinyin": "jiāo shuǐ",
+   "vi": "Tưới nước"
+  },
+  {
+   "hanzi": "需要",
+   "pinyin": "xūyào",
+   "vi": "Cần"
+  },
+  {
+   "hanzi": "晒太阳",
+   "pinyin": "shài tàiyáng",
+   "vi": "Tắm nắng"
+  }
+ ],
+ "question_zh": "你喜欢什么花？",
+ "outro_question_vi": "Bạn thích loài hoa nào?",
+ "outro_vi": "",
+ "caption": "Bông hoa nở chậm 🌸 Podcast tiếng Trung nghe để chữa lành, tập 22 #hoctiengtrung #tiengtrung #podcast #chualanh"
+}

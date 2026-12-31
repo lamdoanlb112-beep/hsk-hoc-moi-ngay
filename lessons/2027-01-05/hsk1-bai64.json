@@ -1,0 +1,73 @@
+{
+ "level": 1,
+ "lesson": 64,
+ "file": "HSK1 Bai 64 - Goi do an ve nha",
+ "topic_zh": "点外卖",
+ "topic_vi": "Gọi đồ ăn về nhà",
+ "badge": "5 từ · 1 phút",
+ "hook": "Lười nấu cơm thì làm gì? Gọi đồ ăn thôi! 5 từ này là gọi được ngay.",
+ "words": [
+  {
+   "hanzi": "外卖",
+   "pinyin": "wàimài",
+   "vi": "Đồ ăn gọi về nhà",
+   "tip": "外 là ngoài, 卖 là bán: bán mang đi",
+   "ex_hanzi": "今天我们点外卖吧。",
+   "ex_pinyin": "Jīntiān wǒmen diǎn wàimài ba.",
+   "ex_vi": "Hôm nay mình gọi đồ ăn nhé.",
+   "emoji": "🛵"
+  },
+  {
+   "hanzi": "菜单",
+   "pinyin": "càidān",
+   "vi": "Thực đơn",
+   "tip": "菜 là món ăn, 单 là tờ giấy ghi",
+   "ex_hanzi": "请给我看一下菜单。",
+   "ex_pinyin": "Qǐng gěi wǒ kàn yíxià càidān.",
+   "ex_vi": "Cho mình xem thực đơn với.",
+   "emoji": "📖"
+  },
+  {
+   "hanzi": "地址",
+   "pinyin": "dìzhǐ",
+   "vi": "Địa chỉ",
+   "tip": "Âm Hán Việt cũng là địa chỉ luôn",
+   "ex_hanzi": "我的地址没错。",
+   "ex_pinyin": "Wǒ de dìzhǐ méi cuò.",
+   "ex_vi": "Địa chỉ của mình không sai đâu.",
+   "emoji": "📍"
+  },
+  {
+   "hanzi": "筷子",
+   "pinyin": "kuàizi",
+   "vi": "Đôi đũa",
+   "tip": "Có bộ 竹 vì đũa làm bằng tre",
+   "ex_hanzi": "给我两双筷子，好吗？",
+   "ex_pinyin": "Gěi wǒ liǎng shuāng kuàizi, hǎo ma?",
+   "ex_vi": "Cho mình hai đôi đũa nhé?",
+   "emoji": "🥢"
+  },
+  {
+   "hanzi": "辣",
+   "pinyin": "là",
+   "vi": "Cay",
+   "tip": "Không ăn cay thì nói 不要辣",
+   "ex_hanzi": "这个菜太辣了！",
+   "ex_pinyin": "Zhège cài tài là le!",
+   "ex_vi": "Món này cay quá!",
+   "emoji": "🌶️"
+  }
+ ],
+ "quiz": {
+  "hanzi": "外卖",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Thực đơn",
+   "Đồ ăn gọi về nhà",
+   "Địa chỉ"
+  ],
+  "answer": 1,
+  "say_vi": "Hôm nay bạn muốn gọi món gì về nhà? Comment nhé!"
+ },
+ "caption": "Lười nấu cơm? Gọi đồ ăn bằng tiếng Trung 🛵 5 từ | HSK1 Bài 64 #hoctiengtrung #tiengtrung #hsk1"
+}

@@ -1,0 +1,73 @@
+{
+ "level": 1,
+ "lesson": 65,
+ "file": "HSK1 Bai 65 - Buoi sang trong phong tam",
+ "topic_zh": "早上的五分钟",
+ "topic_vi": "Rửa mặt, đánh răng",
+ "badge": "5 từ · 1 phút",
+ "hook": "Sáng nào bạn cũng làm việc này, mà nói tiếng Trung thì chưa chắc biết đâu!",
+ "words": [
+  {
+   "hanzi": "刷牙",
+   "pinyin": "shuā yá",
+   "vi": "Đánh răng",
+   "tip": "刷 là chải, 牙 là răng",
+   "ex_hanzi": "我早上刷牙。",
+   "ex_pinyin": "Wǒ zǎoshang shuā yá.",
+   "ex_vi": "Buổi sáng mình đánh răng.",
+   "emoji": "🪥"
+  },
+  {
+   "hanzi": "洗脸",
+   "pinyin": "xǐ liǎn",
+   "vi": "Rửa mặt",
+   "tip": "洗 là rửa, 脸 là mặt",
+   "ex_hanzi": "快去洗脸！",
+   "ex_pinyin": "Kuài qù xǐ liǎn!",
+   "ex_vi": "Đi rửa mặt nhanh lên!",
+   "emoji": "💦"
+  },
+  {
+   "hanzi": "毛巾",
+   "pinyin": "máojīn",
+   "vi": "Khăn mặt",
+   "tip": "毛 là lông, 巾 là cái khăn",
+   "ex_hanzi": "这是我的毛巾。",
+   "ex_pinyin": "Zhè shì wǒ de máojīn.",
+   "ex_vi": "Đây là khăn mặt của mình.",
+   "emoji": "🧖"
+  },
+  {
+   "hanzi": "牙膏",
+   "pinyin": "yágāo",
+   "vi": "Kem đánh răng",
+   "tip": "膏 là thứ sền sệt như kem",
+   "ex_hanzi": "牙膏在哪儿？",
+   "ex_pinyin": "Yágāo zài nǎr?",
+   "ex_vi": "Kem đánh răng ở đâu?",
+   "emoji": "🫧"
+  },
+  {
+   "hanzi": "洗手",
+   "pinyin": "xǐ shǒu",
+   "vi": "Rửa tay",
+   "tip": "手 là bàn tay",
+   "ex_hanzi": "吃饭以前要洗手。",
+   "ex_pinyin": "Chī fàn yǐqián yào xǐ shǒu.",
+   "ex_vi": "Trước khi ăn cơm phải rửa tay.",
+   "emoji": "🧼"
+  }
+ ],
+ "quiz": {
+  "hanzi": "牙膏",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Khăn mặt",
+   "Rửa mặt",
+   "Kem đánh răng"
+  ],
+  "answer": 2,
+  "say_vi": "Buổi sáng bạn đánh răng trước hay ăn sáng trước? Comment nhé!"
+ },
+ "caption": "Sáng nào cũng làm mà chưa chắc biết nói 🪥 HSK1 Bài 65 #hoctiengtrung #tiengtrung #hsk1"
+}
