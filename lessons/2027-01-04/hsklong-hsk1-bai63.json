@@ -1,0 +1,261 @@
+{
+ "level": 1,
+ "lesson": 63,
+ "file": "HSK1 Bai 63 day du - Chuyen nha hang xom moi",
+ "topic_zh": "新邻居，你好",
+ "topic_vi": "Chuyển nhà, chào hàng xóm mới",
+ "badge": "12 từ mới · hội thoại · quiz",
+ "hook": "Vừa chuyển nhà mới, gặp hàng xóm thì nói gì cho thân thiện? Bài này có đủ từ cho bạn. Mình bắt đầu nhé!",
+ "words": [
+  {
+   "hanzi": "房子",
+   "pinyin": "fángzi",
+   "vi": "Ngôi nhà",
+   "hanviet": "phòng tử",
+   "tip": "房间 là căn phòng, 房子 là cả ngôi nhà",
+   "ex_hanzi": "这个房子很漂亮。",
+   "ex_pinyin": "Zhège fángzi hěn piàoliang.",
+   "ex_vi": "Ngôi nhà này đẹp lắm."
+  },
+  {
+   "hanzi": "搬家",
+   "pinyin": "bān jiā",
+   "vi": "Chuyển nhà",
+   "hanviet": "ban gia",
+   "tip": "搬 là khuân, dọn. Có bộ 扌 (tay)",
+   "ex_hanzi": "我们昨天搬家了。",
+   "ex_pinyin": "Wǒmen zuótiān bān jiā le.",
+   "ex_vi": "Hôm qua bọn mình chuyển nhà."
+  },
+  {
+   "hanzi": "楼",
+   "pinyin": "lóu",
+   "vi": "Toà nhà, tầng",
+   "hanviet": "lâu",
+   "tip": "Tầng năm nói là 五楼",
+   "ex_hanzi": "我家在五楼。",
+   "ex_pinyin": "Wǒ jiā zài wǔ lóu.",
+   "ex_vi": "Nhà mình ở tầng năm."
+  },
+  {
+   "hanzi": "楼上",
+   "pinyin": "lóushàng",
+   "vi": "Trên lầu",
+   "hanviet": "lâu thượng",
+   "tip": "上 là trên",
+   "ex_hanzi": "楼上住着一个老师。",
+   "ex_pinyin": "Lóushàng zhùzhe yí ge lǎoshī.",
+   "ex_vi": "Trên lầu có một thầy giáo ở."
+  },
+  {
+   "hanzi": "楼下",
+   "pinyin": "lóuxià",
+   "vi": "Dưới nhà",
+   "hanviet": "lâu hạ",
+   "tip": "Hẹn gặp ở sảnh thì nói 楼下见",
+   "ex_hanzi": "我在楼下等你。",
+   "ex_pinyin": "Wǒ zài lóuxià děng nǐ.",
+   "ex_vi": "Mình đợi bạn ở dưới nhà."
+  },
+  {
+   "hanzi": "电梯",
+   "pinyin": "diàntī",
+   "vi": "Thang máy",
+   "hanviet": "điện thê",
+   "tip": "电 là điện, 梯 là cái thang",
+   "ex_hanzi": "我们坐电梯吧。",
+   "ex_pinyin": "Wǒmen zuò diàntī ba.",
+   "ex_vi": "Mình đi thang máy nhé."
+  },
+  {
+   "hanzi": "钥匙",
+   "pinyin": "yàoshi",
+   "vi": "Chìa khoá",
+   "hanviet": "thược thi",
+   "tip": "Cả hai chữ đều khó, nhớ âm trước nhé",
+   "ex_hanzi": "我的钥匙在哪儿？",
+   "ex_pinyin": "Wǒ de yàoshi zài nǎr?",
+   "ex_vi": "Chìa khoá của mình đâu rồi?"
+  },
+  {
+   "hanzi": "邻居",
+   "pinyin": "línjū",
+   "vi": "Hàng xóm",
+   "hanviet": "lân cư",
+   "tip": "居 là ở: người ở ngay bên cạnh",
+   "ex_hanzi": "我的邻居很好。",
+   "ex_pinyin": "Wǒ de línjū hěn hǎo.",
+   "ex_vi": "Hàng xóm của mình tốt lắm."
+  },
+  {
+   "hanzi": "请进",
+   "pinyin": "qǐng jìn",
+   "vi": "Mời vào",
+   "hanviet": "thỉnh tiến",
+   "tip": "Khách gõ cửa thì nói câu này",
+   "ex_hanzi": "门开着，请进！",
+   "ex_pinyin": "Mén kāizhe, qǐng jìn!",
+   "ex_vi": "Cửa mở đấy, mời vào!"
+  },
+  {
+   "hanzi": "安静",
+   "pinyin": "ānjìng",
+   "vi": "Yên tĩnh",
+   "hanviet": "an tĩnh",
+   "tip": "安 là yên, 静 là lặng",
+   "ex_hanzi": "这里晚上很安静。",
+   "ex_pinyin": "Zhèli wǎnshang hěn ānjìng.",
+   "ex_vi": "Ở đây buổi tối rất yên tĩnh."
+  },
+  {
+   "hanzi": "白天",
+   "pinyin": "báitiān",
+   "vi": "Ban ngày",
+   "hanviet": "bạch thiên",
+   "tip": "白 là trắng: trời sáng trắng",
+   "ex_hanzi": "我白天不在家。",
+   "ex_pinyin": "Wǒ báitiān bú zài jiā.",
+   "ex_vi": "Ban ngày mình không có nhà."
+  },
+  {
+   "hanzi": "家人",
+   "pinyin": "jiārén",
+   "vi": "Người nhà",
+   "hanviet": "gia nhân",
+   "tip": "家 là nhà, 人 là người",
+   "ex_hanzi": "我想给家人打电话。",
+   "ex_pinyin": "Wǒ xiǎng gěi jiārén dǎ diànhuà.",
+   "ex_vi": "Mình muốn gọi điện cho người nhà."
+  }
+ ],
+ "dialogue_title_zh": "新来的邻居",
+ "dialogue_title_vi": "Người hàng xóm mới tới",
+ "dialogue": [
+  {
+   "who": "A",
+   "zh": "你好！我是你的新邻居。",
+   "pinyin": "Nǐ hǎo! Wǒ shì nǐ de xīn línjū.",
+   "vi": "Chào bạn! Mình là hàng xóm mới."
+  },
+  {
+   "who": "B",
+   "zh": "你好！请进，请进。",
+   "pinyin": "Nǐ hǎo! Qǐng jìn, qǐng jìn.",
+   "vi": "Chào bạn! Mời vào, mời vào."
+  },
+  {
+   "who": "A",
+   "zh": "谢谢。我昨天刚搬家，住在楼上。",
+   "pinyin": "Xièxie. Wǒ zuótiān gāng bān jiā, zhù zài lóushàng.",
+   "vi": "Cảm ơn. Hôm qua mình mới chuyển tới, ở trên lầu."
+  },
+  {
+   "who": "B",
+   "zh": "是六楼吗？那个房子很大。",
+   "pinyin": "Shì liù lóu ma? Nàge fángzi hěn dà.",
+   "vi": "Tầng sáu à? Căn nhà đó rộng lắm."
+  },
+  {
+   "who": "A",
+   "zh": "对。这里白天安静吗？",
+   "pinyin": "Duì. Zhèli báitiān ānjìng ma?",
+   "vi": "Đúng rồi. Ở đây ban ngày có yên tĩnh không?"
+  },
+  {
+   "who": "B",
+   "zh": "很安静。你和家人一起住吗？",
+   "pinyin": "Hěn ānjìng. Nǐ hé jiārén yìqǐ zhù ma?",
+   "vi": "Yên tĩnh lắm. Bạn ở cùng gia đình à?"
+  },
+  {
+   "who": "A",
+   "zh": "不，我一个人住。",
+   "pinyin": "Bù, wǒ yí ge rén zhù.",
+   "vi": "Không, mình ở một mình."
+  },
+  {
+   "who": "B",
+   "zh": "那有事就来找我。",
+   "pinyin": "Nà yǒu shì jiù lái zhǎo wǒ.",
+   "vi": "Vậy có việc gì cứ sang tìm mình."
+  },
+  {
+   "who": "A",
+   "zh": "太好了！哎呀，我的钥匙呢？",
+   "pinyin": "Tài hǎo le! Āiyā, wǒ de yàoshi ne?",
+   "vi": "Tốt quá! Ôi, chìa khoá của mình đâu rồi?"
+  },
+  {
+   "who": "B",
+   "zh": "别着急，是不是在电梯里？",
+   "pinyin": "Bié zháojí, shì bu shì zài diàntī li?",
+   "vi": "Đừng vội, có phải ở trong thang máy không?"
+  },
+  {
+   "who": "A",
+   "zh": "找到了！在楼下的门口。",
+   "pinyin": "Zhǎodào le! Zài lóuxià de ménkǒu.",
+   "vi": "Tìm thấy rồi! Ở cửa dưới nhà."
+  },
+  {
+   "who": "B",
+   "zh": "那就好。欢迎你，新邻居！",
+   "pinyin": "Nà jiù hǎo. Huānyíng nǐ, xīn línjū!",
+   "vi": "Vậy thì tốt rồi. Chào mừng bạn, hàng xóm mới!"
+  }
+ ],
+ "quiz": [
+  {
+   "hanzi": "搬家",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Chuyển nhà",
+    "Người nhà",
+    "Mời vào"
+   ],
+   "answer": 0
+  },
+  {
+   "hanzi": "电梯",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Chìa khoá",
+    "Thang máy",
+    "Ngôi nhà"
+   ],
+   "answer": 1
+  },
+  {
+   "hanzi": "邻居",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Người nhà",
+    "Trên lầu",
+    "Hàng xóm"
+   ],
+   "answer": 2
+  },
+  {
+   "hanzi": "安静",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Yên tĩnh",
+    "Ban ngày",
+    "Dưới nhà"
+   ],
+   "answer": 0
+  },
+  {
+   "hanzi": "钥匙",
+   "question_vi": "nghĩa là gì?",
+   "options": [
+    "Thang máy",
+    "Chìa khoá",
+    "Toà nhà, tầng"
+   ],
+   "answer": 1
+  }
+ ],
+ "outro_question_vi": "Hàng xóm nhà bạn có dễ thương không? Comment kể mình nghe nhé!",
+ "caption": "Chuyển nhà mới, chào hàng xóm bằng tiếng Trung 🏠 HSK1 Bài 63 đầy đủ #hoctiengtrung #tiengtrung #hsk1"
+}

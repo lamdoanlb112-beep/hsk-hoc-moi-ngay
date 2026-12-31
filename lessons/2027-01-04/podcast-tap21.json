@@ -1,0 +1,163 @@
+{
+ "type": "podcast",
+ "episode": 21,
+ "level": "HSK 2–3",
+ "file": "Podcast Tap 21 - Mua roi se tanh",
+ "title_zh": "雨会停的",
+ "title_pinyin": "Yǔ huì tíng de",
+ "title_vi": "Mưa rồi sẽ tạnh",
+ "intro_vi": "",
+ "lines": [
+  {
+   "who": "A",
+   "zh": "下雨了，我没带伞。",
+   "pinyin": "Xià yǔ le, wǒ méi dài sǎn.",
+   "vi": "Mưa rồi, mình không mang ô."
+  },
+  {
+   "who": "B",
+   "zh": "别跑，过来，站这儿。",
+   "pinyin": "Bié pǎo, guòlái, zhàn zhèr.",
+   "vi": "Đừng chạy, lại đây, đứng chỗ này."
+  },
+  {
+   "who": "A",
+   "zh": "今天真倒霉。",
+   "pinyin": "Jīntiān zhēn dǎoméi.",
+   "vi": "Hôm nay xui thật."
+  },
+  {
+   "who": "B",
+   "zh": "怎么了？",
+   "pinyin": "Zěnme le?",
+   "vi": "Sao thế?"
+  },
+  {
+   "who": "A",
+   "zh": "早上迟到了，中午又做错了事。",
+   "pinyin": "Zǎoshang chídào le, zhōngwǔ yòu zuòcuò le shì.",
+   "vi": "Sáng thì đi muộn, trưa lại làm sai việc."
+  },
+  {
+   "who": "A",
+   "zh": "现在连雨也来找我。",
+   "pinyin": "Xiànzài lián yǔ yě lái zhǎo wǒ.",
+   "vi": "Giờ đến mưa cũng tìm mình."
+  },
+  {
+   "who": "B",
+   "zh": "那我们先不走了。",
+   "pinyin": "Nà wǒmen xiān bù zǒu le.",
+   "vi": "Vậy mình khoan đi đã."
+  },
+  {
+   "who": "A",
+   "zh": "不走？要等多久？",
+   "pinyin": "Bù zǒu? Yào děng duō jiǔ?",
+   "vi": "Không đi? Phải đợi bao lâu?"
+  },
+  {
+   "who": "B",
+   "zh": "不知道。你听，雨的声音多好听。",
+   "pinyin": "Bù zhīdào. Nǐ tīng, yǔ de shēngyīn duō hǎotīng.",
+   "vi": "Không biết nữa. Cậu nghe đi, tiếng mưa hay biết bao."
+  },
+  {
+   "who": "A",
+   "zh": "嗯，我很久没有这样听雨了。",
+   "pinyin": "Ǹg, wǒ hěn jiǔ méiyǒu zhèyàng tīng yǔ le.",
+   "vi": "Ừ, lâu lắm rồi mình không ngồi nghe mưa thế này."
+  },
+  {
+   "who": "B",
+   "zh": "平时我们都走得太快。",
+   "pinyin": "Píngshí wǒmen dōu zǒu de tài kuài.",
+   "vi": "Bình thường mình đi nhanh quá."
+  },
+  {
+   "who": "A",
+   "zh": "你说，做错事的人是不是很没用？",
+   "pinyin": "Nǐ shuō, zuòcuò shì de rén shì bu shì hěn méiyòng?",
+   "vi": "Cậu nói xem, người làm sai việc có phải vô dụng lắm không?"
+  },
+  {
+   "who": "B",
+   "zh": "不是。你只是今天有点儿累。",
+   "pinyin": "Bú shì. Nǐ zhǐshì jīntiān yǒudiǎnr lèi.",
+   "vi": "Không phải. Chỉ là hôm nay cậu hơi mệt thôi."
+  },
+  {
+   "who": "A",
+   "zh": "明天会好一点儿吗？",
+   "pinyin": "Míngtiān huì hǎo yìdiǎnr ma?",
+   "vi": "Ngày mai có khá hơn không?"
+  },
+  {
+   "who": "B",
+   "zh": "雨会停的，心情也会好的。",
+   "pinyin": "Yǔ huì tíng de, xīnqíng yě huì hǎo de.",
+   "vi": "Mưa rồi sẽ tạnh, lòng rồi cũng sẽ ổn."
+  },
+  {
+   "who": "A",
+   "zh": "你看，雨小了。",
+   "pinyin": "Nǐ kàn, yǔ xiǎo le.",
+   "vi": "Cậu nhìn kìa, mưa ngớt rồi."
+  },
+  {
+   "who": "B",
+   "zh": "走吧，我的伞够两个人用。",
+   "pinyin": "Zǒu ba, wǒ de sǎn gòu liǎng ge rén yòng.",
+   "vi": "Đi thôi, ô của mình đủ cho hai người."
+  },
+  {
+   "who": "A",
+   "zh": "谢谢你陪我等雨停。",
+   "pinyin": "Xièxie nǐ péi wǒ děng yǔ tíng.",
+   "vi": "Cảm ơn cậu đã cùng mình đợi mưa tạnh."
+  },
+  {
+   "who": "B",
+   "zh": "下次下雨，我们再一起听。",
+   "pinyin": "Xià cì xià yǔ, wǒmen zài yìqǐ tīng.",
+   "vi": "Lần sau trời mưa, mình lại cùng nghe nhé."
+  },
+  {
+   "who": "A",
+   "zh": "好。今天，也没有那么坏。",
+   "pinyin": "Hǎo. Jīntiān, yě méiyǒu nàme huài.",
+   "vi": "Ừ. Hôm nay, cũng không tệ đến thế."
+  }
+ ],
+ "vocab": [
+  {
+   "hanzi": "伞",
+   "pinyin": "sǎn",
+   "vi": "Cái ô"
+  },
+  {
+   "hanzi": "倒霉",
+   "pinyin": "dǎoméi",
+   "vi": "Xui xẻo"
+  },
+  {
+   "hanzi": "声音",
+   "pinyin": "shēngyīn",
+   "vi": "Âm thanh"
+  },
+  {
+   "hanzi": "心情",
+   "pinyin": "xīnqíng",
+   "vi": "Tâm trạng"
+  },
+  {
+   "hanzi": "陪",
+   "pinyin": "péi",
+   "vi": "Ở bên, đi cùng"
+  }
+ ],
+ "question_zh": "下雨的时候，你喜欢做什么？",
+ "outro_question_vi": "Trời mưa, bạn thích làm gì?",
+ "outro_vi": "",
+ "caption": "Mưa rồi sẽ tạnh 🌧️ Podcast tiếng Trung nghe để chữa lành, tập 21 #hoctiengtrung #tiengtrung #podcast #chualanh"
+}

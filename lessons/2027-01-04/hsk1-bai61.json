@@ -1,0 +1,73 @@
+{
+ "level": 1,
+ "lesson": 61,
+ "file": "HSK1 Bai 61 - Nam ngoai sang nam",
+ "topic_zh": "去年和明年",
+ "topic_vi": "Năm ngoái, sang năm, hôm kia",
+ "badge": "5 từ · 1 phút",
+ "hook": "Năm mới rồi! Năm ngoái, sang năm, hôm kia, ngày kia nói tiếng Trung thế nào nhỉ?",
+ "words": [
+  {
+   "hanzi": "去年",
+   "pinyin": "qùnián",
+   "vi": "Năm ngoái",
+   "tip": "去 là đi: năm đã đi mất rồi",
+   "ex_hanzi": "我去年去了中国。",
+   "ex_pinyin": "Wǒ qùnián qù le Zhōngguó.",
+   "ex_vi": "Năm ngoái mình đã đi Trung Quốc.",
+   "emoji": "🗓️"
+  },
+  {
+   "hanzi": "明年",
+   "pinyin": "míngnián",
+   "vi": "Sang năm",
+   "tip": "明天 là ngày mai, 明年 là sang năm",
+   "ex_hanzi": "明年你想做什么？",
+   "ex_pinyin": "Míngnián nǐ xiǎng zuò shénme?",
+   "ex_vi": "Sang năm bạn muốn làm gì?",
+   "emoji": "🎯"
+  },
+  {
+   "hanzi": "前天",
+   "pinyin": "qiántiān",
+   "vi": "Hôm kia",
+   "tip": "前 là phía trước: ngày trước hôm qua",
+   "ex_hanzi": "前天下雨了。",
+   "ex_pinyin": "Qiántiān xià yǔ le.",
+   "ex_vi": "Hôm kia trời mưa.",
+   "emoji": "🌧️"
+  },
+  {
+   "hanzi": "后天",
+   "pinyin": "hòutiān",
+   "vi": "Ngày kia",
+   "tip": "后 là phía sau: ngày sau ngày mai",
+   "ex_hanzi": "后天是星期三。",
+   "ex_pinyin": "Hòutiān shì xīngqīsān.",
+   "ex_vi": "Ngày kia là thứ Tư.",
+   "emoji": "⏭️"
+  },
+  {
+   "hanzi": "日期",
+   "pinyin": "rìqī",
+   "vi": "Ngày tháng",
+   "tip": "Trên hộp sữa hay in chữ này",
+   "ex_hanzi": "请写一下日期。",
+   "ex_pinyin": "Qǐng xiě yíxià rìqī.",
+   "ex_vi": "Bạn viết ngày tháng vào nhé.",
+   "emoji": "✍️"
+  }
+ ],
+ "quiz": {
+  "hanzi": "后天",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Hôm kia",
+   "Năm ngoái",
+   "Ngày kia"
+  ],
+  "answer": 2,
+  "say_vi": "Năm ngoái bạn đã làm được điều gì vui nhất? Comment nhé!"
+ },
+ "caption": "Năm ngoái, sang năm, hôm kia tiếng Trung nói sao? 🗓️ HSK1 Bài 61 #hoctiengtrung #tiengtrung #hsk1"
+}

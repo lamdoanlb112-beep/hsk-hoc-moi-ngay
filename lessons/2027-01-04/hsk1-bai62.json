@@ -1,0 +1,73 @@
+{
+ "level": 1,
+ "lesson": 62,
+ "file": "HSK1 Bai 62 - Ngay dau di lam lai",
+ "topic_zh": "新年上班第一天",
+ "topic_vi": "Ngày đầu đi làm lại",
+ "badge": "5 từ · 1 phút",
+ "hook": "Hết nghỉ lễ, đi làm lại rồi! 5 từ này ngày nào ở công ty cũng cần.",
+ "words": [
+  {
+   "hanzi": "开会",
+   "pinyin": "kāi huì",
+   "vi": "Họp",
+   "tip": "开 là mở, 会 là cuộc họp",
+   "ex_hanzi": "我们上午开会。",
+   "ex_pinyin": "Wǒmen shàngwǔ kāi huì.",
+   "ex_vi": "Buổi sáng bọn mình họp.",
+   "emoji": "👥"
+  },
+  {
+   "hanzi": "准备",
+   "pinyin": "zhǔnbèi",
+   "vi": "Chuẩn bị",
+   "tip": "Đồng ý thì trả lời 准备好了",
+   "ex_hanzi": "你准备好了吗？",
+   "ex_pinyin": "Nǐ zhǔnbèi hǎo le ma?",
+   "ex_vi": "Bạn chuẩn bị xong chưa?",
+   "emoji": "📋"
+  },
+  {
+   "hanzi": "帮忙",
+   "pinyin": "bāng máng",
+   "vi": "Giúp một tay",
+   "tip": "帮 là giúp, 忙 là bận: giúp lúc bận",
+   "ex_hanzi": "谢谢你帮忙。",
+   "ex_pinyin": "Xièxie nǐ bāng máng.",
+   "ex_vi": "Cảm ơn bạn đã giúp một tay.",
+   "emoji": "🤝"
+  },
+  {
+   "hanzi": "介绍",
+   "pinyin": "jièshào",
+   "vi": "Giới thiệu",
+   "tip": "Nói nhẹ nhàng: 介绍一下",
+   "ex_hanzi": "我介绍一下，这是小王。",
+   "ex_pinyin": "Wǒ jièshào yíxià, zhè shì Xiǎo Wáng.",
+   "ex_vi": "Mình giới thiệu nhé, đây là Tiểu Vương.",
+   "emoji": "🙋"
+  },
+  {
+   "hanzi": "请假",
+   "pinyin": "qǐng jià",
+   "vi": "Xin nghỉ phép",
+   "tip": "假 trong từ này đọc thanh 4",
+   "ex_hanzi": "我明天想请假。",
+   "ex_pinyin": "Wǒ míngtiān xiǎng qǐng jià.",
+   "ex_vi": "Ngày mai mình muốn xin nghỉ.",
+   "emoji": "🏖️"
+  }
+ ],
+ "quiz": {
+  "hanzi": "请假",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Họp",
+   "Xin nghỉ phép",
+   "Giới thiệu"
+  ],
+  "answer": 1,
+  "say_vi": "Hôm nay bạn đi làm có muốn xin nghỉ không? Comment nhé!"
+ },
+ "caption": "Hết lễ, đi làm lại rồi 😮‍💨 5 từ ở công ty | HSK1 Bài 62 #hoctiengtrung #tiengtrung #hsk1"
+}
