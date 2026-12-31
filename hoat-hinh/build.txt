@@ -1,4 +1,2 @@
 # Danh sach tap can dung (moi dong mot file).
-episodes/tap51.json
-episodes/tap52.json
-episodes/tap53.json
+episodes/tap54.json

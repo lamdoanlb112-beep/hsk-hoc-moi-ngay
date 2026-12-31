@@ -10,6 +10,8 @@ VOICES = {  # giọng edge-tts cho từng nhân vật
     'bear':  dict(voice='vi-VN-NamMinhNeural', rate='-8%',  pitch='-12Hz'),   # Gấu Mập: nam, trầm
     'bunny': dict(voice='vi-VN-HoaiMyNeural',  rate='+6%',  pitch='+28Hz'),   # Thỏ Bông: cao, nhí nhảnh
 }
+VOICES['begai'] = dict(voice='vi-VN-HoaiMyNeural', rate='+2%', pitch='+45Hz')     # bé gái
+VOICES['betrai'] = dict(voice='vi-VN-HoaiMyNeural', rate='+0%', pitch='+18Hz')    # bé trai
 GTTS_FALLBACK = True  # nếu edge-tts lỗi thì dùng Google TTS (một giọng cho cả hai)
 
 def sh(*a, **k):
@@ -31,6 +33,7 @@ def tts(text, who, out):
     try:  # giọng Hà Nội (25/12/2026), bảng giọng ở ../giong.py
         sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')))
         import giong
+        giong.chon(TAP[0])
         return giong.hanoi(text, who, out)
     except Exception as e: print('GIỌNG HÀ NỘI LỖI, tạm dùng giọng cũ:', str(e)[:200], flush=True)
     for attempt in range(8):  # thử lại nhiều lần để giữ đúng giọng nhân vật
@@ -53,7 +56,10 @@ def trim_silence(sig, thr=0.01):
     idx = np.where(np.abs(sig) > thr)[0]
     return sig[idx[0]:idx[-1] + 1] if len(idx) else sig
 
+TAP = [0]
 def build(ep_json):
+    import re
+    TAP[0] = int((re.findall(r'(\d+)', os.path.basename(ep_json)) or [0])[0])
     ep = json.load(open(ep_json, encoding='utf-8'))
     d = os.path.dirname(ep_json)
     work = os.path.join('build', os.path.splitext(os.path.basename(ep_json))[0])
