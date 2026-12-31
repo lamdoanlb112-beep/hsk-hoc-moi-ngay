@@ -1,0 +1,67 @@
+{
+ "lesson": 81,
+ "file": "EN Bai 81 - Di bien",
+ "topic_en": "At the beach",
+ "topic_vi": "5 câu dùng khi đi biển",
+ "badge": "5 câu · 1 phút",
+ "hook": "Đi biển gặp bạn Tây thì nói gì? 5 câu này là đủ vui rồi 🏖️",
+ "words": [
+  {
+   "en": "Put on some sunscreen",
+   "ipa": "/pʊt ɑːn səm ˈsʌnskriːn/",
+   "vi": "Bôi kem chống nắng đi",
+   "tip": "Sunscreen là kem chống nắng",
+   "ex_en": "Put on some sunscreen first!",
+   "ex_vi": "Bôi kem chống nắng trước đã!",
+   "emoji": "🧴"
+  },
+  {
+   "en": "The water is so warm",
+   "ipa": "/ðə ˈwɔːtər ɪz soʊ wɔːrm/",
+   "vi": "Nước ấm ghê",
+   "tip": "Đổi warm thành cold là nước lạnh",
+   "ex_en": "Come in! The water is so warm!",
+   "ex_vi": "Xuống đây đi! Nước ấm ghê!",
+   "emoji": "🌊"
+  },
+  {
+   "en": "I got sunburned",
+   "ipa": "/aɪ ɡɑːt ˈsʌnbɜːrnd/",
+   "vi": "Mình bị cháy nắng rồi",
+   "tip": "Burn là cháy, bỏng",
+   "ex_en": "I got sunburned yesterday.",
+   "ex_vi": "Hôm qua mình bị cháy nắng.",
+   "emoji": "🥵"
+  },
+  {
+   "en": "Can you watch my bag?",
+   "ipa": "/kæn ju wɑːtʃ maɪ bæɡ/",
+   "vi": "Bạn trông túi giúp mình nhé?",
+   "tip": "Watch ở đây là trông chừng",
+   "ex_en": "Can you watch my bag for a minute?",
+   "ex_vi": "Bạn trông túi giúp mình một phút nhé?",
+   "emoji": "👜"
+  },
+  {
+   "en": "Let's build a sandcastle",
+   "ipa": "/lets bɪld ə ˈsændˌkæsl/",
+   "vi": "Mình xây lâu đài cát đi",
+   "tip": "Sand là cát, castle là lâu đài",
+   "ex_en": "Come on, let's build a sandcastle!",
+   "ex_vi": "Nào, mình xây lâu đài cát đi!",
+   "emoji": "🏰"
+  }
+ ],
+ "quiz": {
+  "en": "I got sunburned",
+  "question_vi": "nghĩa là gì?",
+  "options": [
+   "Nước ấm ghê",
+   "Mình bị cháy nắng rồi",
+   "Bạn trông túi giúp mình nhé?"
+  ],
+  "answer": 1,
+  "say_vi": "Câu hỏi nhanh! Bạn thích đi biển nào nhất? Comment nhé!"
+ },
+ "caption": "5 câu tiếng Anh khi đi biển 🏖️ #hoctienganh #tienganhgiaotiep #english #shorts"
+}

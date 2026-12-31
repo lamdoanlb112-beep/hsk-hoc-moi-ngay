@@ -1,0 +1,127 @@
+{
+ "type": "podcast",
+ "lang": "en",
+ "episode": 1,
+ "level": "A1–A2",
+ "file": "EN Podcast Tap 1 - Tach tra sau gio lam",
+ "title_zh": "A Cup of Tea",
+ "title_pinyin": "",
+ "title_vi": "Tách trà sau giờ làm",
+ "lines": [
+  {
+   "who": "A",
+   "zh": "You look tired tonight.",
+   "pinyin": "",
+   "vi": "Tối nay trông cậu mệt thế."
+  },
+  {
+   "who": "B",
+   "zh": "It was a long day at work.",
+   "pinyin": "",
+   "vi": "Hôm nay đi làm dài quá."
+  },
+  {
+   "who": "A",
+   "zh": "Sit down. I'll make you some tea.",
+   "pinyin": "",
+   "vi": "Ngồi xuống đi. Mình pha trà cho cậu."
+  },
+  {
+   "who": "B",
+   "zh": "Thank you. It smells nice.",
+   "pinyin": "",
+   "vi": "Cảm ơn cậu. Thơm quá."
+  },
+  {
+   "who": "A",
+   "zh": "Be careful, it's still hot.",
+   "pinyin": "",
+   "vi": "Cẩn thận nhé, còn nóng đấy."
+  },
+  {
+   "who": "B",
+   "zh": "I made a mistake today.",
+   "pinyin": "",
+   "vi": "Hôm nay mình làm sai một việc."
+  },
+  {
+   "who": "A",
+   "zh": "Was it a big one?",
+   "pinyin": "",
+   "vi": "Có nghiêm trọng không?"
+  },
+  {
+   "who": "B",
+   "zh": "Not really. But I can't stop thinking about it.",
+   "pinyin": "",
+   "vi": "Cũng không hẳn. Nhưng mình cứ nghĩ mãi về nó."
+  },
+  {
+   "who": "A",
+   "zh": "Everyone makes mistakes. It's okay.",
+   "pinyin": "",
+   "vi": "Ai cũng có lúc sai mà. Không sao đâu."
+  },
+  {
+   "who": "B",
+   "zh": "I just want to do better.",
+   "pinyin": "",
+   "vi": "Mình chỉ muốn làm tốt hơn thôi."
+  },
+  {
+   "who": "A",
+   "zh": "You will. But not tonight.",
+   "pinyin": "",
+   "vi": "Cậu sẽ làm được. Nhưng không phải tối nay."
+  },
+  {
+   "who": "B",
+   "zh": "Not tonight?",
+   "pinyin": "",
+   "vi": "Không phải tối nay à?"
+  },
+  {
+   "who": "A",
+   "zh": "Tonight, just drink your tea.",
+   "pinyin": "",
+   "vi": "Tối nay, cậu cứ uống trà thôi."
+  },
+  {
+   "who": "B",
+   "zh": "I feel a little better already.",
+   "pinyin": "",
+   "vi": "Mình thấy đỡ hơn một chút rồi."
+  },
+  {
+   "who": "A",
+   "zh": "Good. Tomorrow is a new day.",
+   "pinyin": "",
+   "vi": "Tốt rồi. Ngày mai là một ngày mới."
+  }
+ ],
+ "vocab": [
+  {
+   "hanzi": "tired",
+   "pinyin": "/ˈtaɪərd/",
+   "vi": "Mệt"
+  },
+  {
+   "hanzi": "careful",
+   "pinyin": "/ˈkerfl/",
+   "vi": "Cẩn thận"
+  },
+  {
+   "hanzi": "mistake",
+   "pinyin": "/mɪˈsteɪk/",
+   "vi": "Lỗi, điều làm sai"
+  },
+  {
+   "hanzi": "better",
+   "pinyin": "/ˈbetər/",
+   "vi": "Tốt hơn"
+  }
+ ],
+ "question_zh": "How was your day?",
+ "outro_question_vi": "Ngày hôm nay của bạn thế nào?",
+ "caption": "Tách trà sau giờ làm 🍵 Podcast tiếng Anh nghe để chữa lành, tập 1 #hoctienganh #podcast #english #chualanh"
+}
