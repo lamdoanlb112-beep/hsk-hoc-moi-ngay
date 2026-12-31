@@ -1,0 +1,103 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 51 - Dai hay ngan",
+ "html": "tap51.html",
+ "audio": "tap51_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 5.1,
+   "text": "Thỏ Bông tinh nghịch. Tập năm mươi mốt: Dài hay ngắn?"
+  },
+  {
+   "who": "bunny",
+   "start": 6.5,
+   "end": 10.3,
+   "text": "Gấu Mập ơi, bút chì của tớ dài lắm này!"
+  },
+  {
+   "who": "bear",
+   "start": 11.1,
+   "end": 14.9,
+   "text": "Mình cùng xem cái nào dài, cái nào ngắn nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 16.1,
+   "end": 19.9,
+   "text": "Có hai cây bút chì. Cây nào dài hơn nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 22.9,
+   "end": 26.7,
+   "text": "Cây bên trái dài hơn! Bút mới chưa gọt đấy!"
+  },
+  {
+   "who": "narr",
+   "start": 28.9,
+   "end": 32.4,
+   "text": "Có hai chiếc nơ. Chiếc nào ngắn hơn nhỉ?"
+  },
+  {
+   "who": "bear",
+   "start": 35.4,
+   "end": 38.6,
+   "text": "Chiếc bên phải ngắn hơn! Xinh quá đi!"
+  },
+  {
+   "who": "narr",
+   "start": 40.8,
+   "end": 44.6,
+   "text": "Có hai đoàn tàu. Đoàn tàu nào dài hơn nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 47.6,
+   "end": 51.4,
+   "text": "Đoàn tàu bên phải dài hơn! Có tận ba toa!"
+  },
+  {
+   "who": "narr",
+   "start": 53.6,
+   "end": 57.1,
+   "text": "Có hai bạn rắn. Bạn nào ngắn hơn nhỉ?"
+  },
+  {
+   "who": "bear",
+   "start": 60.1,
+   "end": 64.2,
+   "text": "Bạn rắn bên trái ngắn hơn! Bạn ấy còn bé mà!"
+  },
+  {
+   "who": "bunny",
+   "start": 66.6,
+   "end": 69.8,
+   "text": "Dài hay ngắn, bạn nào cũng dễ thương!"
+  },
+  {
+   "who": "narr",
+   "start": 71.2,
+   "end": 77.4,
+   "text": "Bài học hôm nay: muốn biết dài hay ngắn, bé đặt hai món cạnh nhau rồi so nhé."
+  },
+  {
+   "who": "narr",
+   "start": 78.2,
+   "end": 81.1,
+   "text": "Ở nhà bạn, cái gì dài nhất?"
+  },
+  {
+   "who": "narr",
+   "start": 83.5,
+   "end": 86.7,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 87.5,
+   "end": 89.5,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}

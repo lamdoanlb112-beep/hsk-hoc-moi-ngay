@@ -1,0 +1,103 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 53 - Hom nay troi the nao",
+ "html": "tap53.html",
+ "audio": "tap53_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 5.7,
+   "text": "Thỏ Bông tinh nghịch. Tập năm mươi ba: Hôm nay trời thế nào?"
+  },
+  {
+   "who": "bunny",
+   "start": 7.1,
+   "end": 10.3,
+   "text": "Gấu Mập ơi, mình ra ngoài chơi đi!"
+  },
+  {
+   "who": "bear",
+   "start": 11.1,
+   "end": 14.3,
+   "text": "Khoan đã, mình xem trời thế nào nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 15.5,
+   "end": 18.7,
+   "text": "Trời nắng chang chang. Mình mang gì nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 21.9,
+   "end": 25.0,
+   "text": "Đội mũ! Có mũ thì không bị nắng!"
+  },
+  {
+   "who": "narr",
+   "start": 27.2,
+   "end": 30.4,
+   "text": "Trời đang mưa rồi. Mình cần gì nhỉ?"
+  },
+  {
+   "who": "bear",
+   "start": 33.6,
+   "end": 36.8,
+   "text": "Cái ô! Che ô thì không bị ướt!"
+  },
+  {
+   "who": "narr",
+   "start": 39.0,
+   "end": 42.2,
+   "text": "Gió thổi vù vù. Mình chơi gì nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 45.4,
+   "end": 48.0,
+   "text": "Thả diều! Diều bay cao quá!"
+  },
+  {
+   "who": "narr",
+   "start": 50.1,
+   "end": 53.0,
+   "text": "Trời lạnh rồi. Mình quàng gì nhỉ?"
+  },
+  {
+   "who": "bear",
+   "start": 56.2,
+   "end": 59.1,
+   "text": "Quàng khăn! Cổ ấm ơi là ấm!"
+  },
+  {
+   "who": "bunny",
+   "start": 61.5,
+   "end": 64.0,
+   "text": "Trời thế nào mình cũng vui!"
+  },
+  {
+   "who": "narr",
+   "start": 65.4,
+   "end": 71.4,
+   "text": "Bài học hôm nay: trước khi ra ngoài, bé nhìn trời rồi mang đồ cho đúng nhé."
+  },
+  {
+   "who": "narr",
+   "start": 72.2,
+   "end": 75.1,
+   "text": "Hôm nay chỗ bạn trời thế nào?"
+  },
+  {
+   "who": "narr",
+   "start": 77.5,
+   "end": 80.7,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 81.5,
+   "end": 83.5,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}

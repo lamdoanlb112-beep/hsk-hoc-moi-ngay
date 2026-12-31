@@ -1,0 +1,103 @@
+{
+ "title": "Tho Bong Tinh Nghich - Tap 52 - Ben trai ben phai",
+ "html": "tap52.html",
+ "audio": "tap52_audio.py",
+ "lines": [
+  {
+   "who": "narr",
+   "start": 1.0,
+   "end": 5.4,
+   "text": "Thỏ Bông tinh nghịch. Tập năm mươi hai: Bên trái, bên phải!"
+  },
+  {
+   "who": "bunny",
+   "start": 6.8,
+   "end": 10.3,
+   "text": "Gấu Mập ơi, tớ hay nhầm trái với phải!"
+  },
+  {
+   "who": "bear",
+   "start": 11.1,
+   "end": 14.0,
+   "text": "Không sao đâu, mình cùng tập nhé!"
+  },
+  {
+   "who": "narr",
+   "start": 15.2,
+   "end": 18.4,
+   "text": "Bạn bướm đang đậu ở bên nào nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 21.6,
+   "end": 25.0,
+   "text": "Bên trái! Bạn bướm đậu trên cây bên trái!"
+  },
+  {
+   "who": "narr",
+   "start": 27.2,
+   "end": 30.4,
+   "text": "Quả bóng đang nằm ở bên nào nhỉ?"
+  },
+  {
+   "who": "bear",
+   "start": 33.6,
+   "end": 37.1,
+   "text": "Bên phải! Quả bóng trên chiếc hộp bên phải!"
+  },
+  {
+   "who": "narr",
+   "start": 39.3,
+   "end": 42.5,
+   "text": "Mũi tên nào chỉ sang bên trái nhỉ?"
+  },
+  {
+   "who": "bunny",
+   "start": 45.7,
+   "end": 48.9,
+   "text": "Mũi tên màu xanh! Nó chỉ sang trái!"
+  },
+  {
+   "who": "narr",
+   "start": 51.1,
+   "end": 54.0,
+   "text": "Ngôi sao đang ở bên nào nhỉ?"
+  },
+  {
+   "who": "bear",
+   "start": 57.2,
+   "end": 60.3,
+   "text": "Bên phải! Ngôi sao sáng ở bên phải!"
+  },
+  {
+   "who": "bunny",
+   "start": 62.7,
+   "end": 65.6,
+   "text": "Tớ nhớ rồi! Không nhầm nữa đâu!"
+  },
+  {
+   "who": "narr",
+   "start": 67.0,
+   "end": 72.0,
+   "text": "Bài học hôm nay: nhầm một chút cũng không sao, tập nhiều là nhớ."
+  },
+  {
+   "who": "narr",
+   "start": 72.8,
+   "end": 75.4,
+   "text": "Bạn cầm bút bằng tay nào?"
+  },
+  {
+   "who": "narr",
+   "start": 77.8,
+   "end": 81.0,
+   "text": "Hẹn gặp lại các bạn ở tập sau!"
+  },
+  {
+   "who": "bunny",
+   "start": 81.8,
+   "end": 83.8,
+   "text": "Tạm biệt các bạn!"
+  }
+ ]
+}
