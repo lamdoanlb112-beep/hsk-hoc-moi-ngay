@@ -1,6 +1,6 @@
 {
   "name": "dau-truong-han-tu",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Đấu Trường Hán Tự - game học từ vựng HSK1-6",
   "scripts": {
     "ios:add": "cap add ios",
@@ -10,6 +10,7 @@
   "dependencies": {
     "@capacitor/core": "^8.7.1",
     "@capacitor/ios": "^8.7.1",
+    "@capacitor/local-notifications": "^8.3.2",
     "@capgo/native-purchases": "^8.11.2"
   },
   "private": true,
