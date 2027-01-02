@@ -30,6 +30,23 @@ jobs:
                       try: await edge_tts.Communicate(t, 'en-US-AvaMultilingualNeural', rate='+2%').save(f'/tmp/g/en{k}.mp3'); break
                       except Exception as e: print(k, e); await asyncio.sleep(3 * (n + 1))
           asyncio.run(en())
+          from faster_whisper import WhisperModel
+          import re
+          M = WhisperModel('large-v3-turbo', compute_type='int8')
+          def nghe(f): return ' '.join(s.text for s in M.transcribe(f, language='vi', beam_size=5)[0]).strip()
+          voice, tempo, semi = giong.HN['xv']; W = 'App Store|Apple|Mac|code|AI'
+          for k, t in L['vi'].items():
+              best = (-1, None, '')
+              for n in range(10):
+                  raw = f'/tmp/t{k}_{n}.wav'
+                  try: giong._vn['tts'].save(giong._vn['tts'].infer(t, voice=voice, temperature=.35 + .05 * n), raw)
+                  except Exception as e: print(k, n, e); continue
+                  h = nghe(raw); s = giong._diem(t, h)
+                  if s > best[0]: best = (s, raw, h)
+                  if s >= .999: break
+              print(f'CHON {k} {best[0]:.3f} lan {n+1} | {t} | {best[2]}', flush=True)
+              import subprocess
+              subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', best[1], '-af', giong.WARM, '-b:a', '192k', f'/tmp/g/vi{k}.mp3'], check=True)
           PY
           python g_tam.py | tee /tmp/g/nhat-ky.txt; ls -la /tmp/g
       - name: Luu
