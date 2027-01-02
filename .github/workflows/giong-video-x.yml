@@ -1,0 +1,41 @@
+name: Giong video X
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/giong-video-x.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  giong:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg && pip install edge-tts vieneu faster-whisper soundfile numpy
+      - name: Tao giong
+        run: |
+          mkdir -p /tmp/g
+          cat > g_tam.py <<'PY'
+          import asyncio, json, edge_tts, giong
+          L = json.loads(r"""{"vi": {"1": "Mình không biết lập trình, cũng không có máy Mac.", "2": "Vậy mà trong hai tuần, mình đưa được hai game lên App Store.", "3": "Mình nghĩ ý tưởng, còn AI viết code.", "4": "Ngày đầu tiên, game chỉ đơn giản thế này.", "5": "Ba ngày sau, nó đã thành thế này.", "6": "Nhưng chơi thử mới thấy: nhanh quá, khó quá, mới vào đã thua.", "7": "Chê xong lại sửa. Sửa xong lại chê.", "8": "Không có máy Mac, mình đi mượn máy trên mạng. Có đêm chờ mãi, chẳng mượn được máy nào.", "9": "Chưa đầy một tuần sau, Apple duyệt!", "10": "Đây là Đấu Trường Hán Tự. Chọn đúng nghĩa chữ Hán là ra chiêu.", "11": "Rồi đến Gấu Trúc Háu Ăn. Bản đầu tiên, mình làm trong đúng một ngày.", "12": "Hiện giờ mới có sáu mươi chín lượt tải. Ít lắm, nhưng bảy người chấm điểm đều cho năm sao.", "13": "Mình sẽ kể tiếp, cả lúc vui lẫn lúc hỏng. Theo dõi mình nhé.", "14": "Còn bây giờ, quét mã và chơi thử đi!"}, "en": {"1": "I can't code. And I don't own a Mac.", "2": "But in two weeks, I put two games on the App Store.", "3": "I came up with the ideas. AI wrote the code.", "4": "On day one, the game looked like this.", "5": "Three days later, it looked like this.", "6": "Then I played it. Too fast. Too hard. I lost right away.", "7": "So I complained, and fixed it. Again, and again.", "8": "With no Mac, I borrowed one in the cloud. Some nights, I waited and waited, and got nothing.", "9": "Less than a week later, Apple said yes!", "10": "This is Hanzi Arena. Pick the right meaning, and your hero attacks.", "11": "Then came Hungry Panda. I built the first version in a single day.", "12": "So far, just sixty nine downloads. Tiny. But all seven ratings are five stars.", "13": "I'll keep sharing the wins, and the fails. Follow along.", "14": "Now scan a code, and try to beat it!"}}""")
+          giong.HN['xv'] = ('Quỳnh Anh', 1.0, 0)
+          for k, t in L['vi'].items(): giong.hanoi(t, 'xv', f'/tmp/g/vi{k}.mp3')
+          async def en():
+              for k, t in list(L['en'].items()):
+                  for n in range(6):
+                      try: await edge_tts.Communicate(t, 'en-US-AvaMultilingualNeural', rate='+2%').save(f'/tmp/g/en{k}.mp3'); break
+                      except Exception as e: print(k, e); await asyncio.sleep(3 * (n + 1))
+          asyncio.run(en())
+          PY
+          python g_tam.py | tee /tmp/g/nhat-ky.txt; ls -la /tmp/g
+      - name: Luu
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git checkout -f --orphan giong-video-x && git rm -rf -q . ; rm -rf giong*
+          mkdir -p giong && cp /tmp/g/*.mp3 /tmp/g/nhat-ky.txt giong/
+          git add giong && git commit -m "Giong video X" && git push -f origin giong-video-x
